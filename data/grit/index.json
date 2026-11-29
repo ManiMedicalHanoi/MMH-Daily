@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:54:13.072Z",
+ "updated": "2026-11-29T22:49:07.493Z",
  "series": {
   "id": "grit",
   "name": "Iron Discipline",
@@ -8,8 +8,26 @@
   "desc": "Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.",
   "host": "Adam"
  },
- "bank": 9,
+ "bank": 8,
  "eps": [
+  {
+   "date": "2026-11-30",
+   "ep": 2,
+   "slug": "sam-walton",
+   "person": "Sam Walton",
+   "years": "1918–1992",
+   "field": {
+    "en": "Founder of Walmart",
+    "vi": "Nhà sáng lập Walmart"
+   },
+   "title": {
+    "en": "Sam Walton: lose the store, keep the habits",
+    "vi": "Sam Walton: mất cửa hàng, giữ thói quen"
+   },
+   "words": 385,
+   "dur": 179.2,
+   "study": 5
+  },
   {
    "date": "2026-11-29",
    "ep": 1,
