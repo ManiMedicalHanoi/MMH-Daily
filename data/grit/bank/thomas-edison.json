@@ -1,0 +1,340 @@
+{
+ "slug": "thomas-edison",
+ "order": 7,
+ "person": "Thomas Edison",
+ "years": "1847–1931",
+ "field": {
+  "en": "Inventor and business founder",
+  "vi": "Nhà phát minh và doanh nhân"
+ },
+ "title": {
+  "en": "Thomas Edison: the night the factory burned",
+  "vi": "Thomas Edison: đêm nhà máy cháy"
+ },
+ "intro": {
+  "en": "December 1914. At 67, Edison watched fire destroy much of his factory. His answer: start again tomorrow.",
+  "vi": "Tháng 12 năm 1914. Ở tuổi 67, Edison nhìn ngọn lửa thiêu rụi phần lớn nhà máy của mình. Câu trả lời của ông: ngày mai làm lại."
+ },
+ "lesson": {
+  "en": "When disaster hits, you get a short time to feel it. Then you take the first step to rebuild.",
+  "vi": "Khi tai hoạ ập đến, bạn có một lúc ngắn để buồn. Rồi bạn bước bước đầu tiên để xây lại."
+ },
+ "action": {
+  "en": "Next time something goes wrong at work: ten minutes to be upset, then write the very first step to fix it — and do it.",
+  "vi": "Lần tới khi có chuyện không ổn ở chỗ làm: mười phút để bực bội, rồi viết ra bước đầu tiên để sửa — và làm ngay."
+ },
+ "facts": [
+  "9 December 1914: fire at Edison's West Orange, New Jersey, factory complex destroyed many buildings; much of the loss was not insured",
+  "Edison was 67; newspapers reported he said he would start again the next day",
+  "Rebuilding began immediately; production restarted within weeks",
+  "For the light bulb, his teams tested thousands of materials for the filament"
+ ],
+ "words": 329,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[intense] December, 1914. New Jersey. Night. An explosion. Then fire.",
+   "text": "December, 1914. New Jersey. Night. An explosion. Then fire.",
+   "vi": "Tháng 12 năm 1914. New Jersey. Ban đêm. Một vụ nổ. Rồi lửa."
+  },
+  {
+   "sp": "A",
+   "say": "The fire runs from building to building. It is Thomas Edison's factory.",
+   "text": "The fire runs from building to building. It is Thomas Edison's factory.",
+   "vi": "Ngọn lửa lan từ toà nhà này sang toà nhà khác. Đó là nhà máy của Thomas Edison."
+  },
+  {
+   "sp": "A",
+   "say": "Years of work. Machines. Records. Much of it is burning. And much of it has no insurance.",
+   "text": "Years of work. Machines. Records. Much of it is burning. And much of it has no insurance.",
+   "vi": "Bao năm làm việc. Máy móc. Hồ sơ. Phần lớn đang cháy. Và phần lớn không có bảo hiểm."
+  },
+  {
+   "sp": "A",
+   "say": "Edison is sixty-seven years old. He stands and watches.",
+   "text": "Edison is sixty-seven years old. He stands and watches.",
+   "vi": "Edison sáu mươi bảy tuổi. Ông đứng nhìn."
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline.",
+   "text": "I'm Adam. This is Iron Discipline.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "You know the name. Thomas Edison. The light bulb. Recorded sound. Movies.",
+   "text": "You know the name. Thomas Edison. The light bulb. Recorded sound. Movies.",
+   "vi": "Bạn biết cái tên này. Thomas Edison. Bóng đèn. Ghi âm. Phim ảnh."
+  },
+  {
+   "sp": "A",
+   "say": "But Edison was not a lucky genius. He was a worker.",
+   "text": "But Edison was not a lucky genius. He was a worker.",
+   "vi": "Nhưng Edison không phải một thiên tài may mắn. Ông là người lao động."
+  },
+  {
+   "sp": "A",
+   "say": "For the light bulb, his team tested thousands of materials. One by one. Most of them did not work.",
+   "text": "For the light bulb, his team tested thousands of materials. One by one. Most of them did not work.",
+   "vi": "Với bóng đèn, đội của ông thử hàng nghìn loại vật liệu. Từng loại một. Phần lớn không dùng được."
+  },
+  {
+   "sp": "A",
+   "say": "He worked very long hours. He often slept for a short time on a bench in the lab, then went back to work.",
+   "text": "He worked very long hours. He often slept for a short time on a bench in the lab, then went back to work.",
+   "vi": "Ông làm việc rất nhiều giờ. Ông thường chợp mắt một lúc trên băng ghế trong phòng thí nghiệm, rồi lại làm tiếp."
+  },
+  {
+   "sp": "A",
+   "say": "So when the fire comes, he has been training for this moment his whole life.",
+   "text": "So when the fire comes, he has been training for this moment his whole life.",
+   "vi": "Vì vậy khi đám cháy đến, ông đã luyện tập cho khoảnh khắc này cả đời."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] The story goes that he tells his son: go and get your mother. She will never see a fire like this again.",
+   "text": "The story goes that he tells his son: go and get your mother. She will never see a fire like this again.",
+   "vi": "Người ta kể rằng ông bảo con trai: đi gọi mẹ con tới đây. Bà sẽ không bao giờ thấy đám cháy nào như thế này nữa."
+  },
+  {
+   "sp": "A",
+   "say": "He is not laughing at the loss. He is accepting it. Fast.",
+   "text": "He is not laughing at the loss. He is accepting it. Fast.",
+   "vi": "Ông không coi nhẹ mất mát. Ông chấp nhận nó. Thật nhanh."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] And the next day, he tells reporters: we will start again. Tomorrow.",
+   "text": "And the next day, he tells reporters: we will start again. Tomorrow.",
+   "vi": "Và ngày hôm sau, ông nói với phóng viên: chúng tôi sẽ làm lại. Từ ngày mai."
+  },
+  {
+   "sp": "A",
+   "say": "Not next month. Not when the insurance pays. Tomorrow.",
+   "text": "Not next month. Not when the insurance pays. Tomorrow.",
+   "vi": "Không phải tháng sau. Không phải khi bảo hiểm trả tiền. Ngày mai."
+  },
+  {
+   "sp": "A",
+   "say": "Workers clear the ashes. They find spaces that still stand. They borrow, they rent, they rebuild.",
+   "text": "Workers clear the ashes. They find spaces that still stand. They borrow, they rent, they rebuild.",
+   "vi": "Công nhân dọn tro. Họ tìm những chỗ còn đứng vững. Họ mượn, họ thuê, họ xây lại."
+  },
+  {
+   "sp": "A",
+   "say": "Within weeks, the factory is producing again.",
+   "text": "Within weeks, the factory is producing again.",
+   "vi": "Chỉ vài tuần sau, nhà máy lại sản xuất."
+  },
+  {
+   "sp": "A",
+   "say": "[determined] At sixty-seven. After losing so much. He chose to start again, the very next day.",
+   "text": "At sixty-seven. After losing so much. He chose to start again, the very next day.",
+   "vi": "Ở tuổi sáu mươi bảy. Sau khi mất nhiều đến thế. Ông chọn làm lại, ngay ngày hôm sau."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. When disaster hits, give yourself a short time to feel it. That's human.",
+   "text": "So here is the lesson. When disaster hits, give yourself a short time to feel it. That's human.",
+   "vi": "Vậy bài học là đây. Khi tai hoạ ập đến, hãy cho mình một lúc ngắn để buồn. Đó là điều con người."
+  },
+  {
+   "sp": "A",
+   "say": "Then take the first step. A small one. Right away.",
+   "text": "Then take the first step. A small one. Right away.",
+   "vi": "Rồi bước bước đầu tiên. Một bước nhỏ. Ngay lập tức."
+  },
+  {
+   "sp": "A",
+   "say": "Your move. Next time something goes wrong at work. A lost order. An angry customer. A broken plan.",
+   "text": "Your move. Next time something goes wrong at work. A lost order. An angry customer. A broken plan.",
+   "vi": "Việc của bạn. Lần tới khi có chuyện không ổn ở chỗ làm. Một đơn hàng bị mất. Một khách hàng nổi giận. Một kế hoạch đổ vỡ."
+  },
+  {
+   "sp": "A",
+   "say": "Give yourself ten minutes to be upset. Set a timer if you need to.",
+   "text": "Give yourself ten minutes to be upset. Set a timer if you need to.",
+   "vi": "Cho mình mười phút để bực bội. Hẹn giờ nếu cần."
+  },
+  {
+   "sp": "A",
+   "say": "When the ten minutes end, write down the very first step to fix it. Then do that step. Today.",
+   "text": "When the ten minutes end, write down the very first step to fix it. Then do that step. Today.",
+   "vi": "Hết mười phút, viết ra bước đầu tiên để khắc phục. Rồi làm bước đó. Ngay hôm nay."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Start again tomorrow.",
+   "text": "Start again tomorrow.",
+   "vi": "Làm lại từ ngày mai.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "Ten minutes, then the first step.",
+   "text": "Ten minutes, then the first step.",
+   "vi": "Mười phút, rồi bước đầu tiên.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Clear the ashes. Build again.",
+   "text": "I'm Adam. This is Iron Discipline. Clear the ashes. Build again.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Dọn tro đi. Xây lại thôi."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "explosion",
+    "vi": "vụ nổ",
+    "ex": "December, 1914. New Jersey. Night. An explosion. Then fire.",
+    "turn": 0
+   },
+   {
+    "en": "insurance",
+    "vi": "bảo hiểm",
+    "ex": "Years of work. Machines. Records. Much of it is burning. And much of it has no insurance.",
+    "turn": 2
+   },
+   {
+    "en": "genius",
+    "vi": "thiên tài",
+    "ex": "But Edison was not a lucky genius. He was a worker.",
+    "turn": 6
+   },
+   {
+    "en": "bench",
+    "vi": "băng ghế",
+    "ex": "He worked very long hours. He often slept for a short time on a bench in the lab, then went back to work.",
+    "turn": 8
+   },
+   {
+    "en": "reporter",
+    "vi": "phóng viên",
+    "ex": "And the next day, he tells reporters: we will start again. Tomorrow.",
+    "turn": 12
+   },
+   {
+    "en": "ashes",
+    "vi": "tro (sau khi cháy)",
+    "ex": "Workers clear the ashes. They find spaces that still stand. They borrow, they rent, they rebuild.",
+    "turn": 14
+   },
+   {
+    "en": "upset",
+    "vi": "buồn bực, khó chịu",
+    "ex": "Give yourself ten minutes to be upset. Set a timer if you need to.",
+    "turn": 20
+   }
+  ],
+  "phrases": [
+   {
+    "en": "right away",
+    "vi": "ngay lập tức",
+    "use": "Hứa xử lý nhanh: \"I'll check the order right away.\"",
+    "turn": 18
+   },
+   {
+    "en": "the story goes that…",
+    "vi": "người ta kể rằng…",
+    "use": "Kể chuyện chưa chắc 100%: \"The story goes that the doctor tried it first on himself.\"",
+    "turn": 10
+   },
+   {
+    "en": "goes wrong",
+    "vi": "gặp trục trặc, hỏng việc",
+    "use": "Nói về sự cố: \"If anything goes wrong with the delivery, call me.\"",
+    "turn": 19
+   }
+  ],
+  "grammar": [
+   {
+    "p": "Present perfect continuous: has been training",
+    "vi": "Hành động kéo dài từ quá khứ đến hiện tại: \"ông đã luyện tập… (cả đời)\".",
+    "ex": "So when the fire comes, he has been training for this moment his whole life.",
+    "turn": 9
+   },
+   {
+    "p": "Not … Not … Tomorrow. (contrast for emphasis)",
+    "vi": "Liệt kê điều phủ định rồi chốt điều khẳng định để nhấn mạnh.",
+    "ex": "Not next month. Not when the insurance pays. Tomorrow.",
+    "turn": 13
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is this episode mainly about?",
+    "opts": [
+     "Why factories need insurance",
+     "Starting again quickly after a disaster",
+     "Edison's family life",
+     "How the light bulb works"
+    ],
+    "a": 1,
+    "why": "Câu chuyện về việc làm lại ngay sau thảm hoạ.",
+    "turn": 16
+   },
+   {
+    "kind": "detail",
+    "q": "How old was Edison during the fire?",
+    "opts": [
+     "Seventy-seven",
+     "Sixty-seven",
+     "Forty-seven",
+     "Fifty-seven"
+    ],
+    "a": 1,
+    "why": "Ông 67 tuổi.",
+    "turn": 3
+   },
+   {
+    "kind": "detail",
+    "q": "What did Edison tell reporters the next day?",
+    "opts": [
+     "They would start again tomorrow",
+     "He needed a holiday",
+     "He would retire",
+     "He would sell the factory"
+    ],
+    "a": 0,
+    "why": "Ông nói sẽ làm lại từ ngày mai.",
+    "turn": 12
+   },
+   {
+    "kind": "detail",
+    "q": "How long did it take the factory to produce again?",
+    "opts": [
+     "A few days",
+     "Ten years",
+     "Within weeks",
+     "Two years"
+    ],
+    "a": 2,
+    "why": "Chỉ vài tuần sau nhà máy sản xuất lại.",
+    "turn": 15
+   },
+   {
+    "kind": "detail",
+    "q": "What should you do after ten minutes of being upset?",
+    "opts": [
+     "Go home",
+     "Write and do the first step to fix it",
+     "Call your boss",
+     "Wait for the next day"
+    ],
+    "a": 1,
+    "why": "Viết bước đầu tiên để sửa và làm ngay hôm nay.",
+    "turn": 21
+   }
+  ]
+ }
+}

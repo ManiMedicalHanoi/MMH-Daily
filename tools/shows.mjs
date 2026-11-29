@@ -233,3 +233,12 @@ export const GLOSSARY = [
   ['social welfare', 'an sinh xã hội'], ['flooding', 'ngập lụt'], ['typhoon', 'bão'], ['traffic accident', 'tai nạn giao thông'], ['labor market', 'thị trường lao động'],
   ['minimum wage', 'lương tối thiểu'], ['tuition', 'học phí'], ['food safety', 'an toàn thực phẩm'], ['heritage', 'di sản'], ['festival', 'lễ hội'], ['tourism', 'du lịch'],
 ];
+
+/* ── IRON DISCIPLINE (29/11/2026, người dùng yêu cầu): podcast self-help NGẮN (3–5 phút), giọng mạnh mẽ; mỗi tập = câu chuyện có thật của một doanh nhân /
+   người nổi tiếng về kỷ luật thép. KHÔNG theo lịch ngày: mỗi tuần 1–2 tập vào ngày ngẫu nhiên (tools/grit.mjs ▸ plan). Viết theo GRIT.md, kho bài data/grit/bank. ── */
+export const GRIT = {
+  id: 'grit', name: 'Iron Discipline', vi: 'Kỷ luật thép', style: 'solo', mode: 'm', rate: '-4%', color: '#8A2B12',
+  desc: 'Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.',
+  hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'pNInz6obpgDQGcFmaJgB', role: 'Storyteller',
+    bio: 'Adam, a firm, powerful storyteller and coach. Short punchy lines, real facts only, no hype words; speaks straight to the listener ("you").' }],
+};

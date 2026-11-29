@@ -1,0 +1,347 @@
+{
+ "slug": "henry-ford",
+ "order": 10,
+ "person": "Henry Ford",
+ "years": "1863–1947",
+ "field": {
+  "en": "Founder of Ford Motor Company",
+  "vi": "Nhà sáng lập Ford Motor Company"
+ },
+ "title": {
+  "en": "Henry Ford: two failed companies, then a car for everyone",
+  "vi": "Henry Ford: hai công ty thất bại, rồi một chiếc xe cho mọi người"
+ },
+ "intro": {
+  "en": "He built his first car at night in a shed — and had to break the wall to get it out. His first two car companies failed. The third changed the world.",
+  "vi": "Ông chế chiếc xe đầu tiên vào ban đêm trong một nhà kho — và phải phá tường mới đưa được xe ra. Hai công ty ô tô đầu tiên thất bại. Công ty thứ ba thay đổi thế giới."
+ },
+ "lesson": {
+  "en": "Failure is a chance to begin again, more intelligently. Keep improving the process, step by step.",
+  "vi": "Thất bại là cơ hội để bắt đầu lại, khôn ngoan hơn. Liên tục cải tiến quy trình, từng bước một."
+ },
+ "action": {
+  "en": "Take one task you repeat every week. Find one step you can cut or make faster. Change it this week.",
+  "vi": "Lấy một việc bạn lặp lại mỗi tuần. Tìm một bước có thể bỏ hoặc làm nhanh hơn. Thay đổi trong tuần này."
+ },
+ "facts": [
+  "Grew up on a Michigan farm; at 16 went to Detroit as an apprentice machinist",
+  "While working as an engineer for the Edison Illuminating Company he built the Quadricycle (1896) in a shed behind his home; the door was too small, so he widened it by breaking bricks",
+  "Detroit Automobile Company (1899) failed; he left the Henry Ford Company (1901) in 1902",
+  "Ford Motor Company founded 1903; Model T 1908; moving assembly line 1913 cut the time to build a car from about 12 hours to about 1.5 hours",
+  "Wrote in My Life and Work (1922) that failure is only the opportunity to begin again, more intelligently"
+ ],
+ "words": 372,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[intense] 1896. Detroit. Late at night. A man finishes building his first car in a small shed.",
+   "text": "1896. Detroit. Late at night. A man finishes building his first car in a small shed.",
+   "vi": "Năm 1896. Detroit. Đêm khuya. Một người đàn ông hoàn thành chiếc xe đầu tiên trong một nhà kho nhỏ."
+  },
+  {
+   "sp": "A",
+   "say": "There is just one problem. The car is wider than the door.",
+   "text": "There is just one problem. The car is wider than the door.",
+   "vi": "Chỉ có một vấn đề. Chiếc xe rộng hơn cánh cửa."
+  },
+  {
+   "sp": "A",
+   "say": "So he takes a hammer. And he breaks the brick wall to get it out.",
+   "text": "So he takes a hammer. And he breaks the brick wall to get it out.",
+   "vi": "Thế là ông cầm búa. Và đập bức tường gạch để đưa xe ra."
+  },
+  {
+   "sp": "A",
+   "say": "His name is Henry Ford. I'm Adam, and this is Iron Discipline.",
+   "text": "His name is Henry Ford. I'm Adam, and this is Iron Discipline.",
+   "vi": "Ông là Henry Ford. Tôi là Adam, và đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "Ford grew up on a farm. He hated farm work. He loved machines.",
+   "text": "Ford grew up on a farm. He hated farm work. He loved machines.",
+   "vi": "Ford lớn lên ở nông trại. Ông ghét việc đồng áng. Ông mê máy móc."
+  },
+  {
+   "sp": "A",
+   "say": "At sixteen, he walks to the city of Detroit to learn how to build and repair machines.",
+   "text": "At sixteen, he walks to the city of Detroit to learn how to build and repair machines.",
+   "vi": "Mười sáu tuổi, ông đi bộ lên thành phố Detroit để học cách chế tạo và sửa máy."
+  },
+  {
+   "sp": "A",
+   "say": "Later, he becomes an engineer at an electric company. A good job. A safe job.",
+   "text": "Later, he becomes an engineer at an electric company. A good job. A safe job.",
+   "vi": "Sau này, ông trở thành kỹ sư ở một công ty điện. Một công việc tốt. Một công việc ổn định."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] But every night, after work, he goes to that shed. And he builds. For years.",
+   "text": "But every night, after work, he goes to that shed. And he builds. For years.",
+   "vi": "Nhưng mỗi tối, sau giờ làm, ông ra nhà kho đó. Và chế tạo. Suốt nhiều năm."
+  },
+  {
+   "sp": "A",
+   "say": "In 1899, he starts his first car company. It fails. The cars are too expensive. Too slow to build.",
+   "text": "In 1899, he starts his first car company. It fails. The cars are too expensive. Too slow to build.",
+   "vi": "Năm 1899, ông lập công ty ô tô đầu tiên. Nó thất bại. Xe quá đắt. Làm quá chậm."
+  },
+  {
+   "sp": "A",
+   "say": "He tries again with a second company. He argues with the investors. He leaves.",
+   "text": "He tries again with a second company. He argues with the investors. He leaves.",
+   "vi": "Ông thử lại với công ty thứ hai. Ông bất đồng với các nhà đầu tư. Ông rời đi."
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Two failed companies. He is nearly forty. People are talking.",
+   "text": "Two failed companies. He is nearly forty. People are talking.",
+   "vi": "Hai công ty thất bại. Ông gần bốn mươi tuổi. Người ta bàn tán."
+  },
+  {
+   "sp": "A",
+   "say": "In 1903, he starts a third company. Ford Motor Company.",
+   "text": "In 1903, he starts a third company. Ford Motor Company.",
+   "vi": "Năm 1903, ông lập công ty thứ ba. Ford Motor Company."
+  },
+  {
+   "sp": "A",
+   "say": "This time, he has one clear goal. A car that ordinary families can buy.",
+   "text": "This time, he has one clear goal. A car that ordinary families can buy.",
+   "vi": "Lần này, ông có một mục tiêu rõ ràng. Một chiếc xe mà gia đình bình thường mua được."
+  },
+  {
+   "sp": "A",
+   "say": "In 1908, the Model T arrives. Simple. Strong. Cheaper than most cars.",
+   "text": "In 1908, the Model T arrives. Simple. Strong. Cheaper than most cars.",
+   "vi": "Năm 1908, chiếc Model T ra đời. Đơn giản. Bền. Rẻ hơn phần lớn các xe khác."
+  },
+  {
+   "sp": "A",
+   "say": "But Ford is not finished. He studies every step of how the car is built. Where is time lost? Which step can go?",
+   "text": "But Ford is not finished. He studies every step of how the car is built. Where is time lost? Which step can go?",
+   "vi": "Nhưng Ford chưa dừng lại. Ông nghiên cứu từng bước làm ra chiếc xe. Thời gian mất ở đâu? Bước nào bỏ được?"
+  },
+  {
+   "sp": "A",
+   "say": "In 1913, his factory starts a moving assembly line. The car moves. The workers stay in one place.",
+   "text": "In 1913, his factory starts a moving assembly line. The car moves. The workers stay in one place.",
+   "vi": "Năm 1913, nhà máy của ông đưa vào dây chuyền lắp ráp di động. Chiếc xe di chuyển. Công nhân đứng một chỗ."
+  },
+  {
+   "sp": "A",
+   "say": "The time to build one car drops from about twelve hours to about an hour and a half.",
+   "text": "The time to build one car drops from about twelve hours to about an hour and a half.",
+   "vi": "Thời gian làm một chiếc xe giảm từ khoảng mười hai tiếng xuống còn khoảng một tiếng rưỡi."
+  },
+  {
+   "sp": "A",
+   "say": "[determined] Millions of families get a car. The world changes.",
+   "text": "Millions of families get a car. The world changes.",
+   "vi": "Hàng triệu gia đình có xe hơi. Thế giới thay đổi."
+  },
+  {
+   "sp": "A",
+   "say": "Later, Ford wrote that failure is only a chance to begin again, more intelligently.",
+   "text": "Later, Ford wrote that failure is only a chance to begin again, more intelligently.",
+   "vi": "Sau này, Ford viết rằng thất bại chỉ là cơ hội để bắt đầu lại, một cách khôn ngoan hơn."
+  },
+  {
+   "sp": "A",
+   "say": "Not begin again the same way. More intelligently. That is the key.",
+   "text": "Not begin again the same way. More intelligently. That is the key.",
+   "vi": "Không phải bắt đầu lại theo cách cũ. Mà khôn ngoan hơn. Đó là điểm then chốt."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. Fail? Fine. Then look at the process, find the wasted step, and fix it.",
+   "text": "So here is the lesson. Fail? Fine. Then look at the process, find the wasted step, and fix it.",
+   "vi": "Vậy bài học là đây. Thất bại ư? Không sao. Rồi hãy nhìn vào quy trình, tìm bước thừa, và sửa nó."
+  },
+  {
+   "sp": "A",
+   "say": "Your move for this week. Take one task you repeat every week. A report. An order form. A customer follow-up.",
+   "text": "Your move for this week. Take one task you repeat every week. A report. An order form. A customer follow-up.",
+   "vi": "Việc của bạn tuần này. Lấy một việc bạn lặp lại mỗi tuần. Một báo cáo. Một mẫu đơn hàng. Một lần chăm sóc lại khách hàng."
+  },
+  {
+   "sp": "A",
+   "say": "Write down every step. Then find one step you can cut, or make faster. Change it this week.",
+   "text": "Write down every step. Then find one step you can cut, or make faster. Change it this week.",
+   "vi": "Viết ra từng bước. Rồi tìm một bước có thể bỏ, hoặc làm nhanh hơn. Thay đổi ngay trong tuần này."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Begin again, more intelligently.",
+   "text": "Begin again, more intelligently.",
+   "vi": "Bắt đầu lại, khôn ngoan hơn.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "Find the step. Cut the step.",
+   "text": "Find the step. Cut the step.",
+   "vi": "Tìm bước thừa. Bỏ bước thừa.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Pick up the hammer. Break the wall.",
+   "text": "I'm Adam. This is Iron Discipline. Pick up the hammer. Break the wall.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Cầm búa lên. Phá bức tường đi."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "shed",
+    "vi": "nhà kho nhỏ",
+    "ex": "1896. Detroit. Late at night. A man finishes building his first car in a small shed.",
+    "turn": 0
+   },
+   {
+    "en": "hammer",
+    "vi": "cái búa",
+    "ex": "So he takes a hammer. And he breaks the brick wall to get it out.",
+    "turn": 2
+   },
+   {
+    "en": "investor",
+    "vi": "nhà đầu tư",
+    "ex": "He tries again with a second company. He argues with the investors. He leaves.",
+    "turn": 9
+   },
+   {
+    "en": "ordinary",
+    "vi": "bình thường",
+    "ex": "This time, he has one clear goal. A car that ordinary families can buy.",
+    "turn": 12
+   },
+   {
+    "en": "assembly line",
+    "vi": "dây chuyền lắp ráp",
+    "ex": "In 1913, his factory starts a moving assembly line. The car moves. The workers stay in one place.",
+    "turn": 15
+   },
+   {
+    "en": "process",
+    "vi": "quy trình",
+    "ex": "So here is the lesson. Fail? Fine. Then look at the process, find the wasted step, and fix it.",
+    "turn": 20
+   },
+   {
+    "en": "follow-up",
+    "vi": "việc chăm sóc / liên hệ lại (khách hàng)",
+    "ex": "Your move for this week. Take one task you repeat every week. A report. An order form. A customer follow-up.",
+    "turn": 21
+   }
+  ],
+  "phrases": [
+   {
+    "en": "People are talking",
+    "vi": "Người ta đang bàn tán",
+    "use": "\"We lost the tender, and people are talking. Let's show results.\"",
+    "turn": 10
+   },
+   {
+    "en": "This time",
+    "vi": "Lần này",
+    "use": "Nhấn khác biệt so với lần trước: \"This time, we send the documents a week early.\"",
+    "turn": 12
+   },
+   {
+    "en": "drops from … to …",
+    "vi": "giảm từ … xuống …",
+    "use": "Báo cáo số liệu: \"Delivery time drops from five days to two.\"",
+    "turn": 16
+   }
+  ],
+  "grammar": [
+   {
+    "p": "Comparative: wider than / cheaper than",
+    "vi": "So sánh hơn: tính từ ngắn + -er + than.",
+    "ex": "There is just one problem. The car is wider than the door.",
+    "turn": 1
+   },
+   {
+    "p": "Passive question: how the car is built",
+    "vi": "Câu bị động trong mệnh đề: \"chiếc xe được làm ra thế nào\".",
+    "ex": "But Ford is not finished. He studies every step of how the car is built. Where is time lost? Which step can go?",
+    "turn": 14
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main lesson from Ford?",
+    "opts": [
+     "Buy a bigger shed",
+     "Begin again more intelligently and improve the process",
+     "Work only with investors",
+     "Never start a company"
+    ],
+    "a": 1,
+    "why": "Bắt đầu lại khôn ngoan hơn, cải tiến quy trình.",
+    "turn": 18
+   },
+   {
+    "kind": "detail",
+    "q": "Why did Ford break the brick wall?",
+    "opts": [
+     "His car was wider than the door",
+     "The shed was on fire",
+     "He needed bricks",
+     "He was angry"
+    ],
+    "a": 0,
+    "why": "Xe rộng hơn cánh cửa.",
+    "turn": 1
+   },
+   {
+    "kind": "detail",
+    "q": "How many car companies failed before Ford Motor Company?",
+    "opts": [
+     "Two",
+     "One",
+     "Five",
+     "None"
+    ],
+    "a": 0,
+    "why": "Hai công ty trước đó thất bại.",
+    "turn": 10
+   },
+   {
+    "kind": "detail",
+    "q": "What did the moving assembly line do?",
+    "opts": [
+     "Made the Model T faster on the road",
+     "Replaced all workers",
+     "Cut the time to build a car to about an hour and a half",
+     "Made cars more expensive"
+    ],
+    "a": 2,
+    "why": "Từ khoảng 12 tiếng xuống khoảng 1 tiếng rưỡi.",
+    "turn": 16
+   },
+   {
+    "kind": "inference",
+    "q": "What does Adam want you to find in a weekly task?",
+    "opts": [
+     "One step to cut or speed up",
+     "A free day",
+     "A new boss",
+     "A new customer"
+    ],
+    "a": 0,
+    "why": "Tìm một bước có thể bỏ hoặc làm nhanh hơn.",
+    "turn": 22
+   }
+  ]
+ }
+}

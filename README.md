@@ -1,5 +1,11 @@
 # MMH Daily Podcast
 
+## Iron Discipline — Kỷ luật thép (29/11/2026)
+- Podcast self-help ngắn (3–5 phút): câu chuyện có thật về kỷ luật thép của doanh nhân, vĩ nhân (Kazuo Inamori, Sam Walton, Benjamin Franklin, Soichiro Honda…); người kể **Adam** (ElevenLabs "Adam – Dominant, Firm").
+  Mỗi tập: câu chuyện · bài học · việc của bạn hôm nay · 2 câu nói theo · bài học 4 bước (từ khoá, nghe, kiểm tra, nói theo) + XP như podcast hằng ngày.
+- Lịch: mỗi tuần 1–2 tập vào ngày ngẫu nhiên (`node tools/grit.mjs plan`), lấy từ kho `data/grit/bank` (Claude viết sẵn, cách viết: **GRIT.md**). Phát ngay: Run workflow ▸ kind = `grit`.
+- App: Nghe ▸ **Kỷ luật thép** (`#/grit`, `#/grit/<ngày>`); trang Nghe có dải báo tập mới 10 ngày.
+
 ## MMH Report + Phiên dịch hội thoại (24/11/2026)
 - **MMH Report** (`#/report`, menu MMH Report): bản tin nội bộ sáng thứ Hai về tuần làm việc của MMH Việt Nam — Sales (gặp khách, phản hồi, bước tiếp theo, đơn hàng), Marketing (sự kiện, ấn phẩm),
   Back office (đơn NPP, xuất nhập khẩu, đăng ký, pháp lý, nhân sự); đối chiếu kế hoạch tuần trước, kế hoạch tuần này. Podcast tiếng Anh + phụ đề Việt, mỗi tập một người dẫn kiểu MC thời sự.

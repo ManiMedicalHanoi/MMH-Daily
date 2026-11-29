@@ -1,0 +1,341 @@
+{
+ "slug": "colonel-sanders",
+ "order": 8,
+ "person": "Harland \"Colonel\" Sanders",
+ "years": "1890–1980",
+ "field": {
+  "en": "Founder of Kentucky Fried Chicken (KFC)",
+  "vi": "Nhà sáng lập Kentucky Fried Chicken (KFC)"
+ },
+ "title": {
+  "en": "Colonel Sanders: never too late, if you start today",
+  "vi": "Colonel Sanders: không bao giờ là quá muộn, nếu bạn bắt đầu hôm nay"
+ },
+ "intro": {
+  "en": "At 65, a new highway took away his customers. With a small pension, he drove from restaurant to restaurant, cooking his chicken for owners. Eight years later he had more than 600 franchises.",
+  "vi": "Năm 65 tuổi, một con đường cao tốc mới lấy mất khách của ông. Với khoản lương hưu nhỏ, ông lái xe từ nhà hàng này sang nhà hàng khác, nấu gà cho chủ quán nếm. Tám năm sau ông có hơn 600 cửa hàng nhượng quyền."
+ },
+ "lesson": {
+  "en": "It is never too late to start — but only if you actually start, today.",
+  "vi": "Không bao giờ là quá muộn để bắt đầu — nhưng chỉ khi bạn thật sự bắt đầu, ngay hôm nay."
+ },
+ "action": {
+  "en": "Write the one thing you keep waiting to start. Do the first fifteen minutes of it today.",
+  "vi": "Viết ra một việc bạn cứ chờ mãi chưa bắt đầu. Làm mười lăm phút đầu tiên ngay hôm nay."
+ },
+ "facts": [
+  "Father died when Harland was a young child; he cooked for his younger siblings",
+  "From 1930, ran a service station and then a restaurant and motel in Corbin, Kentucky; developed his fried chicken recipe (\"11 herbs and spices\") and pressure-frying",
+  "First franchise 1952 (Salt Lake City)",
+  "A new interstate highway bypassed Corbin in the 1950s; he sold the restaurant at auction in 1956 and lived on a small Social Security cheque (about $105)",
+  "Drove to restaurants and cooked for owners; franchise fee about a nickel per chicken; by 1964 more than 600 outlets; sold the company in 1964 for $2 million"
+ ],
+ "words": 396,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[serious] Sixty-five years old. Most people are thinking about rest. This man has just lost his business.",
+   "text": "Sixty-five years old. Most people are thinking about rest. This man has just lost his business.",
+   "vi": "Sáu mươi lăm tuổi. Đa số mọi người nghĩ đến chuyện nghỉ ngơi. Người đàn ông này vừa mất cơ nghiệp."
+  },
+  {
+   "sp": "A",
+   "say": "A new highway goes around his town. The cars don't stop anymore. The customers are gone.",
+   "text": "A new highway goes around his town. The cars don't stop anymore. The customers are gone.",
+   "vi": "Một con đường cao tốc mới chạy vòng qua thị trấn. Xe cộ không còn dừng lại. Khách đã đi hết."
+  },
+  {
+   "sp": "A",
+   "say": "He sells his restaurant. After paying his debts, he has almost nothing. Just a small government pension.",
+   "text": "He sells his restaurant. After paying his debts, he has almost nothing. Just a small government pension.",
+   "vi": "Ông bán nhà hàng. Trả nợ xong, ông gần như chẳng còn gì. Chỉ có một khoản lương hưu nhỏ của nhà nước."
+  },
+  {
+   "sp": "A",
+   "say": "His name is Harland Sanders. The world will know him as Colonel Sanders. The face of KFC.",
+   "text": "His name is Harland Sanders. The world will know him as Colonel Sanders. The face of KFC.",
+   "vi": "Ông tên là Harland Sanders. Thế giới sẽ biết đến ông là Colonel Sanders. Gương mặt của KFC."
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline.",
+   "text": "I'm Adam. This is Iron Discipline.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "Sanders' life was never easy. His father died when he was a small child. He cooked for his younger brother and sister while his mother worked.",
+   "text": "Sanders' life was never easy. His father died when he was a small child. He cooked for his younger brother and sister while his mother worked.",
+   "vi": "Cuộc đời Sanders chưa bao giờ dễ dàng. Cha ông mất khi ông còn rất nhỏ. Ông nấu ăn cho em trai và em gái trong lúc mẹ đi làm."
+  },
+  {
+   "sp": "A",
+   "say": "He had many jobs. Farm worker. Railway worker. Salesman. He failed at some. He kept going.",
+   "text": "He had many jobs. Farm worker. Railway worker. Salesman. He failed at some. He kept going.",
+   "vi": "Ông làm nhiều nghề. Làm nông. Làm đường sắt. Bán hàng. Có nghề ông thất bại. Ông vẫn tiếp tục."
+  },
+  {
+   "sp": "A",
+   "say": "In 1930, he runs a small gas station in Corbin, Kentucky. He starts cooking meals for travellers.",
+   "text": "In 1930, he runs a small gas station in Corbin, Kentucky. He starts cooking meals for travellers.",
+   "vi": "Năm 1930, ông điều hành một trạm xăng nhỏ ở Corbin, bang Kentucky. Ông bắt đầu nấu ăn cho khách đi đường."
+  },
+  {
+   "sp": "A",
+   "say": "His fried chicken becomes famous. He works on the recipe for years. Eleven herbs and spices. A special way of cooking it fast.",
+   "text": "His fried chicken becomes famous. He works on the recipe for years. Eleven herbs and spices. A special way of cooking it fast.",
+   "vi": "Món gà rán của ông nổi tiếng. Ông dành nhiều năm hoàn thiện công thức. Mười một loại thảo mộc và gia vị. Một cách nấu nhanh đặc biệt."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Then the highway comes. And at sixty-five, he has to choose. Stop, or start again.",
+   "text": "Then the highway comes. And at sixty-five, he has to choose. Stop, or start again.",
+   "vi": "Rồi con đường cao tốc xuất hiện. Và ở tuổi sáu mươi lăm, ông phải chọn. Dừng lại, hay làm lại."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] He starts again. He puts a pressure cooker and his spices in the car. And he drives.",
+   "text": "He starts again. He puts a pressure cooker and his spices in the car. And he drives.",
+   "vi": "Ông làm lại. Ông chất nồi áp suất và gia vị lên xe. Và ông lái đi."
+  },
+  {
+   "sp": "A",
+   "say": "From restaurant to restaurant. He walks in. He cooks his chicken for the owner. He offers a deal.",
+   "text": "From restaurant to restaurant. He walks in. He cooks his chicken for the owner. He offers a deal.",
+   "vi": "Từ nhà hàng này sang nhà hàng khác. Ông bước vào. Nấu gà cho chủ quán nếm. Đưa ra một đề nghị hợp tác."
+  },
+  {
+   "sp": "A",
+   "say": "Use my recipe. Pay me a few cents for every chicken you sell.",
+   "text": "Use my recipe. Pay me a few cents for every chicken you sell.",
+   "vi": "Hãy dùng công thức của tôi. Trả tôi vài xu cho mỗi con gà bạn bán được."
+  },
+  {
+   "sp": "A",
+   "say": "Many owners say no. He thanks them. He gets back in the car. He drives to the next one.",
+   "text": "Many owners say no. He thanks them. He gets back in the car. He drives to the next one.",
+   "vi": "Nhiều chủ quán từ chối. Ông cảm ơn họ. Lên xe. Lái đến quán tiếp theo."
+  },
+  {
+   "sp": "A",
+   "say": "Day after day. Long drives. Many nights away from home.",
+   "text": "Day after day. Long drives. Many nights away from home.",
+   "vi": "Ngày này qua ngày khác. Những chuyến đi dài. Nhiều đêm xa nhà."
+  },
+  {
+   "sp": "A",
+   "say": "Slowly, the yes answers come. Then more. By 1964, there are more than six hundred restaurants selling his chicken.",
+   "text": "Slowly, the yes answers come. Then more. By 1964, there are more than six hundred restaurants selling his chicken.",
+   "vi": "Dần dần, những lời đồng ý xuất hiện. Rồi nhiều hơn. Đến năm 1964, đã có hơn sáu trăm nhà hàng bán gà của ông."
+  },
+  {
+   "sp": "A",
+   "say": "That year, he sells the company for two million dollars. Today KFC is in countries all over the world. Including Vietnam.",
+   "text": "That year, he sells the company for two million dollars. Today KFC is in countries all over the world. Including Vietnam.",
+   "vi": "Năm đó, ông bán công ty với giá hai triệu đô la. Ngày nay KFC có mặt ở các nước trên khắp thế giới. Kể cả Việt Nam."
+  },
+  {
+   "sp": "A",
+   "say": "[determined] He did not start at twenty. He started at sixty-five. But he started.",
+   "text": "He did not start at twenty. He started at sixty-five. But he started.",
+   "vi": "Ông không bắt đầu ở tuổi hai mươi. Ông bắt đầu ở tuổi sáu mươi lăm. Nhưng ông đã bắt đầu."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. It is never too late. But only if you start. Today. Not when you feel ready.",
+   "text": "So here is the lesson. It is never too late. But only if you start. Today. Not when you feel ready.",
+   "vi": "Vậy bài học là đây. Không bao giờ là quá muộn. Nhưng chỉ khi bạn bắt đầu. Hôm nay. Không phải khi bạn cảm thấy sẵn sàng."
+  },
+  {
+   "sp": "A",
+   "say": "And every \"no\" is just the road to the next door.",
+   "text": "And every \"no\" is just the road to the next door.",
+   "vi": "Và mỗi lời \"không\" chỉ là con đường dẫn đến cánh cửa tiếp theo."
+  },
+  {
+   "sp": "A",
+   "say": "Your move. Write down the one thing you keep waiting to start. A course. A new customer list. A difficult call.",
+   "text": "Your move. Write down the one thing you keep waiting to start. A course. A new customer list. A difficult call.",
+   "vi": "Việc của bạn. Viết ra một việc bạn cứ chờ mãi chưa bắt đầu. Một khoá học. Một danh sách khách hàng mới. Một cuộc gọi khó."
+  },
+  {
+   "sp": "A",
+   "say": "Now do the first fifteen minutes. Today. Just fifteen minutes.",
+   "text": "Now do the first fifteen minutes. Today. Just fifteen minutes.",
+   "vi": "Giờ hãy làm mười lăm phút đầu tiên. Hôm nay. Chỉ mười lăm phút."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "It is never too late to start.",
+   "text": "It is never too late to start.",
+   "vi": "Không bao giờ là quá muộn để bắt đầu.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "Every no takes me to the next door.",
+   "text": "Every no takes me to the next door.",
+   "vi": "Mỗi lời \"không\" đưa tôi đến cánh cửa tiếp theo.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Get in the car. Drive to the next door.",
+   "text": "I'm Adam. This is Iron Discipline. Get in the car. Drive to the next door.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Lên xe. Lái đến cánh cửa tiếp theo."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "highway",
+    "vi": "đường cao tốc, quốc lộ",
+    "ex": "A new highway goes around his town. The cars don't stop anymore. The customers are gone.",
+    "turn": 1
+   },
+   {
+    "en": "debt",
+    "vi": "khoản nợ",
+    "ex": "He sells his restaurant. After paying his debts, he has almost nothing. Just a small government pension.",
+    "turn": 2
+   },
+   {
+    "en": "pension",
+    "vi": "lương hưu",
+    "ex": "He sells his restaurant. After paying his debts, he has almost nothing. Just a small government pension.",
+    "turn": 2
+   },
+   {
+    "en": "traveller",
+    "vi": "khách đi đường, lữ khách",
+    "ex": "In 1930, he runs a small gas station in Corbin, Kentucky. He starts cooking meals for travellers.",
+    "turn": 7
+   },
+   {
+    "en": "recipe",
+    "vi": "công thức nấu ăn",
+    "ex": "His fried chicken becomes famous. He works on the recipe for years. Eleven herbs and spices. A special way of cooking it fast.",
+    "turn": 8
+   },
+   {
+    "en": "deal",
+    "vi": "thoả thuận, đề nghị hợp tác",
+    "ex": "From restaurant to restaurant. He walks in. He cooks his chicken for the owner. He offers a deal.",
+    "turn": 11
+   },
+   {
+    "en": "spices",
+    "vi": "gia vị",
+    "ex": "His fried chicken becomes famous. He works on the recipe for years. Eleven herbs and spices. A special way of cooking it fast.",
+    "turn": 8
+   }
+  ],
+  "phrases": [
+   {
+    "en": "not anymore",
+    "vi": "không còn nữa",
+    "use": "\"That hospital doesn't buy this brand anymore.\"",
+    "turn": 1
+   },
+   {
+    "en": "day after day",
+    "vi": "ngày này qua ngày khác",
+    "use": "Nói về sự bền bỉ: \"She followed up day after day until they replied.\"",
+    "turn": 14
+   },
+   {
+    "en": "when you feel ready",
+    "vi": "khi bạn cảm thấy sẵn sàng",
+    "use": "Nhắc đừng chờ: \"Don't wait until you feel ready. Call the clinic today.\"",
+    "turn": 18
+   }
+  ],
+  "grammar": [
+   {
+    "p": "By + time, there are…",
+    "vi": "\"Đến (thời điểm)…, đã có…\" — nói kết quả tính đến một mốc.",
+    "ex": "Slowly, the yes answers come. Then more. By 1964, there are more than six hundred restaurants selling his chicken.",
+    "turn": 15
+   },
+   {
+    "p": "only if …",
+    "vi": "\"chỉ khi…\" — điều kiện bắt buộc.",
+    "ex": "So here is the lesson. It is never too late. But only if you start. Today. Not when you feel ready.",
+    "turn": 18
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main message?",
+    "opts": [
+     "Sell your company early",
+     "It is never too late, if you start today",
+     "Highways are bad for business",
+     "Fried chicken is the best food"
+    ],
+    "a": 1,
+    "why": "Không bao giờ quá muộn — nếu bắt đầu ngay hôm nay.",
+    "turn": 18
+   },
+   {
+    "kind": "detail",
+    "q": "Why did Sanders lose his customers?",
+    "opts": [
+     "A new highway went around his town",
+     "His food was bad",
+     "He moved to a big city",
+     "A fire burned his restaurant"
+    ],
+    "a": 0,
+    "why": "Cao tốc mới chạy vòng qua thị trấn, xe không dừng nữa.",
+    "turn": 1
+   },
+   {
+    "kind": "detail",
+    "q": "How old was he when he started again?",
+    "opts": [
+     "Fifty-five",
+     "Sixty-five",
+     "Forty-five",
+     "Seventy-five"
+    ],
+    "a": 1,
+    "why": "Ông làm lại ở tuổi 65.",
+    "turn": 9
+   },
+   {
+    "kind": "detail",
+    "q": "What did he do when owners said no?",
+    "opts": [
+     "He stopped for a month",
+     "He argued with them",
+     "He thanked them and drove to the next one",
+     "He lowered his price to zero"
+    ],
+    "a": 2,
+    "why": "Ông cảm ơn rồi lái đến quán tiếp theo.",
+    "turn": 13
+   },
+   {
+    "kind": "detail",
+    "q": "How many restaurants sold his chicken by 1964?",
+    "opts": [
+     "More than six hundred",
+     "About sixty",
+     "Six thousand",
+     "Two million"
+    ],
+    "a": 0,
+    "why": "Hơn sáu trăm nhà hàng.",
+    "turn": 15
+   }
+  ]
+ }
+}

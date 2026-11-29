@@ -1,0 +1,353 @@
+{
+ "slug": "konosuke-matsushita",
+ "order": 6,
+ "person": "Konosuke Matsushita",
+ "years": "1894–1989",
+ "field": {
+  "en": "Founder of Panasonic",
+  "vi": "Nhà sáng lập Panasonic"
+ },
+ "title": {
+  "en": "Konosuke Matsushita: show it, don't just say it",
+  "vi": "Konosuke Matsushita: hãy chứng minh, đừng chỉ nói"
+ },
+ "intro": {
+  "en": "He left school at nine. His first product barely sold. He kept going, proved his bicycle lamp by leaving it on in shops — and later gave his staff a 250-year plan.",
+  "vi": "Ông nghỉ học năm chín tuổi. Sản phẩm đầu tiên gần như không bán được. Ông vẫn kiên trì, chứng minh đèn xe đạp bằng cách để đèn sáng ngay trong cửa hàng — và sau này đưa cho nhân viên một kế hoạch 250 năm."
+ },
+ "lesson": {
+  "en": "When people do not believe you, do not argue. Prove it. Then think long and act today.",
+  "vi": "Khi người khác chưa tin bạn, đừng tranh cãi. Hãy chứng minh. Rồi nghĩ dài hạn và hành động ngay hôm nay."
+ },
+ "action": {
+  "en": "Find one thing a customer does not believe yet. Find one small way to SHOW it this week.",
+  "vi": "Tìm một điều khách hàng chưa tin. Tìm một cách nhỏ để CHỨNG MINH điều đó trong tuần này."
+ },
+ "facts": [
+  "Left school around age 9 to work as an apprentice in Osaka (brazier shop, then bicycle shop)",
+  "Worked for the Osaka Electric Light Company; designed an improved socket; his boss was not interested",
+  "1917: started making sockets at home with his wife and her younger brother; early sockets barely sold; an order for fan parts (insulator plates) saved them; company founded 1918",
+  "Battery bicycle lamp (1920s) lasted far longer than others; he left lamps lit in shops to prove it",
+  "1932: announced a 250-year mission (ten 25-year stages), to make goods as plentiful as tap water"
+ ],
+ "words": 388,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[intense] Nine years old. He leaves school. He leaves home. He goes alone to Osaka to work.",
+   "text": "Nine years old. He leaves school. He leaves home. He goes alone to Osaka to work.",
+   "vi": "Chín tuổi. Cậu nghỉ học. Rời nhà. Một mình lên Osaka làm việc."
+  },
+  {
+   "sp": "A",
+   "say": "His family has lost almost all its money. He sleeps in a shop. He cleans. He carries. He learns.",
+   "text": "His family has lost almost all its money. He sleeps in a shop. He cleans. He carries. He learns.",
+   "vi": "Gia đình cậu đã mất gần hết tiền. Cậu ngủ trong cửa hàng. Lau dọn. Khuân vác. Học hỏi."
+  },
+  {
+   "sp": "A",
+   "say": "That boy is Konosuke Matsushita. One day, he will build Panasonic.",
+   "text": "That boy is Konosuke Matsushita. One day, he will build Panasonic.",
+   "vi": "Cậu bé đó là Konosuke Matsushita. Một ngày, cậu sẽ xây dựng nên Panasonic."
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline.",
+   "text": "I'm Adam. This is Iron Discipline.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "As a young man, he works for an electric light company. He fixes wires in people's homes.",
+   "text": "As a young man, he works for an electric light company. He fixes wires in people's homes.",
+   "vi": "Lúc thanh niên, ông làm cho một công ty điện. Ông sửa dây điện trong nhà dân."
+  },
+  {
+   "sp": "A",
+   "say": "He designs a better light socket. He shows it to his boss. His boss is not interested.",
+   "text": "He designs a better light socket. He shows it to his boss. His boss is not interested.",
+   "vi": "Ông thiết kế một chiếc đui đèn tốt hơn. Đưa cho sếp xem. Sếp không quan tâm."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] So in 1917, he quits. He starts making sockets at home.",
+   "text": "So in 1917, he quits. He starts making sockets at home.",
+   "vi": "Thế là năm 1917, ông nghỉ việc. Ông bắt đầu làm đui đèn tại nhà."
+  },
+  {
+   "sp": "A",
+   "say": "His team is tiny. His wife, her younger brother, and a couple of friends.",
+   "text": "His team is tiny. His wife, her younger brother, and a couple of friends.",
+   "vi": "Đội của ông nhỏ xíu. Vợ ông, em trai vợ, và vài người bạn."
+  },
+  {
+   "sp": "A",
+   "say": "[serious] And the sockets don't sell. Almost no one wants them. The money runs out. Friends leave.",
+   "text": "And the sockets don't sell. Almost no one wants them. The money runs out. Friends leave.",
+   "vi": "Và đui đèn không bán được. Gần như không ai mua. Tiền cạn. Bạn bè bỏ đi."
+  },
+  {
+   "sp": "A",
+   "say": "Many people would stop here. Matsushita keeps knocking on doors.",
+   "text": "Many people would stop here. Matsushita keeps knocking on doors.",
+   "vi": "Nhiều người sẽ dừng ở đây. Matsushita vẫn tiếp tục gõ cửa."
+  },
+  {
+   "sp": "A",
+   "say": "Then a small order arrives. Parts for electric fans. They work day and night to deliver it on time.",
+   "text": "Then a small order arrives. Parts for electric fans. They work day and night to deliver it on time.",
+   "vi": "Rồi một đơn hàng nhỏ đến. Linh kiện cho quạt điện. Họ làm ngày làm đêm để giao đúng hạn."
+  },
+  {
+   "sp": "A",
+   "say": "That one order saves them. In 1918, the little workshop becomes a real company.",
+   "text": "That one order saves them. In 1918, the little workshop becomes a real company.",
+   "vi": "Đơn hàng đó cứu họ. Năm 1918, xưởng nhỏ trở thành một công ty thực sự."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] A few years later, he looks at bicycle lamps. In those days, they don't last long.",
+   "text": "A few years later, he looks at bicycle lamps. In those days, they don't last long.",
+   "vi": "Vài năm sau, ông để ý đến đèn xe đạp. Thời đó, đèn không dùng được lâu."
+  },
+  {
+   "sp": "A",
+   "say": "He makes a battery lamp that lasts many times longer. But shop owners don't believe him.",
+   "text": "He makes a battery lamp that lasts many times longer. But shop owners don't believe him.",
+   "vi": "Ông làm một chiếc đèn pin dùng lâu gấp nhiều lần. Nhưng chủ cửa hàng không tin."
+  },
+  {
+   "sp": "A",
+   "say": "So he does not argue. He leaves the lamps turned on, right there in the shops.",
+   "text": "So he does not argue. He leaves the lamps turned on, right there in the shops.",
+   "vi": "Vậy là ông không tranh cãi. Ông để đèn bật sáng, ngay tại cửa hàng."
+  },
+  {
+   "sp": "A",
+   "say": "Hours later, they are still shining. Now the owners believe. The lamps sell.",
+   "text": "Hours later, they are still shining. Now the owners believe. The lamps sell.",
+   "vi": "Nhiều giờ sau, đèn vẫn sáng. Giờ thì chủ cửa hàng tin. Đèn bán chạy."
+  },
+  {
+   "sp": "A",
+   "say": "[determined] Proof is stronger than words.",
+   "text": "Proof is stronger than words.",
+   "vi": "Bằng chứng mạnh hơn lời nói."
+  },
+  {
+   "sp": "A",
+   "say": "Then, in 1932, he stands in front of his staff. And he gives them a plan for the next two hundred and fifty years.",
+   "text": "Then, in 1932, he stands in front of his staff. And he gives them a plan for the next two hundred and fifty years.",
+   "vi": "Rồi năm 1932, ông đứng trước nhân viên. Và đưa ra một kế hoạch cho hai trăm năm mươi năm tới."
+  },
+  {
+   "sp": "A",
+   "say": "Ten stages of twenty-five years each. The goal: make everyday products as plentiful as water from a tap.",
+   "text": "Ten stages of twenty-five years each. The goal: make everyday products as plentiful as water from a tap.",
+   "vi": "Mười giai đoạn, mỗi giai đoạn hai mươi lăm năm. Mục tiêu: làm ra hàng tiêu dùng nhiều như nước chảy từ vòi."
+  },
+  {
+   "sp": "A",
+   "say": "He knew he would never see the end of that plan. He planned it anyway. And he worked on it every day.",
+   "text": "He knew he would never see the end of that plan. He planned it anyway. And he worked on it every day.",
+   "vi": "Ông biết mình sẽ không bao giờ thấy kế hoạch đó kết thúc. Ông vẫn lập nó. Và làm việc vì nó mỗi ngày."
+  },
+  {
+   "sp": "A",
+   "say": "So here are two lessons. One: when people don't believe you, don't argue. Show them.",
+   "text": "So here are two lessons. One: when people don't believe you, don't argue. Show them.",
+   "vi": "Vậy có hai bài học. Một: khi người ta không tin bạn, đừng tranh cãi. Hãy cho họ thấy."
+  },
+  {
+   "sp": "A",
+   "say": "Two: think long. Act today. Big goals are built from small days.",
+   "text": "Two: think long. Act today. Big goals are built from small days.",
+   "vi": "Hai: nghĩ dài hạn. Hành động hôm nay. Mục tiêu lớn được xây từ những ngày nhỏ."
+  },
+  {
+   "sp": "A",
+   "say": "Your move for this week. Find one thing a customer doesn't believe yet. About your product, your service, your team.",
+   "text": "Your move for this week. Find one thing a customer doesn't believe yet. About your product, your service, your team.",
+   "vi": "Việc của bạn tuần này. Tìm một điều khách hàng còn chưa tin. Về sản phẩm, dịch vụ, hay đội của bạn."
+  },
+  {
+   "sp": "A",
+   "say": "Then find one small way to show it. A sample. A demo. A result. Not more words.",
+   "text": "Then find one small way to show it. A sample. A demo. A result. Not more words.",
+   "vi": "Rồi tìm một cách nhỏ để cho họ thấy. Một mẫu thử. Một buổi trình diễn. Một kết quả. Không phải thêm lời nói."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Show it. Don't just say it.",
+   "text": "Show it. Don't just say it.",
+   "vi": "Hãy chứng minh. Đừng chỉ nói.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "Think long. Act today.",
+   "text": "Think long. Act today.",
+   "vi": "Nghĩ dài hạn. Hành động hôm nay.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Leave your light on.",
+   "text": "I'm Adam. This is Iron Discipline. Leave your light on.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Hãy để ngọn đèn của bạn luôn sáng."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "socket",
+    "vi": "đui đèn, ổ cắm",
+    "ex": "He designs a better light socket. He shows it to his boss. His boss is not interested.",
+    "turn": 5
+   },
+   {
+    "en": "workshop",
+    "vi": "xưởng nhỏ",
+    "ex": "That one order saves them. In 1918, the little workshop becomes a real company.",
+    "turn": 11
+   },
+   {
+    "en": "deliver",
+    "vi": "giao (hàng)",
+    "ex": "Then a small order arrives. Parts for electric fans. They work day and night to deliver it on time.",
+    "turn": 10
+   },
+   {
+    "en": "argue",
+    "vi": "tranh cãi",
+    "ex": "So he does not argue. He leaves the lamps turned on, right there in the shops.",
+    "turn": 14
+   },
+   {
+    "en": "proof",
+    "vi": "bằng chứng",
+    "ex": "Proof is stronger than words.",
+    "turn": 16
+   },
+   {
+    "en": "plentiful",
+    "vi": "dồi dào, nhiều",
+    "ex": "Ten stages of twenty-five years each. The goal: make everyday products as plentiful as water from a tap.",
+    "turn": 18
+   },
+   {
+    "en": "demo",
+    "vi": "buổi trình diễn, chạy thử sản phẩm",
+    "ex": "Then find one small way to show it. A sample. A demo. A result. Not more words.",
+    "turn": 23
+   }
+  ],
+  "phrases": [
+   {
+    "en": "keep knocking on doors",
+    "vi": "tiếp tục gõ cửa (đi tìm khách, không bỏ cuộc)",
+    "use": "Nói về kiên trì tìm khách: \"No orders yet, so we keep knocking on doors.\"",
+    "turn": 9
+   },
+   {
+    "en": "on time",
+    "vi": "đúng hạn, đúng giờ",
+    "use": "Cam kết giao hàng: \"We will deliver the samples on time.\"",
+    "turn": 10
+   },
+   {
+    "en": "many times longer",
+    "vi": "lâu hơn gấp nhiều lần",
+    "use": "So sánh lợi ích: \"This blade stays sharp many times longer.\"",
+    "turn": 13
+   }
+  ],
+  "grammar": [
+   {
+    "p": "as … as …",
+    "vi": "So sánh bằng: \"nhiều như…\".",
+    "ex": "Ten stages of twenty-five years each. The goal: make everyday products as plentiful as water from a tap.",
+    "turn": 18
+   },
+   {
+    "p": "would never + verb (future in the past)",
+    "vi": "\"sẽ không bao giờ…\" nhìn từ quá khứ: He knew he would never see…",
+    "ex": "He knew he would never see the end of that plan. He planned it anyway. And he worked on it every day.",
+    "turn": 19
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What are the two lessons?",
+    "opts": [
+     "Work alone and save money",
+     "Make cheap products; plan for one year",
+     "Prove it instead of arguing; think long, act today",
+     "Sell to big shops only; never quit a job"
+    ],
+    "a": 2,
+    "why": "Hai bài học: chứng minh thay vì tranh cãi; nghĩ dài hạn, hành động hôm nay.",
+    "turn": 20
+   },
+   {
+    "kind": "detail",
+    "q": "How old was Matsushita when he left school?",
+    "opts": [
+     "Six",
+     "Fifteen",
+     "Twenty-two",
+     "Nine"
+    ],
+    "a": 3,
+    "why": "Ông nghỉ học năm 9 tuổi.",
+    "turn": 0
+   },
+   {
+    "kind": "detail",
+    "q": "What saved his small company?",
+    "opts": [
+     "A rich friend",
+     "A bank loan",
+     "An order for electric fan parts",
+     "A government prize"
+    ],
+    "a": 2,
+    "why": "Một đơn hàng linh kiện quạt điện.",
+    "turn": 10
+   },
+   {
+    "kind": "detail",
+    "q": "How did he prove his bicycle lamp was good?",
+    "opts": [
+     "He gave a speech",
+     "He wrote to newspapers",
+     "He cut the price by half",
+     "He left the lamps on in the shops"
+    ],
+    "a": 3,
+    "why": "Ông để đèn bật sáng ngay trong cửa hàng.",
+    "turn": 14
+   },
+   {
+    "kind": "detail",
+    "q": "How long was his 1932 plan?",
+    "opts": [
+     "100 years",
+     "250 years",
+     "50 years",
+     "25 years"
+    ],
+    "a": 1,
+    "why": "Kế hoạch 250 năm, mười giai đoạn 25 năm.",
+    "turn": 17
+   }
+  ]
+ }
+}
