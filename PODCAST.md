@@ -94,3 +94,7 @@ Xem thêm `WRITING.md` (chọn tin, giọng nói tự nhiên, phụ đề Việt
 - Có `deepDive` trong brief ⇒ phần chính của kịch bản xây trên 3–5 bài của chuyên đề: bệnh / quy định / kỹ thuật là gì (nói đơn giản), cái gì MỚI, bằng chứng (tên tạp chí / nguồn, kiểu nghiên cứu nói dễ hiểu, kết quả chính),
   liên hệ cụ thể với sản phẩm / khách hàng MMH. `pr` = tin của hãng ⇒ "hãng cho biết", không nói như điều đã chứng minh. `study` ⇒ nói rõ loại nghiên cứu. Tin trong ngày chỉ điểm nhanh cuối số.
   KHÔNG bịa số liệu ngoài phần tóm tắt. Ghi id các bài đã dùng vào `podcast.covered` (vào sổ đã lên sóng, không series nào đọc lại).
+
+
+## 10. Iron Discipline — self-help ngắn (29/11/2026, người dùng yêu cầu)
+Không phải bản tin, không theo lịch ngày: 1–2 tập / tuần vào ngày ngẫu nhiên, mỗi tập một câu chuyện có thật về kỷ luật thép (ưu tiên doanh nhân), 3–5 phút, người kể Adam. Cách viết, cấu trúc, mẫu file: **GRIT.md**.

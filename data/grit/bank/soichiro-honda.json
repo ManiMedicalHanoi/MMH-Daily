@@ -1,0 +1,359 @@
+{
+ "slug": "soichiro-honda",
+ "order": 4,
+ "person": "Soichiro Honda",
+ "years": "1906–1991",
+ "field": {
+  "en": "Founder of Honda",
+  "vi": "Nhà sáng lập Honda"
+ },
+ "title": {
+  "en": "Soichiro Honda: fail, learn, try again",
+  "vi": "Soichiro Honda: thất bại, học, làm lại"
+ },
+ "intro": {
+  "en": "His first piston rings failed the test. So he went back to school. Then a war and an earthquake took his factory. He started again with small engines on bicycles.",
+  "vi": "Lô vòng piston đầu tiên của ông không qua kiểm tra. Thế là ông quay lại trường học. Rồi chiến tranh và động đất cướp mất nhà máy. Ông làm lại từ đầu với những động cơ nhỏ gắn lên xe đạp."
+ },
+ "lesson": {
+  "en": "Failure is not the opposite of success. It is the way to it — if you learn something each time.",
+  "vi": "Thất bại không phải là đối lập của thành công. Nó là con đường dẫn đến thành công — nếu mỗi lần bạn học được điều gì đó."
+ },
+ "action": {
+  "en": "Take your last failure — a lost deal, a \"no\". Write one lesson. Try again this week with that fix.",
+  "vi": "Lấy thất bại gần nhất của bạn — một thương vụ mất, một lời từ chối. Viết ra một bài học. Thử lại trong tuần này với điều đã sửa."
+ },
+ "facts": [
+  "Left school at 15 to work at a car repair shop (Art Shokai) in Tokyo",
+  "Late 1930s: set up a company (Tokai Seiki) making piston rings; early rings failed quality checks; studied at a technical school in Hamamatsu to learn metal science",
+  "Later supplied Toyota; factory damaged by wartime bombing and the 1945 earthquake; sold the business to Toyota",
+  "1946: Honda Technical Research Institute, small engines fitted to bicycles; 1948: Honda Motor Co.",
+  "Often said success is built on failure (about 99% failure, 1% success)"
+ ],
+ "words": 383,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[intense] Fifteen years old. A boy from a poor village goes to Tokyo to work in a car repair shop.",
+   "text": "Fifteen years old. A boy from a poor village goes to Tokyo to work in a car repair shop.",
+   "vi": "Mười lăm tuổi. Một cậu bé từ ngôi làng nghèo lên Tokyo làm việc trong một xưởng sửa ô tô."
+  },
+  {
+   "sp": "A",
+   "say": "His first job there? Looking after the owner's baby.",
+   "text": "His first job there? Looking after the owner's baby.",
+   "vi": "Việc đầu tiên của cậu ở đó? Trông em bé cho ông chủ."
+  },
+  {
+   "sp": "A",
+   "say": "He doesn't complain. He watches the mechanics. He learns everything he can.",
+   "text": "He doesn't complain. He watches the mechanics. He learns everything he can.",
+   "vi": "Cậu không than phiền. Cậu quan sát thợ máy. Cậu học mọi thứ có thể."
+  },
+  {
+   "sp": "A",
+   "say": "His name is Soichiro Honda. I'm Adam, and this is Iron Discipline.",
+   "text": "His name is Soichiro Honda. I'm Adam, and this is Iron Discipline.",
+   "vi": "Cậu tên là Soichiro Honda. Tôi là Adam, và đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "Years later, Honda has his own repair shop. But he wants more. He wants to make parts himself.",
+   "text": "Years later, Honda has his own repair shop. But he wants more. He wants to make parts himself.",
+   "vi": "Nhiều năm sau, Honda có xưởng sửa xe riêng. Nhưng ông muốn hơn thế. Ông muốn tự làm ra phụ tùng."
+  },
+  {
+   "sp": "A",
+   "say": "So he starts making piston rings. Small metal rings that go inside an engine.",
+   "text": "So he starts making piston rings. Small metal rings that go inside an engine.",
+   "vi": "Thế là ông bắt đầu làm vòng piston. Những vòng kim loại nhỏ nằm bên trong động cơ."
+  },
+  {
+   "sp": "A",
+   "say": "He works day and night. He sells his wife's jewellery to keep going.",
+   "text": "He works day and night. He sells his wife's jewellery to keep going.",
+   "vi": "Ông làm việc ngày đêm. Ông bán cả trang sức của vợ để tiếp tục."
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Then the test. His rings go to Toyota. Most of them fail.",
+   "text": "Then the test. His rings go to Toyota. Most of them fail.",
+   "vi": "Rồi đến lúc kiểm tra. Vòng piston của ông được gửi đến Toyota. Phần lớn không đạt."
+  },
+  {
+   "sp": "A",
+   "say": "Many people would quit here. Honda asks a different question. Why did they fail?",
+   "text": "Many people would quit here. Honda asks a different question. Why did they fail?",
+   "vi": "Nhiều người sẽ bỏ cuộc ở đây. Honda hỏi một câu khác. Vì sao chúng hỏng?"
+  },
+  {
+   "sp": "A",
+   "say": "The answer is: he doesn't understand the metal well enough.",
+   "text": "The answer is: he doesn't understand the metal well enough.",
+   "vi": "Câu trả lời là: ông chưa hiểu kim loại đủ sâu."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] So he goes back to school. A technical school, to study metal science. While he still runs his business.",
+   "text": "So he goes back to school. A technical school, to study metal science. While he still runs his business.",
+   "vi": "Thế là ông quay lại trường học. Một trường kỹ thuật, để học khoa học kim loại. Trong khi vẫn điều hành công việc kinh doanh."
+  },
+  {
+   "sp": "A",
+   "say": "Class in the day. Factory at night. Test, fail, fix, test again.",
+   "text": "Class in the day. Factory at night. Test, fail, fix, test again.",
+   "vi": "Ban ngày đi học. Ban đêm ở xưởng. Thử, hỏng, sửa, thử lại."
+  },
+  {
+   "sp": "A",
+   "say": "In the end, his rings pass. He becomes a supplier to Toyota.",
+   "text": "In the end, his rings pass. He becomes a supplier to Toyota.",
+   "vi": "Cuối cùng, vòng piston của ông đạt. Ông trở thành nhà cung cấp cho Toyota."
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Then the war comes. Bombs hit his factory. And in 1945, an earthquake destroys much of what is left.",
+   "text": "Then the war comes. Bombs hit his factory. And in 1945, an earthquake destroys much of what is left.",
+   "vi": "Rồi chiến tranh đến. Bom đánh trúng nhà máy. Và năm 1945, một trận động đất phá huỷ phần lớn những gì còn lại."
+  },
+  {
+   "sp": "A",
+   "say": "He sells what remains to Toyota. He has to start again. From zero.",
+   "text": "He sells what remains to Toyota. He has to start again. From zero.",
+   "vi": "Ông bán phần còn lại cho Toyota. Ông phải bắt đầu lại. Từ con số không."
+  },
+  {
+   "sp": "A",
+   "say": "Japan after the war has no fuel, no cars, few trains. People need to move.",
+   "text": "Japan after the war has no fuel, no cars, few trains. People need to move.",
+   "vi": "Nhật Bản sau chiến tranh không có nhiên liệu, không có ô tô, tàu hoả thì ít. Người dân cần đi lại."
+  },
+  {
+   "sp": "A",
+   "say": "So Honda takes small engines and fits them onto bicycles. Cheap. Simple. Useful.",
+   "text": "So Honda takes small engines and fits them onto bicycles. Cheap. Simple. Useful.",
+   "vi": "Thế là Honda lấy những động cơ nhỏ, gắn lên xe đạp. Rẻ. Đơn giản. Hữu ích."
+  },
+  {
+   "sp": "A",
+   "say": "They sell fast. In 1948, he starts Honda Motor Company.",
+   "text": "They sell fast. In 1948, he starts Honda Motor Company.",
+   "vi": "Chúng bán chạy. Năm 1948, ông lập Công ty Honda Motor."
+  },
+  {
+   "sp": "A",
+   "say": "Today, Honda is one of the biggest names in motorbikes and cars in the world.",
+   "text": "Today, Honda is one of the biggest names in motorbikes and cars in the world.",
+   "vi": "Ngày nay, Honda là một trong những cái tên lớn nhất thế giới về xe máy và ô tô."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Honda often said that success is built on failure. Ninety-nine parts failure. One part success.",
+   "text": "Honda often said that success is built on failure. Ninety-nine parts failure. One part success.",
+   "vi": "Honda thường nói thành công được xây trên thất bại. Chín mươi chín phần thất bại. Một phần thành công."
+  },
+  {
+   "sp": "A",
+   "say": "But here's the key. Each failure taught him something. He did not fail the same way twice.",
+   "text": "But here's the key. Each failure taught him something. He did not fail the same way twice.",
+   "vi": "Nhưng đây là điểm then chốt. Mỗi lần thất bại dạy ông một điều. Ông không thất bại hai lần theo cùng một cách."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. Failure is not the end of the road. It is the road. If you learn each time.",
+   "text": "So here is the lesson. Failure is not the end of the road. It is the road. If you learn each time.",
+   "vi": "Vậy bài học là đây. Thất bại không phải cuối con đường. Nó chính là con đường. Nếu mỗi lần bạn đều học được điều gì đó."
+  },
+  {
+   "sp": "A",
+   "say": "Your move for this week. Think of your last failure. A deal you lost. A customer who said no.",
+   "text": "Your move for this week. Think of your last failure. A deal you lost. A customer who said no.",
+   "vi": "Việc của bạn tuần này. Nghĩ về thất bại gần nhất. Một thương vụ bạn mất. Một khách hàng đã nói không."
+  },
+  {
+   "sp": "A",
+   "say": "Ask Honda's question. Why did it fail? Write down one honest reason.",
+   "text": "Ask Honda's question. Why did it fail? Write down one honest reason.",
+   "vi": "Hỏi câu của Honda. Vì sao nó thất bại? Viết ra một lý do thật lòng."
+  },
+  {
+   "sp": "A",
+   "say": "Then fix that one thing, and try again. This week. Not someday.",
+   "text": "Then fix that one thing, and try again. This week. Not someday.",
+   "vi": "Rồi sửa đúng điều đó, và thử lại. Trong tuần này. Không phải một ngày nào đó."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Fail, learn, try again.",
+   "text": "Fail, learn, try again.",
+   "vi": "Thất bại, học, làm lại.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "Never fail the same way twice.",
+   "text": "Never fail the same way twice.",
+   "vi": "Đừng bao giờ thất bại hai lần theo cùng một cách.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Go back in there. Smarter.",
+   "text": "I'm Adam. This is Iron Discipline. Go back in there. Smarter.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Quay lại đó. Khôn ngoan hơn."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "mechanic",
+    "vi": "thợ máy",
+    "ex": "He doesn't complain. He watches the mechanics. He learns everything he can.",
+    "turn": 2
+   },
+   {
+    "en": "repair shop",
+    "vi": "xưởng sửa chữa",
+    "ex": "Years later, Honda has his own repair shop. But he wants more. He wants to make parts himself.",
+    "turn": 4
+   },
+   {
+    "en": "jewellery",
+    "vi": "đồ trang sức",
+    "ex": "He works day and night. He sells his wife's jewellery to keep going.",
+    "turn": 6
+   },
+   {
+    "en": "supplier",
+    "vi": "nhà cung cấp",
+    "ex": "In the end, his rings pass. He becomes a supplier to Toyota.",
+    "turn": 12
+   },
+   {
+    "en": "destroy",
+    "vi": "phá huỷ",
+    "ex": "Then the war comes. Bombs hit his factory. And in 1945, an earthquake destroys much of what is left.",
+    "turn": 13
+   },
+   {
+    "en": "fuel",
+    "vi": "nhiên liệu",
+    "ex": "Japan after the war has no fuel, no cars, few trains. People need to move.",
+    "turn": 15
+   },
+   {
+    "en": "honest",
+    "vi": "thật lòng, trung thực",
+    "ex": "Ask Honda's question. Why did it fail? Write down one honest reason.",
+    "turn": 23
+   }
+  ],
+  "phrases": [
+   {
+    "en": "keep going",
+    "vi": "tiếp tục, không dừng lại",
+    "use": "Động viên đội: \"It's a hard month, but let's keep going.\"",
+    "turn": 6
+   },
+   {
+    "en": "start again from zero",
+    "vi": "làm lại từ con số không",
+    "use": "Nói về khởi đầu lại hoàn toàn: \"We lost the tender, so we start again from zero.\"",
+    "turn": 14
+   },
+   {
+    "en": "in the end",
+    "vi": "cuối cùng",
+    "use": "Kể kết quả sau nhiều cố gắng: \"In the end, the hospital chose our product.\"",
+    "turn": 12
+   }
+  ],
+  "grammar": [
+   {
+    "p": "Why did … ?",
+    "vi": "Câu hỏi quá khứ với did: Why did + chủ ngữ + động từ nguyên mẫu.",
+    "ex": "Many people would quit here. Honda asks a different question. Why did they fail?",
+    "turn": 8
+   },
+   {
+    "p": "not … enough",
+    "vi": "chưa … đủ: \"doesn't understand the metal well enough\".",
+    "ex": "The answer is: he doesn't understand the metal well enough.",
+    "turn": 9
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main idea of this story?",
+    "opts": [
+     "Cars are better than motorbikes",
+     "Never work for big companies",
+     "School is a waste of time",
+     "Learn from each failure and try again"
+    ],
+    "a": 3,
+    "why": "Thất bại là con đường nếu mỗi lần bạn học được điều gì đó.",
+    "turn": 21
+   },
+   {
+    "kind": "detail",
+    "q": "What was Honda's first job at the repair shop?",
+    "opts": [
+     "Cleaning windows",
+     "Looking after the owner's baby",
+     "Selling cars",
+     "Fixing engines"
+    ],
+    "a": 1,
+    "why": "Việc đầu tiên là trông em bé cho ông chủ.",
+    "turn": 1
+   },
+   {
+    "kind": "detail",
+    "q": "What did Honda do after his piston rings failed?",
+    "opts": [
+     "He went back to school to study metal",
+     "He closed his company",
+     "He bought rings from Toyota",
+     "He moved to America"
+    ],
+    "a": 0,
+    "why": "Ông đi học trường kỹ thuật về khoa học kim loại.",
+    "turn": 10
+   },
+   {
+    "kind": "detail",
+    "q": "What did Honda fit onto bicycles after the war?",
+    "opts": [
+     "Lights",
+     "Bigger wheels",
+     "Radios",
+     "Small engines"
+    ],
+    "a": 3,
+    "why": "Ông gắn động cơ nhỏ lên xe đạp.",
+    "turn": 16
+   },
+   {
+    "kind": "inference",
+    "q": "Why does Adam say \"This week. Not someday.\"?",
+    "opts": [
+     "Because Honda was fast",
+     "Because customers forget you",
+     "Because next week is a holiday",
+     "Because waiting makes the lesson useless"
+    ],
+    "a": 3,
+    "why": "Ý là hành động ngay, không trì hoãn.",
+    "turn": 24
+   }
+  ]
+ }
+}

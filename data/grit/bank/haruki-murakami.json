@@ -1,0 +1,341 @@
+{
+ "slug": "haruki-murakami",
+ "order": 9,
+ "person": "Haruki Murakami",
+ "years": "born 1949",
+ "field": {
+  "en": "Novelist, former jazz bar owner",
+  "vi": "Nhà văn, từng là chủ quán bar nhạc jazz"
+ },
+ "title": {
+  "en": "Haruki Murakami: same time, every day",
+  "vi": "Haruki Murakami: cùng một giờ, mỗi ngày"
+ },
+ "intro": {
+  "en": "A jazz bar owner decided at a baseball game to write a novel. Today, when he writes, he gets up at four, works five or six hours, then runs ten kilometres.",
+  "vi": "Một ông chủ quán bar jazz quyết định viết tiểu thuyết khi đang xem bóng chày. Ngày nay, khi viết, ông dậy lúc bốn giờ sáng, làm việc năm sáu tiếng, rồi chạy mười cây số."
+ },
+ "lesson": {
+  "en": "Talent is not enough. A fixed routine, repeated every day, does the heavy lifting.",
+  "vi": "Tài năng là chưa đủ. Một lịch cố định, lặp lại mỗi ngày, mới gánh phần việc nặng."
+ },
+ "action": {
+  "en": "Choose a fixed time tomorrow for your most important work. Protect it like a meeting with your boss.",
+  "vi": "Chọn một giờ cố định ngày mai cho việc quan trọng nhất. Giữ nó như một cuộc họp với sếp."
+ },
+ "facts": [
+  "Ran a jazz bar (Peter Cat) in Tokyo with his wife",
+  "Decided to write a novel while watching a baseball game in 1978, aged 29; wrote at night at his kitchen table; first novel published 1979 and won a prize for new writers",
+  "Sold the bar in 1981 to write full-time; started running in the early 1980s and stopped smoking",
+  "Paris Review interview (2004): when writing a novel he gets up at 4 a.m., works five to six hours, then runs 10 km or swims 1,500 m (or both), reads, listens to music, goes to bed at 9 p.m.; \"The repetition itself becomes the important thing\"",
+  "Has run many marathons and a 100 km ultramarathon"
+ ],
+ "words": 384,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[softly] Four o'clock in the morning. Tokyo is dark and quiet. One man is already at his desk.",
+   "text": "Four o'clock in the morning. Tokyo is dark and quiet. One man is already at his desk.",
+   "vi": "Bốn giờ sáng. Tokyo tối và yên ắng. Một người đàn ông đã ngồi vào bàn làm việc."
+  },
+  {
+   "sp": "A",
+   "say": "He will write for five or six hours. Then he will run ten kilometres. Tomorrow, he will do it again.",
+   "text": "He will write for five or six hours. Then he will run ten kilometres. Tomorrow, he will do it again.",
+   "vi": "Ông sẽ viết năm, sáu tiếng. Rồi chạy mười cây số. Ngày mai, ông lại làm y như vậy."
+  },
+  {
+   "sp": "A",
+   "say": "His name is Haruki Murakami. One of the most famous writers alive.",
+   "text": "His name is Haruki Murakami. One of the most famous writers alive.",
+   "vi": "Ông là Haruki Murakami. Một trong những nhà văn nổi tiếng nhất còn sống."
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline.",
+   "text": "I'm Adam. This is Iron Discipline.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "But he did not start as a writer. In his twenties, he and his wife ran a small jazz bar in Tokyo.",
+   "text": "But he did not start as a writer. In his twenties, he and his wife ran a small jazz bar in Tokyo.",
+   "vi": "Nhưng ông không khởi đầu là nhà văn. Hồi ngoài hai mươi, ông và vợ mở một quán bar nhạc jazz nhỏ ở Tokyo."
+  },
+  {
+   "sp": "A",
+   "say": "Long nights. Hard work. Money problems. Coffee in the day, drinks at night.",
+   "text": "Long nights. Hard work. Money problems. Coffee in the day, drinks at night.",
+   "vi": "Những đêm dài. Làm việc vất vả. Lo chuyện tiền bạc. Ban ngày bán cà phê, ban đêm bán đồ uống."
+  },
+  {
+   "sp": "A",
+   "say": "Then, one afternoon in 1978, he is watching a baseball game. And a thought hits him. I could write a novel.",
+   "text": "Then, one afternoon in 1978, he is watching a baseball game. And a thought hits him. I could write a novel.",
+   "vi": "Rồi một buổi chiều năm 1978, ông đang xem một trận bóng chày. Và một ý nghĩ chợt đến. Mình có thể viết một cuốn tiểu thuyết."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] He doesn't wait for the perfect time. That night, after closing the bar, he sits at his kitchen table. And he writes.",
+   "text": "He doesn't wait for the perfect time. That night, after closing the bar, he sits at his kitchen table. And he writes.",
+   "vi": "Ông không chờ thời điểm hoàn hảo. Ngay đêm đó, sau khi đóng cửa quán, ông ngồi bên bàn bếp. Và viết."
+  },
+  {
+   "sp": "A",
+   "say": "Night after night. An hour or two after work. His first novel wins a prize for new writers.",
+   "text": "Night after night. An hour or two after work. His first novel wins a prize for new writers.",
+   "vi": "Đêm này qua đêm khác. Một, hai tiếng sau giờ làm. Cuốn tiểu thuyết đầu tay của ông đoạt giải dành cho nhà văn mới."
+  },
+  {
+   "sp": "A",
+   "say": "A few years later, he sells the bar. He decides to write full-time.",
+   "text": "A few years later, he sells the bar. He decides to write full-time.",
+   "vi": "Vài năm sau, ông bán quán. Ông quyết định viết toàn thời gian."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] And he notices something. Writing a long novel is not only about ideas. It needs a strong body.",
+   "text": "And he notices something. Writing a long novel is not only about ideas. It needs a strong body.",
+   "vi": "Và ông nhận ra một điều. Viết một cuốn tiểu thuyết dài không chỉ cần ý tưởng. Nó cần một cơ thể khoẻ mạnh."
+  },
+  {
+   "sp": "A",
+   "say": "So he stops smoking. He starts running. Every day.",
+   "text": "So he stops smoking. He starts running. Every day.",
+   "vi": "Thế là ông bỏ thuốc lá. Ông bắt đầu chạy bộ. Mỗi ngày."
+  },
+  {
+   "sp": "A",
+   "say": "Since then, he has run many marathons. He has even run one hundred kilometres in a single day.",
+   "text": "Since then, he has run many marathons. He has even run one hundred kilometres in a single day.",
+   "vi": "Từ đó, ông đã chạy rất nhiều cuộc marathon. Thậm chí ông từng chạy một trăm cây số trong một ngày."
+  },
+  {
+   "sp": "A",
+   "say": "His routine, when he works on a novel, is famous. Up at four. Write until about ten.",
+   "text": "His routine, when he works on a novel, is famous. Up at four. Write until about ten.",
+   "vi": "Lịch làm việc của ông khi viết tiểu thuyết rất nổi tiếng. Dậy lúc bốn giờ. Viết đến khoảng mười giờ."
+  },
+  {
+   "sp": "A",
+   "say": "Run ten kilometres or swim, in the afternoon. Read. Listen to music. Bed at nine.",
+   "text": "Run ten kilometres or swim, in the afternoon. Read. Listen to music. Bed at nine.",
+   "vi": "Buổi chiều chạy mười cây số hoặc bơi. Đọc sách. Nghe nhạc. Chín giờ đi ngủ."
+  },
+  {
+   "sp": "A",
+   "say": "Every day. The same. In an interview, he said the repetition itself becomes the important thing.",
+   "text": "Every day. The same. In an interview, he said the repetition itself becomes the important thing.",
+   "vi": "Mỗi ngày. Như nhau. Trong một cuộc phỏng vấn, ông nói chính sự lặp lại trở thành điều quan trọng."
+  },
+  {
+   "sp": "A",
+   "say": "[determined] Not inspiration. Not mood. Repetition.",
+   "text": "Not inspiration. Not mood. Repetition.",
+   "vi": "Không phải cảm hứng. Không phải tâm trạng. Mà là sự lặp lại."
+  },
+  {
+   "sp": "A",
+   "say": "Some mornings he must not feel like writing. He writes anyway. Because it is four o'clock, and that is what four o'clock is for.",
+   "text": "Some mornings he must not feel like writing. He writes anyway. Because it is four o'clock, and that is what four o'clock is for.",
+   "vi": "Chắc hẳn có những buổi sáng ông chẳng muốn viết. Ông vẫn viết. Vì đã bốn giờ, và bốn giờ là để làm việc đó."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. Talent opens the door. Routine keeps you in the room.",
+   "text": "So here is the lesson. Talent opens the door. Routine keeps you in the room.",
+   "vi": "Vậy bài học là đây. Tài năng mở cánh cửa. Lịch đều đặn giữ bạn ở lại trong phòng."
+  },
+  {
+   "sp": "A",
+   "say": "When the time is fixed, you don't have to decide every day. You just show up.",
+   "text": "When the time is fixed, you don't have to decide every day. You just show up.",
+   "vi": "Khi giờ giấc đã cố định, bạn không cần quyết định mỗi ngày. Bạn chỉ cần có mặt."
+  },
+  {
+   "sp": "A",
+   "say": "Your move. Choose a fixed time tomorrow for your most important work. Maybe eight to nine, before email.",
+   "text": "Your move. Choose a fixed time tomorrow for your most important work. Maybe eight to nine, before email.",
+   "vi": "Việc của bạn. Chọn một giờ cố định ngày mai cho việc quan trọng nhất. Có thể từ tám đến chín giờ, trước khi mở email."
+  },
+  {
+   "sp": "A",
+   "say": "Put it in your calendar. Protect it like a meeting with your boss. Then do it again the next day.",
+   "text": "Put it in your calendar. Protect it like a meeting with your boss. Then do it again the next day.",
+   "vi": "Ghi vào lịch. Giữ nó như một cuộc họp với sếp. Rồi ngày hôm sau làm lại."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Same time. Every day.",
+   "text": "Same time. Every day.",
+   "vi": "Cùng một giờ. Mỗi ngày.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I don't wait to feel ready. I show up.",
+   "text": "I don't wait to feel ready. I show up.",
+   "vi": "Tôi không chờ cảm thấy sẵn sàng. Tôi có mặt.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. See you at your fixed time.",
+   "text": "I'm Adam. This is Iron Discipline. See you at your fixed time.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Hẹn gặp bạn đúng giờ cố định của bạn."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "novel",
+    "vi": "tiểu thuyết",
+    "ex": "Then, one afternoon in 1978, he is watching a baseball game. And a thought hits him. I could write a novel.",
+    "turn": 6
+   },
+   {
+    "en": "prize",
+    "vi": "giải thưởng",
+    "ex": "Night after night. An hour or two after work. His first novel wins a prize for new writers.",
+    "turn": 8
+   },
+   {
+    "en": "full-time",
+    "vi": "toàn thời gian",
+    "ex": "A few years later, he sells the bar. He decides to write full-time.",
+    "turn": 9
+   },
+   {
+    "en": "marathon",
+    "vi": "cuộc chạy marathon (42 km)",
+    "ex": "Since then, he has run many marathons. He has even run one hundred kilometres in a single day.",
+    "turn": 12
+   },
+   {
+    "en": "repetition",
+    "vi": "sự lặp lại",
+    "ex": "Every day. The same. In an interview, he said the repetition itself becomes the important thing.",
+    "turn": 15
+   },
+   {
+    "en": "inspiration",
+    "vi": "cảm hứng",
+    "ex": "Not inspiration. Not mood. Repetition.",
+    "turn": 16
+   },
+   {
+    "en": "calendar",
+    "vi": "lịch (làm việc)",
+    "ex": "Put it in your calendar. Protect it like a meeting with your boss. Then do it again the next day.",
+    "turn": 21
+   }
+  ],
+  "phrases": [
+   {
+    "en": "a thought hits him",
+    "vi": "một ý nghĩ chợt đến",
+    "use": "\"Then an idea hit me: why not call the distributor first?\"",
+    "turn": 6
+   },
+   {
+    "en": "show up",
+    "vi": "có mặt, xuất hiện (đều đặn)",
+    "use": "Nói về sự đều đặn: \"Good sales people just show up, every week.\"",
+    "turn": 19
+   },
+   {
+    "en": "feel like (doing)",
+    "vi": "cảm thấy muốn (làm gì)",
+    "use": "\"I don't feel like writing the report, but I'll do it now.\"",
+    "turn": 17
+   }
+  ],
+  "grammar": [
+   {
+    "p": "must (not) — guessing",
+    "vi": "\"must\" để đoán chắc chắn: \"Chắc hẳn có những buổi sáng ông không muốn viết\".",
+    "ex": "Some mornings he must not feel like writing. He writes anyway. Because it is four o'clock, and that is what four o'clock is for.",
+    "turn": 17
+   },
+   {
+    "p": "Present perfect: has run",
+    "vi": "Kinh nghiệm tính đến nay: \"ông đã chạy nhiều marathon\".",
+    "ex": "Since then, he has run many marathons. He has even run one hundred kilometres in a single day.",
+    "turn": 12
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the key idea of Murakami's routine?",
+    "opts": [
+     "Wait for inspiration",
+     "Write only at night",
+     "Run instead of writing",
+     "Repeat the same routine every day"
+    ],
+    "a": 3,
+    "why": "Chính sự lặp lại mới là điều quan trọng.",
+    "turn": 15
+   },
+   {
+    "kind": "detail",
+    "q": "What business did Murakami run before writing?",
+    "opts": [
+     "A restaurant chain",
+     "A jazz bar",
+     "A bookshop",
+     "A sports shop"
+    ],
+    "a": 1,
+    "why": "Ông và vợ mở quán bar nhạc jazz.",
+    "turn": 4
+   },
+   {
+    "kind": "detail",
+    "q": "Where was he when he decided to write a novel?",
+    "opts": [
+     "At a marathon",
+     "At a baseball game",
+     "In his bar",
+     "On a train"
+    ],
+    "a": 1,
+    "why": "Khi đang xem bóng chày năm 1978.",
+    "turn": 6
+   },
+   {
+    "kind": "detail",
+    "q": "What time does he get up when writing a novel?",
+    "opts": [
+     "Ten o'clock",
+     "Four o'clock",
+     "Six o'clock",
+     "Eight o'clock"
+    ],
+    "a": 1,
+    "why": "Ông dậy lúc 4 giờ sáng.",
+    "turn": 13
+   },
+   {
+    "kind": "vocab",
+    "q": "What does \"show up\" mean in \"You just show up\"?",
+    "opts": [
+     "Make a show",
+     "Arrive late",
+     "Be there and do the work",
+     "Show off"
+    ],
+    "a": 2,
+    "why": "\"show up\" = có mặt (và bắt tay vào việc).",
+    "turn": 19
+   }
+  ]
+ }
+}

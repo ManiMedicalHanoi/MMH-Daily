@@ -20,6 +20,7 @@ CHORDS = {  # nhạc hiệu: nốt gốc (Hz) theo chương trình
     'markets': [293.7, 370.0, 440.0], 'editor': [261.6, 329.6, 392.0], 'explainer': [440.0, 523.3, 659.3], 'weekly': [311.1, 392.0, 466.2],
     'notes': [261.6, 311.1, 392.0], 'clinic': [369.99, 440.0, 554.4], 'story': [220.0, 277.2, 329.6], 'quickfive': [440.0, 554.4, 659.3],
     'thisweek': [349.2, 440.0, 523.3, 659.3], 'notes': [261.6, 311.1, 392.0], 'roundup': [293.7, 370.0, 440.0, 587.3], 'desk': [329.6, 392.0, 493.9], 'report': [392.0, 523.3, 659.3, 784.0],
+    'grit': [110.0, 146.8, 220.0, 293.7],   # Iron Discipline: hợp âm trầm + tiếng trống (boom)
 }
 PIPER = {'A': 'en_US-lessac-medium', 'B': 'en_GB-alan-medium'}
 TAGGED = {'eleven_v3', 'eleven_v4', 'eleven_v4_turbo'}   # mẫu đọc được thẻ cảm xúc [curious]…
@@ -78,10 +79,13 @@ def dur(p):
     return float(out or 0)
 
 
-def jingle(path, notes, length=3.2, rev=False):
-    """Hợp âm rải nhẹ: 3 nốt nối nhau, tắt dần; rev = bản kết (rải ngược, ngắn hơn)."""
+def jingle(path, notes, length=3.2, rev=False, boom=False):
+    """Hợp âm rải nhẹ: 3 nốt nối nhau, tắt dần; rev = bản kết (rải ngược, ngắn hơn); boom = thêm tiếng trống trầm (Iron Discipline)."""
     seq = list(reversed(notes)) if rev else notes
     parts = []
+    if boom:
+        parts.append('0.55*sin(2*PI*(52+40*exp(-9*t))*t)*exp(-4.5*t)')
+        parts.append(f'0.45*sin(2*PI*(50+36*exp(-9*(t-0.62)))*(t-0.62))*exp(-4.5*(t-0.62))*gt(t,0.62)')
     for i, f in enumerate(seq):
         t0 = i * 0.18
         parts.append(f"0.16*sin(2*PI*{f}*t)*exp(-2.4*(t-{t0}))*gt(t,{t0})")
@@ -198,8 +202,9 @@ async def main():
     # 2. ghép: nhạc hiệu · lời · nhạc kết; ghi mốc thời gian
     notes = CHORDS.get(pod['show'], CHORDS['briefing'])
     intro, outro = tmp / 'intro.wav', tmp / 'outro.wav'
-    jingle(intro, notes, 3.2)
-    jingle(outro, notes, 2.6, rev=True)
+    boom = pod['show'] == 'grit'
+    jingle(intro, notes, 3.2, boom=boom)
+    jingle(outro, notes, 2.6, rev=True, boom=boom)
     gaps = {k: tmp / f'gap{k}.wav' for k in ('s', 'm')}
     silence(gaps['s'], 0.45)
     silence(gaps['m'], 0.7)
@@ -233,7 +238,8 @@ async def main():
     title = pod.get('title', 'MMH Daily')
     run(['ffmpeg', '-y', '-i', str(raw), '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', str(SR), '-ac', '1', '-b:a', '64k',
          '-metadata', f'title={title}', '-metadata', 'artist=MMH Daily', '-metadata', 'album=MMH Daily', '-metadata', f'date={date}', str(mp3)])
-    pod['audio'] = {'file': f'audio/{date}.mp3' if out_dir == ROOT / 'audio' else str(mp3), 'dur': round(dur(mp3), 1), 'bytes': mp3.stat().st_size, 'engine': engine}
+    rel = str(mp3.resolve().relative_to(ROOT)) if ROOT in mp3.resolve().parents else str(mp3)   # trong kho (vd. audio/grit/) ⇒ đường dẫn tương đối cho app
+    pod['audio'] = {'file': rel, 'dur': round(dur(mp3), 1), 'bytes': mp3.stat().st_size, 'engine': engine}
     ed_path.write_text(json.dumps(ed, ensure_ascii=False, separators=(',', ':')))
     shutil.rmtree(tmp, ignore_errors=True)
     print(f"Podcast {date}: {pod['audio']['dur']/60:.1f} phút · {pod['audio']['bytes']/1e6:.1f} MB · giọng {engine} · {time.time()-t_start:.0f} s")

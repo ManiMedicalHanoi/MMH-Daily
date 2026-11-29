@@ -1,0 +1,365 @@
+{
+ "slug": "sam-walton",
+ "order": 2,
+ "person": "Sam Walton",
+ "years": "1918–1992",
+ "field": {
+  "en": "Founder of Walmart",
+  "vi": "Nhà sáng lập Walmart"
+ },
+ "title": {
+  "en": "Sam Walton: lose the store, keep the habits",
+  "vi": "Sam Walton: mất cửa hàng, giữ thói quen"
+ },
+ "intro": {
+  "en": "He built the best store in his region — then lost it because of a lease. He kept his habits: up early, out in the stores, learning from everyone.",
+  "vi": "Ông gây dựng cửa hàng tốt nhất vùng — rồi mất nó vì hợp đồng thuê nhà. Ông giữ lại thói quen: dậy sớm, đi cửa hàng, học từ mọi người."
+ },
+ "lesson": {
+  "en": "You can lose a business. You cannot lose your habits — unless you drop them.",
+  "vi": "Bạn có thể mất một cơ sở kinh doanh. Nhưng không mất thói quen — trừ khi bạn tự bỏ chúng."
+ },
+ "action": {
+  "en": "This week, go and see one customer or one competitor with your own eyes. Write down three things you learned.",
+  "vi": "Tuần này, tận mắt đến gặp một khách hàng hoặc xem một đối thủ. Ghi lại ba điều bạn học được."
+ },
+ "facts": [
+  "1945: bought a Ben Franklin variety store in Newport, Arkansas, mostly with money borrowed from his father-in-law",
+  "Within five years it was the top Ben Franklin store in its region",
+  "1950: the landlord would not renew the lease; Walton had to sell and moved to Bentonville",
+  "First Walmart: Rogers, Arkansas, 1962, aged 44",
+  "Known for early starts, constant store visits, flying his own small plane to stores, studying competitors, driving an old pickup truck"
+ ],
+ "words": 385,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[intense] Imagine this. You build the best store in your whole region. And then you lose it.",
+   "text": "Imagine this. You build the best store in your whole region. And then you lose it.",
+   "vi": "Hãy tưởng tượng. Bạn gây dựng cửa hàng tốt nhất cả vùng. Rồi bạn mất nó."
+  },
+  {
+   "sp": "A",
+   "say": "Not because you failed. Because of one line in a contract.",
+   "text": "Not because you failed. Because of one line in a contract.",
+   "vi": "Không phải vì bạn thất bại. Mà vì một dòng trong hợp đồng."
+  },
+  {
+   "sp": "A",
+   "say": "That happened to Sam Walton. The man who later built Walmart.",
+   "text": "That happened to Sam Walton. The man who later built Walmart.",
+   "vi": "Chuyện đó đã xảy ra với Sam Walton. Người sau này lập ra Walmart."
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline.",
+   "text": "I'm Adam. This is Iron Discipline.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "1945. Newport, a small town in Arkansas, in the United States. Walton is twenty-seven. He just left the army.",
+   "text": "1945. Newport, a small town in Arkansas, in the United States. Walton is twenty-seven. He just left the army.",
+   "vi": "Năm 1945. Newport, một thị trấn nhỏ ở bang Arkansas, Mỹ. Walton 27 tuổi. Ông vừa rời quân ngũ."
+  },
+  {
+   "sp": "A",
+   "say": "He buys a small variety store. Most of the money is borrowed from his father-in-law.",
+   "text": "He buys a small variety store. Most of the money is borrowed from his father-in-law.",
+   "vi": "Ông mua một cửa hàng tạp hoá nhỏ. Phần lớn tiền là vay của bố vợ."
+  },
+  {
+   "sp": "A",
+   "say": "He knows nothing about running a store. So he learns. Fast.",
+   "text": "He knows nothing about running a store. So he learns. Fast.",
+   "vi": "Ông chẳng biết gì về việc điều hành cửa hàng. Thế là ông học. Học nhanh."
+  },
+  {
+   "sp": "A",
+   "say": "He visits other stores. He watches what they do. He tries new ideas. Lower prices. Longer hours.",
+   "text": "He visits other stores. He watches what they do. He tries new ideas. Lower prices. Longer hours.",
+   "vi": "Ông đi xem các cửa hàng khác. Quan sát họ làm gì. Thử ý tưởng mới. Giá thấp hơn. Mở cửa lâu hơn."
+  },
+  {
+   "sp": "A",
+   "say": "In five years, it is the top store of its kind in the whole region.",
+   "text": "In five years, it is the top store of its kind in the whole region.",
+   "vi": "Trong năm năm, nó trở thành cửa hàng hàng đầu cùng loại trong cả vùng."
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Then, in 1950, the landlord says no. No new lease. He wants the store for his own son.",
+   "text": "Then, in 1950, the landlord says no. No new lease. He wants the store for his own son.",
+   "vi": "Rồi năm 1950, chủ nhà từ chối. Không gia hạn hợp đồng thuê. Ông ta muốn cửa hàng cho con trai mình."
+  },
+  {
+   "sp": "A",
+   "say": "Walton has to sell. Everything he built, gone.",
+   "text": "Walton has to sell. Everything he built, gone.",
+   "vi": "Walton phải bán. Mọi thứ ông gây dựng, mất sạch."
+  },
+  {
+   "sp": "A",
+   "say": "He later called it the lowest point of his business life.",
+   "text": "He later called it the lowest point of his business life.",
+   "vi": "Sau này ông gọi đó là thời điểm tệ nhất trong sự nghiệp kinh doanh của mình."
+  },
+  {
+   "sp": "A",
+   "say": "So what does he do? He moves to another small town, Bentonville. And he opens a new store.",
+   "text": "So what does he do? He moves to another small town, Bentonville. And he opens a new store.",
+   "vi": "Vậy ông làm gì? Ông chuyển đến một thị trấn nhỏ khác, Bentonville. Và mở một cửa hàng mới."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] He lost the store. He did not lose the habits.",
+   "text": "He lost the store. He did not lose the habits.",
+   "vi": "Ông mất cửa hàng. Ông không mất thói quen."
+  },
+  {
+   "sp": "A",
+   "say": "And his habits were tough. He got up very early, often before the sun.",
+   "text": "And his habits were tough. He got up very early, often before the sun.",
+   "vi": "Và thói quen của ông rất khắt khe. Ông dậy rất sớm, thường trước khi mặt trời mọc."
+  },
+  {
+   "sp": "A",
+   "say": "He visited stores again and again. Later, he even flew his own small plane from store to store.",
+   "text": "He visited stores again and again. Later, he even flew his own small plane from store to store.",
+   "vi": "Ông đi thăm cửa hàng hết lần này đến lần khác. Sau này, ông còn tự lái máy bay nhỏ đi từ cửa hàng này đến cửa hàng khác."
+  },
+  {
+   "sp": "A",
+   "say": "He walked into competitors' stores with a notebook. He wrote down every good idea.",
+   "text": "He walked into competitors' stores with a notebook. He wrote down every good idea.",
+   "vi": "Ông bước vào cửa hàng đối thủ với một cuốn sổ. Ông ghi lại mọi ý hay."
+  },
+  {
+   "sp": "A",
+   "say": "He asked workers and customers simple questions. What's selling? What's not? What do you need?",
+   "text": "He asked workers and customers simple questions. What's selling? What's not? What do you need?",
+   "vi": "Ông hỏi nhân viên và khách hàng những câu đơn giản. Cái gì bán chạy? Cái gì không? Bạn cần gì?"
+  },
+  {
+   "sp": "A",
+   "say": "In 1962, at forty-four, he opens the first Walmart.",
+   "text": "In 1962, at forty-four, he opens the first Walmart.",
+   "vi": "Năm 1962, ở tuổi 44, ông mở cửa hàng Walmart đầu tiên."
+  },
+  {
+   "sp": "A",
+   "say": "Today, Walmart is one of the biggest companies in the world.",
+   "text": "Today, Walmart is one of the biggest companies in the world.",
+   "vi": "Ngày nay, Walmart là một trong những công ty lớn nhất thế giới."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] And even when he was very rich, he drove an old pickup truck. He never stopped visiting stores.",
+   "text": "And even when he was very rich, he drove an old pickup truck. He never stopped visiting stores.",
+   "vi": "Và ngay cả khi đã rất giàu, ông vẫn lái một chiếc xe bán tải cũ. Ông chưa bao giờ thôi đi thăm cửa hàng."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. You can lose a business. But your habits stay with you, if you keep them.",
+   "text": "So here is the lesson. You can lose a business. But your habits stay with you, if you keep them.",
+   "vi": "Vậy bài học là đây. Bạn có thể mất một cơ sở kinh doanh. Nhưng thói quen ở lại với bạn, nếu bạn giữ chúng."
+  },
+  {
+   "sp": "A",
+   "say": "Walton's best habit was simple. Go and see for yourself. Learn from everyone.",
+   "text": "Walton's best habit was simple. Go and see for yourself. Learn from everyone.",
+   "vi": "Thói quen tốt nhất của Walton rất đơn giản. Tự mình đến xem. Học từ mọi người."
+  },
+  {
+   "sp": "A",
+   "say": "Here is your move for this week. Go and see one customer, or one competitor, with your own eyes.",
+   "text": "Here is your move for this week. Go and see one customer, or one competitor, with your own eyes.",
+   "vi": "Việc của bạn tuần này. Tận mắt đến gặp một khách hàng, hoặc xem một đối thủ."
+  },
+  {
+   "sp": "A",
+   "say": "Not on a screen. In person. Ask one simple question. Then listen.",
+   "text": "Not on a screen. In person. Ask one simple question. Then listen.",
+   "vi": "Không phải qua màn hình. Gặp trực tiếp. Hỏi một câu đơn giản. Rồi lắng nghe."
+  },
+  {
+   "sp": "A",
+   "say": "Write down three things you learned. Use one of them before Friday.",
+   "text": "Write down three things you learned. Use one of them before Friday.",
+   "vi": "Ghi lại ba điều bạn học được. Áp dụng một điều trước thứ Sáu."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Go and see for yourself.",
+   "text": "Go and see for yourself.",
+   "vi": "Hãy tự mình đến xem.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "Learn from everyone.",
+   "text": "Learn from everyone.",
+   "vi": "Học từ mọi người.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Get up early. Get out there.",
+   "text": "I'm Adam. This is Iron Discipline. Get up early. Get out there.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Dậy sớm. Ra ngoài kia mà làm."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "contract",
+    "vi": "hợp đồng",
+    "ex": "Not because you failed. Because of one line in a contract.",
+    "turn": 1
+   },
+   {
+    "en": "borrowed",
+    "vi": "vay, mượn (quá khứ của borrow)",
+    "ex": "He buys a small variety store. Most of the money is borrowed from his father-in-law.",
+    "turn": 5
+   },
+   {
+    "en": "region",
+    "vi": "vùng, khu vực",
+    "ex": "In five years, it is the top store of its kind in the whole region.",
+    "turn": 8
+   },
+   {
+    "en": "landlord",
+    "vi": "chủ nhà (cho thuê)",
+    "ex": "Then, in 1950, the landlord says no. No new lease. He wants the store for his own son.",
+    "turn": 9
+   },
+   {
+    "en": "lease",
+    "vi": "hợp đồng thuê (nhà, mặt bằng)",
+    "ex": "Then, in 1950, the landlord says no. No new lease. He wants the store for his own son.",
+    "turn": 9
+   },
+   {
+    "en": "competitor",
+    "vi": "đối thủ cạnh tranh",
+    "ex": "He walked into competitors' stores with a notebook. He wrote down every good idea.",
+    "turn": 16
+   },
+   {
+    "en": "in person",
+    "vi": "trực tiếp, tận nơi",
+    "ex": "Not on a screen. In person. Ask one simple question. Then listen.",
+    "turn": 24
+   }
+  ],
+  "phrases": [
+   {
+    "en": "go and see for yourself",
+    "vi": "tự mình đến xem",
+    "use": "Khuyên đồng nghiệp kiểm tra tận nơi: \"Don't guess — go and see for yourself.\"",
+    "turn": 22
+   },
+   {
+    "en": "again and again",
+    "vi": "hết lần này đến lần khác",
+    "use": "Nói về việc lặp lại nhiều lần: \"We called the hospital again and again.\"",
+    "turn": 15
+   },
+   {
+    "en": "the lowest point",
+    "vi": "thời điểm tệ nhất",
+    "use": "Kể giai đoạn khó khăn nhất: \"Losing that tender was the lowest point of the year.\"",
+    "turn": 11
+   }
+  ],
+  "grammar": [
+   {
+    "p": "Passive: is borrowed",
+    "vi": "Câu bị động: nhấn vào việc (tiền được vay), không nhấn người làm.",
+    "ex": "He buys a small variety store. Most of the money is borrowed from his father-in-law.",
+    "turn": 5
+   },
+   {
+    "p": "even when …",
+    "vi": "\"ngay cả khi…\" — nhấn mạnh điều bất ngờ.",
+    "ex": "And even when he was very rich, he drove an old pickup truck. He never stopped visiting stores.",
+    "turn": 20
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main lesson?",
+    "opts": [
+     "Never borrow money",
+     "Small towns are bad for business",
+     "Planes are the fastest way to sell",
+     "You can lose a business, but keep your habits"
+    ],
+    "a": 3,
+    "why": "Mất cửa hàng nhưng thói quen vẫn ở lại nếu bạn giữ.",
+    "turn": 21
+   },
+   {
+    "kind": "detail",
+    "q": "Why did Walton lose his first store?",
+    "opts": [
+     "He sold bad products",
+     "He went back to the army",
+     "The landlord would not give a new lease",
+     "A fire destroyed it"
+    ],
+    "a": 2,
+    "why": "Chủ nhà không gia hạn hợp đồng thuê, muốn cửa hàng cho con trai.",
+    "turn": 9
+   },
+   {
+    "kind": "detail",
+    "q": "How old was Walton when he opened the first Walmart?",
+    "opts": [
+     "Twenty-seven",
+     "Thirty-five",
+     "Forty-four",
+     "Sixty"
+    ],
+    "a": 2,
+    "why": "Năm 1962, ông 44 tuổi.",
+    "turn": 18
+   },
+   {
+    "kind": "detail",
+    "q": "What did he carry into competitors' stores?",
+    "opts": [
+     "A notebook",
+     "A price list",
+     "A plane ticket",
+     "A camera"
+    ],
+    "a": 0,
+    "why": "Ông mang theo một cuốn sổ để ghi ý hay.",
+    "turn": 16
+   },
+   {
+    "kind": "inference",
+    "q": "Why does Adam say \"Not on a screen\"?",
+    "opts": [
+     "Screens are expensive",
+     "He wants you to meet people in person",
+     "Customers do not like email",
+     "Phones are not allowed at work"
+    ],
+    "a": 1,
+    "why": "Ý là gặp trực tiếp, giống thói quen tự đến xem của Walton.",
+    "turn": 24
+   }
+  ]
+ }
+}

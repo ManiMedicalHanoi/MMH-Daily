@@ -1,0 +1,32 @@
+{
+ "updated": "2026-11-29T15:52:31.704Z",
+ "series": {
+  "id": "grit",
+  "name": "Iron Discipline",
+  "vi": "Kỷ luật thép",
+  "color": "#8A2B12",
+  "desc": "Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.",
+  "host": "Adam"
+ },
+ "bank": 9,
+ "eps": [
+  {
+   "date": "2026-11-29",
+   "ep": 1,
+   "slug": "kazuo-inamori",
+   "person": "Kazuo Inamori",
+   "years": "1932–2022",
+   "field": {
+    "en": "Founder of Kyocera · saved Japan Airlines",
+    "vi": "Nhà sáng lập Kyocera · người cứu Japan Airlines"
+   },
+   "title": {
+    "en": "Kazuo Inamori: work harder than anyone, check your numbers every day",
+    "vi": "Kazuo Inamori: làm việc chăm hơn bất kỳ ai, xem lại con số mỗi ngày"
+   },
+   "words": 395,
+   "dur": 0,
+   "study": 5
+  }
+ ]
+}

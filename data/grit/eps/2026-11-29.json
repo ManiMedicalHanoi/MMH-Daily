@@ -1,0 +1,386 @@
+{
+ "date": "2026-11-29",
+ "series": "grit",
+ "ep": 1,
+ "slug": "kazuo-inamori",
+ "person": "Kazuo Inamori",
+ "years": "1932–2022",
+ "field": {
+  "en": "Founder of Kyocera · saved Japan Airlines",
+  "vi": "Nhà sáng lập Kyocera · người cứu Japan Airlines"
+ },
+ "title": {
+  "en": "Kazuo Inamori: work harder than anyone, check your numbers every day",
+  "vi": "Kazuo Inamori: làm việc chăm hơn bất kỳ ai, xem lại con số mỗi ngày"
+ },
+ "intro": {
+  "en": "At 78, with no salary, he took over a bankrupt airline. His tools were the same ones he used at 27: hard work, small teams and daily numbers.",
+  "vi": "Ở tuổi 78, không nhận lương, ông nhận điều hành một hãng bay đã phá sản. Công cụ của ông vẫn là những thứ ông dùng từ năm 27 tuổi: làm việc chăm chỉ, nhóm nhỏ và con số hằng ngày."
+ },
+ "lesson": {
+  "en": "Discipline is not one big moment. It is a small check, done every day.",
+  "vi": "Kỷ luật không phải một khoảnh khắc lớn. Đó là một lần kiểm tra nhỏ, làm mỗi ngày."
+ },
+ "action": {
+  "en": "Pick one number in your work. Write it down tonight. Tomorrow, beat it by one.",
+  "vi": "Chọn một con số trong công việc của bạn. Tối nay ghi lại. Ngày mai, vượt nó thêm một."
+ },
+ "facts": [
+  "Kyocera (Kyoto Ceramic) founded 1959, Inamori aged 27",
+  "JAL filed for bankruptcy January 2010; Inamori became chairman Feb 2010, aged 78, unpaid",
+  "JAL returned to profit in its first year and relisted on the Tokyo Stock Exchange in September 2012",
+  "Amoeba management: small units track their own sales and costs",
+  "\"Work harder than anyone else\" is the first of his Six Endeavors; another is to reflect on yourself every day"
+ ],
+ "updated": "2026-11-29T15:50:26.711Z",
+ "podcast": {
+  "show": "grit",
+  "name": "Iron Discipline",
+  "hosts": [
+   {
+    "id": "A",
+    "name": "Adam",
+    "voice": "en-US-GuyNeural",
+    "el": "pNInz6obpgDQGcFmaJgB",
+    "role": "Storyteller",
+    "bio": "Adam, a firm, powerful storyteller and coach. Short punchy lines, real facts only, no hype words; speaks straight to the listener (\"you\")."
+   }
+  ],
+  "color": "#8A2B12",
+  "rate": "-4%",
+  "title": "Iron Discipline: Kazuo Inamori: work harder than anyone, check your numbers every day",
+  "desc": "Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.",
+  "words": 395,
+  "turns": [
+   {
+    "sp": "A",
+    "say": "[intense] January, 2010. Japan Airlines is broke.",
+    "text": "January, 2010. Japan Airlines is broke.",
+    "vi": "Tháng 1 năm 2010. Japan Airlines vỡ nợ."
+   },
+   {
+    "sp": "A",
+    "say": "One of the biggest airlines in Asia goes into bankruptcy. Huge debts. Thousands of jobs at risk.",
+    "text": "One of the biggest airlines in Asia goes into bankruptcy. Huge debts. Thousands of jobs at risk.",
+    "vi": "Một trong những hãng bay lớn nhất châu Á phá sản. Nợ khổng lồ. Hàng nghìn việc làm bị đe doạ."
+   },
+   {
+    "sp": "A",
+    "say": "The government needs someone to save it. They call a man who is seventy-eight years old.",
+    "text": "The government needs someone to save it. They call a man who is seventy-eight years old.",
+    "vi": "Chính phủ cần một người cứu nó. Họ gọi một người đàn ông đã 78 tuổi."
+   },
+   {
+    "sp": "A",
+    "say": "He has never run an airline. He says yes. And he takes no salary.",
+    "text": "He has never run an airline. He says yes. And he takes no salary.",
+    "vi": "Ông chưa từng điều hành hãng bay nào. Ông nhận lời. Và ông không nhận lương."
+   },
+   {
+    "sp": "A",
+    "say": "His name is Kazuo Inamori. I'm Adam, and this is Iron Discipline.",
+    "text": "His name is Kazuo Inamori. I'm Adam, and this is Iron Discipline.",
+    "vi": "Ông là Kazuo Inamori. Tôi là Adam, và đây là Iron Discipline — Kỷ luật thép."
+   },
+   {
+    "sp": "A",
+    "say": "Let's go back to the start. After university, Inamori finds a job at a small company in Kyoto.",
+    "text": "Let's go back to the start. After university, Inamori finds a job at a small company in Kyoto.",
+    "vi": "Hãy quay lại từ đầu. Học xong đại học, Inamori xin được việc ở một công ty nhỏ tại Kyoto."
+   },
+   {
+    "sp": "A",
+    "say": "The company is in trouble. Pay comes late. His colleagues quit, one by one.",
+    "text": "The company is in trouble. Pay comes late. His colleagues quit, one by one.",
+    "vi": "Công ty đang gặp khó. Lương trả chậm. Đồng nghiệp lần lượt nghỉ việc."
+   },
+   {
+    "sp": "A",
+    "say": "He wants to quit too. Then he makes a choice. Stop complaining. Go all in.",
+    "text": "He wants to quit too. Then he makes a choice. Stop complaining. Go all in.",
+    "vi": "Ông cũng muốn nghỉ. Rồi ông chọn khác. Thôi than vãn. Dồn hết sức vào việc."
+   },
+   {
+    "sp": "A",
+    "say": "He almost lives in the lab. And he makes a new ceramic material that really works.",
+    "text": "He almost lives in the lab. And he makes a new ceramic material that really works.",
+    "vi": "Ông gần như sống trong phòng thí nghiệm. Và ông làm ra một loại vật liệu gốm mới thật sự dùng được."
+   },
+   {
+    "sp": "A",
+    "say": "In 1959, at twenty-seven, he starts his own company with a few colleagues. It becomes Kyocera.",
+    "text": "In 1959, at twenty-seven, he starts his own company with a few colleagues. It becomes Kyocera.",
+    "vi": "Năm 1959, ở tuổi 27, ông lập công ty riêng cùng vài đồng nghiệp. Công ty đó trở thành Kyocera."
+   },
+   {
+    "sp": "A",
+    "say": "[firmly] He gives himself one rule. Work harder than anyone else.",
+    "text": "He gives himself one rule. Work harder than anyone else.",
+    "vi": "Ông đặt cho mình một quy tắc. Làm việc chăm hơn bất kỳ ai."
+   },
+   {
+    "sp": "A",
+    "say": "Not harder than yesterday. Harder than anyone.",
+    "text": "Not harder than yesterday. Harder than anyone.",
+    "vi": "Không phải chăm hơn hôm qua. Chăm hơn bất kỳ ai."
+   },
+   {
+    "sp": "A",
+    "say": "But hard work is only half of it. The other half is numbers.",
+    "text": "But hard work is only half of it. The other half is numbers.",
+    "vi": "Nhưng chăm chỉ mới chỉ là một nửa. Nửa còn lại là con số."
+   },
+   {
+    "sp": "A",
+    "say": "Inamori splits his company into very small teams. He calls them amoebas.",
+    "text": "Inamori splits his company into very small teams. He calls them amoebas.",
+    "vi": "Inamori chia công ty thành những nhóm rất nhỏ. Ông gọi chúng là \"amip\"."
+   },
+   {
+    "sp": "A",
+    "say": "Each small team watches its own sales and its own costs. Every single day.",
+    "text": "Each small team watches its own sales and its own costs. Every single day.",
+    "vi": "Mỗi nhóm nhỏ tự theo dõi doanh số và chi phí của chính mình. Mỗi ngày."
+   },
+   {
+    "sp": "A",
+    "say": "No hiding. No guessing. Everyone can see if their team made money today, or lost it.",
+    "text": "No hiding. No guessing. Everyone can see if their team made money today, or lost it.",
+    "vi": "Không giấu. Không đoán. Ai cũng thấy hôm nay nhóm mình làm ra tiền hay bị lỗ."
+   },
+   {
+    "sp": "A",
+    "say": "[thoughtful] And every evening, he asks himself one more question. Did I do the right thing today?",
+    "text": "And every evening, he asks himself one more question. Did I do the right thing today?",
+    "vi": "Và mỗi tối, ông tự hỏi thêm một câu. Hôm nay mình đã làm đúng chưa?"
+   },
+   {
+    "sp": "A",
+    "say": "Kyocera grows into a global company. Later he starts a phone company, too. Today it is part of KDDI.",
+    "text": "Kyocera grows into a global company. Later he starts a phone company, too. Today it is part of KDDI.",
+    "vi": "Kyocera lớn lên thành một tập đoàn toàn cầu. Sau này ông còn lập một công ty điện thoại. Ngày nay nó là một phần của KDDI."
+   },
+   {
+    "sp": "A",
+    "say": "Now, back to Japan Airlines. He brings the same tools. Small teams. Clear numbers. Daily checks.",
+    "text": "Now, back to Japan Airlines. He brings the same tools. Small teams. Clear numbers. Daily checks.",
+    "vi": "Giờ quay lại Japan Airlines. Ông mang theo đúng những công cụ đó. Nhóm nhỏ. Con số rõ ràng. Kiểm tra hằng ngày."
+   },
+   {
+    "sp": "A",
+    "say": "He meets the staff again and again. He explains why every single cost matters.",
+    "text": "He meets the staff again and again. He explains why every single cost matters.",
+    "vi": "Ông gặp nhân viên hết lần này đến lần khác. Ông giải thích vì sao từng khoản chi đều quan trọng."
+   },
+   {
+    "sp": "A",
+    "say": "Within a year, the airline is making a profit again. In 2012, it is back on the Tokyo Stock Exchange.",
+    "text": "Within a year, the airline is making a profit again. In 2012, it is back on the Tokyo Stock Exchange.",
+    "vi": "Chưa đầy một năm, hãng bay lại có lãi. Năm 2012, nó trở lại sàn chứng khoán Tokyo."
+   },
+   {
+    "sp": "A",
+    "say": "[determined] No magic. No secret. Just discipline, in small things, every day.",
+    "text": "No magic. No secret. Just discipline, in small things, every day.",
+    "vi": "Không phép màu. Không bí quyết. Chỉ là kỷ luật, trong những việc nhỏ, mỗi ngày."
+   },
+   {
+    "sp": "A",
+    "say": "So here is the lesson. Discipline is not one big moment. It is a small check, done daily.",
+    "text": "So here is the lesson. Discipline is not one big moment. It is a small check, done daily.",
+    "vi": "Vậy bài học là đây. Kỷ luật không phải một khoảnh khắc lớn. Đó là một lần kiểm tra nhỏ, làm mỗi ngày."
+   },
+   {
+    "sp": "A",
+    "say": "Here is your move for today. Pick one number in your work. Calls made. Visits done. Orders sent.",
+    "text": "Here is your move for today. Pick one number in your work. Calls made. Visits done. Orders sent.",
+    "vi": "Việc của bạn hôm nay. Chọn một con số trong công việc. Số cuộc gọi. Số lần gặp khách. Số đơn hàng đã gửi."
+   },
+   {
+    "sp": "A",
+    "say": "Write it down tonight. Tomorrow, beat it by one. Just one.",
+    "text": "Write it down tonight. Tomorrow, beat it by one. Just one.",
+    "vi": "Tối nay ghi lại. Ngày mai, vượt nó thêm một. Chỉ một thôi."
+   },
+   {
+    "sp": "A",
+    "say": "Then ask Inamori's question. Did I do the right thing today?",
+    "text": "Then ask Inamori's question. Did I do the right thing today?",
+    "vi": "Rồi hỏi câu của Inamori. Hôm nay mình đã làm đúng chưa?"
+   },
+   {
+    "sp": "A",
+    "say": "Say it with me.",
+    "text": "Say it with me.",
+    "vi": "Hãy nói theo tôi."
+   },
+   {
+    "sp": "A",
+    "say": "Work harder than anyone else.",
+    "text": "Work harder than anyone else.",
+    "vi": "Làm việc chăm hơn bất kỳ ai.",
+    "rep": true
+   },
+   {
+    "sp": "A",
+    "say": "Check your numbers every day.",
+    "text": "Check your numbers every day.",
+    "vi": "Xem lại con số của bạn mỗi ngày.",
+    "rep": true
+   },
+   {
+    "sp": "A",
+    "say": "I'm Adam. This is Iron Discipline. Now go do the work.",
+    "text": "I'm Adam. This is Iron Discipline. Now go do the work.",
+    "vi": "Tôi là Adam. Đây là Iron Discipline. Giờ thì bắt tay vào việc đi."
+   }
+  ]
+ },
+ "study": {
+  "words": [
+   {
+    "en": "bankruptcy",
+    "vi": "sự phá sản",
+    "ex": "One of the biggest airlines in Asia goes into bankruptcy. Huge debts. Thousands of jobs at risk.",
+    "turn": 1
+   },
+   {
+    "en": "salary",
+    "vi": "tiền lương",
+    "ex": "He has never run an airline. He says yes. And he takes no salary.",
+    "turn": 3
+   },
+   {
+    "en": "colleague",
+    "vi": "đồng nghiệp",
+    "ex": "The company is in trouble. Pay comes late. His colleagues quit, one by one.",
+    "turn": 6
+   },
+   {
+    "en": "material",
+    "vi": "vật liệu",
+    "ex": "He almost lives in the lab. And he makes a new ceramic material that really works.",
+    "turn": 8
+   },
+   {
+    "en": "costs",
+    "vi": "chi phí",
+    "ex": "Each small team watches its own sales and its own costs. Every single day.",
+    "turn": 14
+   },
+   {
+    "en": "profit",
+    "vi": "lợi nhuận, tiền lãi",
+    "ex": "Within a year, the airline is making a profit again. In 2012, it is back on the Tokyo Stock Exchange.",
+    "turn": 20
+   },
+   {
+    "en": "stock exchange",
+    "vi": "sàn giao dịch chứng khoán",
+    "ex": "Within a year, the airline is making a profit again. In 2012, it is back on the Tokyo Stock Exchange.",
+    "turn": 20
+   }
+  ],
+  "phrases": [
+   {
+    "en": "go all in",
+    "vi": "dồn hết sức, toàn tâm toàn ý",
+    "use": "Nói khi quyết tâm làm hết mình: \"This quarter, I'm going all in on new accounts.\"",
+    "turn": 7
+   },
+   {
+    "en": "one by one",
+    "vi": "lần lượt từng người / từng cái",
+    "use": "Kể sự việc xảy ra lần lượt: \"We checked the orders one by one.\"",
+    "turn": 6
+   },
+   {
+    "en": "beat it by one",
+    "vi": "vượt (con số) thêm một",
+    "use": "Đặt mục tiêu nhỏ: \"Yesterday I made five calls. Today I'll beat it by one.\"",
+    "turn": 24
+   }
+  ],
+  "grammar": [
+   {
+    "p": "harder than anyone (else)",
+    "vi": "So sánh hơn với \"anyone\": hơn tất cả mọi người.",
+    "ex": "He gives himself one rule. Work harder than anyone else.",
+    "turn": 10
+   },
+   {
+    "p": "Present simple to tell a story",
+    "vi": "Dùng thì hiện tại đơn để kể chuyện quá khứ cho sống động: \"He wants to quit too.\"",
+    "ex": "He wants to quit too. Then he makes a choice. Stop complaining. Go all in.",
+    "turn": 7
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main lesson of this episode?",
+    "opts": [
+     "Big companies never fail",
+     "Discipline is a small check, done every day",
+     "Only young people can change a company",
+     "You need a lot of money to start a company"
+    ],
+    "a": 1,
+    "why": "Adam nói: kỷ luật không phải khoảnh khắc lớn mà là kiểm tra nhỏ mỗi ngày.",
+    "turn": 22
+   },
+   {
+    "kind": "detail",
+    "q": "How old was Inamori when he agreed to save Japan Airlines?",
+    "opts": [
+     "Ninety",
+     "Seventy-eight",
+     "Fifty-nine",
+     "Twenty-seven"
+    ],
+    "a": 1,
+    "why": "Ông 78 tuổi khi nhận lời.",
+    "turn": 2
+   },
+   {
+    "kind": "detail",
+    "q": "What did each \"amoeba\" team watch every day?",
+    "opts": [
+     "The weather",
+     "Its working hours only",
+     "Its own sales and costs",
+     "Other companies' prices"
+    ],
+    "a": 2,
+    "why": "Mỗi nhóm nhỏ theo dõi doanh số và chi phí của chính mình mỗi ngày.",
+    "turn": 14
+   },
+   {
+    "kind": "detail",
+    "q": "What question did Inamori ask himself every evening?",
+    "opts": [
+     "Did I do the right thing today?",
+     "Who worked the longest?",
+     "What will I eat tomorrow?",
+     "How much did I earn?"
+    ],
+    "a": 0,
+    "why": "Mỗi tối ông hỏi: hôm nay mình đã làm đúng chưa?",
+    "turn": 16
+   },
+   {
+    "kind": "inference",
+    "q": "What does Adam ask you to do tomorrow?",
+    "opts": [
+     "Take a day off",
+     "Beat your number by one",
+     "Start a new company",
+     "Work all night"
+    ],
+    "a": 1,
+    "why": "Ngày mai vượt con số của mình thêm một.",
+    "turn": 24
+   }
+  ]
+ }
+}

@@ -47,6 +47,10 @@ Bổ sung cho tập đã đăng (không tạo lại giọng): `{date, patch:{stu
 Dự phòng: workflow cron 10:00 thứ Hai chỉ viết khi tuần đó chưa có bản Claude VÀ có `ANTHROPIC_API_KEY` (không gửi dữ liệu nội bộ cho Gemini gói miễn phí).
 Đo 24/11/2026 (tập 1): facts ~94.000 ký tự ≈ 35–45 nghìn token đọc + ~10 nghìn token viết.
 
+## C. Iron Discipline — podcast self-help ngắn (29/11/2026)
+Câu chuyện có thật về kỷ luật thép của doanh nhân / vĩ nhân, 3–5 phút, người kể Adam (giọng mạnh), mỗi tuần 1–2 tập ngày ngẫu nhiên, tự phát từ kho `data/grit/bank` (`tools/grit.mjs`).
+Người dùng nhờ "viết thêm bài Iron Discipline" / kho sắp hết ⇒ làm theo **GRIT.md** (chỉ sự kiện chắc chắn, `node tools/grit.mjs add`, push main). App: `#/grit` (grit.js / grit.css).
+
 ## Quy tắc
 - **Chuyên đề (25/11/2026, `deep.json` + `tools/deep.mjs` + `deep.js` / `deep.css`)**: 8 chuyên đề (Đấu thầu y tế — chỉ Báo Đấu thầu · Văn bản pháp quy · Glôcôm · Võng mạc · Đục thủy tinh thể & khúc xạ · Nội nha & mũi khoan · Phục hồi răng · Khâu & ghim da), kho cộng dồn `data/deep/<id>.json` (60–365 ngày, `first` = lần đầu thấy ⇒ "Mới", tin trùng gộp + "cũng đăng trên"), nguồn: Google News `site:` · Europe PMC (tạp chí theo ISSN) · văn bản Chính phủ; từ khoá phải có trong TIÊU ĐỀ (trừ nguồn `loose`). App `#/deep` · `#/deep/<id>` (lọc loại / phần / nguồn, chạm từ tiếng Anh để tra). Thử nguồn: workflow **Chuyên đề — thử nguồn** (tự chạy khi sửa deep.json / tools/deep.mjs trên nhánh claude/**). Sửa nguồn ⇒ sửa deep.json, không sửa data/deep tay.
 - **Chống trùng số báo (25/11/2026)**: `data/seen.json` (14 ngày) — tin / sự kiện đã lên số không lên lại; tin cùng sự kiện trong 1 số gộp làm 1; tin `rel = 0` (Claude chấm) bị bỏ ở apply.mjs.

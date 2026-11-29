@@ -1,0 +1,347 @@
+{
+ "slug": "nelson-mandela",
+ "order": 5,
+ "person": "Nelson Mandela",
+ "years": "1918–2013",
+ "field": {
+  "en": "Leader of South Africa",
+  "vi": "Lãnh tụ Nam Phi"
+ },
+ "title": {
+  "en": "Nelson Mandela: they can control your room, not your routine",
+  "vi": "Nelson Mandela: họ kiểm soát được căn phòng, không kiểm soát được thói quen của bạn"
+ },
+ "intro": {
+  "en": "Twenty-seven years in prison. In a tiny cell, he ran on the spot, did push-ups and studied law. He came out ready to lead a country.",
+  "vi": "Hai mươi bảy năm trong tù. Trong xà lim chật hẹp, ông chạy tại chỗ, chống đẩy và học luật. Ông ra tù, sẵn sàng lãnh đạo một đất nước."
+ },
+ "lesson": {
+  "en": "You cannot control everything around you. You can always control your routine.",
+  "vi": "Bạn không kiểm soát được mọi thứ quanh mình. Nhưng bạn luôn kiểm soát được thói quen của mình."
+ },
+ "action": {
+  "en": "Choose a 10-minute routine you can do anywhere. Do it four days this week, before work.",
+  "vi": "Chọn một bài tập 10 phút làm được ở bất cứ đâu. Làm bốn ngày trong tuần này, trước giờ làm."
+ },
+ "facts": [
+  "Sentenced to life in 1964; spent 18 of his 27 prison years on Robben Island",
+  "In Long Walk to Freedom he describes a cell routine (Mon–Thu): running on the spot up to 45 minutes, 100 fingertip push-ups, 200 sit-ups, 50 deep knee-bends",
+  "Worked in a lime quarry on Robben Island",
+  "Learned Afrikaans in prison; completed an LLB law degree by correspondence (University of South Africa) in 1989 while in prison",
+  "Released February 1990; elected President in 1994"
+ ],
+ "words": 344,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[serious] A prison cell. So small that a tall man can hardly lie down straight.",
+   "text": "A prison cell. So small that a tall man can hardly lie down straight.",
+   "vi": "Một xà lim. Chật đến mức một người cao gần như không thể nằm duỗi thẳng."
+  },
+  {
+   "sp": "A",
+   "say": "The man inside will stay in prison for twenty-seven years.",
+   "text": "The man inside will stay in prison for twenty-seven years.",
+   "vi": "Người đàn ông bên trong sẽ ở tù hai mươi bảy năm."
+  },
+  {
+   "sp": "A",
+   "say": "His name is Nelson Mandela. I'm Adam, and this is Iron Discipline.",
+   "text": "His name is Nelson Mandela. I'm Adam, and this is Iron Discipline.",
+   "vi": "Ông là Nelson Mandela. Tôi là Adam, và đây là Iron Discipline."
+  },
+  {
+   "sp": "A",
+   "say": "1964. Mandela fights against apartheid, the system that kept black and white South Africans apart. He is sent to prison for life.",
+   "text": "1964. Mandela fights against apartheid, the system that kept black and white South Africans apart. He is sent to prison for life.",
+   "vi": "Năm 1964. Mandela đấu tranh chống chế độ phân biệt chủng tộc apartheid, hệ thống chia cắt người Nam Phi da đen và da trắng. Ông bị kết án tù chung thân."
+  },
+  {
+   "sp": "A",
+   "say": "He goes to Robben Island, a prison on a rock in the sea.",
+   "text": "He goes to Robben Island, a prison on a rock in the sea.",
+   "vi": "Ông bị đưa đến đảo Robben, một nhà tù trên mỏm đá giữa biển."
+  },
+  {
+   "sp": "A",
+   "say": "The days are hard. He breaks stones in a quarry under the bright sun. The light hurts his eyes for years.",
+   "text": "The days are hard. He breaks stones in a quarry under the bright sun. The light hurts his eyes for years.",
+   "vi": "Những ngày rất khắc nghiệt. Ông đập đá trong mỏ đá dưới nắng gắt. Ánh sáng làm mắt ông đau suốt nhiều năm."
+  },
+  {
+   "sp": "A",
+   "say": "They control his food. His clothes. His letters. His time.",
+   "text": "They control his food. His clothes. His letters. His time.",
+   "vi": "Họ kiểm soát thức ăn của ông. Quần áo. Thư từ. Thời gian."
+  },
+  {
+   "sp": "A",
+   "say": "[firmly] But there is one thing they cannot control. His routine.",
+   "text": "But there is one thing they cannot control. His routine.",
+   "vi": "Nhưng có một thứ họ không kiểm soát được. Thói quen hằng ngày của ông."
+  },
+  {
+   "sp": "A",
+   "say": "Mandela was a boxer when he was young. So in his cell, he trains.",
+   "text": "Mandela was a boxer when he was young. So in his cell, he trains.",
+   "vi": "Thời trẻ Mandela từng là võ sĩ quyền anh. Nên trong xà lim, ông tập luyện."
+  },
+  {
+   "sp": "A",
+   "say": "In his book, he describes it. Running on the spot for up to forty-five minutes.",
+   "text": "In his book, he describes it. Running on the spot for up to forty-five minutes.",
+   "vi": "Trong cuốn sách của mình, ông kể lại. Chạy tại chỗ tới bốn mươi lăm phút."
+  },
+  {
+   "sp": "A",
+   "say": "One hundred fingertip push-ups. Two hundred sit-ups. Fifty deep knee bends.",
+   "text": "One hundred fingertip push-ups. Two hundred sit-ups. Fifty deep knee bends.",
+   "vi": "Một trăm cái chống đẩy bằng đầu ngón tay. Hai trăm cái gập bụng. Năm mươi cái gập gối sâu."
+  },
+  {
+   "sp": "A",
+   "say": "In a cell. Week after week. Year after year.",
+   "text": "In a cell. Week after week. Year after year.",
+   "vi": "Trong xà lim. Tuần này qua tuần khác. Năm này qua năm khác."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] And he trains his mind, too. He studies. He learns Afrikaans, the language of the prison guards.",
+   "text": "And he trains his mind, too. He studies. He learns Afrikaans, the language of the prison guards.",
+   "vi": "Và ông rèn luyện cả trí óc. Ông học. Ông học tiếng Afrikaans, ngôn ngữ của những người cai ngục."
+  },
+  {
+   "sp": "A",
+   "say": "Why? To understand them. To talk to them with respect.",
+   "text": "Why? To understand them. To talk to them with respect.",
+   "vi": "Vì sao? Để hiểu họ. Để nói chuyện với họ một cách tôn trọng."
+  },
+  {
+   "sp": "A",
+   "say": "He studies law by post, letter by letter. In 1989, still a prisoner, he finishes a law degree.",
+   "text": "He studies law by post, letter by letter. In 1989, still a prisoner, he finishes a law degree.",
+   "vi": "Ông học luật qua đường thư, từng lá thư một. Năm 1989, khi vẫn còn là tù nhân, ông hoàn thành bằng luật."
+  },
+  {
+   "sp": "A",
+   "say": "In 1990, he walks out of prison. He is seventy-one. He is strong. He is calm. He is ready.",
+   "text": "In 1990, he walks out of prison. He is seventy-one. He is strong. He is calm. He is ready.",
+   "vi": "Năm 1990, ông bước ra khỏi nhà tù. Ông 71 tuổi. Ông khoẻ mạnh. Ông điềm tĩnh. Ông sẵn sàng."
+  },
+  {
+   "sp": "A",
+   "say": "Four years later, he becomes the President of South Africa.",
+   "text": "Four years later, he becomes the President of South Africa.",
+   "vi": "Bốn năm sau, ông trở thành Tổng thống Nam Phi."
+  },
+  {
+   "sp": "A",
+   "say": "[determined] Twenty-seven years. And he did not let one of them go to waste.",
+   "text": "Twenty-seven years. And he did not let one of them go to waste.",
+   "vi": "Hai mươi bảy năm. Và ông không để năm nào trôi qua vô ích."
+  },
+  {
+   "sp": "A",
+   "say": "So here is the lesson. You cannot control everything around you. You can always control your routine.",
+   "text": "So here is the lesson. You cannot control everything around you. You can always control your routine.",
+   "vi": "Vậy bài học là đây. Bạn không kiểm soát được mọi thứ quanh mình. Nhưng bạn luôn kiểm soát được thói quen của mình."
+  },
+  {
+   "sp": "A",
+   "say": "Busy day? Bad news? A difficult customer? Your routine is still yours.",
+   "text": "Busy day? Bad news? A difficult customer? Your routine is still yours.",
+   "vi": "Ngày bận rộn? Tin xấu? Khách hàng khó tính? Thói quen của bạn vẫn là của bạn."
+  },
+  {
+   "sp": "A",
+   "say": "Your move for this week. Choose a ten-minute routine you can do anywhere. No gym. No excuses.",
+   "text": "Your move for this week. Choose a ten-minute routine you can do anywhere. No gym. No excuses.",
+   "vi": "Việc của bạn tuần này. Chọn một bài tập mười phút làm được ở bất cứ đâu. Không cần phòng tập. Không viện cớ."
+  },
+  {
+   "sp": "A",
+   "say": "Push-ups. A walk. Ten pages of a book. Ten minutes of English.",
+   "text": "Push-ups. A walk. Ten pages of a book. Ten minutes of English.",
+   "vi": "Chống đẩy. Đi bộ. Mười trang sách. Mười phút tiếng Anh."
+  },
+  {
+   "sp": "A",
+   "say": "Do it four days this week, before work starts. Like Mandela did, Monday to Thursday.",
+   "text": "Do it four days this week, before work starts. Like Mandela did, Monday to Thursday.",
+   "vi": "Làm bốn ngày trong tuần này, trước giờ làm. Như Mandela đã làm, từ thứ Hai đến thứ Năm."
+  },
+  {
+   "sp": "A",
+   "say": "Say it with me.",
+   "text": "Say it with me.",
+   "vi": "Hãy nói theo tôi."
+  },
+  {
+   "sp": "A",
+   "say": "Control what you can control.",
+   "text": "Control what you can control.",
+   "vi": "Hãy kiểm soát những gì bạn kiểm soát được.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "My routine is mine.",
+   "text": "My routine is mine.",
+   "vi": "Thói quen của tôi là của tôi.",
+   "rep": true
+  },
+  {
+   "sp": "A",
+   "say": "I'm Adam. This is Iron Discipline. Ten minutes. Start tomorrow.",
+   "text": "I'm Adam. This is Iron Discipline. Ten minutes. Start tomorrow.",
+   "vi": "Tôi là Adam. Đây là Iron Discipline. Mười phút. Bắt đầu từ ngày mai."
+  }
+ ],
+ "study": {
+  "words": [
+   {
+    "en": "prison cell",
+    "vi": "xà lim, phòng giam",
+    "ex": "A prison cell. So small that a tall man can hardly lie down straight.",
+    "turn": 0
+   },
+   {
+    "en": "quarry",
+    "vi": "mỏ đá",
+    "ex": "The days are hard. He breaks stones in a quarry under the bright sun. The light hurts his eyes for years.",
+    "turn": 5
+   },
+   {
+    "en": "routine",
+    "vi": "thói quen / lịch sinh hoạt cố định",
+    "ex": "But there is one thing they cannot control. His routine.",
+    "turn": 7
+   },
+   {
+    "en": "guard",
+    "vi": "người canh gác, cai ngục",
+    "ex": "And he trains his mind, too. He studies. He learns Afrikaans, the language of the prison guards.",
+    "turn": 12
+   },
+   {
+    "en": "respect",
+    "vi": "sự tôn trọng",
+    "ex": "Why? To understand them. To talk to them with respect.",
+    "turn": 13
+   },
+   {
+    "en": "degree",
+    "vi": "bằng (đại học)",
+    "ex": "He studies law by post, letter by letter. In 1989, still a prisoner, he finishes a law degree.",
+    "turn": 14
+   },
+   {
+    "en": "go to waste",
+    "vi": "bị lãng phí, trôi qua vô ích",
+    "ex": "Twenty-seven years. And he did not let one of them go to waste.",
+    "turn": 17
+   }
+  ],
+  "phrases": [
+   {
+    "en": "week after week",
+    "vi": "tuần này qua tuần khác",
+    "use": "Nhấn mạnh sự đều đặn: \"She visits the clinic week after week.\"",
+    "turn": 11
+   },
+   {
+    "en": "No excuses",
+    "vi": "Không viện cớ",
+    "use": "Tự nhắc mình hoặc nhóm: \"Report by Friday. No excuses.\"",
+    "turn": 20
+   },
+   {
+    "en": "on the spot",
+    "vi": "tại chỗ (chạy tại chỗ); cũng có nghĩa \"ngay lập tức\"",
+    "use": "\"He answered the doctor's question on the spot.\" = trả lời ngay.",
+    "turn": 9
+   }
+  ],
+  "grammar": [
+   {
+    "p": "so small that …",
+    "vi": "\"nhỏ đến mức…\" — so + tính từ + that + kết quả.",
+    "ex": "A prison cell. So small that a tall man can hardly lie down straight.",
+    "turn": 0
+   },
+   {
+    "p": "can / cannot control",
+    "vi": "can = có thể; cannot = không thể. Dùng để nói khả năng.",
+    "ex": "So here is the lesson. You cannot control everything around you. You can always control your routine.",
+    "turn": 18
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main lesson?",
+    "opts": [
+     "Prison makes people strong",
+     "Learn many languages",
+     "Boxing is the best sport",
+     "You can always control your routine"
+    ],
+    "a": 3,
+    "why": "Không kiểm soát được mọi thứ, nhưng luôn kiểm soát được thói quen.",
+    "turn": 18
+   },
+   {
+    "kind": "detail",
+    "q": "How long was Mandela in prison?",
+    "opts": [
+     "Seven years",
+     "Forty-five years",
+     "Seventeen years",
+     "Twenty-seven years"
+    ],
+    "a": 3,
+    "why": "Ông ở tù 27 năm.",
+    "turn": 1
+   },
+   {
+    "kind": "detail",
+    "q": "How long did he run on the spot?",
+    "opts": [
+     "Two hours",
+     "Up to fifteen minutes",
+     "One hundred minutes",
+     "Up to forty-five minutes"
+    ],
+    "a": 3,
+    "why": "Chạy tại chỗ tới 45 phút.",
+    "turn": 9
+   },
+   {
+    "kind": "detail",
+    "q": "Why did he learn Afrikaans?",
+    "opts": [
+     "To read books",
+     "To understand the guards and talk with respect",
+     "To leave prison early",
+     "To become a teacher"
+    ],
+    "a": 1,
+    "why": "Để hiểu cai ngục và nói chuyện với họ một cách tôn trọng.",
+    "turn": 13
+   },
+   {
+    "kind": "inference",
+    "q": "What kind of routine does Adam suggest?",
+    "opts": [
+     "A short one you can do anywhere",
+     "One that needs a gym",
+     "One you do only on Sunday",
+     "A long one at night"
+    ],
+    "a": 0,
+    "why": "10 phút, làm ở bất cứ đâu.",
+    "turn": 20
+   }
+  ]
+ }
+}
