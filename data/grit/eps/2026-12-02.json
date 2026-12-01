@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-02",
+ "series": "grit",
+ "ep": 3,
+ "slug": "benjamin-franklin",
+ "person": "Benjamin Franklin",
+ "years": "1706–1790",
+ "field": {
+  "en": "Printer, inventor, statesman",
+  "vi": "Thợ in, nhà phát minh, chính khách"
+ },
+ "title": {
+  "en": "Benjamin Franklin: one habit at a time",
+  "vi": "Benjamin Franklin: mỗi lần một thói quen"
+ },
+ "intro": {
+  "en": "A young printer made a little book with thirteen virtues and a black dot for every slip. One habit a week — and a question every morning at five.",
+  "vi": "Một thợ in trẻ làm một cuốn sổ nhỏ với mười ba đức tính và một chấm đen cho mỗi lần sai. Mỗi tuần một thói quen — và một câu hỏi lúc 5 giờ sáng."
+ },
+ "lesson": {
+  "en": "Do not try to change everything at once. Focus on one habit, and track it every day.",
+  "vi": "Đừng cố thay đổi mọi thứ một lúc. Tập trung vào một thói quen, và theo dõi nó mỗi ngày."
+ },
+ "action": {
+  "en": "Pick ONE habit for this week. Make a small chart. Put a dot every time you slip.",
+  "vi": "Chọn MỘT thói quen cho tuần này. Kẻ một bảng nhỏ. Đánh một chấm mỗi lần bạn sơ suất."
+ },
+ "facts": [
+  "In his Autobiography Franklin describes a plan for \"moral perfection\" from his early twenties: 13 virtues",
+  "A little book with a page per virtue, a column per day, a black mark for each fault",
+  "He focused on one virtue per week, a 13-week cycle, four cycles a year",
+  "His daily scheme: rise at 5, morning question \"What good shall I do this day?\", evening \"What good have I done to-day?\"",
+  "He said Order was the hardest; he never reached perfection but felt better and happier for trying",
+  "Retired from active printing business at 42"
+ ],
+ "updated": "2026-12-01T22:48:17.338Z",
+ "podcast": {
+  "show": "grit",
+  "name": "Iron Discipline",
+  "hosts": [
+   {
+    "id": "A",
+    "name": "Adam",
+    "voice": "en-US-GuyNeural",
+    "el": "pNInz6obpgDQGcFmaJgB",
+    "role": "Storyteller",
+    "bio": "Adam, a firm, powerful storyteller and coach. Short punchy lines, real facts only, no hype words; speaks straight to the listener (\"you\")."
+   }
+  ],
+  "color": "#8A2B12",
+  "rate": "-4%",
+  "title": "Iron Discipline: Benjamin Franklin: one habit at a time",
+  "desc": "Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.",
+  "words": 392,
+  "turns": [
+   {
+    "sp": "A",
+    "say": "[thoughtful] Five o'clock in the morning. A young printer is awake. He asks himself one question.",
+    "text": "Five o'clock in the morning. A young printer is awake. He asks himself one question.",
+    "vi": "Năm giờ sáng. Một thợ in trẻ đã thức dậy. Anh tự hỏi mình một câu.",
+    "t": 3.2
+   },
+   {
+    "sp": "A",
+    "say": "What good shall I do this day?",
+    "text": "What good shall I do this day?",
+    "vi": "Hôm nay mình sẽ làm được điều tốt gì?",
+    "t": 9.81
+   },
+   {
+    "sp": "A",
+    "say": "His name is Benjamin Franklin. Later, he becomes one of the most famous Americans in history.",
+    "text": "His name is Benjamin Franklin. Later, he becomes one of the most famous Americans in history.",
+    "vi": "Anh tên là Benjamin Franklin. Sau này, anh trở thành một trong những người Mỹ nổi tiếng nhất lịch sử.",
+    "t": 12.5
+   },
+   {
+    "sp": "A",
+    "say": "I'm Adam. This is Iron Discipline.",
+    "text": "I'm Adam. This is Iron Discipline.",
+    "vi": "Tôi là Adam. Đây là Iron Discipline.",
+    "t": 19.27
+   },
+   {
+    "sp": "A",
+    "say": "Philadelphia, almost three hundred years ago. Franklin is in his early twenties. He is smart, but he is not perfect.",
+    "text": "Philadelphia, almost three hundred years ago. Franklin is in his early twenties. He is smart, but he is not perfect.",
+    "vi": "Philadelphia, gần ba trăm năm trước. Franklin mới ngoài hai mươi. Anh thông minh, nhưng không hoàn hảo.",
+    "t": 22.84
+   },
+   {
+    "sp": "A",
+    "say": "He talks too much. He loses things. He spends money he does not need to spend.",
+    "text": "He talks too much. He loses things. He spends money he does not need to spend.",
+    "vi": "Anh nói quá nhiều. Hay làm mất đồ. Tiêu những khoản tiền không cần tiêu.",
+    "t": 31.77
+   },
+   {
+    "sp": "A",
+    "say": "So he makes a plan. A bold plan. He writes down thirteen virtues. Thirteen good habits he wants to build.",
+    "text": "So he makes a plan. A bold plan. He writes down thirteen virtues. Thirteen good habits he wants to build.",
+    "vi": "Thế là anh lập kế hoạch. Một kế hoạch táo bạo. Anh viết ra mười ba đức tính. Mười ba thói quen tốt anh muốn xây dựng.",
+    "t": 37.82
+   },
+   {
+    "sp": "A",
+    "say": "Things like order, saving money, hard work, silence, calm.",
+    "text": "Things like order, saving money, hard work, silence, calm.",
+    "vi": "Những điều như ngăn nắp, tiết kiệm, chăm chỉ, ít nói, điềm tĩnh.",
+    "t": 46.83
+   },
+   {
+    "sp": "A",
+    "say": "Then he makes a little book. One page for each habit. One column for each day of the week.",
+    "text": "Then he makes a little book. One page for each habit. One column for each day of the week.",
+    "vi": "Rồi anh làm một cuốn sổ nhỏ. Mỗi thói quen một trang. Mỗi ngày trong tuần một cột.",
+    "t": 52.96
+   },
+   {
+    "sp": "A",
+    "say": "[firmly] Every time he fails, he puts a small black dot in the book.",
+    "text": "Every time he fails, he puts a small black dot in the book.",
+    "vi": "Mỗi lần thất bại, anh đánh một chấm đen nhỏ vào sổ.",
+    "t": 59.33
+   },
+   {
+    "sp": "A",
+    "say": "No excuses. Just a dot.",
+    "text": "No excuses. Just a dot.",
+    "vi": "Không biện hộ. Chỉ một chấm.",
+    "t": 63.94
+   },
+   {
+    "sp": "A",
+    "say": "Here is the clever part. He does not try to fix all thirteen at once.",
+    "text": "Here is the clever part. He does not try to fix all thirteen at once.",
+    "vi": "Đây là phần khôn ngoan. Anh không cố sửa cả mười ba điều cùng lúc.",
+    "t": 66.79
+   },
+   {
+    "sp": "A",
+    "say": "He picks one habit each week. Just one. He watches it closely. The others, he only marks.",
+    "text": "He picks one habit each week. Just one. He watches it closely. The others, he only marks.",
+    "vi": "Mỗi tuần anh chọn một thói quen. Chỉ một. Anh theo dõi sát nó. Những cái khác, anh chỉ đánh dấu.",
+    "t": 72.12
+   },
+   {
+    "sp": "A",
+    "say": "Thirteen weeks, one full round. Four rounds a year.",
+    "text": "Thirteen weeks, one full round. Four rounds a year.",
+    "vi": "Mười ba tuần là một vòng. Mỗi năm bốn vòng.",
+    "t": 79.61
+   },
+   {
+    "sp": "A",
+    "say": "And each day has a plan. Up at five. Work hours. Meal time. Reading. And in the evening, a second question.",
+    "text": "And each day has a plan. Up at five. Work hours. Meal time. Reading. And in the evening, a second question.",
+    "vi": "Và mỗi ngày đều có kế hoạch. Dậy lúc năm giờ. Giờ làm việc. Giờ ăn. Đọc sách. Và buổi tối, câu hỏi thứ hai.",
+    "t": 84.46
+   },
+   {
+    "sp": "A",
+    "say": "What good have I done today?",
+    "text": "What good have I done today?",
+    "vi": "Hôm nay mình đã làm được điều tốt gì?",
+    "t": 93.47
+   },
+   {
+    "sp": "A",
+    "say": "[warmly] Did it work? Not perfectly. He said order was the hardest habit for him. He never got there.",
+    "text": "Did it work? Not perfectly. He said order was the hardest habit for him. He never got there.",
+    "vi": "Có hiệu quả không? Không hoàn hảo. Ông nói ngăn nắp là thói quen khó nhất với ông. Ông chưa bao giờ đạt được.",
+    "t": 95.92
+   },
+   {
+    "sp": "A",
+    "say": "But he also said he became a better and happier man just by trying.",
+    "text": "But he also said he became a better and happier man just by trying.",
+    "vi": "Nhưng ông cũng nói ông đã trở thành người tốt hơn và hạnh phúc hơn chỉ nhờ việc cố gắng.",
+    "t": 103.01
+   },
+   {
+    "sp": "A",
+    "say": "Look at the results. His printing business did so well that he could stop working in it at forty-two.",
+    "text": "Look at the results. His printing business did so well that he could stop working in it at forty-two.",
+    "vi": "Hãy nhìn kết quả. Việc kinh doanh in ấn của ông thành công đến mức ông có thể thôi trực tiếp làm ở tuổi 42.",
+    "t": 108.1
+   },
+   {
+    "sp": "A",
+    "say": "Then he spent his life on science, books, and building a new country.",
+    "text": "Then he spent his life on science, books, and building a new country.",
+    "vi": "Rồi ông dành cả đời cho khoa học, sách vở, và xây dựng một đất nước mới.",
+    "t": 114.63
+   },
+   {
+    "sp": "A",
+    "say": "[determined] One small book. One habit a week. One dot at a time.",
+    "text": "One small book. One habit a week. One dot at a time.",
+    "vi": "Một cuốn sổ nhỏ. Mỗi tuần một thói quen. Từng chấm một.",
+    "t": 119.64
+   },
+   {
+    "sp": "A",
+    "say": "So here is the lesson. Do not try to change everything at once. Pick one habit. Track it every day.",
+    "text": "So here is the lesson. Do not try to change everything at once. Pick one habit. Track it every day.",
+    "vi": "Vậy bài học là đây. Đừng cố thay đổi mọi thứ một lúc. Chọn một thói quen. Theo dõi nó mỗi ngày.",
+    "t": 124.81
+   },
+   {
+    "sp": "A",
+    "say": "Your move for this week. Choose one habit. Maybe: no phone in the first hour of work. Or: reply to every customer the same day.",
+    "text": "Your move for this week. Choose one habit. Maybe: no phone in the first hour of work. Or: reply to every customer the same day.",
+    "vi": "Việc của bạn tuần này. Chọn một thói quen. Có thể là: không dùng điện thoại trong giờ làm việc đầu tiên. Hoặc: trả lời mọi khách hàng ngay trong ngày.",
+    "t": 133.02
+   },
+   {
+    "sp": "A",
+    "say": "Draw seven boxes on a piece of paper. Every time you slip, put a dot. Be honest.",
+    "text": "Draw seven boxes on a piece of paper. Every time you slip, put a dot. Be honest.",
+    "vi": "Vẽ bảy ô trên một tờ giấy. Mỗi lần sơ suất, đánh một chấm. Hãy thành thật.",
+    "t": 143.95
+   },
+   {
+    "sp": "A",
+    "say": "Next Sunday, count the dots. Fewer than last week? That's a win.",
+    "text": "Next Sunday, count the dots. Fewer than last week? That's a win.",
+    "vi": "Chủ nhật tới, đếm số chấm. Ít hơn tuần trước? Đó là chiến thắng.",
+    "t": 150.56
+   },
+   {
+    "sp": "A",
+    "say": "Say it with me.",
+    "text": "Say it with me.",
+    "vi": "Hãy nói theo tôi.",
+    "t": 155.73
+   },
+   {
+    "sp": "A",
+    "say": "One habit at a time.",
+    "text": "One habit at a time.",
+    "vi": "Mỗi lần một thói quen.",
+    "rep": true,
+    "t": 157.22
+   },
+   {
+    "sp": "A",
+    "say": "What good shall I do this day?",
+    "text": "What good shall I do this day?",
+    "vi": "Hôm nay mình sẽ làm được điều tốt gì?",
+    "rep": true,
+    "t": 163.07
+   },
+   {
+    "sp": "A",
+    "say": "I'm Adam. This is Iron Discipline. Make your dots. Make them fewer.",
+    "text": "I'm Adam. This is Iron Discipline. Make your dots. Make them fewer.",
+    "vi": "Tôi là Adam. Đây là Iron Discipline. Hãy đánh chấm. Và làm cho chúng ít dần.",
+    "t": 169
+   }
+  ],
+  "voice": {
+   "engine": "eleven",
+   "model": "eleven_v4_turbo",
+   "preset": "",
+   "chars": 2077
+  },
+  "audio": {
+   "file": "audio/grit/2026-12-02.mp3",
+   "dur": 177.8,
+   "bytes": 1423471,
+   "engine": {
+    "edge": 0,
+    "piper": 0,
+    "fail": 0,
+    "eleven": 29
+   },
+   "alt": "https://github.com/ManiMedicalHanoi/MMH-Daily/releases/download/grit-2026-12-02/2026-12-02.mp3"
+  }
+ },
+ "study": {
+  "words": [
+   {
+    "en": "printer",
+    "vi": "thợ in, người làm nghề in",
+    "ex": "Five o'clock in the morning. A young printer is awake. He asks himself one question.",
+    "turn": 0
+   },
+   {
+    "en": "virtue",
+    "vi": "đức tính",
+    "ex": "So he makes a plan. A bold plan. He writes down thirteen virtues. Thirteen good habits he wants to build.",
+    "turn": 6
+   },
+   {
+    "en": "bold",
+    "vi": "táo bạo",
+    "ex": "So he makes a plan. A bold plan. He writes down thirteen virtues. Thirteen good habits he wants to build.",
+    "turn": 6
+   },
+   {
+    "en": "column",
+    "vi": "cột (trong bảng)",
+    "ex": "Then he makes a little book. One page for each habit. One column for each day of the week.",
+    "turn": 8
+   },
+   {
+    "en": "excuse",
+    "vi": "lời biện hộ, cái cớ",
+    "ex": "No excuses. Just a dot.",
+    "turn": 10
+   },
+   {
+    "en": "slip",
+    "vi": "sơ suất, trượt (khỏi thói quen)",
+    "ex": "Draw seven boxes on a piece of paper. Every time you slip, put a dot. Be honest.",
+    "turn": 23
+   },
+   {
+    "en": "track",
+    "vi": "theo dõi",
+    "ex": "So here is the lesson. Do not try to change everything at once. Pick one habit. Track it every day.",
+    "turn": 21
+   }
+  ],
+  "phrases": [
+   {
+    "en": "at once",
+    "vi": "cùng một lúc",
+    "use": "Khi việc quá nhiều: \"Let's not do all three at once. Start with the tender file.\"",
+    "turn": 11
+   },
+   {
+    "en": "That's a win",
+    "vi": "Thế là thắng rồi",
+    "use": "Ghi nhận tiến bộ nhỏ: \"Two new visits this week — that's a win.\"",
+    "turn": 24
+   },
+   {
+    "en": "Be honest",
+    "vi": "Hãy thành thật",
+    "use": "Nhắc khi tự đánh giá / báo cáo: \"Be honest about what didn't work.\"",
+    "turn": 23
+   }
+  ],
+  "grammar": [
+   {
+    "p": "Every time + clause",
+    "vi": "\"Mỗi lần … thì …\" — nói về thói quen lặp lại.",
+    "ex": "Every time he fails, he puts a small black dot in the book.",
+    "turn": 9
+   },
+   {
+    "p": "so … that …",
+    "vi": "\"… đến mức …\" — nêu kết quả.",
+    "ex": "Look at the results. His printing business did so well that he could stop working in it at forty-two.",
+    "turn": 18
+   }
+  ],
+  "quiz": [
+   {
+    "kind": "gist",
+    "q": "What is the main lesson?",
+    "opts": [
+     "Change everything at once",
+     "Work longer hours",
+     "Never talk at work",
+     "Focus on one habit and track it daily"
+    ],
+    "a": 3,
+    "why": "Chọn một thói quen và theo dõi mỗi ngày.",
+    "turn": 21
+   },
+   {
+    "kind": "detail",
+    "q": "How many virtues did Franklin write down?",
+    "opts": [
+     "Thirty",
+     "Ten",
+     "Thirteen",
+     "Seven"
+    ],
+    "a": 2,
+    "why": "Ông viết ra mười ba đức tính.",
+    "turn": 6
+   },
+   {
+    "kind": "detail",
+    "q": "What did he put in the book when he failed?",
+    "opts": [
+     "A star",
+     "A small black dot",
+     "His signature",
+     "A red line"
+    ],
+    "a": 1,
+    "why": "Mỗi lần thất bại, một chấm đen nhỏ.",
+    "turn": 9
+   },
+   {
+    "kind": "detail",
+    "q": "Which habit did he find the hardest?",
+    "opts": [
+     "Silence",
+     "Hard work",
+     "Order",
+     "Saving money"
+    ],
+    "a": 2,
+    "why": "Ông nói ngăn nắp (order) là khó nhất.",
+    "turn": 16
+   },
+   {
+    "kind": "vocab",
+    "q": "In \"Every time you slip\", what does \"slip\" mean?",
+    "opts": [
+     "Make a small mistake",
+     "Fall asleep",
+     "Leave early",
+     "Write a note"
+    ],
+    "a": 0,
+    "why": "\"slip\" ở đây là sơ suất, lỡ không giữ thói quen.",
+    "turn": 23
+   }
+  ]
+ }
+}

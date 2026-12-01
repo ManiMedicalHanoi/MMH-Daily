@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:16:00.687Z",
+ "updated": "2026-12-01T22:48:38.821Z",
  "series": {
   "id": "grit",
   "name": "Iron Discipline",
@@ -8,8 +8,26 @@
   "desc": "Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.",
   "host": "Adam"
  },
- "bank": 8,
+ "bank": 7,
  "eps": [
+  {
+   "date": "2026-12-02",
+   "ep": 3,
+   "slug": "benjamin-franklin",
+   "person": "Benjamin Franklin",
+   "years": "1706–1790",
+   "field": {
+    "en": "Printer, inventor, statesman",
+    "vi": "Thợ in, nhà phát minh, chính khách"
+   },
+   "title": {
+    "en": "Benjamin Franklin: one habit at a time",
+    "vi": "Benjamin Franklin: mỗi lần một thói quen"
+   },
+   "words": 392,
+   "dur": 177.8,
+   "study": 5
+  },
   {
    "date": "2026-11-30",
    "ep": 2,
