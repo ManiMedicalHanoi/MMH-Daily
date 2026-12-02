@@ -1,0 +1,362 @@
+{
+ "slug": "mani-03-dao-theo-buoc-mo",
+ "series": "mani",
+ "order": 3,
+ "module": {
+  "id": "mani-nhan",
+  "name": "Chặng 1 · MANI và dòng nhãn khoa",
+  "part": 3,
+  "of": 9
+ },
+ "format": "buoc",
+ "title": "Chọn dao theo từng bước mổ Phaco",
+ "intro": "Đi lần lượt các bước của một ca Phaco và đặt đúng con dao vào từng bước: cổng bên, đường rạch chính, mở rộng vết mổ, đường hầm củng mạc. Kèm theo là điều các bác sĩ nhãn khoa cho biết khi được hỏi về thói quen dùng dao và những vấn đề họ hay gặp.",
+ "goals": [
+  "Kể đúng thứ tự các bước chính của phẫu thuật Phaco và bước nào cần dao.",
+  "Chọn dao MANI phù hợp cho cổng bên, đường rạch chính, mở rộng vết mổ và đường hầm củng mạc.",
+  "Nắm thói quen phổ biến của bác sĩ Việt Nam: cỡ đường rạch, loại dao, số dao mỗi ca.",
+  "Nối những vấn đề bác sĩ hay gặp với đặc tính sản phẩm và hướng dẫn dùng một lần."
+ ],
+ "key": [
+  "Trong ca Phaco, dao dùng ở ba chỗ: cổng bên khoảng 1 mi-li-mét, đường rạch chính theo cỡ đầu Phaco và súng bơm thủy tinh thể nhân tạo, và mở rộng vết mổ khi đặt thủy tinh thể nhân tạo cứng.",
+  "Phần lớn bác sĩ được hỏi dùng đường rạch chính 2,2 mi-li-mét và ưu tiên trước hết độ sắc, xuyên mô nhẹ nhàng.",
+  "Lực cản lớn khi xuyên giác mạc và dao giảm sắc ở các ca sau là hai phàn nàn hay gặp; dao nhãn khoa MANI là dụng cụ dùng một lần — lưỡi đã chạm mô là không còn như mới."
+ ],
+ "terms": [
+  {
+   "vi": "cổng bên",
+   "en": "side port (paracentesis)",
+   "note": "Đường rạch phụ khoảng 1 mi-li-mét qua giác mạc vùng rìa, để đưa dụng cụ phụ vào tiền phòng.",
+   "said": true
+  },
+  {
+   "vi": "đường rạch chính",
+   "en": "main incision",
+   "note": "Đường rạch giác mạc trong có đường hầm trong nhu mô, để đưa đầu Phaco và thủy tinh thể nhân tạo vào; thường tự đóng.",
+   "said": true
+  },
+  {
+   "vi": "chất nhầy",
+   "en": "ophthalmic viscosurgical device (OVD)",
+   "note": "Chất keo trong suốt bơm vào tiền phòng để giữ độ sâu và bảo vệ nội mô giác mạc.",
+   "said": true
+  },
+  {
+   "vi": "xé bao trước liên tục",
+   "en": "continuous curvilinear capsulorhexis (CCC)",
+   "note": "Mở một cửa sổ tròn trên bao trước thủy tinh thể.",
+   "said": true
+  },
+  {
+   "vi": "tách nước",
+   "en": "hydrodissection",
+   "note": "Bơm dịch dưới bao để tách nhân khỏi bao, nhân xoay tự do.",
+   "said": true
+  },
+  {
+   "vi": "súng bơm thủy tinh thể nhân tạo",
+   "en": "IOL injector",
+   "note": "Dụng cụ đẩy thủy tinh thể nhân tạo gấp qua đường rạch nhỏ.",
+   "said": true
+  },
+  {
+   "vi": "dao rạch R",
+   "en": "R slit knife / implant knife (MRS)",
+   "note": "Dao MANI cán xanh dương, mở rộng vết mổ để đặt thủy tinh thể nhân tạo.",
+   "said": true
+  },
+  {
+   "vi": "đường hầm củng mạc",
+   "en": "scleral tunnel",
+   "note": "Đường vào bắt đầu ở củng mạc, đi trong nhu mô tới giác mạc; dùng dao thẳng và dao lưỡi liềm.",
+   "said": true
+  },
+  {
+   "vi": "bơm phù nhu mô",
+   "en": "stromal hydration",
+   "note": "Bơm dịch vào hai mép đường rạch để mép phồng lên, khép kín.",
+   "said": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn quy trình kỹ thuật chuyên ngành Mắt (Quyết định 3906/QĐ-BYT, 2012; bản mới Quyết định 3518/QĐ-BYT ngày 12/11/2025): quy trình phẫu thuật đục thể thủy tinh bằng phương pháp Phaco",
+   "url": "https://luatvietnam.vn/y-te/quyet-dinh-3906-qd-byt-bo-y-te-74296-d1.html"
+  },
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị bệnh đục thể thủy tinh (Quyết định 7328/QĐ-BYT, 2018)",
+   "url": "https://luatvietnam.vn/y-te/quyet-dinh-7328-qd-byt-bo-y-te-171133-d1.html"
+  },
+  {
+   "kind": "mmh",
+   "t": "MANI / MMH — Catalogue dao phẫu thuật nhãn khoa (bản tiếng Việt 2025), hướng dẫn sử dụng (IFU Version 10, 2025); MMH Library — Thủ thuật nhãn khoa EP02 Phẫu thuật Phaco",
+   "url": ""
+  },
+  {
+   "kind": "mmh",
+   "t": "MMH — Khảo sát ý kiến bác sĩ nhãn khoa tại Hội nghị Nhãn khoa Việt Nam (VOS) 2026: 79 bác sĩ trả lời, 65 người có mổ Phaco (số liệu tổng hợp, không thông tin cá nhân)",
+   "url": ""
+  }
+ ],
+ "next": "Tập 4 · Phân biệt: chỉ khâu nhãn khoa MANI — chọn kim, chọn chỉ theo phẫu thuật, và điều bác sĩ cho biết về khâu cơ trong mổ lác, khâu cố định thủy tinh thể nhân tạo.",
+ "words": 1611,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "Hai tập trước, ta đã biết MANI là ai và vì sao con dao MANI sắc. Hôm nay ta vào phòng mổ, đứng cạnh phẫu thuật viên trong một ca Phaco, và hỏi ở mỗi bước: cần dao gì. Tôi là Thư.",
+   "text": "Hai tập trước, ta đã biết MANI là ai và vì sao con dao MANI sắc. Hôm nay ta vào phòng mổ, đứng cạnh phẫu thuật viên trong một ca Phaco, và hỏi ở mỗi bước: cần dao gì. Tôi là Thư."
+  },
+  {
+   "sp": "B",
+   "say": "Em là Đức. Trước khi vào bước, chị cho em biết bác sĩ Việt Nam thường mổ thế nào đã, vì em đi bệnh viện mỗi nơi một kiểu.",
+   "text": "Em là Đức. Trước khi vào bước, chị cho em biết bác sĩ Việt Nam thường mổ thế nào đã, vì em đi bệnh viện mỗi nơi một kiểu."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Ta có một nguồn rất tốt. Tại Hội nghị Nhãn khoa Việt Nam năm nay, MMH khảo sát các bác sĩ nhãn khoa tham dự. Gần tám mươi bác sĩ trả lời, trong đó khoảng sáu mươi lăm người có mổ Phaco. Phần lớn mổ dưới năm mươi ca mỗi tháng, nhưng cũng có một nhóm mổ trên hai trăm ca mỗi tháng. Đây không phải toàn bộ thị trường, nhưng là bức tranh khá rõ về thói quen của những người làm Phaco thường xuyên. Ta sẽ dùng nó ở từng bước.",
+   "text": "Ta có một nguồn rất tốt. Tại Hội nghị Nhãn khoa Việt Nam năm nay, MMH khảo sát các bác sĩ nhãn khoa tham dự. Gần tám mươi bác sĩ trả lời, trong đó khoảng sáu mươi lăm người có mổ Phaco. Phần lớn mổ dưới năm mươi ca mỗi tháng, nhưng cũng có một nhóm mổ trên hai trăm ca mỗi tháng. Đây không phải toàn bộ thị trường, nhưng là bức tranh khá rõ về thói quen của những người làm Phaco thường xuyên. Ta sẽ dùng nó ở từng bước."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy bắt đầu từ bước một.",
+   "text": "Vậy bắt đầu từ bước một."
+  },
+  {
+   "sp": "A",
+   "say": "Bước một là chuẩn bị: nhỏ thuốc giãn đồng tử, sát khuẩn, gây tê, đặt vành mi. Chưa cần dao. Bước hai là tạo cổng bên. Đây là đường rạch nhỏ khoảng một mi-li-mét qua giác mạc ở vùng rìa, để sau này đưa dụng cụ phụ vào, như que chia nhân. Cổng bên nhỏ nhưng phải đúng cỡ: rộng quá thì rò dịch, hẹp quá thì dụng cụ khó xoay.",
+   "text": "Bước một là chuẩn bị: nhỏ thuốc giãn đồng tử, sát khuẩn, gây tê, đặt vành mi. Chưa cần dao. Bước hai là tạo cổng bên. Đây là đường rạch nhỏ khoảng một mi-li-mét qua giác mạc ở vùng rìa, để sau này đưa dụng cụ phụ vào, như que chia nhân. Cổng bên nhỏ nhưng phải đúng cỡ: rộng quá thì rò dịch, hẹp quá thì dụng cụ khó xoay."
+  },
+  {
+   "sp": "B",
+   "say": "Bác sĩ dùng dao gì cho cổng bên ạ?",
+   "text": "Bác sĩ dùng dao gì cho cổng bên ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Theo khảo sát, khoảng sáu trên mười bác sĩ dùng dao thẳng mười lăm độ, khoảng bốn trên mười dùng dao tạo cổng bên một mi-li-mét. Với MANI, lựa chọn thứ nhất là dao thẳng MST15, cán hồng; nếu bác sĩ muốn mốc bề rộng thì có MST15MK với vạch một mi-li-mét và một phẩy hai mi-li-mét trên lưỡi. Lựa chọn thứ hai là dao tạo cổng bên MSP10, cán xanh dương nhạt, cho đường rạch đúng một mi-li-mét. Điểm đáng nói của MSP10 là đầu dao rất ngắn, chỉ ba phẩy năm mi-li-mét, nên dễ kiểm soát ở mắt sâu hoặc khe mi hẹp.",
+   "text": "Theo khảo sát, khoảng sáu trên mười bác sĩ dùng dao thẳng mười lăm độ, khoảng bốn trên mười dùng dao tạo cổng bên một mi-li-mét. Với MANI, lựa chọn thứ nhất là dao thẳng MST15, cán hồng; nếu bác sĩ muốn mốc bề rộng thì có MST15MK với vạch một mi-li-mét và một phẩy hai mi-li-mét trên lưỡi. Lựa chọn thứ hai là dao tạo cổng bên MSP10, cán xanh dương nhạt, cho đường rạch đúng một mi-li-mét. Điểm đáng nói của MSP10 là đầu dao rất ngắn, chỉ ba phẩy năm mi-li-mét, nên dễ kiểm soát ở mắt sâu hoặc khe mi hẹp."
+  },
+  {
+   "sp": "B",
+   "say": "Bước ba?",
+   "text": "Bước ba?"
+  },
+  {
+   "sp": "A",
+   "say": "Bước ba là bơm chất nhầy vào tiền phòng qua cổng bên. Chất nhầy giữ tiền phòng không xẹp và che chắn nội mô giác mạc. Có chất nhầy rồi mới rạch đường chính, để tiền phòng ổn định khi dao đi vào. Bước bốn chính là đường rạch chính, bước quan trọng nhất với người bán dao.",
+   "text": "Bước ba là bơm chất nhầy vào tiền phòng qua cổng bên. Chất nhầy giữ tiền phòng không xẹp và che chắn nội mô giác mạc. Có chất nhầy rồi mới rạch đường chính, để tiền phòng ổn định khi dao đi vào. Bước bốn chính là đường rạch chính, bước quan trọng nhất với người bán dao."
+  },
+  {
+   "sp": "B",
+   "say": "Vì sao quan trọng nhất ạ?",
+   "text": "Vì sao quan trọng nhất ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Vì đường rạch chính quyết định vết mổ có tự đóng không. Bác sĩ rạch qua giác mạc trong, nhưng không đâm thẳng, mà đi một đoạn trong nhu mô giác mạc rồi mới vào tiền phòng, tạo thành một đường hầm. Khi rút dụng cụ ra, áp lực bên trong mắt ép hai mép đường hầm vào nhau như một cái van. Đường hầm đủ dài và mép cắt gọn thì vết mổ kín mà không cần khâu.",
+   "text": "Vì đường rạch chính quyết định vết mổ có tự đóng không. Bác sĩ rạch qua giác mạc trong, nhưng không đâm thẳng, mà đi một đoạn trong nhu mô giác mạc rồi mới vào tiền phòng, tạo thành một đường hầm. Khi rút dụng cụ ra, áp lực bên trong mắt ép hai mép đường hầm vào nhau như một cái van. Đường hầm đủ dài và mép cắt gọn thì vết mổ kín mà không cần khâu."
+  },
+  {
+   "sp": "B",
+   "say": "Cỡ đường rạch bao nhiêu là phổ biến ạ?",
+   "text": "Cỡ đường rạch bao nhiêu là phổ biến ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Trong khảo sát, cỡ được dùng nhiều nhất là hai phẩy hai mi-li-mét, khoảng sáu trên mười bác sĩ chọn. Các cỡ hai phẩy bốn và từ hai phẩy tám đến ba mi-li-mét mỗi cỡ chưa tới hai trên mười. Cỡ đường rạch phụ thuộc đầu Phaco và súng bơm thủy tinh thể nhân tạo mà bệnh viện đang dùng. Về loại lưỡi, khoảng bảy trên mười bác sĩ dùng dao rạch lưỡi phẳng, khoảng một phần ba dùng dao lưỡi cong dạng vòm.",
+   "text": "Trong khảo sát, cỡ được dùng nhiều nhất là hai phẩy hai mi-li-mét, khoảng sáu trên mười bác sĩ chọn. Các cỡ hai phẩy bốn và từ hai phẩy tám đến ba mi-li-mét mỗi cỡ chưa tới hai trên mười. Cỡ đường rạch phụ thuộc đầu Phaco và súng bơm thủy tinh thể nhân tạo mà bệnh viện đang dùng. Về loại lưỡi, khoảng bảy trên mười bác sĩ dùng dao rạch lưỡi phẳng, khoảng một phần ba dùng dao lưỡi cong dạng vòm."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy với MANI em giới thiệu thế nào?",
+   "text": "Vậy với MANI em giới thiệu thế nào?"
+  },
+  {
+   "sp": "A",
+   "say": "Lưỡi phẳng là dao rạch MSL, cán đỏ: muốn hai phẩy hai thì MSL22, hai phẩy bốn thì MSL24. Mắt sâu, khe mi hẹp thì dòng đầu ngắn MSL-SH, ví dụ MSL22SH, ngắn hơn mẫu thường hai mi-li-mét, có vạch ở một phẩy năm và hai mi-li-mét. Lưỡi vòm là dao rạch cong MSL-AB. Nhớ lời dặn của tập trước: dao cong phải chọn đúng cỡ theo súng bơm ngay từ đầu, vì vết rạch không mở rộng thêm được, và vị trí rạch lùi vào phía giác mạc một chút.",
+   "text": "Lưỡi phẳng là dao rạch MSL, cán đỏ: muốn hai phẩy hai thì MSL22, hai phẩy bốn thì MSL24. Mắt sâu, khe mi hẹp thì dòng đầu ngắn MSL-SH, ví dụ MSL22SH, ngắn hơn mẫu thường hai mi-li-mét, có vạch ở một phẩy năm và hai mi-li-mét. Lưỡi vòm là dao rạch cong MSL-AB. Nhớ lời dặn của tập trước: dao cong phải chọn đúng cỡ theo súng bơm ngay từ đầu, vì vết rạch không mở rộng thêm được, và vị trí rạch lùi vào phía giác mạc một chút."
+  },
+  {
+   "sp": "B",
+   "say": "Em thấy có câu hỏi số dao mỗi ca. Bác sĩ trả lời sao ạ?",
+   "text": "Em thấy có câu hỏi số dao mỗi ca. Bác sĩ trả lời sao ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Hơn một nửa bác sĩ cho biết chỉ dùng một dao cho cả ca, gần một nửa dùng hai dao. Dùng một dao thường là lấy chính con dao rạch để làm luôn cổng bên; dùng hai dao là có thêm một dao riêng cho cổng bên. Hiểu điều này giúp em tư vấn đúng bộ dao cho từng bác sĩ, thay vì chào cả bộ giống nhau cho mọi người.",
+   "text": "Hơn một nửa bác sĩ cho biết chỉ dùng một dao cho cả ca, gần một nửa dùng hai dao. Dùng một dao thường là lấy chính con dao rạch để làm luôn cổng bên; dùng hai dao là có thêm một dao riêng cho cổng bên. Hiểu điều này giúp em tư vấn đúng bộ dao cho từng bác sĩ, thay vì chào cả bộ giống nhau cho mọi người."
+  },
+  {
+   "sp": "B",
+   "say": "Rồi, tiếp các bước sau ạ.",
+   "text": "Rồi, tiếp các bước sau ạ."
+  },
+  {
+   "sp": "A",
+   "say": "Bước năm là xé bao trước liên tục, mở một cửa sổ tròn trên bao. Bước sáu là tách nước, bơm dịch dưới bao để nhân xoay tự do. Bước bảy là tán nhuyễn và hút nhân bằng đầu Phaco rung siêu âm. Bước tám là rửa hút chất thủy tinh thể còn sót. Bốn bước này không dùng dao, nhưng dao vẫn ảnh hưởng: đường rạch chính quá rộng thì dịch rò ra, tiền phòng dao động trong lúc tán nhân; quá chật thì đầu Phaco bị bó, có thể làm nóng và tổn thương mép rạch.",
+   "text": "Bước năm là xé bao trước liên tục, mở một cửa sổ tròn trên bao. Bước sáu là tách nước, bơm dịch dưới bao để nhân xoay tự do. Bước bảy là tán nhuyễn và hút nhân bằng đầu Phaco rung siêu âm. Bước tám là rửa hút chất thủy tinh thể còn sót. Bốn bước này không dùng dao, nhưng dao vẫn ảnh hưởng: đường rạch chính quá rộng thì dịch rò ra, tiền phòng dao động trong lúc tán nhân; quá chật thì đầu Phaco bị bó, có thể làm nóng và tổn thương mép rạch."
+  },
+  {
+   "sp": "B",
+   "say": "Bước chín là đặt thủy tinh thể nhân tạo?",
+   "text": "Bước chín là đặt thủy tinh thể nhân tạo?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng. Với thủy tinh thể nhân tạo mềm, bác sĩ gấp lại và đẩy qua đường rạch chính bằng súng bơm, không cần mở rộng. Với thủy tinh thể nhân tạo cứng, hoặc khi cỡ súng bơm lớn hơn đường rạch, thì cần mở rộng vết mổ. MANI có dao rạch R, mã MRS, cán xanh dương, dùng đúng cho việc mở rộng vết mổ để đặt thủy tinh thể nhân tạo. Bước mười là kết thúc: hút sạch chất nhầy, bơm phù nhu mô hai mép đường rạch cho khép kín, kiểm tra rò. Nếu rò thì khâu chỉ mười trên không — chỉ khâu là chủ đề của tập sau.",
+   "text": "Đúng. Với thủy tinh thể nhân tạo mềm, bác sĩ gấp lại và đẩy qua đường rạch chính bằng súng bơm, không cần mở rộng. Với thủy tinh thể nhân tạo cứng, hoặc khi cỡ súng bơm lớn hơn đường rạch, thì cần mở rộng vết mổ. MANI có dao rạch R, mã MRS, cán xanh dương, dùng đúng cho việc mở rộng vết mổ để đặt thủy tinh thể nhân tạo. Bước mười là kết thúc: hút sạch chất nhầy, bơm phù nhu mô hai mép đường rạch cho khép kín, kiểm tra rò. Nếu rò thì khâu chỉ mười trên không — chỉ khâu là chủ đề của tập sau."
+  },
+  {
+   "sp": "B",
+   "say": "Còn những ca không rạch giác mạc mà làm đường hầm củng mạc thì sao chị?",
+   "text": "Còn những ca không rạch giác mạc mà làm đường hầm củng mạc thì sao chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Đây là biến thể: bác sĩ mở kết mạc, rạch một rãnh trên củng mạc, rồi tạo đường hầm đi trong củng mạc tới giác mạc. Rạch rãnh dùng dao thẳng, hoặc dao tạo rãnh MDP nếu muốn độ sâu cố định, ví dụ ba trăm micro mét. Tạo đường hầm dùng dao lưỡi liềm, mã bắt đầu bằng MC, cán vàng. Kỹ thuật này hay gặp khi thủy tinh thể cứng hoặc khi bác sĩ cần đường mổ rộng hơn.",
+   "text": "Đây là biến thể: bác sĩ mở kết mạc, rạch một rãnh trên củng mạc, rồi tạo đường hầm đi trong củng mạc tới giác mạc. Rạch rãnh dùng dao thẳng, hoặc dao tạo rãnh MDP nếu muốn độ sâu cố định, ví dụ ba trăm micro mét. Tạo đường hầm dùng dao lưỡi liềm, mã bắt đầu bằng MC, cán vàng. Kỹ thuật này hay gặp khi thủy tinh thể cứng hoặc khi bác sĩ cần đường mổ rộng hơn."
+  },
+  {
+   "sp": "B",
+   "say": "Phần em quan tâm nhất: bác sĩ phàn nàn gì về dao?",
+   "text": "Phần em quan tâm nhất: bác sĩ phàn nàn gì về dao?"
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Khảo sát cho kết quả rất rõ. Vấn đề hay gặp nhất là lực cản lớn khi xuyên giác mạc, phải ấn mạnh tay, gần một nửa bác sĩ chọn. Thứ hai là dao giảm sắc nhanh ở các ca sau trong cùng buổi mổ, khoảng ba trên mười. Sau đó là mép đường rạch không gọn và chất lượng không đồng đều giữa các con dao. Và khi hỏi tiêu chí chọn dao, khoảng ba phần tư bác sĩ đặt độ sắc, xuyên mô nhẹ nhàng lên đầu, xa hơn hẳn mọi tiêu chí khác.",
+   "text": "Khảo sát cho kết quả rất rõ. Vấn đề hay gặp nhất là lực cản lớn khi xuyên giác mạc, phải ấn mạnh tay, gần một nửa bác sĩ chọn. Thứ hai là dao giảm sắc nhanh ở các ca sau trong cùng buổi mổ, khoảng ba trên mười. Sau đó là mép đường rạch không gọn và chất lượng không đồng đều giữa các con dao. Và khi hỏi tiêu chí chọn dao, khoảng ba phần tư bác sĩ đặt độ sắc, xuyên mô nhẹ nhàng lên đầu, xa hơn hẳn mọi tiêu chí khác."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy đúng là câu chuyện của tập trước: thép, cạnh mài ngang, mặt vát.",
+   "text": "Vậy đúng là câu chuyện của tập trước: thép, cạnh mài ngang, mặt vát."
+  },
+  {
+   "sp": "A",
+   "say": "Đúng, và em có thể nói như vậy, vì đó là thiết kế được hãng mô tả. Nhưng có một chi tiết em phải nắm. Khảo sát cũng cho thấy khoảng sáu trên mười cơ sở dùng một con dao cho một ca, nhưng gần bốn trên mười dùng một dao cho cả buổi mổ, thậm chí tiệt trùng lại để dùng nhiều buổi. Phàn nàn dao giảm sắc ở các ca sau rất có thể đến từ đây. Hướng dẫn sử dụng của MANI ghi rõ: dao vô trùng, chỉ dùng một lần, lưỡi chạm vào bất cứ thứ gì là cùn đi, và không được tái tiệt trùng.",
+   "text": "Đúng, và em có thể nói như vậy, vì đó là thiết kế được hãng mô tả. Nhưng có một chi tiết em phải nắm. Khảo sát cũng cho thấy khoảng sáu trên mười cơ sở dùng một con dao cho một ca, nhưng gần bốn trên mười dùng một dao cho cả buổi mổ, thậm chí tiệt trùng lại để dùng nhiều buổi. Phàn nàn dao giảm sắc ở các ca sau rất có thể đến từ đây. Hướng dẫn sử dụng của MANI ghi rõ: dao vô trùng, chỉ dùng một lần, lưỡi chạm vào bất cứ thứ gì là cùn đi, và không được tái tiệt trùng."
+  },
+  {
+   "sp": "B",
+   "say": "Em nên nói chuyện này với bác sĩ thế nào cho khéo ạ?",
+   "text": "Em nên nói chuyện này với bác sĩ thế nào cho khéo ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Đừng phán xét cách làm của bệnh viện. Hãy nói thông tin: con dao được thiết kế cho một lần xuyên mô tốt nhất, và đó là lý do hãng ghi dùng một lần. Còn chuyện dùng bao nhiêu dao mỗi ca thì gắn với ngân sách và đấu thầu của bệnh viện. Ở bệnh viện công, dao được mua qua đấu thầu theo thông số kỹ thuật như bề rộng lưỡi, góc, độ dày. Nên hiểu thông số chính là cách giúp khoa dược và bác sĩ chọn đúng.",
+   "text": "Đừng phán xét cách làm của bệnh viện. Hãy nói thông tin: con dao được thiết kế cho một lần xuyên mô tốt nhất, và đó là lý do hãng ghi dùng một lần. Còn chuyện dùng bao nhiêu dao mỗi ca thì gắn với ngân sách và đấu thầu của bệnh viện. Ở bệnh viện công, dao được mua qua đấu thầu theo thông số kỹ thuật như bề rộng lưỡi, góc, độ dày. Nên hiểu thông số chính là cách giúp khoa dược và bác sĩ chọn đúng."
+  },
+  {
+   "sp": "B",
+   "say": "Em tóm lại nhé. Cổng bên: dao thẳng MST15 hoặc dao tạo cổng bên MSP10. Đường rạch chính: dao rạch MSL theo cỡ, phổ biến nhất hai phẩy hai, mắt sâu thì SH, lưỡi vòm thì AB. Mở rộng vết mổ: dao rạch R MRS. Đường hầm củng mạc: dao thẳng hoặc MDP để rạch rãnh, dao lưỡi liềm để tạo đường hầm.",
+   "text": "Em tóm lại nhé. Cổng bên: dao thẳng MST15 hoặc dao tạo cổng bên MSP10. Đường rạch chính: dao rạch MSL theo cỡ, phổ biến nhất hai phẩy hai, mắt sâu thì SH, lưỡi vòm thì AB. Mở rộng vết mổ: dao rạch R MRS. Đường hầm củng mạc: dao thẳng hoặc MDP để rạch rãnh, dao lưỡi liềm để tạo đường hầm."
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Rất chuẩn. Ba điều cần nhớ. Một: trong Phaco, dao dùng ở cổng bên, đường rạch chính và khi mở rộng vết mổ. Hai: phần lớn bác sĩ được hỏi dùng đường rạch hai phẩy hai mi-li-mét và ưu tiên độ sắc trên hết. Ba: lực cản lớn và dao cùn dần là hai phàn nàn hay gặp — và dao MANI là dụng cụ dùng một lần. Tập sau ta chuyển sang chỉ khâu nhãn khoa: chọn kim, chọn chỉ theo từng phẫu thuật, cũng kèm theo điều bác sĩ cho biết về khâu cơ trong mổ lác và khâu cố định thủy tinh thể nhân tạo. Hẹn gặp lại các bạn.",
+   "text": "Rất chuẩn. Ba điều cần nhớ. Một: trong Phaco, dao dùng ở cổng bên, đường rạch chính và khi mở rộng vết mổ. Hai: phần lớn bác sĩ được hỏi dùng đường rạch hai phẩy hai mi-li-mét và ưu tiên độ sắc trên hết. Ba: lực cản lớn và dao cùn dần là hai phàn nàn hay gặp — và dao MANI là dụng cụ dùng một lần. Tập sau ta chuyển sang chỉ khâu nhãn khoa: chọn kim, chọn chỉ theo từng phẫu thuật, cũng kèm theo điều bác sĩ cho biết về khâu cơ trong mổ lác và khâu cố định thủy tinh thể nhân tạo. Hẹn gặp lại các bạn."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Trong một ca Phaco, dao được dùng ở những bước nào?",
+   "opts": [
+    "Rửa hút chất thủy tinh thể",
+    "Tán nhuyễn và hút nhân",
+    "Tạo cổng bên, đường rạch chính, mở rộng vết mổ khi cần",
+    "Xé bao trước và tách nước"
+   ],
+   "a": 2,
+   "why": "Các bước xé bao, tách nước, tán nhân, rửa hút không dùng dao — nhưng chất lượng đường rạch ảnh hưởng tới chúng.",
+   "turn": 4
+  },
+  {
+   "q": "Vì sao đường rạch chính được làm thành đường hầm trong nhu mô giác mạc?",
+   "opts": [
+    "Để đặt được thủy tinh thể nhân tạo cứng",
+    "Để dễ khâu hơn",
+    "Để giảm chảy máu",
+    "Để áp lực trong mắt ép hai mép lại như cái van, vết mổ tự đóng"
+   ],
+   "a": 3,
+   "why": "Đường hầm đủ dài và mép cắt gọn thì vết mổ kín mà không cần khâu.",
+   "turn": 10
+  },
+  {
+   "q": "Theo khảo sát bác sĩ nhãn khoa, cỡ đường rạch chính được dùng nhiều nhất là bao nhiêu?",
+   "opts": [
+    "4,0 mi-li-mét",
+    "1,0 mi-li-mét",
+    "3,2 mi-li-mét",
+    "2,2 mi-li-mét"
+   ],
+   "a": 3,
+   "why": "Khoảng 6 trên 10 bác sĩ chọn 2,2 mm; với MANI tương ứng dao rạch MSL22.",
+   "turn": 12
+  },
+  {
+   "q": "Dao MANI nào có đầu rất ngắn 3,5 mi-li-mét, tạo cổng bên đúng 1 mi-li-mét?",
+   "opts": [
+    "Dao tạo cổng bên MSP10",
+    "Dao lưỡi liềm MCU",
+    "Dao rạch MSL24",
+    "Dao golf MGL"
+   ],
+   "a": 0,
+   "why": "Đầu ngắn giúp kiểm soát tốt ở mắt sâu, khe mi hẹp.",
+   "turn": 6
+  },
+  {
+   "q": "Khi cần mở rộng vết mổ để đặt thủy tinh thể nhân tạo cứng, dùng dao MANI nào?",
+   "opts": [
+    "Dao tạo rãnh (MDP)",
+    "Dao rạch R (MRS)",
+    "Dao LRI (MLR)",
+    "Dao thẳng MST15MK"
+   ],
+   "a": 1,
+   "why": "Dao rạch R cán xanh dương dùng để mở rộng vết mổ đặt thủy tinh thể nhân tạo.",
+   "turn": 20
+  },
+  {
+   "q": "Trong biến thể đường hầm củng mạc, dao nào dùng để tạo đường hầm?",
+   "opts": [
+    "Dao LRI MLR",
+    "Dao lưỡi liềm (MC…)",
+    "Dao rạch cong MSL-AB",
+    "Dao tạo cổng bên MSP10"
+   ],
+   "a": 1,
+   "why": "Rạch rãnh dùng dao thẳng hoặc MDP, tạo đường hầm dùng dao lưỡi liềm cán vàng.",
+   "turn": 22
+  },
+  {
+   "q": "Vấn đề bác sĩ gặp nhiều nhất khi dùng dao trong mổ Phaco (theo khảo sát) là gì?",
+   "opts": [
+    "Lực cản lớn khi xuyên giác mạc, phải ấn mạnh tay",
+    "Dao quá dài",
+    "Lưỡi dao gây chói dưới kính hiển vi",
+    "Khó mua dao"
+   ],
+   "a": 0,
+   "why": "Gần một nửa bác sĩ chọn vấn đề này; tiêu chí được ưu tiên nhất là độ sắc.",
+   "turn": 24
+  },
+  {
+   "q": "Điều nào ĐÚNG theo hướng dẫn sử dụng dao nhãn khoa MANI?",
+   "opts": [
+    "Chỉ dao an toàn mới phải dùng một lần",
+    "Có thể tiệt trùng lại tối đa 3 lần",
+    "Có thể dùng cho cả buổi mổ nếu lau sạch",
+    "Dao vô trùng, dùng một lần, không tái tiệt trùng; lưỡi chạm vật gì cũng bị cùn"
+   ],
+   "a": 3,
+   "why": "Phàn nàn dao giảm sắc ở các ca sau có thể liên quan tới việc dùng một dao cho nhiều ca.",
+   "turn": 26
+  }
+ ],
+ "fictional": false,
+ "push": "Mỗi bước mổ Phaco dùng dao nào — và các bác sĩ tại hội nghị nhãn khoa VOS 2026 nói gì về cỡ đường rạch, độ sắc, số dao mỗi ca."
+}

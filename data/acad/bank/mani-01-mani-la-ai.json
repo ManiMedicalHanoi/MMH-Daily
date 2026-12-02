@@ -1,0 +1,341 @@
+{
+ "slug": "mani-01-mani-la-ai",
+ "series": "mani",
+ "order": 1,
+ "module": {
+  "id": "mani-nhan",
+  "name": "Chặng 1 · MANI và dòng nhãn khoa",
+  "part": 1,
+  "of": 9
+ },
+ "format": "giang",
+ "title": "MANI là ai: 70 năm, triết lý và bản đồ sản phẩm",
+ "intro": "Từ một xưởng làm kim khâu phẫu thuật ở Utsunomiya năm 1956 tới hơn 120 quốc gia: MANI làm gì, vì sao chỉ làm thiết bị y tế ngách, công nghệ lõi là gì, và ba mảng sản phẩm MMH đang phân phối tại Việt Nam.",
+ "goals": [
+  "Kể được các mốc chính của MANI, từ kim khâu năm 1956 tới dao nhãn khoa, trâm nội nha, kìm vi phẫu.",
+  "Giải thích triết lý quản trị bốn điều không làm của MANI và khẩu hiệu chất lượng tốt nhất thế giới.",
+  "Nêu công nghệ lõi chung của các sản phẩm MANI: vi gia công thép không gỉ.",
+  "Vẽ được bản đồ sản phẩm MMH phân phối: nhãn khoa, nha khoa, ngoại khoa, và vai trò của MANI HANOI, MMH, MMG."
+ ],
+ "key": [
+  "MANI thành lập năm 1956 tại Utsunomiya, Nhật Bản, bắt đầu từ kim khâu phẫu thuật; năm 1961 làm ra kim khâu thép không gỉ không gỉ sét, không gãy đầu tiên trên thế giới.",
+  "Bốn điều MANI tự giới hạn: chỉ thiết bị y tế, chỉ thị trường ngách, chỉ sản phẩm vòng đời dài, chỉ nhắm chất lượng tốt nhất thế giới.",
+  "Mọi sản phẩm MANI chung một gốc: vi gia công sợi thép không gỉ — từ kim khâu, dao nhãn khoa tới trâm nội nha và mũi khoan."
+ ],
+ "terms": [
+  {
+   "vi": "vi gia công",
+   "en": "microfabrication",
+   "note": "Gia công chi tiết rất nhỏ, chính xác tới phần trăm mi-li-mét; thế mạnh cốt lõi của MANI.",
+   "said": true
+  },
+  {
+   "vi": "kim khâu phẫu thuật",
+   "en": "surgical suture needle",
+   "note": "Sản phẩm đầu tiên của MANI; nay có hơn mười nghìn loại.",
+   "said": true
+  },
+  {
+   "vi": "kim không lỗ",
+   "en": "eyeless needle",
+   "note": "Sợi chỉ được gắn sẵn vào đuôi kim, không phải xỏ qua lỗ — vết xuyên mô nhỏ hơn.",
+   "said": true
+  },
+  {
+   "vi": "thị trường ngách",
+   "en": "niche market",
+   "note": "Theo MANI: thị trường toàn cầu khoảng 500 tỷ yên mỗi năm trở xuống.",
+   "said": true
+  },
+  {
+   "vi": "dao phẫu thuật nhãn khoa",
+   "en": "ophthalmic knife",
+   "note": "Dao dùng một lần để rạch và chọc vào nhãn cầu; MANI làm từ năm 1998.",
+   "said": true
+  },
+  {
+   "vi": "trâm nội nha",
+   "en": "endodontic file",
+   "note": "Dụng cụ làm sạch, tạo hình ống tủy; MANI làm trâm gai từ năm 1976, reamer và file từ năm 1993.",
+   "said": true
+  },
+  {
+   "vi": "kìm vi phẫu",
+   "en": "micro forceps",
+   "note": "Kìm dùng trong phẫu thuật dịch kính võng mạc; MANI ra mắt năm 2023.",
+   "said": true
+  },
+  {
+   "vi": "kìm đính da",
+   "en": "skin stapler",
+   "note": "Dụng cụ đóng da bằng ghim; tên sản phẩm của MANI là Manipler.",
+   "said": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "mmh",
+   "t": "MANI, INC. — Integrated Report 2025 (báo cáo tích hợp công khai cho nhà đầu tư, năm tài chính kết thúc 31/08/2025): lịch sử, sứ mệnh, Off-Limits Management, mạng lưới; bản lưu và tóm tắt tiếng Việt trong MMH Library ▸ Dental product ▸ Company profile, other",
+   "url": ""
+  },
+  {
+   "kind": "mmh",
+   "t": "MMH Library — hồ sơ sản phẩm: Dao nhãn khoa MANI, Chỉ khâu nhãn khoa MANI, Kìm vi phẫu MANI, Móc mở vùng bè MANI, Eyeless Needle, Manipler; General Dental Catalog 2026",
+   "url": ""
+  },
+  {
+   "kind": "guide",
+   "t": "Bộ Y tế — Thông tư 23/2024/TT-BYT về danh mục kỹ thuật trong khám bệnh, chữa bệnh (để đối chiếu sản phẩm với thủ thuật)",
+   "url": "https://thuvienphapluat.vn/van-ban/EN/The-thao-Y-te/Circular-23-2024-TT-BYT-issuance-of-list-of-techniques-in-medical-examination-and-treatment/645317/tieng-anh.aspx"
+  }
+ ],
+ "next": "Tập 2 · Giải mã thuật ngữ: dao phẫu thuật nhãn khoa MANI — thép bó sợi cứng, cạnh cắt mài ngang, mặt vát MANI, xử lý chống chói, và chín nhóm dao theo màu cán.",
+ "words": 1566,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[warmly] Chào các bạn, đây là nhánh tiếng Việt của MMH Daily Podcast, series Sản phẩm MANI. Tôi là Thư, chuyên viên sản phẩm. Series này đi qua từng dòng sản phẩm MANI mà MMH phân phối: dùng ở bước nào của thủ thuật, công nghệ gì làm nên khác biệt, và khách hàng cần gì. Nhưng tập đầu tiên, ta phải trả lời câu hỏi gốc: MANI là ai.",
+   "text": "Chào các bạn, đây là nhánh tiếng Việt của MMH Daily Podcast, series Sản phẩm MANI. Tôi là Thư, chuyên viên sản phẩm. Series này đi qua từng dòng sản phẩm MANI mà MMH phân phối: dùng ở bước nào của thủ thuật, công nghệ gì làm nên khác biệt, và khách hàng cần gì. Nhưng tập đầu tiên, ta phải trả lời câu hỏi gốc: MANI là ai."
+  },
+  {
+   "sp": "B",
+   "say": "Em là Đức, trình dược viên. Nói thật là khi đi bệnh viện, bác sĩ hay hỏi em: MANI là hãng Nhật à, làm những gì? Em trả lời được vài câu thì hết.",
+   "text": "Em là Đức, trình dược viên. Nói thật là khi đi bệnh viện, bác sĩ hay hỏi em: MANI là hãng Nhật à, làm những gì? Em trả lời được vài câu thì hết."
+  },
+  {
+   "sp": "A",
+   "say": "[chuckles] Vậy hôm nay ta làm cho em một câu chuyện ba phút để kể với bác sĩ. MANI thành lập năm 1956 ở thành phố Utsunomiya, tỉnh Tochigi, Nhật Bản. Sản phẩm đầu tiên rất nhỏ: kim khâu phẫu thuật có lỗ xỏ chỉ. Năm 2026 này là tròn bảy mươi năm.",
+   "text": "Vậy hôm nay ta làm cho em một câu chuyện ba phút để kể với bác sĩ. MANI thành lập năm 1956 ở thành phố Utsunomiya, tỉnh Tochigi, Nhật Bản. Sản phẩm đầu tiên rất nhỏ: kim khâu phẫu thuật có lỗ xỏ chỉ. Năm 2026 này là tròn bảy mươi năm."
+  },
+  {
+   "sp": "B",
+   "say": "Bắt đầu từ cây kim thôi ạ?",
+   "text": "Bắt đầu từ cây kim thôi ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng, và cây kim đó là chìa khóa của cả câu chuyện. Năm 1961, theo báo cáo của MANI, công ty làm ra kim khâu bằng thép không gỉ không bị gỉ sét và không gãy đầu tiên trên thế giới. Để làm được, MANI phải làm chủ một kỹ thuật: kéo, uốn, mài, gia công những sợi thép không gỉ rất mảnh với độ chính xác cực cao. Người ta gọi đó là vi gia công. Đây là công nghệ lõi. Gần như mọi sản phẩm MANI về sau đều mọc ra từ gốc này.",
+   "text": "Đúng, và cây kim đó là chìa khóa của cả câu chuyện. Năm 1961, theo báo cáo của MANI, công ty làm ra kim khâu bằng thép không gỉ không bị gỉ sét và không gãy đầu tiên trên thế giới. Để làm được, MANI phải làm chủ một kỹ thuật: kéo, uốn, mài, gia công những sợi thép không gỉ rất mảnh với độ chính xác cực cao. Người ta gọi đó là vi gia công. Đây là công nghệ lõi. Gần như mọi sản phẩm MANI về sau đều mọc ra từ gốc này."
+  },
+  {
+   "sp": "B",
+   "say": "Em hình dung như một cái cây, rễ là vi gia công sợi thép, còn các cành là từng dòng sản phẩm?",
+   "text": "Em hình dung như một cái cây, rễ là vi gia công sợi thép, còn các cành là từng dòng sản phẩm?"
+  },
+  {
+   "sp": "A",
+   "say": "Hình ảnh rất đẹp, giữ lấy nhé. Cành thứ nhất là nha khoa. Năm 1976, MANI lần đầu bước vào nha khoa bằng trâm gai thép không gỉ dùng trong điều trị tủy. Năm 1979 ra mũi khoan kim cương DIA-BURS. Năm 1993 phát triển reamer và file, tức các loại trâm tay để làm sạch và tạo hình ống tủy. Về sau có thêm trâm máy bằng hợp kim niken titan rất dẻo, ở Việt Nam là dòng JIZAI.",
+   "text": "Hình ảnh rất đẹp, giữ lấy nhé. Cành thứ nhất là nha khoa. Năm 1976, MANI lần đầu bước vào nha khoa bằng trâm gai thép không gỉ dùng trong điều trị tủy. Năm 1979 ra mũi khoan kim cương DIA-BURS. Năm 1993 phát triển reamer và file, tức các loại trâm tay để làm sạch và tạo hình ống tủy. Về sau có thêm trâm máy bằng hợp kim niken titan rất dẻo, ở Việt Nam là dòng JIZAI."
+  },
+  {
+   "sp": "B",
+   "say": "Còn cành nhãn khoa ạ?",
+   "text": "Còn cành nhãn khoa ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Năm 1998, MANI phát triển thành công dao phẫu thuật nhãn khoa, nhờ chính kỹ thuật gia công sợi thép để tạo ra lưỡi dao rất sắc. Báo cáo của MANI ước tính dao nhãn khoa MANI chiếm khoảng ba mươi lăm phần trăm thị trường thế giới tính theo giá trị, và đứng đầu tại Nhật Bản. Năm 2020, dao nhãn khoa MANI được Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản đưa vào danh sách một trăm doanh nghiệp dẫn đầu toàn cầu trong thị trường ngách. Năm 2023, MANI ra mắt kìm vi phẫu dùng trong phẫu thuật dịch kính võng mạc. Ngoài ra còn chỉ khâu nhãn khoa, móc mở vùng bè cho phẫu thuật glôcôm, và bộ trocar cho cắt dịch kính.",
+   "text": "Năm 1998, MANI phát triển thành công dao phẫu thuật nhãn khoa, nhờ chính kỹ thuật gia công sợi thép để tạo ra lưỡi dao rất sắc. Báo cáo của MANI ước tính dao nhãn khoa MANI chiếm khoảng ba mươi lăm phần trăm thị trường thế giới tính theo giá trị, và đứng đầu tại Nhật Bản. Năm 2020, dao nhãn khoa MANI được Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản đưa vào danh sách một trăm doanh nghiệp dẫn đầu toàn cầu trong thị trường ngách. Năm 2023, MANI ra mắt kìm vi phẫu dùng trong phẫu thuật dịch kính võng mạc. Ngoài ra còn chỉ khâu nhãn khoa, móc mở vùng bè cho phẫu thuật glôcôm, và bộ trocar cho cắt dịch kính."
+  },
+  {
+   "sp": "B",
+   "say": "Và cành thứ ba là ngoại khoa?",
+   "text": "Và cành thứ ba là ngoại khoa?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng. Cành ngoại khoa có hai nhóm. Một là kim khâu, đặc biệt là kim không lỗ, còn gọi là kim Eyeless, chỉ được gắn sẵn vào đuôi kim. MANI cho biết họ có hơn mười nghìn loại kim khâu phẫu thuật, và làm được những cây kim rất nhỏ, đường kính chỉ từ một trăm bốn mươi micro mét trở xuống, nhỏ hơn sợi tóc. Hai là kìm đính da Manipler, dùng ghim để đóng da sau mổ.",
+   "text": "Đúng. Cành ngoại khoa có hai nhóm. Một là kim khâu, đặc biệt là kim không lỗ, còn gọi là kim Eyeless, chỉ được gắn sẵn vào đuôi kim. MANI cho biết họ có hơn mười nghìn loại kim khâu phẫu thuật, và làm được những cây kim rất nhỏ, đường kính chỉ từ một trăm bốn mươi micro mét trở xuống, nhỏ hơn sợi tóc. Hai là kìm đính da Manipler, dùng ghim để đóng da sau mổ."
+  },
+  {
+   "sp": "B",
+   "say": "Còn composite với keo dán em hay bán ở phòng khám nha thì sao ạ? Em thấy tên là MMG.",
+   "text": "Còn composite với keo dán em hay bán ở phòng khám nha thì sao ạ? Em thấy tên là MMG."
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Đây là chỗ nhiều người nhầm. Năm 2015, MANI mua một công ty vật liệu nha khoa ở Đức, nay mang tên MANI MEDICAL GERMANY, viết tắt MMG. Từ đó MANI có thêm vật liệu trám composite, keo dán, bộ tẩy trắng. Đây là cách MANI bổ sung vật liệu cho bộ dụng cụ nha khoa của mình. Nên khi bác sĩ hỏi, em nói: dụng cụ do MANI Nhật Bản làm, vật liệu do công ty con MMG ở Đức làm, cùng một tập đoàn.",
+   "text": "Đây là chỗ nhiều người nhầm. Năm 2015, MANI mua một công ty vật liệu nha khoa ở Đức, nay mang tên MANI MEDICAL GERMANY, viết tắt MMG. Từ đó MANI có thêm vật liệu trám composite, keo dán, bộ tẩy trắng. Đây là cách MANI bổ sung vật liệu cho bộ dụng cụ nha khoa của mình. Nên khi bác sĩ hỏi, em nói: dụng cụ do MANI Nhật Bản làm, vật liệu do công ty con MMG ở Đức làm, cùng một tập đoàn."
+  },
+  {
+   "sp": "B",
+   "say": "Em nghe nói MANI có nhà máy ở Việt Nam, đúng không chị?",
+   "text": "Em nghe nói MANI có nhà máy ở Việt Nam, đúng không chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng, và đây là điểm rất đáng tự hào. Năm 2003, MANI thành lập nhà máy sản xuất chính là MANI HANOI ở Việt Nam. Báo cáo của MANI ghi rõ đây là nơi sản xuất hàng loạt cho toàn cầu. Nghĩa là rất nhiều cây kim, con dao, cây trâm MANI bán ở châu Âu, Mỹ, Nhật được làm ngay tại Việt Nam, theo tiêu chuẩn Nhật. Còn MMH, tức MANI MEDICAL HANOI, nơi chúng ta làm việc, là công ty bán hàng của MANI tại Việt Nam.",
+   "text": "Đúng, và đây là điểm rất đáng tự hào. Năm 2003, MANI thành lập nhà máy sản xuất chính là MANI HANOI ở Việt Nam. Báo cáo của MANI ghi rõ đây là nơi sản xuất hàng loạt cho toàn cầu. Nghĩa là rất nhiều cây kim, con dao, cây trâm MANI bán ở châu Âu, Mỹ, Nhật được làm ngay tại Việt Nam, theo tiêu chuẩn Nhật. Còn MMH, tức MANI MEDICAL HANOI, nơi chúng ta làm việc, là công ty bán hàng của MANI tại Việt Nam."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy là một bên sản xuất, một bên bán hàng. Em hay lẫn hai tên này.",
+   "text": "Vậy là một bên sản xuất, một bên bán hàng. Em hay lẫn hai tên này."
+  },
+  {
+   "sp": "A",
+   "say": "Nhớ thế này: MANI HANOI làm ra sản phẩm, MMH đưa sản phẩm tới bác sĩ. Ngoài ra MANI còn có công ty bán hàng ở Mỹ, Đức, Bắc Kinh, Ấn Độ, và trụ sở vùng châu Á ở Malaysia. Sản phẩm MANI có mặt ở hơn một trăm hai mươi quốc gia và vùng lãnh thổ, hơn tám mươi phần trăm doanh thu đến từ ngoài Nhật Bản.",
+   "text": "Nhớ thế này: MANI HANOI làm ra sản phẩm, MMH đưa sản phẩm tới bác sĩ. Ngoài ra MANI còn có công ty bán hàng ở Mỹ, Đức, Bắc Kinh, Ấn Độ, và trụ sở vùng châu Á ở Malaysia. Sản phẩm MANI có mặt ở hơn một trăm hai mươi quốc gia và vùng lãnh thổ, hơn tám mươi phần trăm doanh thu đến từ ngoài Nhật Bản."
+  },
+  {
+   "sp": "B",
+   "say": "Em thấy hãng thiết bị y tế lớn thường làm đủ thứ, từ máy móc tới vật tư. Sao MANI chỉ làm mấy thứ nhỏ như kim với dao ạ?",
+   "text": "Em thấy hãng thiết bị y tế lớn thường làm đủ thứ, từ máy móc tới vật tư. Sao MANI chỉ làm mấy thứ nhỏ như kim với dao ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Câu hỏi này dẫn ta tới triết lý của MANI. MANI gọi là quản trị theo những điều không làm. Có bốn điều. Một, chỉ làm thiết bị y tế. Hai, chỉ vào thị trường ngách, MANI định nghĩa là thị trường toàn cầu khoảng năm trăm tỷ yên mỗi năm trở xuống. Ba, chỉ làm sản phẩm có vòng đời dài, không chạy theo mốt. Bốn, chỉ nhắm tới chất lượng tốt nhất thế giới.",
+   "text": "Câu hỏi này dẫn ta tới triết lý của MANI. MANI gọi là quản trị theo những điều không làm. Có bốn điều. Một, chỉ làm thiết bị y tế. Hai, chỉ vào thị trường ngách, MANI định nghĩa là thị trường toàn cầu khoảng năm trăm tỷ yên mỗi năm trở xuống. Ba, chỉ làm sản phẩm có vòng đời dài, không chạy theo mốt. Bốn, chỉ nhắm tới chất lượng tốt nhất thế giới."
+  },
+  {
+   "sp": "B",
+   "say": "Tự giới hạn mình như vậy, có phải là bỏ lỡ cơ hội không ạ?",
+   "text": "Tự giới hạn mình như vậy, có phải là bỏ lỡ cơ hội không ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Đó là cái giá họ chấp nhận đổi lấy sự tập trung. Một con dao nhãn khoa hay một cây kim khâu không phải sản phẩm hào nhoáng. Nhưng bác sĩ phẫu thuật dùng nó hằng ngày, và chỉ cần sắc hơn một chút, đều hơn một chút, là ca mổ khác đi. Thị trường đủ nhỏ để các hãng lớn không dồn sức vào, nhưng đủ quan trọng để người làm tốt nhất được bác sĩ tin dùng lâu dài. Khẩu hiệu của MANI là: chất lượng tốt nhất thế giới, cho thế giới.",
+   "text": "Đó là cái giá họ chấp nhận đổi lấy sự tập trung. Một con dao nhãn khoa hay một cây kim khâu không phải sản phẩm hào nhoáng. Nhưng bác sĩ phẫu thuật dùng nó hằng ngày, và chỉ cần sắc hơn một chút, đều hơn một chút, là ca mổ khác đi. Thị trường đủ nhỏ để các hãng lớn không dồn sức vào, nhưng đủ quan trọng để người làm tốt nhất được bác sĩ tin dùng lâu dài. Khẩu hiệu của MANI là: chất lượng tốt nhất thế giới, cho thế giới."
+  },
+  {
+   "sp": "B",
+   "say": "Em thích câu đó. Nhưng khi bác sĩ hỏi tốt nhất ở chỗ nào, em phải nói được cụ thể.",
+   "text": "Em thích câu đó. Nhưng khi bác sĩ hỏi tốt nhất ở chỗ nào, em phải nói được cụ thể."
+  },
+  {
+   "sp": "A",
+   "say": "Đúng tinh thần series này. Mỗi tập sau, ta sẽ trả lời câu hỏi tốt ở chỗ nào cho từng dòng sản phẩm, bằng thông số và tài liệu của hãng. Ví dụ với dao nhãn khoa, câu trả lời nằm ở loại thép, cách mài cạnh cắt, hình dạng mặt vát và xử lý chống chói. Đó là chủ đề tập sau.",
+   "text": "Đúng tinh thần series này. Mỗi tập sau, ta sẽ trả lời câu hỏi tốt ở chỗ nào cho từng dòng sản phẩm, bằng thông số và tài liệu của hãng. Ví dụ với dao nhãn khoa, câu trả lời nằm ở loại thép, cách mài cạnh cắt, hình dạng mặt vát và xử lý chống chói. Đó là chủ đề tập sau."
+  },
+  {
+   "sp": "B",
+   "say": "Chị cho em một bản đồ tổng để em hình dung các tập sau nhé.",
+   "text": "Chị cho em một bản đồ tổng để em hình dung các tập sau nhé."
+  },
+  {
+   "sp": "A",
+   "say": "Bản đồ có bốn chặng. Chặng một, dòng nhãn khoa: dao phẫu thuật nhãn khoa, chỉ khâu nhãn khoa, kìm vi phẫu, móc mở vùng bè, bộ trocar. Mỗi sản phẩm sẽ được đặt đúng vào bước mổ mà nó được dùng, như mổ Phaco, mổ glôcôm, cắt dịch kính. Chặng hai, dòng nha khoa: trâm tay, trâm máy JIZAI, mũi khoan kim cương DIA-BURS, mũi khoan carbide, rồi vật liệu MMG gồm composite, keo dán, tẩy trắng. Chặng ba, kim khâu và ngoại khoa: kim Eyeless và kìm đính da Manipler. Chặng bốn, khách hàng: ai dùng sản phẩm nào, ở đâu, cần gì, và những câu bác sĩ hay hỏi.",
+   "text": "Bản đồ có bốn chặng. Chặng một, dòng nhãn khoa: dao phẫu thuật nhãn khoa, chỉ khâu nhãn khoa, kìm vi phẫu, móc mở vùng bè, bộ trocar. Mỗi sản phẩm sẽ được đặt đúng vào bước mổ mà nó được dùng, như mổ Phaco, mổ glôcôm, cắt dịch kính. Chặng hai, dòng nha khoa: trâm tay, trâm máy JIZAI, mũi khoan kim cương DIA-BURS, mũi khoan carbide, rồi vật liệu MMG gồm composite, keo dán, tẩy trắng. Chặng ba, kim khâu và ngoại khoa: kim Eyeless và kìm đính da Manipler. Chặng bốn, khách hàng: ai dùng sản phẩm nào, ở đâu, cần gì, và những câu bác sĩ hay hỏi."
+  },
+  {
+   "sp": "B",
+   "say": "Còn bài kiểm tra cuối mỗi tập thì sao chị?",
+   "text": "Còn bài kiểm tra cuối mỗi tập thì sao chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Mỗi tập có tám câu kiểm tra, đạt từ tám mươi phần trăm là qua. Cuối mỗi chặng có bài kiểm tra chặng. Đây không phải để làm khó, mà để khi đứng trước bác sĩ, em trả lời ngay, không phải nhìn tài liệu.",
+   "text": "Mỗi tập có tám câu kiểm tra, đạt từ tám mươi phần trăm là qua. Cuối mỗi chặng có bài kiểm tra chặng. Đây không phải để làm khó, mà để khi đứng trước bác sĩ, em trả lời ngay, không phải nhìn tài liệu."
+  },
+  {
+   "sp": "B",
+   "say": "Em thử kể lại câu chuyện ba phút nhé. MANI là công ty Nhật, thành lập năm 1956 ở Utsunomiya, bắt đầu từ kim khâu phẫu thuật. Năm 1961 làm ra kim thép không gỉ không gãy đầu tiên thế giới. Từ công nghệ vi gia công sợi thép, MANI làm thêm trâm nội nha, mũi khoan, dao nhãn khoa, kìm vi phẫu. Nhà máy chính ở Hà Nội. Triết lý là chỉ làm thiết bị y tế ngách, vòng đời dài, chất lượng tốt nhất thế giới.",
+   "text": "Em thử kể lại câu chuyện ba phút nhé. MANI là công ty Nhật, thành lập năm 1956 ở Utsunomiya, bắt đầu từ kim khâu phẫu thuật. Năm 1961 làm ra kim thép không gỉ không gãy đầu tiên thế giới. Từ công nghệ vi gia công sợi thép, MANI làm thêm trâm nội nha, mũi khoan, dao nhãn khoa, kìm vi phẫu. Nhà máy chính ở Hà Nội. Triết lý là chỉ làm thiết bị y tế ngách, vòng đời dài, chất lượng tốt nhất thế giới."
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Rất tốt. Thêm một câu nữa là đủ thuyết phục: dao nhãn khoa MANI chiếm khoảng một phần ba thị trường thế giới, theo ước tính của chính MANI. Ba điều cần nhớ. Một: MANI bắt đầu từ kim khâu năm 1956, công nghệ lõi là vi gia công sợi thép không gỉ. Hai: bốn điều MANI tự giới hạn: chỉ thiết bị y tế, chỉ thị trường ngách, chỉ sản phẩm vòng đời dài, chỉ chất lượng tốt nhất thế giới. Ba: MANI HANOI sản xuất, MMH bán hàng tại Việt Nam, MMG ở Đức làm vật liệu nha khoa. Thứ Sáu tuần sau, ta cầm một con dao nhãn khoa lên và hỏi: vì sao nó sắc. Hẹn gặp lại các bạn.",
+   "text": "Rất tốt. Thêm một câu nữa là đủ thuyết phục: dao nhãn khoa MANI chiếm khoảng một phần ba thị trường thế giới, theo ước tính của chính MANI. Ba điều cần nhớ. Một: MANI bắt đầu từ kim khâu năm 1956, công nghệ lõi là vi gia công sợi thép không gỉ. Hai: bốn điều MANI tự giới hạn: chỉ thiết bị y tế, chỉ thị trường ngách, chỉ sản phẩm vòng đời dài, chỉ chất lượng tốt nhất thế giới. Ba: MANI HANOI sản xuất, MMH bán hàng tại Việt Nam, MMG ở Đức làm vật liệu nha khoa. Thứ Sáu tuần sau, ta cầm một con dao nhãn khoa lên và hỏi: vì sao nó sắc. Hẹn gặp lại các bạn."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "MANI được thành lập năm nào, ở đâu?",
+   "opts": [
+    "Năm 2003, Hà Nội, Việt Nam",
+    "Năm 1998, Osaka, Nhật Bản",
+    "Năm 1976, Tokyo, Nhật Bản",
+    "Năm 1956, Utsunomiya, Nhật Bản"
+   ],
+   "a": 3,
+   "why": "MANI thành lập năm 1956 ở thành phố Utsunomiya, tỉnh Tochigi.",
+   "turn": 2
+  },
+  {
+   "q": "Sản phẩm đầu tiên của MANI là gì?",
+   "opts": [
+    "Kim khâu phẫu thuật",
+    "Trâm nội nha",
+    "Dao phẫu thuật nhãn khoa",
+    "Mũi khoan kim cương"
+   ],
+   "a": 0,
+   "why": "MANI bắt đầu bằng kim khâu phẫu thuật có lỗ xỏ chỉ; năm 1961 làm ra kim thép không gỉ không gãy đầu tiên thế giới.",
+   "turn": 2
+  },
+  {
+   "q": "Công nghệ lõi chung của các sản phẩm MANI là gì?",
+   "opts": [
+    "Tổng hợp hóa chất",
+    "Sản xuất máy chẩn đoán hình ảnh",
+    "Đúc nhựa y tế",
+    "Vi gia công sợi thép không gỉ"
+   ],
+   "a": 3,
+   "why": "Từ kim khâu, MANI làm chủ việc kéo, uốn, mài sợi thép không gỉ rất mảnh; mọi dòng sản phẩm mọc ra từ gốc này.",
+   "turn": 4
+  },
+  {
+   "q": "MANI bắt đầu làm dao phẫu thuật nhãn khoa từ năm nào?",
+   "opts": [
+    "1961",
+    "1976",
+    "1998",
+    "2023"
+   ],
+   "a": 2,
+   "why": "1976 là năm vào nha khoa (trâm gai); 2023 là kìm vi phẫu.",
+   "turn": 8
+  },
+  {
+   "q": "Điều nào KHÔNG nằm trong bốn điều MANI tự giới hạn?",
+   "opts": [
+    "Chỉ nhắm chất lượng tốt nhất thế giới",
+    "Làm đủ mọi loại thiết bị, kể cả máy móc lớn",
+    "Chỉ vào thị trường ngách",
+    "Chỉ làm thiết bị y tế"
+   ],
+   "a": 1,
+   "why": "Bốn điều: chỉ thiết bị y tế, chỉ thị trường ngách, chỉ sản phẩm vòng đời dài, chỉ chất lượng tốt nhất thế giới.",
+   "turn": 18
+  },
+  {
+   "q": "MANI HANOI và MMH khác nhau thế nào?",
+   "opts": [
+    "Hai tên của cùng một công ty",
+    "MANI HANOI là nhà phân phối độc lập",
+    "MANI HANOI là nhà máy sản xuất chính; MMH là công ty bán hàng của MANI tại Việt Nam",
+    "MMH sản xuất, MANI HANOI bán hàng"
+   ],
+   "a": 2,
+   "why": "MANI HANOI làm ra sản phẩm cho toàn cầu; MMH đưa sản phẩm tới bác sĩ tại Việt Nam.",
+   "turn": 16
+  },
+  {
+   "q": "MMG là gì?",
+   "opts": [
+    "Công ty con của MANI ở Đức, làm vật liệu nha khoa như composite, keo dán, tẩy trắng",
+    "Một nhà phân phối của MMH",
+    "Tên một dòng trâm máy",
+    "Nhà máy dao nhãn khoa ở Nhật"
+   ],
+   "a": 0,
+   "why": "MANI mua công ty vật liệu nha khoa ở Đức năm 2015, nay là MANI MEDICAL GERMANY.",
+   "turn": 12
+  },
+  {
+   "q": "Theo ước tính của MANI, dao nhãn khoa MANI chiếm khoảng bao nhiêu thị trường thế giới tính theo giá trị?",
+   "opts": [
+    "Khoảng 80%",
+    "Khoảng 35%",
+    "Khoảng 5%",
+    "Khoảng 10%"
+   ],
+   "a": 1,
+   "why": "Báo cáo tích hợp 2025 của MANI ước tính khoảng 35%, và đứng đầu tại Nhật Bản.",
+   "turn": 8
+  }
+ ],
+ "fictional": false,
+ "push": "MANI là ai: từ cây kim khâu năm 1956 tới dao nhãn khoa chiếm khoảng 1/3 thị trường thế giới, và 4 điều MANI tự giới hạn."
+}

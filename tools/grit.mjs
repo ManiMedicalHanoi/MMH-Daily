@@ -33,8 +33,10 @@ function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0)
 export function plan(mon) {
   let h = hash('iron-discipline:' + mon);
   const rnd = () => { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; h = Math.imul(h ^ (h >>> 13), 3266489909) >>> 0; h ^= h >>> 16; return (h >>> 0) / 4294967296; };
-  const n = rnd() < 0.45 ? 2 : 1, days = [1 + Math.floor(rnd() * 6)];
-  while (days.length < n) { const d = 1 + Math.floor(rnd() * 6); if (days.every(x => Math.abs(x - d) >= 2)) days.push(d); }
+  // từ tuần 07/12/2026: chừa thứ Tư (Nhãn khoa) + thứ Sáu (Sản phẩm MANI) cho nhánh tiếng Việt (tools/acad.mjs) ⇒ ngày không có 2 podcast phụ
+  const pool = mon >= '2026-12-07' ? [1, 2, 4, 6] : [1, 2, 3, 4, 5, 6], pick = () => pool[Math.floor(rnd() * pool.length)];
+  const n = rnd() < 0.45 ? 2 : 1, days = [pick()];
+  while (days.length < n) { const d = pick(); if (days.every(x => Math.abs(x - d) >= 2)) days.push(d); }
   return days.sort((a, b) => a - b);
 }
 

@@ -1,0 +1,390 @@
+{
+ "nhan": [
+  {
+   "id": "glocom",
+   "name": "Chặng 1 · Glôcôm",
+   "why": "Bệnh gây mù không hồi phục hàng đầu — đi từ đường thoát thủy dịch tới phẫu thuật",
+   "eps": [
+    {
+     "slug": "nhan-01-goc-tien-phong",
+     "t": "Góc tiền phòng và vòng tuần hoàn thủy dịch",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "nhan-02-glocom-la-gi",
+     "t": "Glôcôm là gì: nhãn áp, thị thần kinh và các thể bệnh",
+     "f": "Ca lâm sàng"
+    },
+    {
+     "slug": "nhan-03-kham-glocom",
+     "t": "Khám và chẩn đoán glôcôm: nhãn áp, soi góc, thị trường, OCT",
+     "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "nhan-04-thuoc-laser",
+     "t": "Thuốc hạ nhãn áp và laser: SLT, cắt mống mắt chu biên",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "nhan-05-cat-be",
+     "t": "Cắt bè củng giác mạc theo quy trình kỹ thuật",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "nhan-06-migs",
+     "t": "Mở vùng bè và phẫu thuật glôcôm xâm lấn tối thiểu",
+     "f": "Có gì mới"
+    },
+    {
+     "slug": "nhan-glocom-thi-truong",
+     "t": "Phẫu thuật glôcôm ở Việt Nam: nhu cầu, thói quen của bác sĩ, thanh toán",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
+     "slug": "nhan-07-on-tap-glocom",
+     "t": "Ôn tập chặng glôcôm",
+     "f": "Ôn tập chặng"
+    }
+   ]
+  },
+  {
+   "id": "duc-ttt",
+   "name": "Chặng 2 · Đục thủy tinh thể",
+   "why": "Phẫu thuật mắt phổ biến nhất — từ thấu kính tự nhiên tới thủy tinh thể nhân tạo",
+   "eps": [
+    {
+     "slug": "nhan-08-thuy-tinh-the",
+     "t": "Thủy tinh thể, dây chằng Zinn và điều tiết",
+     "f": "Giải mã thuật ngữ"
+    },
+    {
+     "slug": "nhan-09-duc-ttt",
+     "t": "Bệnh học đục thủy tinh thể: phân loại và chỉ định mổ",
+     "f": "Ca lâm sàng"
+    },
+    {
+     "slug": "nhan-10-phaco",
+     "t": "Phẫu thuật Phaco từng bước",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "nhan-11-iol",
+     "t": "Thủy tinh thể nhân tạo và cách tính công suất",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "nhan-12-bien-chung-phaco",
+     "t": "Biến chứng phẫu thuật đục thủy tinh thể",
+     "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "nhan-phaco-thi-truong",
+     "t": "Mổ Phaco ở Việt Nam: danh mục, thanh toán và lựa chọn dụng cụ",
+     "f": "Thị trường & thực tế lâm sàng"
+    }
+   ]
+  },
+  {
+   "id": "vong-mac",
+   "name": "Chặng 3 · Võng mạc – dịch kính",
+   "why": "Bán phần sau: bong võng mạc, cắt dịch kính, độn củng mạc",
+   "eps": [
+    {
+     "slug": "nhan-13-vong-mac",
+     "t": "Giải phẫu võng mạc và dịch kính",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "nhan-14-bong-vong-mac",
+     "t": "Bong võng mạc: cơ chế và phân loại",
+     "f": "Ca lâm sàng"
+    },
+    {
+     "slug": "nhan-15-cat-dich-kinh",
+     "t": "Cắt dịch kính qua pars plana",
+     "f": "Từng bước thủ thuật"
+    }
+   ]
+  },
+  {
+   "id": "giac-mac",
+   "name": "Chặng 4 · Giác mạc – kết mạc",
+   "why": "Mộng thịt, ghép giác mạc",
+   "eps": [
+    {
+     "slug": "nhan-16-giac-mac",
+     "t": "Năm lớp giác mạc và nội mô",
+     "f": "Giải mã thuật ngữ"
+    },
+    {
+     "slug": "nhan-17-mong-thit",
+     "t": "Mộng thịt và phẫu thuật cắt mộng ghép kết mạc",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "nhan-18-ghep-giac-mac",
+     "t": "Ghép giác mạc xuyên và ghép lớp",
+     "f": "Phân biệt"
+    }
+   ]
+  }
+ ],
+ "mani": [
+  {
+   "id": "mani-nhan",
+   "name": "Chặng 1 · MANI và dòng nhãn khoa",
+   "why": "Công ty, triết lý, công nghệ lõi — rồi đi qua từng sản phẩm nhãn khoa theo bước mổ",
+   "eps": [
+    {
+     "slug": "mani-01-mani-la-ai",
+     "t": "MANI là ai: 70 năm, triết lý và bản đồ sản phẩm",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "mani-02-dao-nhan-khoa",
+     "t": "Dao phẫu thuật nhãn khoa MANI: lưỡi dao sắc từ đâu",
+     "f": "Giải mã thuật ngữ"
+    },
+    {
+     "slug": "mani-03-dao-theo-buoc-mo",
+     "t": "Chọn dao theo từng bước mổ Phaco và glôcôm",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "mani-04-chi-nhan-khoa",
+     "t": "Chỉ khâu nhãn khoa MANI: chọn kim, chọn chỉ theo phẫu thuật",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "mani-05-kim-vi-phau-moc",
+     "t": "Kìm vi phẫu và móc mở vùng bè",
+     "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "mani-06-trocar",
+     "t": "Bộ trocar cho cắt dịch kính",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "mani-nhan-thi-truong",
+     "t": "Dụng cụ glôcôm và dịch kính – võng mạc: bác sĩ phản hồi gì",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
+     "slug": "mani-07-on-tap-nhan",
+     "t": "Ôn tập dòng nhãn khoa",
+     "f": "Ôn tập chặng"
+    }
+   ]
+  },
+  {
+   "id": "mani-nha",
+   "name": "Chặng 2 · Dòng nha khoa MANI và MMG",
+   "why": "Trâm, mũi khoan, vật liệu — sản phẩm nào dùng ở bước nào",
+   "eps": [
+    {
+     "slug": "mani-08-tram-tay",
+     "t": "Trâm tay K, H, Reamer và mã màu ISO",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "mani-09-jizai",
+     "t": "JIZAI: trâm máy NiTi của MANI",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "mani-10-dia-burs",
+     "t": "DIA-BURS: đọc mã, hạt mài, hình dạng",
+     "f": "Giải mã thuật ngữ"
+    },
+    {
+     "slug": "mani-11-carbide-1559l",
+     "t": "Mũi khoan carbide và mũi phẫu thuật 1559L",
+     "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "mani-12-mmg-composite-bond",
+     "t": "MMG: composite MANIFill và MANIBond",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "mani-13-manishine",
+     "t": "Tẩy trắng răng MANIShine",
+     "f": "Có gì mới"
+    },
+    {
+     "slug": "mani-14-on-tap-nha",
+     "t": "Ôn tập dòng nha khoa",
+     "f": "Ôn tập chặng"
+    }
+   ]
+  },
+  {
+   "id": "mani-ngoai",
+   "name": "Chặng 3 · Kim khâu và ngoại khoa",
+   "why": "Công nghệ kim không lỗ, kìm đính da Manipler",
+   "eps": [
+    {
+     "slug": "mani-15-eyeless",
+     "t": "Kim khâu không lỗ Eyeless và vi gia công",
+     "f": "Giải mã thuật ngữ"
+    },
+    {
+     "slug": "mani-16-manipler",
+     "t": "Kìm đính da Manipler",
+     "f": "Từng bước thủ thuật"
+    }
+   ]
+  },
+  {
+   "id": "mani-khach",
+   "name": "Chặng 4 · Khách hàng",
+   "why": "Ai dùng sản phẩm MANI, ở đâu, cần gì — và trả lời đúng câu hỏi của họ",
+   "eps": [
+    {
+     "slug": "mani-17-khach-hang",
+     "t": "Khách hàng của MMH: ai dùng gì, ở bước nào",
+     "f": "Ca lâm sàng"
+    },
+    {
+     "slug": "mani-18-cau-hoi-bac-si",
+     "t": "Những câu bác sĩ hay hỏi về sản phẩm MANI",
+     "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "mani-thi-truong",
+     "t": "Thị trường nói gì về sản phẩm MANI: tổng hợp khảo sát",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
+     "slug": "mani-19-on-tap",
+     "t": "Ôn tập toàn tuyến sản phẩm",
+     "f": "Ôn tập chặng"
+    }
+   ]
+  }
+ ],
+ "nha": [
+  {
+   "id": "nen-noi-nha",
+   "name": "Chặng 1 · Giải phẫu và nội nha",
+   "why": "Từ cấu trúc răng tới bệnh lý tủy và điều trị tủy",
+   "eps": [
+    {
+     "slug": "nha-01-cau-truc-rang",
+     "t": "Cấu trúc giải phẫu răng và mô quanh răng",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "nha-02-sau-rang-toi-tuy",
+     "t": "Từ sâu răng tới viêm tủy và viêm quanh cuống",
+     "f": "Ca lâm sàng"
+    },
+    {
+     "slug": "nha-03-he-thong-ong-tuy",
+     "t": "Hình thái hệ thống ống tủy từng nhóm răng",
+     "f": "Giải mã thuật ngữ"
+    },
+    {
+     "slug": "nha-04-dieu-tri-tuy",
+     "t": "Điều trị tủy theo quy trình kỹ thuật: từ mở tủy đến trám bít",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "nha-05-tram-tay-tram-may",
+     "t": "Tạo hình ống tủy: trâm tay và trâm máy NiTi",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "nha-06-ty-le-thanh-cong",
+     "t": "Điều trị tủy thành công đến đâu",
+     "f": "Có gì mới"
+    },
+    {
+     "slug": "nha-noi-nha-thi-truong",
+     "t": "Trâm máy nội nha: bác sĩ chọn theo tiêu chí nào",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
+     "slug": "nha-07-on-tap-noi-nha",
+     "t": "Ôn tập chặng nội nha",
+     "f": "Ôn tập chặng"
+    }
+   ]
+  },
+  {
+   "id": "phuc-hoi",
+   "name": "Chặng 2 · Phục hồi và phục hình thẩm mỹ",
+   "why": "Dán dính, composite, veneer, mão răng",
+   "eps": [
+    {
+     "slug": "nha-08-men-nga-dan-dinh",
+     "t": "Men, ngà và cơ chế dán dính",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "nha-09-composite",
+     "t": "Composite: thành phần, phân loại, chọn loại nào",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "nha-10-tram-composite",
+     "t": "Phục hồi răng bằng composite từng bước",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "nha-11-veneer",
+     "t": "Veneer và inlay, onlay",
+     "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "nha-12-mao-rang",
+     "t": "Sửa soạn cùi răng làm mão",
+     "f": "Ca lâm sàng"
+    },
+    {
+     "slug": "nha-13-tuoi-tho-phuc-hoi",
+     "t": "Phục hồi composite bền bao lâu",
+     "f": "Có gì mới"
+    },
+    {
+     "slug": "nha-phuc-hoi-thi-truong",
+     "t": "Phục hồi thẩm mỹ ở phòng khám tư: nhu cầu và lựa chọn vật liệu",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
+     "slug": "nha-14-on-tap-phuc-hoi",
+     "t": "Ôn tập chặng phục hồi – phục hình",
+     "f": "Ôn tập chặng"
+    }
+   ]
+  },
+  {
+   "id": "phau-thuat",
+   "name": "Chặng 3 · Phẫu thuật, nha chu, implant",
+   "why": "Nhổ răng khôn, phẫu thuật nha chu, cấy ghép",
+   "eps": [
+    {
+     "slug": "nha-15-rang-khon",
+     "t": "Răng khôn mọc lệch: phân loại và phẫu thuật",
+     "f": "Từng bước thủ thuật"
+    },
+    {
+     "slug": "nha-16-viem-quanh-rang",
+     "t": "Viêm quanh răng: bệnh học và điều trị",
+     "f": "Bài giảng"
+    },
+    {
+     "slug": "nha-17-implant",
+     "t": "Cấy ghép implant và tái tạo xương",
+     "f": "Phân biệt"
+    },
+    {
+     "slug": "nha-rang-khon-thi-truong",
+     "t": "Phẫu thuật răng khôn: mũi khoan và thói quen của bác sĩ",
+     "f": "Thị trường & thực tế lâm sàng"
+    }
+   ]
+  }
+ ]
+}

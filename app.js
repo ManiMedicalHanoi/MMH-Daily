@@ -25,11 +25,11 @@
   const L = (vi, en) => (S.lang === 'en' ? en : vi);
   const tr = pair => (pair ? pair[S.lang === 'en' ? 1 : 0] : '');
   const toast = t => { const el = $('#toast'); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => (el.hidden = true), 2400); };
-  const viDate = ds => { ds = String(ds).replace(/^[ig]-/, ''); const d = new Date(ds + 'T00:00:00Z'); return `${WD[d.getUTCDay()]}, ${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`; };
+  const viDate = ds => { ds = String(ds).replace(/^[iga]-/, ''); const d = new Date(ds + 'T00:00:00Z'); return `${WD[d.getUTCDay()]}, ${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`; };
   const enDate = ds => new Date(ds + 'T00:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const mmss = s => { s = Math.max(0, Math.floor(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
   const ago = d => { const h = Math.round((Date.now() - new Date(d)) / 36e5); return h < 1 ? L('vừa xong', 'just now') : h < 24 ? h + L(' giờ trước', 'h ago') : Math.round(h / 24) + L(' ngày trước', 'd ago'); };
-  const dateL = ds => (S.lang === 'en' ? enDate(String(ds).replace(/^[ig]-/, '')) : viDate(ds));   // i- = MMH Report, g- = Iron Discipline
+  const dateL = ds => (S.lang === 'en' ? enDate(String(ds).replace(/^[iga]-/, '')) : viDate(ds));   // i- = MMH Report, g- = Iron Discipline
   /* Tên báo khi xem tiếng Anh: tên tiếng Anh chính thức (cơ quan, báo có tên Anh), báo khác viết không dấu (Tuoi Tre, Nhan Dan…) */
   const SRC_EN = { 'Báo Chính phủ': 'Government News', 'Cổng TTĐT Chính phủ': 'Government Portal', 'Bộ Y tế': 'Ministry of Health', 'Văn bản Chính phủ': 'Government documents',
     'Sức khỏe & Đời sống': 'Health & Life', 'Báo Đấu thầu': 'Bidding Newspaper', 'Báo Đầu tư': 'Vietnam Investment News', 'Kinh tế Sài Gòn': 'Saigon Economic Times',
@@ -193,14 +193,15 @@
     return `<div class="sec-h" style="margin-top:4px"><h2>${L('Số cũ', 'Past editions')}</h2><span class="sub">${eds.length} ${L('số báo · bấm để đọc / nghe lại', 'editions · tap to read or listen again')}</span></div>
       <div class="archive">${eds.map(e => `<a class="arc" href="#/e/${e.date}"><div class="cv">${cover({ name: showName(e.show), color: showColor(e.show) }, e.date)}</div><div><b>${esc(dateL(e.date))}</b><span>${L('Số', 'No.')} ${e.no} · ${esc(showName(e.show))}</span><br><span>${esc(e.lead || '')}</span></div></a>`).join('')}</div>`;
   }
-  const SERIES = [['grit', ['1–2 tập / tuần, ngày ngẫu nhiên', '1–2 a week, random days']], ['talk', ['Thứ Hai', 'Monday']], ['clinicroom', ['Thứ Ba', 'Tuesday']], ['lawdesk', ['Thứ Tư', 'Wednesday']], ['aipulse', ['Thứ Năm', 'Thursday']], ['headlines', ['Thứ Sáu', 'Friday']], ['english', ['Thứ Bảy', 'Saturday']], ['weekly', ['Chủ nhật', 'Sunday']]];
-  const SHOWMETA = { talk: ['MMH Talk', '#1F5E8C'], clinicroom: ['The Clinic Room', '#2E7D8C'], lawdesk: ['Law & Tender Desk', '#5B3F8C'], headlines: ['Morning Headlines', '#A23B3B'], english: ['English at Work', '#8A5A00'], briefing: ['The Morning Briefing', '#1F4E79'], twotakes: ['Two Takes', '#7A3E9D'], healthdesk: ['Health Desk', '#0E7C6B'], markets: ['Market Watch', '#B8641B'], editor: ['Ask the Editor', '#2F6F9F'], explainer: ['The Explainer', '#A23B3B'], weekly: ['Week in Review', '#3D5A3D'], aipulse: ['AI Pulse', '#3949AB'], grit: ['Iron Discipline', '#8A2B12'], notes: ['Morning Notes', '#6B4E9B'], clinic: ['Clinic Notes', '#2E7D8C'], story: ['One Story', '#5A4632'], quickfive: ['Quick Five', '#C0582B'] };
+  const SERIES = [['acad', ['T4 Nhãn khoa · T6 Sản phẩm MANI · CN Nha khoa', 'Wed eye care · Fri MANI products · Sun dentistry']], ['grit', ['1–2 tập / tuần, ngày ngẫu nhiên', '1–2 a week, random days']], ['talk', ['Thứ Hai', 'Monday']], ['clinicroom', ['Thứ Ba', 'Tuesday']], ['lawdesk', ['Thứ Tư', 'Wednesday']], ['aipulse', ['Thứ Năm', 'Thursday']], ['headlines', ['Thứ Sáu', 'Friday']], ['english', ['Thứ Bảy', 'Saturday']], ['weekly', ['Chủ nhật', 'Sunday']]];
+  const SHOWMETA = { talk: ['MMH Talk', '#1F5E8C'], clinicroom: ['The Clinic Room', '#2E7D8C'], lawdesk: ['Law & Tender Desk', '#5B3F8C'], headlines: ['Morning Headlines', '#A23B3B'], english: ['English at Work', '#8A5A00'], briefing: ['The Morning Briefing', '#1F4E79'], twotakes: ['Two Takes', '#7A3E9D'], healthdesk: ['Health Desk', '#0E7C6B'], markets: ['Market Watch', '#B8641B'], editor: ['Ask the Editor', '#2F6F9F'], explainer: ['The Explainer', '#A23B3B'], weekly: ['Week in Review', '#3D5A3D'], aipulse: ['AI Pulse', '#3949AB'], grit: ['Iron Discipline', '#8A2B12'], acad: ['Giảng đường MMH', '#1F4D5C'], notes: ['Morning Notes', '#6B4E9B'], clinic: ['Clinic Notes', '#2E7D8C'], story: ['One Story', '#5A4632'], quickfive: ['Quick Five', '#C0582B'] };
   const SHOWDESC = { talk: 'Emma & Daniel trò chuyện về các chuyện nóng nhất với MMH', clinicroom: 'Dr. Sarah giảng nhãn khoa, nha khoa · Minh hỏi', lawdesk: 'Thomas giải thích luật, nghị định, quy định thầu', headlines: 'Andrew đọc tin thời sự · mỗi tin một câu "với MMH"', english: 'Lớp tiếng Anh công sở: cô Olivia & Minh ôn từ của tuần', briefing: 'Một người dẫn · tin chính trong ~8 phút', twotakes: 'Hai người dẫn trao đổi', healthdesk: 'Chuyên sâu y tế: đấu thầu, chính sách, bệnh viện', markets: 'Kinh tế, thương mại, đầu tư', editor: 'Hỏi – đáp với biên tập viên', explainer: 'Giải thích sâu một tin lớn', weekly: 'Emma & Daniel nhìn lại cả tuần', notes: 'Một giọng nữ · tóm tắt nhẹ nhàng từng tin', clinic: 'Nhãn khoa, nha khoa: xu hướng điều trị và sản phẩm', story: 'Một người kể · một câu chuyện lớn từ đầu đến cuối', quickfive: 'Năm tin nhanh, mỗi tin một câu hỏi cho bạn' };
   SHOWDESC.grit = 'Adam kể chuyện có thật về kỷ luật thép của doanh nhân, vĩ nhân · 3–5 phút';
+  SHOWDESC.acad = 'Nhánh tiếng Việt: chuyên môn nhãn khoa, nha khoa, sản phẩm MANI + bài kiểm tra · 8–15 phút';
   SHOWDESC.aipulse = 'Liam (tech creator) điểm tin AI: lãnh đạo OpenAI · Anthropic · Meta nói gì, công nghệ mới, AI trong sales & marketing';
   const SHOWDESC_EN = { talk: 'Emma & Daniel talk through the stories that matter most for MMH', clinicroom: 'Dr. Sarah teaches eye care and dentistry · Minh asks', lawdesk: 'Thomas explains laws, decrees and tender rules',
     headlines: 'Andrew reads the headlines · each with a line on MMH', english: 'Business English class: Ms. Olivia & Minh review the week\'s words', weekly: 'Emma & Daniel look back on the week',
-    aipulse: 'Liam (tech creator): what AI leaders say, new tech explained, AI in sales & marketing', grit: 'Adam tells true stories of iron discipline from founders and great people · 3–5 min' };
+    aipulse: 'Liam (tech creator): what AI leaders say, new tech explained, AI in sales & marketing', grit: 'Adam tells true stories of iron discipline from founders and great people · 3–5 min', acad: 'Vietnamese branch: eye care, dentistry and MANI products, with tests · 8–15 min' };
   const showDesc = id => (S.lang === 'en' && SHOWDESC_EN[id]) || SHOWDESC[id] || '';
   const showName = id => SHOWMETA[id]?.[0] || id;
   const showColor = id => SHOWMETA[id]?.[1] || '#0E7C6B';
@@ -242,7 +243,7 @@
         </div>
       </div>
       <h2 class="ls-sh">${L('Các series trong tuần', 'This week\'s series')}</h2>
-      <div class="shows">${SERIES.map(([id, day]) => { const tg = id === 'grit' ? 'a' : 'div'; return `<${tg} class="show${id === p.show ? ' today' : ''}"${id === 'grit' ? ' href="#/grit"' : ''} style="--show:${showColor(id)}"><div class="cv">${cover({ name: showName(id), color: showColor(id) })}</div><b>${esc(showName(id))}</b><span>${esc(tr(day))} · ${esc(showDesc(id))}</span></${tg}>`; }).join('')}</div>
+      <div class="shows">${SERIES.map(([id, day]) => { const tg = id === 'grit' || id === 'acad' ? 'a' : 'div'; return `<${tg} class="show${id === p.show ? ' today' : ''}"${id === 'grit' || id === 'acad' ? ` href="#/${id}"` : ''} style="--show:${showColor(id)}"><div class="cv">${cover({ name: showName(id), color: showColor(id) })}</div><b>${esc(showName(id))}</b><span>${esc(tr(day))} · ${esc(showDesc(id))}</span></${tg}>`; }).join('')}</div>
     </div>`;
   }
 
@@ -333,7 +334,7 @@
   // Bấm thanh podcast thu nhỏ (ảnh bìa hoặc tên) ⇒ mở trình phát đầy đủ. Đang ở đúng trang đó (cùng #hash ⇒ trình duyệt không chuyển trang) ⇒ cuộn lên trình phát.
   const openFull = () => {
     if (!S.ep) return;
-    const want = /^i-/.test(S.ep.date) ? '#/report/' + S.ep.date.slice(2) : /^g-/.test(S.ep.date) ? '#/grit/' + S.ep.date.slice(2) : '#/listen/' + S.ep.date;
+    const want = /^i-/.test(S.ep.date) ? '#/report/' + S.ep.date.slice(2) : /^g-/.test(S.ep.date) ? '#/grit/' + S.ep.date.slice(2) : /^a-/.test(S.ep.date) ? '#/acad/' + (S.ep.series ? S.ep.series + '/' : '') + S.ep.date.slice(2) : '#/listen/' + S.ep.date;
     const here = S.cur && S.cur.date === S.ep.date && document.getElementById('ls-play');
     if (here) { document.querySelector('.ls-ctl')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     location.hash = want;
@@ -368,7 +369,7 @@
     const row = S.index.editions.find(e => e.date === date);
     $('#m-date').textContent = dateL(date);
     $('#m-no').textContent = `${L('Số', 'No.')} ${row?.no || ed.no} · ${L('Hà Nội', 'Hanoi')}`;
-    const dark = r === 'listen' || r === 'rank' || r === 'me' || r === 'add' || r === 'learn' || r === 'grit';
+    const dark = r === 'listen' || r === 'rank' || r === 'me' || r === 'add' || r === 'learn' || r === 'grit' || r === 'acad';
     document.body.classList.toggle('dark', dark);
     document.querySelector('meta[name=theme-color]').content = dark ? '#0E1013' : '#FBF9F4';
     let html;
@@ -382,6 +383,7 @@
     else if (r === 'learn' && window.RANK && RANK.learnPage) html = RANK.learnPage();
     else if (r === 'deep' && window.DEEP) html = DEEP.page(a);
     else if (r === 'grit' && window.GRIT) html = GRIT.page(a);   // Iron Discipline — podcast self-help (grit.js)
+    else if (r === 'acad' && window.ACAD) html = ACAD.page(a);   // Giảng đường MMH — podcast học thuật tiếng Việt (acad.js)
     else html = front(ed);
     $('#view').innerHTML = html;
     lastLine = -1;
@@ -396,6 +398,7 @@
     if (r === 'learn' && window.RANK && RANK.learnAfter) RANK.learnAfter();
     if (window.DEEP) DEEP.after(r, a);
     if (window.GRIT) GRIT.after(r, a);
+    if (window.ACAD) ACAD.after(r, a);
     syncUi();
     if (!S.routed) S.routed = true; else window.scrollTo({ top: 0 });
   }
