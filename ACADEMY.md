@@ -47,7 +47,7 @@ Cấu hình: `tools/shows.mjs ▸ ACAD`. Lịch + kho: `tools/acad.mjs`. App (ac
 
 ## 3. Cách trình bày — mỗi tập một kiểu (không trùng tập liền trước của cùng series)
 `giang` Bài giảng · `ca` Ca lâm sàng (tình huống giả định, đặt `"fictional": true`) · `buoc` Từng bước thủ thuật · `phan-biet` Phân biệt · `hoi-dap` Hỏi nhanh – đáp gọn ·
-`thuat-ngu` Giải mã thuật ngữ · `cap-nhat` Có gì mới (kỹ thuật / vật liệu mới, nói dễ hiểu) · `on-tap` Ôn tập chặng (`tools/shows.mjs ▸ ACAD_FORMATS`). Cũng đổi: câu mở đầu, cách chuyển ý, câu kết, hình ảnh so sánh.
+`thuat-ngu` Giải mã thuật ngữ · `cap-nhat` Có gì mới (kỹ thuật / vật liệu mới, nói dễ hiểu) · `thi-truong` Thị trường & thực tế lâm sàng (khảo sát + chính sách, mục 5c) · `on-tap` Ôn tập chặng (`tools/shows.mjs ▸ ACAD_FORMATS`). Cũng đổi: câu mở đầu, cách chuyển ý, câu kết, hình ảnh so sánh.
 
 ## 4. Chuỗi bài (series = nhiều chặng, mỗi chặng đi từ nền tới điều trị)
 Giải phẫu – sinh lý → bệnh học (cơ chế, phân loại, yếu tố nguy cơ, triệu chứng) → khám và chẩn đoán → điều trị nội khoa / laser → thủ thuật – phẫu thuật theo quy trình Bộ Y tế → kỹ thuật mới + bằng chứng → ôn tập.
@@ -70,6 +70,21 @@ Tập sau mở đầu bằng 1–2 câu nối tập trước (không kể lại)
   Khách hàng nói theo nhóm (bác sĩ phẫu thuật Phaco, khoa Răng Hàm Mặt, phòng khám nha tư nhân, khoa dược – đấu thầu, nhà phân phối).
 - Mỗi sản phẩm luôn đặt vào ĐÚNG BƯỚC của thủ thuật (nối với tập nhãn khoa / nha khoa tương ứng), nêu công nghệ bằng lời dễ hiểu + thông số của hãng, cách nói với bác sĩ không nói quá tài liệu.
   Hiệu quả lâm sàng: chỉ nói như tài liệu hãng mô tả ("theo tài liệu hãng…"), nhắc kết quả còn phụ thuộc kỹ thuật của bác sĩ.
+
+## 5c. Khảo sát bác sĩ + thị trường (02/12/2026, người dùng yêu cầu) — trộn linh hoạt với kiến thức và sản phẩm
+Mục tiêu của tuyến bài: người nghe hiểu **giải phẫu, bệnh lý → kỹ thuật điều trị → sản phẩm MANI đáp ứng thế nào → thị trường phản hồi ra sao, nhu cầu thủ thuật thế nào**.
+- **Số liệu khảo sát**: kho riêng tư `mmh-backend` ▸ `research/survey/digest.md` (+ `.json`) — số đếm từng câu của mọi khảo sát trong app Customer Survey, KHÔNG có thông tin cá nhân.
+  Làm mới: push nhánh phiên Claude có sửa `research/survey/links.json` hoặc chạy workflow **Khảo sát — số liệu tổng hợp** (kết quả commit lên nhánh đó).
+- **Cách nói** (formal, ngắn, tự nhiên): gọi theo NGƯỜI TRẢ LỜI và BỐI CẢNH, không theo tên file / mã / ngày dạng 20261127 / tên diễn giả.
+  Đúng: "Trong khảo sát các bác sĩ tham dự workshop về trâm máy nội nha tháng 11, phần lớn cho biết…" · "Gần một nửa số bác sĩ nhãn khoa được hỏi ở buổi tập huấn chấn thương mắt…".
+  Sai: "Theo survey 20261127 workshop JIZAI BS. Kiều Quốc Thoại, câu 5 có 63,6%…".
+- **Không phải tập nào cũng dùng khảo sát** — chỉ khi đúng chủ đề và có số người trả lời đủ ý nghĩa. Mỗi tập tối đa 2–3 điểm số liệu, làm tròn ("khoảng 6 trên 10 bác sĩ").
+  Nhóm nhỏ (dưới khoảng 30 người): nói rõ "một nhóm nhỏ bác sĩ", "gợi ý", không suy rộng ra cả thị trường. Không nêu tên bệnh viện / phòng khám, không trích nguyên văn góp ý có thể nhận ra người viết.
+  Tách rõ điều bác sĩ NÓI (khảo sát) với điều đã CHỨNG MINH (hướng dẫn, nghiên cứu) và điều hãng MÔ TẢ (tài liệu MANI).
+- **Thị trường & chính sách Việt Nam**: `context/acad-thitruong.md` (danh mục kỹ thuật TT 23/2024, quy trình kỹ thuật 2025, thanh toán BHYT thiết bị y tế TT 04/2017 sửa đổi bởi TT 24/2025,
+  Luật BHYT sửa đổi 2024, giá dịch vụ, dịch tễ, xu hướng điều trị). Tìm thêm khi viết (WebSearch), ghi nguồn vào `sources`, cập nhật file này khi có văn bản mới.
+- Cách trình bày `thi-truong` ("Thị trường & thực tế lâm sàng"): một thủ thuật / một dòng sản phẩm nhìn từ 3 phía — nhu cầu và thói quen của bác sĩ (khảo sát), chính sách
+  (danh mục, thanh toán), điều MMH / MANI đáp ứng — kết bằng 2–3 điều người làm thị trường cần nhớ.
 
 ## 6. Mẫu file nguồn
 ```json

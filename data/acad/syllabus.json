@@ -36,6 +36,11 @@
      "f": "Có gì mới"
     },
     {
+     "slug": "nhan-glocom-thi-truong",
+     "t": "Phẫu thuật glôcôm ở Việt Nam: nhu cầu, thói quen của bác sĩ, thanh toán",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
      "slug": "nhan-07-on-tap-glocom",
      "t": "Ôn tập chặng glôcôm",
      "f": "Ôn tập chặng"
@@ -71,6 +76,11 @@
      "slug": "nhan-12-bien-chung-phaco",
      "t": "Biến chứng phẫu thuật đục thủy tinh thể",
      "f": "Hỏi nhanh – đáp gọn"
+    },
+    {
+     "slug": "nhan-phaco-thi-truong",
+     "t": "Mổ Phaco ở Việt Nam: danh mục, thanh toán và lựa chọn dụng cụ",
+     "f": "Thị trường & thực tế lâm sàng"
     }
    ]
   },
@@ -156,6 +166,11 @@
      "f": "Bài giảng"
     },
     {
+     "slug": "mani-nhan-thi-truong",
+     "t": "Dụng cụ glôcôm và dịch kính – võng mạc: bác sĩ phản hồi gì",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
      "slug": "mani-07-on-tap-nhan",
      "t": "Ôn tập dòng nhãn khoa",
      "f": "Ôn tập chặng"
@@ -237,6 +252,11 @@
      "f": "Hỏi nhanh – đáp gọn"
     },
     {
+     "slug": "mani-thi-truong",
+     "t": "Thị trường nói gì về sản phẩm MANI: tổng hợp khảo sát",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
      "slug": "mani-19-on-tap",
      "t": "Ôn tập toàn tuyến sản phẩm",
      "f": "Ôn tập chặng"
@@ -281,6 +301,11 @@
      "f": "Có gì mới"
     },
     {
+     "slug": "nha-noi-nha-thi-truong",
+     "t": "Trâm máy nội nha: bác sĩ chọn theo tiêu chí nào",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
      "slug": "nha-07-on-tap-noi-nha",
      "t": "Ôn tập chặng nội nha",
      "f": "Ôn tập chặng"
@@ -323,6 +348,11 @@
      "f": "Có gì mới"
     },
     {
+     "slug": "nha-phuc-hoi-thi-truong",
+     "t": "Phục hồi thẩm mỹ ở phòng khám tư: nhu cầu và lựa chọn vật liệu",
+     "f": "Thị trường & thực tế lâm sàng"
+    },
+    {
      "slug": "nha-14-on-tap-phuc-hoi",
      "t": "Ôn tập chặng phục hồi – phục hình",
      "f": "Ôn tập chặng"
@@ -348,6 +378,11 @@
      "slug": "nha-17-implant",
      "t": "Cấy ghép implant và tái tạo xương",
      "f": "Phân biệt"
+    },
+    {
+     "slug": "nha-rang-khon-thi-truong",
+     "t": "Phẫu thuật răng khôn: mũi khoan và thói quen của bác sĩ",
+     "f": "Thị trường & thực tế lâm sàng"
     }
    ]
   }

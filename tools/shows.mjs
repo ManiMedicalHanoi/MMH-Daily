@@ -291,5 +291,6 @@ export const ACAD_FORMATS = {
   'hoi-dap':  { vi: 'Hỏi nhanh – đáp gọn', d: 'Học viên hỏi 10–14 câu ngắn, giảng viên trả lời gọn, có câu hỏi "bẫy".' },
   'thuat-ngu':{ vi: 'Giải mã thuật ngữ', d: 'Đi qua các thuật ngữ chuẩn của chuyên đề: tên Bộ Y tế, gốc Hán Việt / Latinh, tên tiếng Anh, cách dùng đúng – sai.' },
   'cap-nhat': { vi: 'Có gì mới', d: 'Một kỹ thuật, vật liệu hay cách làm mới: là gì, khác cách cũ ở đâu, lợi ích, giới hạn — nói dễ hiểu, không đi sâu số liệu nghiên cứu.' },
+  'thi-truong': { vi: 'Thị trường & thực tế lâm sàng', d: 'Một thủ thuật / dòng sản phẩm nhìn từ 3 phía: nhu cầu, thói quen của bác sĩ (khảo sát MMH), chính sách (danh mục, thanh toán BHYT), điều MANI đáp ứng.' },
   'on-tap':   { vi: 'Ôn tập chặng', d: 'Cuối mỗi chặng: nối các tập lại thành một bản đồ, kèm câu đố tình huống.' },
 };
