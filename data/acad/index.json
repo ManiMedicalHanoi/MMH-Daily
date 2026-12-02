@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:08:36.393Z",
+ "updated": "2026-12-02T01:11:19.791Z",
  "name": "Giảng đường MMH",
  "en": "MMH Lecture Hall",
  "color": "#1F4D5C",
@@ -175,7 +175,7 @@
      "role": "Trình dược viên"
     }
    ],
-   "bank": 2,
+   "bank": 3,
    "syllabus": [
     {
      "id": "mani-nhan",
