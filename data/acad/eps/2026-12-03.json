@@ -1,0 +1,517 @@
+{
+ "date": "2026-12-03",
+ "series": "nha",
+ "ep": 1,
+ "slug": "nha-01-cau-truc-rang",
+ "module": {
+  "id": "nen-noi-nha",
+  "name": "Chặng 1 · Giải phẫu và nội nha",
+  "part": 1,
+  "of": 7
+ },
+ "format": "giang",
+ "formatVi": "Bài giảng",
+ "title": "Cấu trúc giải phẫu răng và mô quanh răng",
+ "intro": "Một chiếc răng gồm ba lớp mô cứng bao quanh một mô sống, và được giữ trong xương bằng một hệ thống giảm chấn. Tập mở đầu đi từ men răng vào tới tủy, rồi ra ngoài tới dây chằng quanh răng, xương ổ răng và lợi.",
+ "goals": [
+  "Mô tả cấu tạo và đặc tính của men răng, ngà răng, tủy răng và cement chân răng.",
+  "Giải thích phức hợp tủy – ngà và vì sao ngà lộ ra gây ê buốt.",
+  "Kể bốn thành phần của mô quanh răng và chức năng của dây chằng quanh răng.",
+  "Nêu các mốc giải phẫu có ý nghĩa trong điều trị: chỗ thắt chóp, đường nối men – cement, rãnh lợi, khoảng sinh học."
+ ],
+ "key": [
+  "Men răng cứng nhất cơ thể nhưng không có tế bào, không tự tái tạo; ngà răng là mô sống, chứa ống ngà nối với tủy, nên men và ngà phải được xử lý khác nhau.",
+  "Tủy và ngà là một phức hợp: nguyên bào ngà nằm ở rìa tủy, đuôi tế bào đi vào ống ngà. Kích thích ngà là kích thích tủy.",
+  "Mô quanh răng gồm lợi, dây chằng quanh răng, cement chân răng, xương ổ răng; dây chằng quanh răng là bộ giảm chấn và cảm biến lực nhai."
+ ],
+ "push": "Men, ngà, tủy, cement, dây chằng quanh răng — vì sao chạm vào ngà là chạm vào tủy, và vì sao răng “treo” chứ không dính vào xương.",
+ "terms": [
+  {
+   "vi": "men răng",
+   "en": "enamel",
+   "note": "Lớp ngoài cùng của thân răng, khoảng 96% khoáng theo trọng lượng (hydroxyapatite), không có tế bào.",
+   "said": true
+  },
+  {
+   "vi": "trụ men",
+   "en": "enamel rod (prism)",
+   "note": "Đơn vị cấu trúc của men, như những cột tinh thể xếp từ ranh giới men – ngà ra bề mặt.",
+   "said": true
+  },
+  {
+   "vi": "ngà răng",
+   "en": "dentin",
+   "note": "Mô cứng dưới men và cement, khoảng 70% khoáng, có collagen và nước; chứa ống ngà.",
+   "said": true
+  },
+  {
+   "vi": "ống ngà",
+   "en": "dentinal tubule",
+   "note": "Ống rất nhỏ chạy từ tủy ra ranh giới men – ngà, chứa dịch và đuôi nguyên bào ngà.",
+   "said": true
+  },
+  {
+   "vi": "nguyên bào ngà",
+   "en": "odontoblast",
+   "note": "Tế bào tạo ngà nằm ở rìa tủy; tạo ngà suốt đời.",
+   "said": true
+  },
+  {
+   "vi": "tủy răng",
+   "en": "dental pulp",
+   "note": "Mô liên kết có mạch máu, thần kinh trong buồng tủy và ống tủy.",
+   "said": true
+  },
+  {
+   "vi": "sừng tủy",
+   "en": "pulp horn",
+   "note": "Phần buồng tủy nhô lên dưới các múi răng — dễ bị lộ khi sâu hoặc khi mài.",
+   "said": true
+  },
+  {
+   "vi": "chỗ thắt chóp",
+   "en": "apical constriction",
+   "note": "Phần hẹp nhất của ống tủy gần chóp, thường cách lỗ chóp khoảng nửa tới một mi-li-mét.",
+   "said": true
+  },
+  {
+   "vi": "cement chân răng",
+   "en": "cementum",
+   "note": "Lớp mô cứng mỏng phủ chân răng, nơi bám của sợi dây chằng quanh răng.",
+   "said": true
+  },
+  {
+   "vi": "đường nối men – cement",
+   "en": "cementoenamel junction (CEJ)",
+   "note": "Ranh giới thân răng và chân răng ở cổ răng; mốc đo mất bám dính trong nha chu.",
+   "said": true
+  },
+  {
+   "vi": "dây chằng quanh răng",
+   "en": "periodontal ligament",
+   "note": "Bó sợi nối cement chân răng với xương ổ răng; giảm chấn, cảm nhận lực, nuôi dưỡng.",
+   "said": true
+  },
+  {
+   "vi": "xương ổ răng",
+   "en": "alveolar bone",
+   "note": "Phần xương hàm bao quanh chân răng; tiêu đi khi mất răng.",
+   "said": true
+  },
+  {
+   "vi": "rãnh lợi",
+   "en": "gingival sulcus",
+   "note": "Khe hẹp giữa răng và lợi tự do; sâu bình thường dưới khoảng ba mi-li-mét khi thăm dò.",
+   "said": true
+  },
+  {
+   "vi": "khoảng sinh học",
+   "en": "biologic width",
+   "note": "Vùng biểu mô bám dính và mô liên kết trên mào xương, khoảng hai mi-li-mét; không nên xâm phạm khi làm phục hình.",
+   "said": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị một số bệnh về Răng Hàm Mặt (Quyết định 3108/QĐ-BYT ngày 28/07/2015)",
+   "url": "https://vnras.com/huong-dan-chan-doan-va-dieu-tri-mot-so-benh-ve-rang-ham-mat-theo-bo-y-te-quyet-dinh-so-3108-qd-byt-ngay-28-07-2015/"
+  },
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn quy trình kỹ thuật về Răng Hàm Mặt, Tập 1 (Quyết định 3634/QĐ-BYT ngày 24/11/2025, thay QĐ 3207/QĐ-BYT năm 2013 và QĐ 2121/QĐ-BYT năm 2020)",
+   "url": "https://luatvietnam.vn/y-te/quyet-dinh-3634-qd-byt-2025-ban-hanh-huong-dan-quy-trinh-ky-thuat-rang-ham-mat-tap-1-419683-d1.html"
+  },
+  {
+   "kind": "book",
+   "t": "Hoàng Tử Hùng — Giải phẫu răng (Nhà xuất bản Y học); Nanci A — Ten Cate's Oral Histology",
+   "url": ""
+  },
+  {
+   "kind": "study",
+   "t": "Garberoglio R, Brännström M — Scanning electron microscopic investigation of human dentinal tubules, Arch Oral Biol 1976 (mật độ ống ngà)",
+   "url": "https://doi.org/10.1016/0003-9969(76)90097-9"
+  },
+  {
+   "kind": "study",
+   "t": "Gargiulo AW, Wentz FM, Orban B — Dimensions and relations of the dentogingival junction in humans, J Periodontol 1961 (khoảng sinh học)",
+   "url": "https://doi.org/10.1902/jop.1961.32.3.261"
+  },
+  {
+   "kind": "mmh",
+   "t": "MMH Library — Thủ thuật nha khoa EP01 Giải phẫu răng và mô quanh răng; glossary nha khoa",
+   "url": ""
+  }
+ ],
+ "next": "Tập 2 · Ca lâm sàng: cơn đau răng về đêm — từ sâu răng tới viêm tủy có hồi phục, không hồi phục, hoại tử tủy và viêm quanh cuống, theo hướng dẫn chẩn đoán của Bộ Y tế.",
+ "quiz": [
+  {
+   "q": "Vì sao men răng bị sâu thủng không tự lành?",
+   "opts": [
+    "Men có quá ít khoáng chất",
+    "Men không có tế bào, tế bào tạo men mất đi sau khi răng mọc",
+    "Men không tiếp xúc với nước bọt",
+    "Men không có collagen nên giòn"
+   ],
+   "a": 1,
+   "why": "Men chỉ tái khoáng được ở bề mặt khi tổn thương rất sớm; mất chất thì không mọc lại.",
+   "turn": 6
+  },
+  {
+   "q": "Thành phần nào giúp ngà dẻo hơn men?",
+   "opts": [
+    "Hydroxyapatite",
+    "Collagen",
+    "Fluor",
+    "Trụ men"
+   ],
+   "a": 1,
+   "why": "Ngà có khoảng 20% chất hữu cơ, chủ yếu là collagen, nên đỡ được lớp men giòn phía trên.",
+   "turn": 8
+  },
+  {
+   "q": "Theo thuyết thủy động học, vì sao lộ ngà gây ê buốt?",
+   "opts": [
+    "Men bị mỏng đi",
+    "Dây chằng quanh răng bị giãn",
+    "Dịch trong ống ngà dịch chuyển nhanh, kích hoạt đầu tận thần kinh ở rìa tủy",
+    "Cement bị tiêu"
+   ],
+   "a": 2,
+   "why": "Kích thích làm dịch trong ống ngà dịch chuyển, kích hoạt đầu tận thần kinh ở rìa tủy.",
+   "turn": 12
+  },
+  {
+   "q": "Chỗ thắt chóp thường nằm ở đâu?",
+   "opts": [
+    "Trước lỗ chóp khoảng nửa tới một mi-li-mét",
+    "Đúng tại lỗ chóp",
+    "Ở đường nối men – cement",
+    "Ở miệng ống tủy"
+   ],
+   "a": 0,
+   "why": "Đây là chỗ hẹp nhất của ống tủy gần chóp, mốc dừng dụng cụ và vật liệu trám bít.",
+   "turn": 18
+  },
+  {
+   "q": "Kiểu đường nối men – cement nào làm răng dễ ê buốt cổ khi lợi co?",
+   "opts": [
+    "Cả ba kiểu như nhau",
+    "Men và cement không gặp nhau, để lộ ngà",
+    "Men và cement đối đầu",
+    "Cement phủ lên men"
+   ],
+   "a": 1,
+   "why": "Khoảng 10% răng có khe hở lộ ngà giữa men và cement.",
+   "turn": 24
+  },
+  {
+   "q": "Điều gì implant KHÔNG có so với răng thật?",
+   "opts": [
+    "Phần nhô lên trong miệng",
+    "Dây chằng quanh răng — bộ giảm chấn và cảm biến lực",
+    "Khả năng chịu lực nhai",
+    "Xương ổ răng bao quanh"
+   ],
+   "a": 1,
+   "why": "Implant dính trực tiếp vào xương, không có dây chằng quanh răng.",
+   "turn": 28
+  },
+  {
+   "q": "Khoảng sinh học cao khoảng bao nhiêu và vì sao quan trọng?",
+   "opts": [
+    "Khoảng 0,2 mi-li-mét; là bề rộng dây chằng",
+    "Khoảng 3 mi-li-mét; là độ sâu rãnh lợi bệnh lý",
+    "Khoảng 5 mi-li-mét; quyết định chiều dài chân răng",
+    "Khoảng 2 mi-li-mét; bờ mão xâm phạm vào sẽ gây viêm lợi hoặc tiêu xương"
+   ],
+   "a": 3,
+   "why": "Biểu mô bám dính và mô liên kết trên mào xương khoảng 2 mm; không nên đặt bờ phục hình xâm phạm vùng này.",
+   "turn": 34
+  },
+  {
+   "q": "Mô quanh răng gồm những thành phần nào?",
+   "opts": [
+    "Lợi, men răng, tủy răng, xương hàm",
+    "Lợi, dây chằng quanh răng, cement chân răng, xương ổ răng",
+    "Dây chằng, ngà răng, lợi, nước bọt",
+    "Men, ngà, tủy, cement"
+   ],
+   "a": 1,
+   "why": "Cement vừa thuộc răng vừa thuộc mô quanh răng vì là chỗ neo của dây chằng.",
+   "turn": 26
+  }
+ ],
+ "fictional": false,
+ "updated": "2026-12-02T23:22:16.084Z",
+ "podcast": {
+  "show": "acad-nha",
+  "name": "Giảng đường MMH · Nha khoa chuyên sâu",
+  "lang": "vi",
+  "hosts": [
+   {
+    "id": "A",
+    "name": "BS. Lương",
+    "voice": "vi-VN-NamMinhNeural",
+    "el": "Vr1jwoqy1MDvyAPwDY9C",
+    "role": "Giảng viên Răng Hàm Mặt",
+    "bio": "Bác sĩ Răng Hàm Mặt, giảng viên. Giọng điềm tĩnh, mạch lạc, hay đánh số ý (\"thứ nhất… thứ hai…\"); giải thích tên thủ thuật đúng như văn bản Bộ Y tế rồi mới nói cách gọi quen ở phòng khám."
+   },
+   {
+    "id": "B",
+    "name": "Mai",
+    "voice": "vi-VN-HoaiMyNeural",
+    "el": "d5HVupAWCwe4e6GvMCAL",
+    "role": "Học viên",
+    "bio": "Nhân viên marketing nha khoa, tò mò, nhanh nhẹn; hỏi \"vì sao\", nhắc lại ý để chắc mình hiểu, liên hệ điều nghe được ở hội thảo nha khoa."
+   }
+  ],
+  "color": "#8C5A1F",
+  "rate": "-2%",
+  "title": "Nha khoa chuyên sâu — Tập 1: Cấu trúc giải phẫu răng và mô quanh răng",
+  "desc": "Từ cấu trúc giải phẫu răng và mô quanh răng tới bệnh học sâu răng, tủy, quanh cuống; nội nha; phục hồi và phục hình thẩm mỹ; phẫu thuật, nha chu.",
+  "words": 1861,
+  "turns": [
+   {
+    "sp": "A",
+    "say": "[warmly] Chào các bạn, đây là Giảng đường MMH, series Nha khoa chuyên sâu. Tôi là bác sĩ Lương. Hôm nay mở chặng đầu tiên, từ giải phẫu tới nội nha. Bài đầu tiên đi qua một chiếc răng, từ ngoài vào trong rồi từ trong ra ngoài.",
+    "text": "Chào các bạn, đây là Giảng đường MMH, series Nha khoa chuyên sâu. Tôi là bác sĩ Lương. Hôm nay mở chặng đầu tiên, từ giải phẫu tới nội nha. Bài đầu tiên đi qua một chiếc răng, từ ngoài vào trong rồi từ trong ra ngoài.",
+    "t": 3.2
+   },
+   {
+    "sp": "B",
+    "say": "Em là Mai. Răng thì ai cũng biết có men, có tủy. Có cần cả một tập không anh?",
+    "text": "Em là Mai. Răng thì ai cũng biết có men, có tủy. Có cần cả một tập không anh?",
+    "t": 17.82
+   },
+   {
+    "sp": "A",
+    "say": "[chuckles] Cần. Vì gần như mọi thủ thuật nha khoa, từ trám răng, điều trị tủy, tới mài cùi răng làm mão, đều quyết định dựa trên việc mình đang chạm vào lớp mô nào. Ta chia làm hai phần. Phần thứ nhất là bản thân chiếc răng: men răng, ngà răng, tủy răng, cement chân răng. Phần thứ hai là những gì giữ chiếc răng trong miệng, gọi chung là mô quanh răng.",
+    "text": "Cần. Vì gần như mọi thủ thuật nha khoa, từ trám răng, điều trị tủy, tới mài cùi răng làm mão, đều quyết định dựa trên việc mình đang chạm vào lớp mô nào. Ta chia làm hai phần. Phần thứ nhất là bản thân chiếc răng: men răng, ngà răng, tủy răng, cement chân răng. Phần thứ hai là những gì giữ chiếc răng trong miệng, gọi chung là mô quanh răng.",
+    "t": 24.28
+   },
+   {
+    "sp": "B",
+    "say": "Mình đi từ ngoài vào nhé. Men răng trước ạ?",
+    "text": "Mình đi từ ngoài vào nhé. Men răng trước ạ?",
+    "t": 47.38
+   },
+   {
+    "sp": "A",
+    "say": "Men răng phủ toàn bộ thân răng, là phần ta nhìn thấy khi cười. Đây là mô cứng nhất cơ thể. Khoảng chín mươi sáu phần trăm trọng lượng của men là khoáng chất, chủ yếu là tinh thể hydroxyapatite. Phần còn lại là nước và một lượng rất nhỏ chất hữu cơ. Dưới kính hiển vi, men được xếp thành những cột tinh thể, gọi là trụ men, chạy từ ranh giới men – ngà ra bề mặt răng. Men dày nhất ở đỉnh múi răng, khoảng hai tới hai phẩy năm mi-li-mét, và mỏng dần về phía cổ răng.",
+    "text": "Men răng phủ toàn bộ thân răng, là phần ta nhìn thấy khi cười. Đây là mô cứng nhất cơ thể. Khoảng chín mươi sáu phần trăm trọng lượng của men là khoáng chất, chủ yếu là tinh thể hydroxyapatite. Phần còn lại là nước và một lượng rất nhỏ chất hữu cơ. Dưới kính hiển vi, men được xếp thành những cột tinh thể, gọi là trụ men, chạy từ ranh giới men – ngà ra bề mặt răng. Men dày nhất ở đỉnh múi răng, khoảng hai tới hai phẩy năm mi-li-mét, và mỏng dần về phía cổ răng.",
+    "t": 51.04
+   },
+   {
+    "sp": "B",
+    "say": "Cứng như vậy thì men có tự lành được không ạ?",
+    "text": "Cứng như vậy thì men có tự lành được không ạ?",
+    "t": 79.82
+   },
+   {
+    "sp": "A",
+    "say": "Không. Đây là điểm cần nhớ đầu tiên. Men không có tế bào. Tế bào tạo men biến mất sau khi răng mọc. Vì vậy men bị vỡ hay bị sâu thủng thì không tự mọc lại. Men chỉ có thể tái khoáng ở bề mặt, khi tổn thương còn rất sớm, chưa thành lỗ, nhờ nước bọt và fluor. Một hệ quả thực hành: muốn cắt men, cần dụng cụ cứng hơn men, đó là lý do mũi khoan kim cương và mũi khoan carbide được dùng. Một hệ quả nữa: hướng của trụ men ảnh hưởng tới việc men bờ xoang có bị mẻ hay không, nên bác sĩ hay làm nhẵn bờ men sau khi sửa soạn.",
+    "text": "Không. Đây là điểm cần nhớ đầu tiên. Men không có tế bào. Tế bào tạo men biến mất sau khi răng mọc. Vì vậy men bị vỡ hay bị sâu thủng thì không tự mọc lại. Men chỉ có thể tái khoáng ở bề mặt, khi tổn thương còn rất sớm, chưa thành lỗ, nhờ nước bọt và fluor. Một hệ quả thực hành: muốn cắt men, cần dụng cụ cứng hơn men, đó là lý do mũi khoan kim cương và mũi khoan carbide được dùng. Một hệ quả nữa: hướng của trụ men ảnh hưởng tới việc men bờ xoang có bị mẻ hay không, nên bác sĩ hay làm nhẵn bờ men sau khi sửa soạn.",
+    "t": 83.4
+   },
+   {
+    "sp": "B",
+    "say": "Rồi qua lớp thứ hai, ngà răng.",
+    "text": "Rồi qua lớp thứ hai, ngà răng.",
+    "t": 116.5
+   },
+   {
+    "sp": "A",
+    "say": "Ngà răng nằm dưới men ở thân răng và dưới cement ở chân răng. Ngà chiếm phần lớn khối lượng răng. Thành phần khác hẳn men: khoảng bảy mươi phần trăm khoáng, khoảng hai mươi phần trăm chất hữu cơ, chủ yếu là collagen, và khoảng mười phần trăm nước. Nhờ có collagen nên ngà dẻo hơn, đỡ cho lớp men giòn ở trên, giống như lớp bê tông cốt thép đỡ một lớp gạch men. Và điểm quan trọng nhất: ngà là mô sống.",
+    "text": "Ngà răng nằm dưới men ở thân răng và dưới cement ở chân răng. Ngà chiếm phần lớn khối lượng răng. Thành phần khác hẳn men: khoảng bảy mươi phần trăm khoáng, khoảng hai mươi phần trăm chất hữu cơ, chủ yếu là collagen, và khoảng mười phần trăm nước. Nhờ có collagen nên ngà dẻo hơn, đỡ cho lớp men giòn ở trên, giống như lớp bê tông cốt thép đỡ một lớp gạch men. Và điểm quan trọng nhất: ngà là mô sống.",
+    "t": 119.84
+   },
+   {
+    "sp": "B",
+    "say": "Ngà sống là sao ạ? Em tưởng chỉ tủy mới sống.",
+    "text": "Ngà sống là sao ạ? Em tưởng chỉ tủy mới sống.",
+    "t": 144.46
+   },
+   {
+    "sp": "A",
+    "say": "Ngà được đục xuyên bởi hàng triệu ống rất nhỏ, gọi là ống ngà, chạy từ tủy ra tới ranh giới men – ngà. Trong mỗi ống có dịch và đuôi của một tế bào gọi là nguyên bào ngà. Thân của nguyên bào ngà nằm xếp hàng ở rìa tủy. Vì vậy các nhà mô học gọi tủy và ngà là một phức hợp tủy – ngà. Chạm vào ngà tức là đã gửi tín hiệu tới tủy.",
+    "text": "Ngà được đục xuyên bởi hàng triệu ống rất nhỏ, gọi là ống ngà, chạy từ tủy ra tới ranh giới men – ngà. Trong mỗi ống có dịch và đuôi của một tế bào gọi là nguyên bào ngà. Thân của nguyên bào ngà nằm xếp hàng ở rìa tủy. Vì vậy các nhà mô học gọi tủy và ngà là một phức hợp tủy – ngà. Chạm vào ngà tức là đã gửi tín hiệu tới tủy.",
+    "t": 148.68
+   },
+   {
+    "sp": "B",
+    "say": "À, vì thế nên khi ngà bị lộ thì ê buốt ạ?",
+    "text": "À, vì thế nên khi ngà bị lộ thì ê buốt ạ?",
+    "t": 170.26
+   },
+   {
+    "sp": "A",
+    "say": "Đúng. Cách giải thích được chấp nhận rộng rãi nhất gọi là thuyết thủy động học. Khi có kích thích lạnh, ngọt, thổi hơi, dịch trong ống ngà dịch chuyển rất nhanh. Sự dịch chuyển đó kích hoạt đầu tận thần kinh ở rìa tủy, và ta thấy buốt. Một chi tiết thú vị: mật độ ống ngà không đều. Soi dưới kính hiển vi điện tử, gần tủy có khoảng bốn mươi lăm nghìn ống trên mỗi mi-li-mét vuông, còn gần men chỉ khoảng hai mươi nghìn. Ống ngà gần tủy cũng to hơn.",
+    "text": "Đúng. Cách giải thích được chấp nhận rộng rãi nhất gọi là thuyết thủy động học. Khi có kích thích lạnh, ngọt, thổi hơi, dịch trong ống ngà dịch chuyển rất nhanh. Sự dịch chuyển đó kích hoạt đầu tận thần kinh ở rìa tủy, và ta thấy buốt. Một chi tiết thú vị: mật độ ống ngà không đều. Soi dưới kính hiển vi điện tử, gần tủy có khoảng bốn mươi lăm nghìn ống trên mỗi mi-li-mét vuông, còn gần men chỉ khoảng hai mươi nghìn. Ống ngà gần tủy cũng to hơn.",
+    "t": 174.96
+   },
+   {
+    "sp": "B",
+    "say": "Vậy càng gần tủy thì ngà càng ướt và càng nhạy ạ?",
+    "text": "Vậy càng gần tủy thì ngà càng ướt và càng nhạy ạ?",
+    "t": 201.74
+   },
+   {
+    "sp": "A",
+    "say": "[warmly] Mai suy luận rất đúng. Ngà sâu có nhiều ống hơn, ống to hơn, nhiều dịch hơn. Điều này giải thích vì sao dán dính vào ngà sâu khó hơn dán vào men, và vì sao xoang trám càng sâu thì càng phải bảo vệ tủy. Ta sẽ quay lại ở chặng phục hồi. Một điều nữa: nguyên bào ngà tạo ngà suốt đời. Ngà tạo thêm theo tuổi làm buồng tủy nhỏ dần. Khi bị kích thích như sâu răng, mòn răng, tủy còn đắp thêm một lớp ngà phản ứng để tự vệ.",
+    "text": "Mai suy luận rất đúng. Ngà sâu có nhiều ống hơn, ống to hơn, nhiều dịch hơn. Điều này giải thích vì sao dán dính vào ngà sâu khó hơn dán vào men, và vì sao xoang trám càng sâu thì càng phải bảo vệ tủy. Ta sẽ quay lại ở chặng phục hồi. Một điều nữa: nguyên bào ngà tạo ngà suốt đời. Ngà tạo thêm theo tuổi làm buồng tủy nhỏ dần. Khi bị kích thích như sâu răng, mòn răng, tủy còn đắp thêm một lớp ngà phản ứng để tự vệ.",
+    "t": 206.36
+   },
+   {
+    "sp": "B",
+    "say": "Vào tới tủy răng rồi. Tủy có gì ạ?",
+    "text": "Vào tới tủy răng rồi. Tủy có gì ạ?",
+    "t": 233.22
+   },
+   {
+    "sp": "A",
+    "say": "Tủy răng là mô liên kết lỏng, có mạch máu, thần kinh, mạch bạch huyết, nguyên bào sợi và các tế bào miễn dịch. Tủy nằm trong một khoang gồm hai phần. Phần ở thân răng gọi là buồng tủy. Buồng tủy có những chỗ nhô lên dưới mỗi múi răng, gọi là sừng tủy. Phần chạy dọc chân răng gọi là ống tủy, đi tới chóp chân răng và thông ra ngoài qua lỗ chóp, nơi mạch máu và thần kinh đi vào.",
+    "text": "Tủy răng là mô liên kết lỏng, có mạch máu, thần kinh, mạch bạch huyết, nguyên bào sợi và các tế bào miễn dịch. Tủy nằm trong một khoang gồm hai phần. Phần ở thân răng gọi là buồng tủy. Buồng tủy có những chỗ nhô lên dưới mỗi múi răng, gọi là sừng tủy. Phần chạy dọc chân răng gọi là ống tủy, đi tới chóp chân răng và thông ra ngoài qua lỗ chóp, nơi mạch máu và thần kinh đi vào.",
+    "t": 236.88
+   },
+   {
+    "sp": "B",
+    "say": "Em nghe bác sĩ nội nha hay nói tới chỗ thắt chóp. Đó có phải lỗ chóp không ạ?",
+    "text": "Em nghe bác sĩ nội nha hay nói tới chỗ thắt chóp. Đó có phải lỗ chóp không ạ?",
+    "t": 260.54
+   },
+   {
+    "sp": "A",
+    "say": "Không hẳn. Ống tủy gần chóp thu hẹp dần, rồi loe ra ở lỗ chóp. Chỗ hẹp nhất gọi là chỗ thắt chóp, thường nằm trước lỗ chóp khoảng nửa tới một mi-li-mét. Đây là mốc mà dụng cụ và vật liệu trám bít ống tủy nên dừng lại. Ta sẽ gặp lại khi nói về chiều dài làm việc và máy đo chiều dài ống tủy.",
+    "text": "Không hẳn. Ống tủy gần chóp thu hẹp dần, rồi loe ra ở lỗ chóp. Chỗ hẹp nhất gọi là chỗ thắt chóp, thường nằm trước lỗ chóp khoảng nửa tới một mi-li-mét. Đây là mốc mà dụng cụ và vật liệu trám bít ống tủy nên dừng lại. Ta sẽ gặp lại khi nói về chiều dài làm việc và máy đo chiều dài ống tủy.",
+    "t": 266.6
+   },
+   {
+    "sp": "B",
+    "say": "Tủy nằm trong một cái hộp cứng toàn ngà như vậy thì khi bị viêm sẽ thế nào ạ?",
+    "text": "Tủy nằm trong một cái hộp cứng toàn ngà như vậy thì khi bị viêm sẽ thế nào ạ?",
+    "t": 285.3
+   },
+   {
+    "sp": "A",
+    "say": "[serious] Đó chính là lý do đau răng có thể dữ dội. Mô viêm thì phù nề, nhưng buồng tủy là thành cứng, không giãn ra được. Áp lực trong tủy tăng, chèn ép mạch máu nhỏ, máu nuôi không vào được, và tủy có thể hoại tử. Lối cấp máu duy nhất lại là lỗ chóp rất nhỏ. Tập sau ta sẽ đi kỹ con đường từ sâu răng tới viêm tủy.",
+    "text": "Đó chính là lý do đau răng có thể dữ dội. Mô viêm thì phù nề, nhưng buồng tủy là thành cứng, không giãn ra được. Áp lực trong tủy tăng, chèn ép mạch máu nhỏ, máu nuôi không vào được, và tủy có thể hoại tử. Lối cấp máu duy nhất lại là lỗ chóp rất nhỏ. Tập sau ta sẽ đi kỹ con đường từ sâu răng tới viêm tủy.",
+    "t": 291.04
+   },
+   {
+    "sp": "B",
+    "say": "Lớp mô cứng thứ ba là cement chân răng ạ?",
+    "text": "Lớp mô cứng thứ ba là cement chân răng ạ?",
+    "t": 310.54
+   },
+   {
+    "sp": "A",
+    "say": "Cement chân răng là lớp mỏng phủ bên ngoài ngà ở chân răng, mềm hơn men và ngà, khoảng một nửa là khoáng. Chức năng chính là nơi bám của các sợi dây chằng quanh răng. Ở một phần ba chân răng phía cổ, cement thường không có tế bào. Ở phía chóp, cement có tế bào và được bồi thêm suốt đời, để bù cho việc răng mòn dần và trồi lên.",
+    "text": "Cement chân răng là lớp mỏng phủ bên ngoài ngà ở chân răng, mềm hơn men và ngà, khoảng một nửa là khoáng. Chức năng chính là nơi bám của các sợi dây chằng quanh răng. Ở một phần ba chân răng phía cổ, cement thường không có tế bào. Ở phía chóp, cement có tế bào và được bồi thêm suốt đời, để bù cho việc răng mòn dần và trồi lên.",
+    "t": 314.28
+   },
+   {
+    "sp": "B",
+    "say": "Cement gặp men ở cổ răng phải không anh?",
+    "text": "Cement gặp men ở cổ răng phải không anh?",
+    "t": 335.22
+   },
+   {
+    "sp": "A",
+    "say": "Đúng, ranh giới đó gọi là đường nối men – cement. Có một sự thật làm nhiều người ngạc nhiên. Tài liệu mô học kinh điển mô tả ba kiểu gặp nhau. Khoảng sáu mươi phần trăm, cement phủ lên một chút trên men. Khoảng ba mươi phần trăm, hai lớp gặp nhau đối đầu. Và khoảng mười phần trăm, giữa men và cement còn hở một khe, để lộ ngà. Những răng có khe hở này rất dễ ê buốt cổ răng khi lợi co lại.",
+    "text": "Đúng, ranh giới đó gọi là đường nối men – cement. Có một sự thật làm nhiều người ngạc nhiên. Tài liệu mô học kinh điển mô tả ba kiểu gặp nhau. Khoảng sáu mươi phần trăm, cement phủ lên một chút trên men. Khoảng ba mươi phần trăm, hai lớp gặp nhau đối đầu. Và khoảng mười phần trăm, giữa men và cement còn hở một khe, để lộ ngà. Những răng có khe hở này rất dễ ê buốt cổ răng khi lợi co lại.",
+    "t": 338.64
+   },
+   {
+    "sp": "B",
+    "say": "Giờ ra ngoài chiếc răng, phần mô quanh răng ạ.",
+    "text": "Giờ ra ngoài chiếc răng, phần mô quanh răng ạ.",
+    "t": 363.1
+   },
+   {
+    "sp": "A",
+    "say": "Mô quanh răng gồm bốn thành phần: lợi, dây chằng quanh răng, cement chân răng và xương ổ răng. Cement vừa thuộc răng vừa thuộc mô quanh răng, vì nó là chỗ neo. Bắt đầu với dây chằng quanh răng. Đây là một lớp rất mỏng, chỉ khoảng hai phần mười mi-li-mét, gồm các bó sợi collagen. Một đầu sợi cắm vào cement, đầu kia cắm vào xương ổ răng. Răng không dính liền vào xương mà treo trong ổ bằng hàng nghìn sợi này.",
+    "text": "Mô quanh răng gồm bốn thành phần: lợi, dây chằng quanh răng, cement chân răng và xương ổ răng. Cement vừa thuộc răng vừa thuộc mô quanh răng, vì nó là chỗ neo. Bắt đầu với dây chằng quanh răng. Đây là một lớp rất mỏng, chỉ khoảng hai phần mười mi-li-mét, gồm các bó sợi collagen. Một đầu sợi cắm vào cement, đầu kia cắm vào xương ổ răng. Răng không dính liền vào xương mà treo trong ổ bằng hàng nghìn sợi này.",
+    "t": 366.76
+   },
+   {
+    "sp": "B",
+    "say": "Treo như vậy để làm gì ạ? Dính chặt vào xương không chắc hơn sao?",
+    "text": "Treo như vậy để làm gì ạ? Dính chặt vào xương không chắc hơn sao?",
+    "t": 393.46
+   },
+   {
+    "sp": "A",
+    "say": "Câu hỏi rất hay. Có bốn lý do. Thứ nhất, giảm chấn: khi nhai, lực được hấp thu và phân tán, như bộ giảm xóc. Thứ hai, cảm giác: dây chằng có thụ thể cảm nhận áp lực, giúp ta biết mình đang cắn vào hạt sạn và nhả ra ngay. Thứ ba, nuôi dưỡng cement và xương. Thứ tư, cho phép răng di chuyển chậm khi chỉnh nha. Implant thì khác: implant dính trực tiếp vào xương, không có dây chằng, nên mất cả bộ giảm chấn lẫn cảm biến đó.",
+    "text": "Câu hỏi rất hay. Có bốn lý do. Thứ nhất, giảm chấn: khi nhai, lực được hấp thu và phân tán, như bộ giảm xóc. Thứ hai, cảm giác: dây chằng có thụ thể cảm nhận áp lực, giúp ta biết mình đang cắn vào hạt sạn và nhả ra ngay. Thứ ba, nuôi dưỡng cement và xương. Thứ tư, cho phép răng di chuyển chậm khi chỉnh nha. Implant thì khác: implant dính trực tiếp vào xương, không có dây chằng, nên mất cả bộ giảm chấn lẫn cảm biến đó.",
+    "t": 398.48
+   },
+   {
+    "sp": "B",
+    "say": "Trên phim X-quang có thấy dây chằng không anh?",
+    "text": "Trên phim X-quang có thấy dây chằng không anh?",
+    "t": 426.54
+   },
+   {
+    "sp": "A",
+    "say": "Thấy gián tiếp. Đó là một đường đen mảnh bao quanh chân răng, gọi là khoảng dây chằng quanh răng. Bên ngoài là một đường trắng mảnh của xương, gọi là lá cứng. Khoảng dây chằng giãn rộng ở chóp răng là một dấu hiệu bác sĩ tìm khi nghi viêm quanh cuống. Còn xương ổ răng thì tồn tại là nhờ có răng. Mất răng, xương ổ răng tiêu dần, đó là lý do sau nhổ răng lâu năm, cấy implant thường phải ghép xương.",
+    "text": "Thấy gián tiếp. Đó là một đường đen mảnh bao quanh chân răng, gọi là khoảng dây chằng quanh răng. Bên ngoài là một đường trắng mảnh của xương, gọi là lá cứng. Khoảng dây chằng giãn rộng ở chóp răng là một dấu hiệu bác sĩ tìm khi nghi viêm quanh cuống. Còn xương ổ răng thì tồn tại là nhờ có răng. Mất răng, xương ổ răng tiêu dần, đó là lý do sau nhổ răng lâu năm, cấy implant thường phải ghép xương.",
+    "t": 429.88
+   },
+   {
+    "sp": "B",
+    "say": "Còn lợi thì sao ạ? Miền Nam gọi là nướu phải không anh?",
+    "text": "Còn lợi thì sao ạ? Miền Nam gọi là nướu phải không anh?",
+    "t": 454.18
+   },
+   {
+    "sp": "A",
+    "say": "Đúng, miền Nam gọi là nướu; văn bản của Bộ Y tế dùng chữ lợi, nên trong series này tôi dùng chữ lợi. Lợi chia làm lợi tự do, ôm quanh cổ răng, và lợi dính, bám chặt vào xương. Giữa lợi tự do và mặt răng là một khe nhỏ gọi là rãnh lợi. Ở người lợi khỏe, cây thăm dò nha chu chỉ đi xuống khoảng một đến ba mi-li-mét. Sâu hơn là dấu hiệu túi quanh răng của bệnh viêm quanh răng.",
+    "text": "Đúng, miền Nam gọi là nướu; văn bản của Bộ Y tế dùng chữ lợi, nên trong series này tôi dùng chữ lợi. Lợi chia làm lợi tự do, ôm quanh cổ răng, và lợi dính, bám chặt vào xương. Giữa lợi tự do và mặt răng là một khe nhỏ gọi là rãnh lợi. Ở người lợi khỏe, cây thăm dò nha chu chỉ đi xuống khoảng một đến ba mi-li-mét. Sâu hơn là dấu hiệu túi quanh răng của bệnh viêm quanh răng.",
+    "t": 458.64
+   },
+   {
+    "sp": "B",
+    "say": "Dưới đáy rãnh lợi là gì ạ?",
+    "text": "Dưới đáy rãnh lợi là gì ạ?",
+    "t": 483.18
+   },
+   {
+    "sp": "A",
+    "say": "Dưới đáy rãnh là biểu mô bám dính, dán vào mặt răng, rồi tới một dải mô liên kết bám vào cement, rồi mới tới mào xương ổ răng. Các phép đo kinh điển cho thấy tổng chiều cao hai lớp này khoảng hai mi-li-mét. Giới lâm sàng gọi đó là khoảng sinh học. Khi làm mão răng, nếu bờ mão đặt quá sâu, xâm phạm khoảng này, lợi sẽ viêm kéo dài hoặc xương tiêu đi. Ta sẽ gặp lại ở tập sửa soạn cùi răng làm mão.",
+    "text": "Dưới đáy rãnh là biểu mô bám dính, dán vào mặt răng, rồi tới một dải mô liên kết bám vào cement, rồi mới tới mào xương ổ răng. Các phép đo kinh điển cho thấy tổng chiều cao hai lớp này khoảng hai mi-li-mét. Giới lâm sàng gọi đó là khoảng sinh học. Khi làm mão răng, nếu bờ mão đặt quá sâu, xâm phạm khoảng này, lợi sẽ viêm kéo dài hoặc xương tiêu đi. Ta sẽ gặp lại ở tập sửa soạn cùi răng làm mão.",
+    "t": 485.88
+   },
+   {
+    "sp": "B",
+    "say": "Em tóm lại nhé. Men răng cứng nhất, không có tế bào, không tự lành. Ngà là mô sống, có ống ngà nối với tủy, gần tủy thì nhiều ống hơn. Tủy nằm trong hộp cứng nên viêm thì đau. Cement phủ chân răng. Bốn mô quanh răng là lợi, dây chằng, cement và xương ổ răng.",
+    "text": "Em tóm lại nhé. Men răng cứng nhất, không có tế bào, không tự lành. Ngà là mô sống, có ống ngà nối với tủy, gần tủy thì nhiều ống hơn. Tủy nằm trong hộp cứng nên viêm thì đau. Cement phủ chân răng. Bốn mô quanh răng là lợi, dây chằng, cement và xương ổ răng.",
+    "t": 510.58
+   },
+   {
+    "sp": "A",
+    "say": "[warmly] Rất gọn. Ba điều cần nhớ. Một: men và ngà khác nhau về bản chất, men không có tế bào, ngà là mô sống. Hai: tủy và ngà là một phức hợp, chạm vào ngà là chạm vào tủy. Ba: răng treo trong ổ bằng dây chằng quanh răng, bộ giảm chấn và cảm biến của hàm. Tập sau là một ca lâm sàng: một cơn đau răng về đêm, và câu hỏi tủy còn cứu được hay không. Hẹn gặp các bạn Chủ nhật tuần sau.",
+    "text": "Rất gọn. Ba điều cần nhớ. Một: men và ngà khác nhau về bản chất, men không có tế bào, ngà là mô sống. Hai: tủy và ngà là một phức hợp, chạm vào ngà là chạm vào tủy. Ba: răng treo trong ổ bằng dây chằng quanh răng, bộ giảm chấn và cảm biến của hàm. Tập sau là một ca lâm sàng: một cơn đau răng về đêm, và câu hỏi tủy còn cứu được hay không. Hẹn gặp các bạn Chủ nhật tuần sau.",
+    "t": 531.28
+   }
+  ],
+  "voice": {
+   "engine": "eleven",
+   "model": "eleven_v4_turbo",
+   "preset": "",
+   "chars": 8344
+  },
+  "audio": {
+   "file": "audio/acad/2026-12-03.mp3",
+   "dur": 560.2,
+   "bytes": 4482254,
+   "engine": {
+    "edge": 0,
+    "piper": 0,
+    "fail": 0,
+    "eleven": 37
+   },
+   "alt": "https://github.com/ManiMedicalHanoi/MMH-Daily/releases/download/acad-2026-12-03/2026-12-03.mp3"
+  }
+ }
+}

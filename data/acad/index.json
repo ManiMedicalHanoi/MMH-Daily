@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:12:35.212Z",
+ "updated": "2026-12-02T23:23:13.724Z",
  "name": "Giảng đường MMH",
  "en": "MMH Lecture Hall",
  "color": "#1F4D5C",
@@ -331,7 +331,7 @@
      "role": "Học viên"
     }
    ],
-   "bank": 2,
+   "bank": 1,
    "syllabus": [
     {
      "id": "nen-noi-nha",
@@ -457,5 +457,25 @@
    ]
   }
  },
- "eps": []
+ "eps": [
+  {
+   "date": "2026-12-03",
+   "series": "nha",
+   "ep": 1,
+   "slug": "nha-01-cau-truc-rang",
+   "module": {
+    "id": "nen-noi-nha",
+    "name": "Chặng 1 · Giải phẫu và nội nha",
+    "part": 1,
+    "of": 7
+   },
+   "format": "giang",
+   "formatVi": "Bài giảng",
+   "title": "Cấu trúc giải phẫu răng và mô quanh răng",
+   "sum": "Men, ngà, tủy, cement, dây chằng quanh răng — vì sao chạm vào ngà là chạm vào tủy, và vì sao răng “treo” chứ không dính vào xương.",
+   "words": 1861,
+   "dur": 560.2,
+   "quiz": 8
+  }
+ ]
 }
