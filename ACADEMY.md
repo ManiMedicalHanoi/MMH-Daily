@@ -95,5 +95,6 @@ Mục tiêu của tuyến bài: người nghe hiểu **giải phẫu, bệnh lý
   "sources": [{ "kind": "byt|guide|book|study|mmh", "t": "tên đầy đủ", "url": "" }],               // ≥ 1 byt hoặc guide
   "lines": [["A", "[warmly] Lời giảng viên."], ["B", "Lời học viên."]],
   "quiz": [{ "q": "…", "opts": ["4 lựa chọn"], "a": 0, "why": "giải thích", "at": "đoạn chữ của lượt chứa đáp án" }],   // 8 câu (≥ 6)
-  "next": "Tập sau: … + 1 câu gợi mở", "fictional": false }
+  "next": "Tập sau: … + 1 câu gợi mở", "fictional": false,
+  "push": "≤ 150 ký tự: tóm tắt hấp dẫn cho thông báo đẩy (không có ⇒ lấy câu đầu của intro)" }
 ```

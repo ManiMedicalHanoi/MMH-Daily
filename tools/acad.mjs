@@ -68,9 +68,15 @@ function build(src, file, prevFormat) {
   if (quiz.length < 6) err('cần ≥ 6 câu hỏi kiểm tra (nên 8)');
   if (src.key.length < 3) err('cần 3 điều cần nhớ');
   return { slug: src.slug, series: src.series, order: src.order, module: m, format: src.format, title: src.title, intro: src.intro, goals: src.goals, key: src.key,
-    terms, sources: srcs, next: src.next || '', words: W, turns, quiz, fictional: !!src.fictional };
+    terms, sources: srcs, next: src.next || '', words: W, turns, quiz, fictional: !!src.fictional, push: pushSum(src) };
 }
 
+/** Tóm tắt ngắn cho thông báo đẩy (≤ 150 ký tự): trường push của bài, không có thì câu đầu của intro. */
+function pushSum(src) {
+  let t = String(src.push || '').trim() || String(src.intro || '').split(/(?<=[.!?])\s/)[0];
+  if (t.length > 150) t = t.slice(0, 147).replace(/\s+\S*$/, '') + '…';
+  return t;
+}
 const bankAll = () => ls(BANK).map(f => rd(path.join(BANK, f)));
 const epsAll = () => ls(EPS).map(f => rd(path.join(EPS, f)));
 
@@ -78,7 +84,7 @@ function release(b, date) {
   const S = SER[b.series], n = epsAll().filter(e => e.series === b.series).length + 1;
   const ed = {
     date, series: b.series, ep: n, slug: b.slug, module: b.module, format: b.format, formatVi: ACAD_FORMATS[b.format].vi, title: b.title, intro: b.intro,
-    goals: b.goals, key: b.key, terms: b.terms, sources: b.sources, next: b.next, quiz: b.quiz, fictional: b.fictional, updated: new Date().toISOString(),
+    goals: b.goals, key: b.key, push: b.push || '', terms: b.terms, sources: b.sources, next: b.next, quiz: b.quiz, fictional: b.fictional, updated: new Date().toISOString(),
     podcast: { show: 'acad-' + b.series, name: `${ACAD.name} · ${S.name}`, lang: 'vi', hosts: S.hosts, color: S.color, rate: ACAD.rate,
       title: `${S.name} — Tập ${n}: ${b.title}`, desc: S.desc, words: b.words, turns: b.turns },
   };
@@ -94,7 +100,7 @@ function index() {
   const o = { updated: new Date().toISOString(), name: ACAD.name, en: ACAD.en, color: ACAD.color, desc: ACAD.desc,
     series: Object.fromEntries(Object.values(SER).map(s => [s.id, { id: s.id, name: s.name, short: s.short, en: s.en, day: s.day, dayVi: s.dayVi, color: s.color, desc: s.desc,
       hosts: s.hosts.map(h => ({ name: h.name, role: h.role })), bank: bank.filter(b => b.series === s.id).length, syllabus: syl[s.id] || [] }])),
-    eps: eps.map(e => ({ date: e.date, series: e.series, ep: e.ep, slug: e.slug, module: e.module, format: e.format, formatVi: e.formatVi, title: e.title,
+    eps: eps.map(e => ({ date: e.date, series: e.series, ep: e.ep, slug: e.slug, module: e.module, format: e.format, formatVi: e.formatVi, title: e.title, sum: e.push || '',
       words: e.podcast.words, dur: e.podcast.audio?.dur || 0, quiz: e.quiz?.length || 0 })) };
   wr(path.join(DIR, 'index.json'), o);
   return o;
