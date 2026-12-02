@@ -141,7 +141,7 @@
   }
  ],
  "next": "Tập 2 · Ca lâm sàng: cơn đau răng về đêm — từ sâu răng tới viêm tủy có hồi phục, không hồi phục, hoại tử tủy và viêm quanh cuống, theo hướng dẫn chẩn đoán của Bộ Y tế.",
- "words": 1873,
+ "words": 1861,
  "turns": [
   {
    "sp": "A",
@@ -205,8 +205,8 @@
   },
   {
    "sp": "A",
-   "say": "Đúng. Thuyết được chấp nhận rộng rãi nhất là thuyết thủy động học của Brännström. Khi có kích thích lạnh, ngọt, thổi hơi, dịch trong ống ngà dịch chuyển rất nhanh. Sự dịch chuyển đó kích hoạt đầu tận thần kinh ở rìa tủy, và ta thấy buốt. Một chi tiết thú vị: mật độ ống ngà không đều. Theo nghiên cứu kính hiển vi điện tử của Garberoglio và Brännström năm 1976, gần tủy có khoảng bốn mươi lăm nghìn ống trên mỗi mi-li-mét vuông, còn gần men chỉ khoảng hai mươi nghìn. Ống ngà gần tủy cũng to hơn.",
-   "text": "Đúng. Thuyết được chấp nhận rộng rãi nhất là thuyết thủy động học của Brännström. Khi có kích thích lạnh, ngọt, thổi hơi, dịch trong ống ngà dịch chuyển rất nhanh. Sự dịch chuyển đó kích hoạt đầu tận thần kinh ở rìa tủy, và ta thấy buốt. Một chi tiết thú vị: mật độ ống ngà không đều. Theo nghiên cứu kính hiển vi điện tử của Garberoglio và Brännström năm 1976, gần tủy có khoảng bốn mươi lăm nghìn ống trên mỗi mi-li-mét vuông, còn gần men chỉ khoảng hai mươi nghìn. Ống ngà gần tủy cũng to hơn."
+   "say": "Đúng. Cách giải thích được chấp nhận rộng rãi nhất gọi là thuyết thủy động học. Khi có kích thích lạnh, ngọt, thổi hơi, dịch trong ống ngà dịch chuyển rất nhanh. Sự dịch chuyển đó kích hoạt đầu tận thần kinh ở rìa tủy, và ta thấy buốt. Một chi tiết thú vị: mật độ ống ngà không đều. Soi dưới kính hiển vi điện tử, gần tủy có khoảng bốn mươi lăm nghìn ống trên mỗi mi-li-mét vuông, còn gần men chỉ khoảng hai mươi nghìn. Ống ngà gần tủy cũng to hơn.",
+   "text": "Đúng. Cách giải thích được chấp nhận rộng rãi nhất gọi là thuyết thủy động học. Khi có kích thích lạnh, ngọt, thổi hơi, dịch trong ống ngà dịch chuyển rất nhanh. Sự dịch chuyển đó kích hoạt đầu tận thần kinh ở rìa tủy, và ta thấy buốt. Một chi tiết thú vị: mật độ ống ngà không đều. Soi dưới kính hiển vi điện tử, gần tủy có khoảng bốn mươi lăm nghìn ống trên mỗi mi-li-mét vuông, còn gần men chỉ khoảng hai mươi nghìn. Ống ngà gần tủy cũng to hơn."
   },
   {
    "sp": "B",
@@ -315,8 +315,8 @@
   },
   {
    "sp": "A",
-   "say": "Dưới đáy rãnh là biểu mô bám dính, dán vào mặt răng, rồi tới một dải mô liên kết bám vào cement, rồi mới tới mào xương ổ răng. Nghiên cứu kinh điển của Gargiulo và cộng sự năm 1961 đo được tổng chiều cao hai lớp này khoảng hai mi-li-mét. Giới lâm sàng gọi đó là khoảng sinh học. Khi làm mão răng, nếu bờ mão đặt quá sâu, xâm phạm khoảng này, lợi sẽ viêm kéo dài hoặc xương tiêu đi. Ta sẽ gặp lại ở tập sửa soạn cùi răng làm mão.",
-   "text": "Dưới đáy rãnh là biểu mô bám dính, dán vào mặt răng, rồi tới một dải mô liên kết bám vào cement, rồi mới tới mào xương ổ răng. Nghiên cứu kinh điển của Gargiulo và cộng sự năm 1961 đo được tổng chiều cao hai lớp này khoảng hai mi-li-mét. Giới lâm sàng gọi đó là khoảng sinh học. Khi làm mão răng, nếu bờ mão đặt quá sâu, xâm phạm khoảng này, lợi sẽ viêm kéo dài hoặc xương tiêu đi. Ta sẽ gặp lại ở tập sửa soạn cùi răng làm mão."
+   "say": "Dưới đáy rãnh là biểu mô bám dính, dán vào mặt răng, rồi tới một dải mô liên kết bám vào cement, rồi mới tới mào xương ổ răng. Các phép đo kinh điển cho thấy tổng chiều cao hai lớp này khoảng hai mi-li-mét. Giới lâm sàng gọi đó là khoảng sinh học. Khi làm mão răng, nếu bờ mão đặt quá sâu, xâm phạm khoảng này, lợi sẽ viêm kéo dài hoặc xương tiêu đi. Ta sẽ gặp lại ở tập sửa soạn cùi răng làm mão.",
+   "text": "Dưới đáy rãnh là biểu mô bám dính, dán vào mặt răng, rồi tới một dải mô liên kết bám vào cement, rồi mới tới mào xương ổ răng. Các phép đo kinh điển cho thấy tổng chiều cao hai lớp này khoảng hai mi-li-mét. Giới lâm sàng gọi đó là khoảng sinh học. Khi làm mão răng, nếu bờ mão đặt quá sâu, xâm phạm khoảng này, lợi sẽ viêm kéo dài hoặc xương tiêu đi. Ta sẽ gặp lại ở tập sửa soạn cùi răng làm mão."
   },
   {
    "sp": "B",
@@ -333,37 +333,37 @@
   {
    "q": "Vì sao men răng bị sâu thủng không tự lành?",
    "opts": [
-    "Men không có tế bào, tế bào tạo men mất đi sau khi răng mọc",
     "Men có quá ít khoáng chất",
-    "Men không có collagen nên giòn",
-    "Men không tiếp xúc với nước bọt"
+    "Men không có tế bào, tế bào tạo men mất đi sau khi răng mọc",
+    "Men không tiếp xúc với nước bọt",
+    "Men không có collagen nên giòn"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Men chỉ tái khoáng được ở bề mặt khi tổn thương rất sớm; mất chất thì không mọc lại.",
    "turn": 6
   },
   {
    "q": "Thành phần nào giúp ngà dẻo hơn men?",
    "opts": [
-    "Collagen",
     "Hydroxyapatite",
+    "Collagen",
     "Fluor",
     "Trụ men"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Ngà có khoảng 20% chất hữu cơ, chủ yếu là collagen, nên đỡ được lớp men giòn phía trên.",
    "turn": 8
   },
   {
-   "q": "Theo thuyết thủy động học, ê buốt khi lộ ngà do đâu?",
+   "q": "Theo thuyết thủy động học, vì sao lộ ngà gây ê buốt?",
    "opts": [
-    "Dịch trong ống ngà dịch chuyển nhanh, kích hoạt đầu tận thần kinh ở rìa tủy",
     "Men bị mỏng đi",
-    "Cement bị tiêu",
-    "Dây chằng quanh răng bị giãn"
+    "Dây chằng quanh răng bị giãn",
+    "Dịch trong ống ngà dịch chuyển nhanh, kích hoạt đầu tận thần kinh ở rìa tủy",
+    "Cement bị tiêu"
    ],
-   "a": 0,
-   "why": "Thuyết của Brännström: kích thích làm dịch ống ngà dịch chuyển, kích hoạt thần kinh ở rìa tủy.",
+   "a": 2,
+   "why": "Kích thích làm dịch trong ống ngà dịch chuyển, kích hoạt đầu tận thần kinh ở rìa tủy.",
    "turn": 12
   },
   {
@@ -371,8 +371,8 @@
    "opts": [
     "Trước lỗ chóp khoảng nửa tới một mi-li-mét",
     "Đúng tại lỗ chóp",
-    "Ở miệng ống tủy",
-    "Ở đường nối men – cement"
+    "Ở đường nối men – cement",
+    "Ở miệng ống tủy"
    ],
    "a": 0,
    "why": "Đây là chỗ hẹp nhất của ống tủy gần chóp, mốc dừng dụng cụ và vật liệu trám bít.",
@@ -381,38 +381,50 @@
   {
    "q": "Kiểu đường nối men – cement nào làm răng dễ ê buốt cổ khi lợi co?",
    "opts": [
+    "Cả ba kiểu như nhau",
     "Men và cement không gặp nhau, để lộ ngà",
-    "Cement phủ lên men",
     "Men và cement đối đầu",
-    "Cả ba kiểu như nhau"
+    "Cement phủ lên men"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Khoảng 10% răng có khe hở lộ ngà giữa men và cement.",
    "turn": 24
   },
   {
    "q": "Điều gì implant KHÔNG có so với răng thật?",
    "opts": [
-    "Dây chằng quanh răng — bộ giảm chấn và cảm biến lực",
-    "Xương ổ răng bao quanh",
     "Phần nhô lên trong miệng",
-    "Khả năng chịu lực nhai"
+    "Dây chằng quanh răng — bộ giảm chấn và cảm biến lực",
+    "Khả năng chịu lực nhai",
+    "Xương ổ răng bao quanh"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Implant dính trực tiếp vào xương, không có dây chằng quanh răng.",
    "turn": 28
   },
   {
-   "q": "Khoảng sinh học (theo Gargiulo 1961) cao khoảng bao nhiêu và vì sao quan trọng?",
+   "q": "Khoảng sinh học cao khoảng bao nhiêu và vì sao quan trọng?",
    "opts": [
-    "Khoảng 2 mi-li-mét; bờ mão xâm phạm vào sẽ gây viêm lợi hoặc tiêu xương",
-    "Khoảng 5 mi-li-mét; quyết định chiều dài chân răng",
     "Khoảng 0,2 mi-li-mét; là bề rộng dây chằng",
-    "Khoảng 3 mi-li-mét; là độ sâu rãnh lợi bệnh lý"
+    "Khoảng 3 mi-li-mét; là độ sâu rãnh lợi bệnh lý",
+    "Khoảng 5 mi-li-mét; quyết định chiều dài chân răng",
+    "Khoảng 2 mi-li-mét; bờ mão xâm phạm vào sẽ gây viêm lợi hoặc tiêu xương"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Biểu mô bám dính và mô liên kết trên mào xương khoảng 2 mm; không nên đặt bờ phục hình xâm phạm vùng này.",
    "turn": 34
+  },
+  {
+   "q": "Mô quanh răng gồm những thành phần nào?",
+   "opts": [
+    "Lợi, men răng, tủy răng, xương hàm",
+    "Lợi, dây chằng quanh răng, cement chân răng, xương ổ răng",
+    "Dây chằng, ngà răng, lợi, nước bọt",
+    "Men, ngà, tủy, cement"
+   ],
+   "a": 1,
+   "why": "Cement vừa thuộc răng vừa thuộc mô quanh răng vì là chỗ neo của dây chằng.",
+   "turn": 26
   }
  ],
  "fictional": false

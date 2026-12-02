@@ -246,7 +246,7 @@ export const GRIT = {
 /* ── GIẢNG ĐƯỜNG MMH (02/12/2026, người dùng yêu cầu): podcast HỌC THUẬT TIẾNG VIỆT, 2 series riêng — Nhãn khoa (thứ Tư) · Nha khoa (Chủ nhật).
    Giảng sâu theo chuỗi (giải phẫu → bệnh học → chẩn đoán → thủ thuật điều trị → kỹ thuật mới), nguồn chính thống: văn bản Bộ Y tế (hướng dẫn chẩn đoán điều trị,
    quy trình kỹ thuật, danh mục kỹ thuật), giáo trình, hướng dẫn hội chuyên ngành, nghiên cứu quan trọng; thuật ngữ chuẩn (glossary MMH Library).
-   Mỗi tập một cách trình bày khác tập trước của cùng series (FORMATS). Viết theo ACADEMY.md, kho bài data/acad/bank, lịch tools/acad.mjs.
+   Mỗi tập một cách trình bày khác tập trước của cùng series (FORMATS). 02/12/2026 (lần 2): app tách nhánh Tiếng Anh / Tiếng Việt; thêm series Sản phẩm MANI (thứ Sáu); giảng dễ hiểu, ít dẫn nghiên cứu; mỗi tập + mỗi chặng có bài kiểm tra chuyên môn phải đạt ≥ 80%. Viết theo ACADEMY.md, kho bài data/acad/bank, lịch tools/acad.mjs.
    Giọng: ElevenLabs giọng người Việt (đã có trong thư viện giọng của tài khoản), dự phòng Microsoft vi-VN. ── */
 export const ACAD = {
   id: 'acad', name: 'Giảng đường MMH', en: 'MMH Lecture Hall', color: '#1F4D5C', lang: 'vi', rate: '-2%',
@@ -261,6 +261,15 @@ export const ACAD = {
           bio: 'Bác sĩ nhãn khoa, giảng viên lâu năm. Giọng trầm ấm, nói chậm, chắc; luôn đi từ cấu trúc tới chức năng rồi mới tới bệnh; hay dùng hình ảnh đời thường ("góc tiền phòng giống cống thoát nước ở chân tường"); nêu rõ nguồn khi đưa con số.' },
         { id: 'B', name: 'Phong', voice: 'vi-VN-NamMinhNeural', el: '6adFm46eyy74snVn6YrT', role: 'Học viên',
           bio: 'Trình dược viên nhãn khoa trẻ. Hỏi đúng câu người nghe đang thắc mắc, tóm lại bằng lời của mình để giảng viên sửa, kể điều bác sĩ hay nói khi đi bệnh viện.' }],
+    },
+    mani: {
+      id: 'mani', name: 'Sản phẩm MANI', short: 'Sản phẩm MANI', en: 'MANI products', day: 5, dayVi: 'Thứ Sáu', color: '#A33A2F',
+      desc: 'MANI là ai, công nghệ lõi, từng dòng sản phẩm nhãn khoa – nha khoa – ngoại khoa, dùng ở bước nào của thủ thuật, khách hàng là ai và cần gì.',
+      hosts: [
+        { id: 'A', name: 'Chị Thư', voice: 'vi-VN-HoaiMyNeural', el: 'oB9QqBbxmU7RU9GCcDiS', role: 'Chuyên viên sản phẩm',
+          bio: 'Chuyên viên sản phẩm, thuộc catalogue như lòng bàn tay nhưng luôn bắt đầu từ việc bác sĩ cần gì; nói rõ ràng, có số liệu từ tài liệu hãng, không nói quá.' },
+        { id: 'B', name: 'Đức', voice: 'vi-VN-NamMinhNeural', el: 'XBDAUT8ybuJTTCoOLSUj', role: 'Trình dược viên',
+          bio: 'Trình dược viên đi bệnh viện và phòng khám hằng ngày; hỏi những câu khách hàng hay hỏi, thử nói lại thông điệp bằng lời của mình.' }],
     },
     nha: {
       id: 'nha', name: 'Nha khoa chuyên sâu', short: 'Nha khoa', en: 'Dentistry in depth', day: 0, dayVi: 'Chủ nhật', color: '#8C5A1F',
@@ -281,6 +290,6 @@ export const ACAD_FORMATS = {
   'phan-biet':{ vi: 'Phân biệt', d: 'Đặt 2–3 thứ dễ nhầm cạnh nhau, so theo từng tiêu chí, kết bằng mẹo nhớ.' },
   'hoi-dap':  { vi: 'Hỏi nhanh – đáp gọn', d: 'Học viên hỏi 10–14 câu ngắn, giảng viên trả lời gọn, có câu hỏi "bẫy".' },
   'thuat-ngu':{ vi: 'Giải mã thuật ngữ', d: 'Đi qua các thuật ngữ chuẩn của chuyên đề: tên Bộ Y tế, gốc Hán Việt / Latinh, tên tiếng Anh, cách dùng đúng – sai.' },
-  'nghien-cuu':{ vi: 'Đọc một nghiên cứu', d: 'Mổ xẻ một nghiên cứu quan trọng: câu hỏi, thiết kế, kết quả chính, giới hạn, ý nghĩa lâm sàng.' },
+  'cap-nhat': { vi: 'Có gì mới', d: 'Một kỹ thuật, vật liệu hay cách làm mới: là gì, khác cách cũ ở đâu, lợi ích, giới hạn — nói dễ hiểu, không đi sâu số liệu nghiên cứu.' },
   'on-tap':   { vi: 'Ôn tập chặng', d: 'Cuối mỗi chặng: nối các tập lại thành một bản đồ, kèm câu đố tình huống.' },
 };

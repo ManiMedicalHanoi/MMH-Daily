@@ -1,0 +1,362 @@
+{
+ "slug": "mani-02-dao-nhan-khoa",
+ "series": "mani",
+ "order": 2,
+ "module": {
+  "id": "mani-nhan",
+  "name": "Chặng 1 · MANI và dòng nhãn khoa",
+  "part": 2,
+  "of": 7
+ },
+ "format": "thuat-ngu",
+ "title": "Dao phẫu thuật nhãn khoa MANI: lưỡi dao sắc từ đâu",
+ "intro": "Đi qua từng thuật ngữ trên catalogue dao phẫu thuật nhãn khoa MANI: thép không gỉ bó sợi cứng, cạnh cắt mài ngang, mặt vát MANI, xử lý chống chói — rồi chín nhóm dao theo màu cán và những ký hiệu MK, SH, SK, AB.",
+ "goals": [
+  "Giải thích bốn công nghệ làm nên độ sắc và độ ổn định của dao nhãn khoa MANI bằng lời dễ hiểu.",
+  "Gọi đúng tên chín nhóm dao theo catalogue tiếng Việt và ứng dụng chính của từng nhóm.",
+  "Đọc được các ký hiệu trong mã dao: số chỉ bề rộng hoặc góc, MK, SH, SK, AB.",
+  "Nắm các thông tin bắt buộc khi tư vấn: vô trùng, dùng một lần, hạn dùng, cách cầm lấy dao."
+ ],
+ "key": [
+  "Độ sắc của dao MANI đến từ ba thứ: thép không gỉ bó sợi cứng (lưỡi dao rạch chỉ dày 0,14 mi-li-mét), cạnh cắt mài ngang và mặt vát MANI đã được cấp bằng sáng chế.",
+  "Xử lý chống chói làm mờ mọi phần của dao trừ mép cắt và mặt sau, để ánh đèn hiển vi không lóa mà lưỡi vẫn sắc.",
+  "Chín nhóm dao, nhận biết bằng màu cán: dao thẳng hồng, dao rạch đỏ, dao tạo cổng bên xanh dương nhạt, dao MVR xanh lá, dao lưỡi liềm vàng, dao rạch R xanh dương, dao golf nâu, dao LRI và dao tạo rãnh trắng."
+ ],
+ "terms": [
+  {
+   "vi": "thép không gỉ bó sợi cứng",
+   "en": "hard fiber stainless steel (austenite)",
+   "note": "Thép austenit do MANI tự phát triển, kéo và ép nguội thành cấu trúc sợi: lưỡi rất mỏng mà vẫn cứng cáp.",
+   "said": true
+  },
+  {
+   "vi": "cạnh cắt mài ngang",
+   "en": "crosslapped edge",
+   "note": "Hướng mài vuông góc với cạnh lưỡi; cạnh sắc, vết cắt đồng đều.",
+   "said": true
+  },
+  {
+   "vi": "mặt vát MANI",
+   "en": "MANI bevel (patented)",
+   "note": "Lưỡi mài hơi lệch từ mặt sau, vát hai mặt không đối xứng; sắc, ổn định khi rạch, giúp vết rạch tự đóng.",
+   "said": true
+  },
+  {
+   "vi": "xử lý chống chói",
+   "en": "non-glare treatment (patented)",
+   "note": "Làm mờ bề mặt trừ mép cắt và mặt sau; giảm phản xạ ánh sáng dưới kính hiển vi.",
+   "said": true
+  },
+  {
+   "vi": "dao rạch",
+   "en": "slit knife (MSL)",
+   "note": "Cán đỏ, góc gập 45°; rạch giác mạc, củng mạc. Số trong mã là bề rộng lưỡi: MSL24 = 2,4 mi-li-mét.",
+   "said": true
+  },
+  {
+   "vi": "dao tạo cổng bên",
+   "en": "side port knife (MSP)",
+   "note": "Cán xanh dương nhạt; tạo đường rạch phụ (cổng bên).",
+   "said": true
+  },
+  {
+   "vi": "dao lưỡi liềm",
+   "en": "crescent knife (MCU, MCD, MCS, MCB)",
+   "note": "Cán vàng; tạo đường hầm củng mạc, vạt củng mạc.",
+   "said": true
+  },
+  {
+   "vi": "dao golf",
+   "en": "golf / scleral knife (MGL)",
+   "note": "Cán nâu; tạo vạt củng mạc, cắt mộng thịt; có mặt dẫn hướng giúp không ăn sâu.",
+   "said": true
+  },
+  {
+   "vi": "dao tạo rãnh",
+   "en": "depth knife (MDP)",
+   "note": "Cán trắng; rạch rãnh củng mạc đúng độ sâu cố định.",
+   "said": true
+  },
+  {
+   "vi": "dao an toàn",
+   "en": "safety knife (SK)",
+   "note": "Có nắp chắn trượt bảo vệ lưỡi; giảm nguy cơ đứt tay cho người mổ, điều dưỡng.",
+   "said": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "mmh",
+   "t": "MANI / MMH — Catalogue dao phẫu thuật nhãn khoa (bản tiếng Việt MMH, 2025) và Ophthalmic Knife Catalog (MANI S0030)",
+   "url": ""
+  },
+  {
+   "kind": "mmh",
+   "t": "MANI — Hướng dẫn sử dụng dao phẫu thuật nhãn khoa (IFU Version 10, 22/01/2025) và technical sheet các dòng MST, MSL, MCU, MLR, MGL (09/2025)",
+   "url": ""
+  },
+  {
+   "kind": "mmh",
+   "t": "MANI QA — Thư xác nhận đặc tính chống chói (29/08/2025): tỷ lệ phản xạ ≤ 6,5%",
+   "url": ""
+  },
+  {
+   "kind": "mmh",
+   "t": "Bằng sáng chế MANI công bố: US 8,328,832 B2 (thép bó sợi cứng), US 11,304,849 B2 (mặt vát, vết rạch tự đóng), US 7,648,516 B2 (chống chói), EP 2 140 820 B1 (dao golf) — bản dịch trong MMH Library",
+   "url": ""
+  },
+  {
+   "kind": "guide",
+   "t": "Bộ Y tế — Hướng dẫn quy trình kỹ thuật chuyên ngành Mắt (Quyết định 3906/QĐ-BYT, 2012): các bước rạch giác mạc, đường hầm củng mạc, vạt củng mạc",
+   "url": "https://luatvietnam.vn/y-te/quyet-dinh-3906-qd-byt-bo-y-te-74296-d1.html"
+  }
+ ],
+ "next": "Tập 3 · Từng bước thủ thuật: chọn dao theo từng bước mổ Phaco và mổ glôcôm — cổng bên, đường rạch chính, mở rộng vết mổ, vạt củng mạc.",
+ "words": 1534,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "Tập trước tôi hứa sẽ cầm một con dao nhãn khoa lên và hỏi: vì sao nó sắc. Hôm nay ta làm đúng như vậy, theo kiểu giải mã từng thuật ngữ in trên catalogue. Đức, em mở catalogue dao MANI ra, dòng đầu tiên ở phần công nghệ ghi gì?",
+   "text": "Tập trước tôi hứa sẽ cầm một con dao nhãn khoa lên và hỏi: vì sao nó sắc. Hôm nay ta làm đúng như vậy, theo kiểu giải mã từng thuật ngữ in trên catalogue. Đức, em mở catalogue dao MANI ra, dòng đầu tiên ở phần công nghệ ghi gì?"
+  },
+  {
+   "sp": "B",
+   "say": "Em đọc nhé: thép không gỉ bó sợi cứng austenite độc quyền MANI. Nghe rất kêu nhưng nói thật em chưa giải thích được cho bác sĩ.",
+   "text": "Em đọc nhé: thép không gỉ bó sợi cứng austenite độc quyền MANI. Nghe rất kêu nhưng nói thật em chưa giải thích được cho bác sĩ."
+  },
+  {
+   "sp": "A",
+   "say": "[chuckles] Ta tách từng chữ. Thép không gỉ austenit là một họ thép không gỉ có niken và crôm, không bị gỉ, dùng nhiều trong y tế. Chữ quan trọng là bó sợi cứng. MANI không đúc lưỡi dao từ một khối thép. MANI kéo và ép nguội sợi thép rất mạnh, đến mức cấu trúc bên trong thép xếp thành những thớ dài như bó sợi. Nhớ lại tập trước: công nghệ lõi của MANI là gia công sợi thép, bắt đầu từ cây kim. Dao nhãn khoa chính là con đẻ của công nghệ đó.",
+   "text": "Ta tách từng chữ. Thép không gỉ austenit là một họ thép không gỉ có niken và crôm, không bị gỉ, dùng nhiều trong y tế. Chữ quan trọng là bó sợi cứng. MANI không đúc lưỡi dao từ một khối thép. MANI kéo và ép nguội sợi thép rất mạnh, đến mức cấu trúc bên trong thép xếp thành những thớ dài như bó sợi. Nhớ lại tập trước: công nghệ lõi của MANI là gia công sợi thép, bắt đầu từ cây kim. Dao nhãn khoa chính là con đẻ của công nghệ đó."
+  },
+  {
+   "sp": "B",
+   "say": "Thớ thép như bó sợi thì có lợi gì ạ?",
+   "text": "Thớ thép như bó sợi thì có lợi gì ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Thép vừa cứng vừa dai. Nhờ vậy lưỡi có thể làm rất mỏng mà mũi dao không bị cong hay mẻ. Theo catalogue, lưỡi dao rạch và dao lưỡi liềm MANI chỉ dày không phẩy mười bốn mi-li-mét. Lưỡi mỏng thì đi vào mô nhẹ hơn, ít đẩy ép mô hơn. Hướng dẫn sử dụng ghi độ cứng lưỡi từ năm trăm Vickers trở lên. Em không cần nhớ đơn vị, chỉ cần nhớ: mỏng mà cứng.",
+   "text": "Thép vừa cứng vừa dai. Nhờ vậy lưỡi có thể làm rất mỏng mà mũi dao không bị cong hay mẻ. Theo catalogue, lưỡi dao rạch và dao lưỡi liềm MANI chỉ dày không phẩy mười bốn mi-li-mét. Lưỡi mỏng thì đi vào mô nhẹ hơn, ít đẩy ép mô hơn. Hướng dẫn sử dụng ghi độ cứng lưỡi từ năm trăm Vickers trở lên. Em không cần nhớ đơn vị, chỉ cần nhớ: mỏng mà cứng."
+  },
+  {
+   "sp": "B",
+   "say": "Mỏng mà cứng. Thuật ngữ thứ hai là cạnh cắt mài ngang.",
+   "text": "Mỏng mà cứng. Thuật ngữ thứ hai là cạnh cắt mài ngang."
+  },
+  {
+   "sp": "A",
+   "say": "Hình dung em mài một con dao làm bếp. Thường người ta mài dọc theo cạnh. Cạnh cắt mài ngang nghĩa là hướng mài vuông góc với cạnh lưỡi. Những vệt mài cực nhỏ chạy ngang ra mép lưỡi, tạo một cạnh cắt rất đều. Kết quả theo catalogue là sắc bén và vết cắt đồng đều. Trong mổ mắt, vết rạch giác mạc chỉ hơn hai mi-li-mét, nên một mép cắt đều quyết định vết rạch có gọn hay không.",
+   "text": "Hình dung em mài một con dao làm bếp. Thường người ta mài dọc theo cạnh. Cạnh cắt mài ngang nghĩa là hướng mài vuông góc với cạnh lưỡi. Những vệt mài cực nhỏ chạy ngang ra mép lưỡi, tạo một cạnh cắt rất đều. Kết quả theo catalogue là sắc bén và vết cắt đồng đều. Trong mổ mắt, vết rạch giác mạc chỉ hơn hai mi-li-mét, nên một mép cắt đều quyết định vết rạch có gọn hay không."
+  },
+  {
+   "sp": "B",
+   "say": "Thứ ba là mặt vát MANI, có ghi đã được cấp bằng sáng chế.",
+   "text": "Thứ ba là mặt vát MANI, có ghi đã được cấp bằng sáng chế."
+  },
+  {
+   "sp": "A",
+   "say": "Đây là điểm em nên nói kỹ với bác sĩ phẫu thuật Phaco. Mặt vát là phần lưỡi được mài nghiêng để tạo cạnh sắc. Nhiều dao chỉ vát một mặt, hoặc vát hai mặt đối xứng. Mặt vát MANI mài hơi lệch từ mặt sau, tức hai mặt vát không đối xứng. Bằng sáng chế của MANI mô tả tỷ lệ góc vát ở mũi khác với ở hai cạnh bên. Nói đơn giản: mũi dao đi thẳng vào mô, còn hai cạnh hơi chìm xuống, tạo một đường rạch giống hình cung. Vết rạch kiểu đó khép lại tốt hơn khi rút dao ra.",
+   "text": "Đây là điểm em nên nói kỹ với bác sĩ phẫu thuật Phaco. Mặt vát là phần lưỡi được mài nghiêng để tạo cạnh sắc. Nhiều dao chỉ vát một mặt, hoặc vát hai mặt đối xứng. Mặt vát MANI mài hơi lệch từ mặt sau, tức hai mặt vát không đối xứng. Bằng sáng chế của MANI mô tả tỷ lệ góc vát ở mũi khác với ở hai cạnh bên. Nói đơn giản: mũi dao đi thẳng vào mô, còn hai cạnh hơi chìm xuống, tạo một đường rạch giống hình cung. Vết rạch kiểu đó khép lại tốt hơn khi rút dao ra."
+  },
+  {
+   "sp": "B",
+   "say": "Vết rạch tự đóng, đúng không chị? Bác sĩ Phaco rất quan tâm chuyện này.",
+   "text": "Vết rạch tự đóng, đúng không chị? Bác sĩ Phaco rất quan tâm chuyện này."
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Đúng. Vết rạch giác mạc trong mổ Phaco thường không khâu, nó phải tự kín nhờ áp lực bên trong mắt. Vết rạch tự đóng tốt giúp tiền phòng ổn định và hạn chế rò. Đó là lý do bác sĩ quan tâm tới hình dạng mặt vát. Tuy nhiên nhớ cách nói: đây là thiết kế được bảo hộ bằng sáng chế và mô tả trong tài liệu hãng; kết quả trên từng ca còn phụ thuộc tay nghề và kỹ thuật rạch.",
+   "text": "Đúng. Vết rạch giác mạc trong mổ Phaco thường không khâu, nó phải tự kín nhờ áp lực bên trong mắt. Vết rạch tự đóng tốt giúp tiền phòng ổn định và hạn chế rò. Đó là lý do bác sĩ quan tâm tới hình dạng mặt vát. Tuy nhiên nhớ cách nói: đây là thiết kế được bảo hộ bằng sáng chế và mô tả trong tài liệu hãng; kết quả trên từng ca còn phụ thuộc tay nghề và kỹ thuật rạch."
+  },
+  {
+   "sp": "B",
+   "say": "Thuật ngữ thứ tư: xử lý chống chói. Cái này em đoán được, để dao không lóa đèn.",
+   "text": "Thuật ngữ thứ tư: xử lý chống chói. Cái này em đoán được, để dao không lóa đèn."
+  },
+  {
+   "sp": "A",
+   "say": "Đúng một nửa. Dưới kính hiển vi phẫu thuật, đèn rất sáng. Lưỡi thép bóng sẽ phản xạ ánh sáng thẳng vào mắt phẫu thuật viên, làm khó nhìn đúng lúc cần chính xác nhất. MANI làm mờ bề mặt dao. Nửa còn lại mới là điểm tinh tế: MANI làm mờ mọi phần của dao trừ mép cắt và mặt sau. Vì nếu làm mờ cả mép cắt thì mất độ sắc, còn mặt sau nhẵn thì ít ma sát hơn khi đi vào mô. Thư xác nhận của bộ phận chất lượng MANI ghi tỷ lệ phản xạ ở phần chống chói được kiểm soát không quá sáu phẩy năm phần trăm.",
+   "text": "Đúng một nửa. Dưới kính hiển vi phẫu thuật, đèn rất sáng. Lưỡi thép bóng sẽ phản xạ ánh sáng thẳng vào mắt phẫu thuật viên, làm khó nhìn đúng lúc cần chính xác nhất. MANI làm mờ bề mặt dao. Nửa còn lại mới là điểm tinh tế: MANI làm mờ mọi phần của dao trừ mép cắt và mặt sau. Vì nếu làm mờ cả mép cắt thì mất độ sắc, còn mặt sau nhẵn thì ít ma sát hơn khi đi vào mô. Thư xác nhận của bộ phận chất lượng MANI ghi tỷ lệ phản xạ ở phần chống chói được kiểm soát không quá sáu phẩy năm phần trăm."
+  },
+  {
+   "sp": "B",
+   "say": "Em tóm bốn công nghệ: thép bó sợi cứng cho lưỡi mỏng mà cứng; cạnh mài ngang cho vết cắt đều; mặt vát MANI giúp vết rạch tự đóng; chống chói giúp không lóa mà vẫn sắc.",
+   "text": "Em tóm bốn công nghệ: thép bó sợi cứng cho lưỡi mỏng mà cứng; cạnh mài ngang cho vết cắt đều; mặt vát MANI giúp vết rạch tự đóng; chống chói giúp không lóa mà vẫn sắc."
+  },
+  {
+   "sp": "A",
+   "say": "Rất gọn. Catalogue gói lại thành một câu: cạnh cắt mài ngang và mặt vát MANI mang lại độ sắc vượt trội. Một điểm nữa ít người để ý: phần lớn dao được phủ silicone để giảm ma sát khi xuyên mô, trừ dao golf và dao có nắp chắn.",
+   "text": "Rất gọn. Catalogue gói lại thành một câu: cạnh cắt mài ngang và mặt vát MANI mang lại độ sắc vượt trội. Một điểm nữa ít người để ý: phần lớn dao được phủ silicone để giảm ma sát khi xuyên mô, trừ dao golf và dao có nắp chắn."
+  },
+  {
+   "sp": "B",
+   "say": "Giờ tới chín nhóm dao. Em nhìn catalogue thấy rất nhiều mã, rối quá.",
+   "text": "Giờ tới chín nhóm dao. Em nhìn catalogue thấy rất nhiều mã, rối quá."
+  },
+  {
+   "sp": "A",
+   "say": "Mẹo là nhớ theo màu cán, vì MANI mã hóa màu theo hình dạng lưỡi. Ta đi lần lượt. Một, dao thẳng, mã MST, cán hồng: lưỡi thẳng, dùng rạch rãnh củng mạc, rạch đường mổ phụ. Số trong mã là góc đầu lưỡi, ví dụ MST15 là mười lăm độ. Hai, dao rạch, mã MSL, cán đỏ, lưỡi gập bốn mươi lăm độ: rạch giác mạc, rạch củng mạc. Số trong mã là bề rộng lưỡi, MSL24 là hai phẩy bốn mi-li-mét. Ba, dao tạo cổng bên, mã MSP, cán xanh dương nhạt.",
+   "text": "Mẹo là nhớ theo màu cán, vì MANI mã hóa màu theo hình dạng lưỡi. Ta đi lần lượt. Một, dao thẳng, mã MST, cán hồng: lưỡi thẳng, dùng rạch rãnh củng mạc, rạch đường mổ phụ. Số trong mã là góc đầu lưỡi, ví dụ MST15 là mười lăm độ. Hai, dao rạch, mã MSL, cán đỏ, lưỡi gập bốn mươi lăm độ: rạch giác mạc, rạch củng mạc. Số trong mã là bề rộng lưỡi, MSL24 là hai phẩy bốn mi-li-mét. Ba, dao tạo cổng bên, mã MSP, cán xanh dương nhạt."
+  },
+  {
+   "sp": "B",
+   "say": "Em đang ghi. Tiếp đi chị.",
+   "text": "Em đang ghi. Tiếp đi chị."
+  },
+  {
+   "sp": "A",
+   "say": "Bốn, dao MVR và dao tạo cổng, cán xanh lá: tạo cổng bên, cổng củng mạc. Năm, dao lưỡi liềm, mã bắt đầu bằng MC, cán vàng: tạo đường hầm củng mạc, vạt củng mạc. Sáu, dao rạch R, mã MRS, cán xanh dương: mở rộng vết mổ để đặt thủy tinh thể nhân tạo. Bảy, dao golf, mã MGL, cán nâu: tạo vạt củng mạc, cắt mộng thịt; dao golf có mặt dẫn hướng giúp lưỡi sắc mà không ăn sâu vào mô. Tám, dao LRI, mã MLR, cán trắng: rạch thư giãn vùng rìa giác mạc để giảm loạn thị. Chín, dao tạo rãnh, mã MDP, cũng cán trắng: rạch rãnh củng mạc đúng độ sâu cố định, ví dụ MDP30 là ba trăm micro mét.",
+   "text": "Bốn, dao MVR và dao tạo cổng, cán xanh lá: tạo cổng bên, cổng củng mạc. Năm, dao lưỡi liềm, mã bắt đầu bằng MC, cán vàng: tạo đường hầm củng mạc, vạt củng mạc. Sáu, dao rạch R, mã MRS, cán xanh dương: mở rộng vết mổ để đặt thủy tinh thể nhân tạo. Bảy, dao golf, mã MGL, cán nâu: tạo vạt củng mạc, cắt mộng thịt; dao golf có mặt dẫn hướng giúp lưỡi sắc mà không ăn sâu vào mô. Tám, dao LRI, mã MLR, cán trắng: rạch thư giãn vùng rìa giác mạc để giảm loạn thị. Chín, dao tạo rãnh, mã MDP, cũng cán trắng: rạch rãnh củng mạc đúng độ sâu cố định, ví dụ MDP30 là ba trăm micro mét."
+  },
+  {
+   "sp": "B",
+   "say": "Hai nhóm cán trắng thì phân biệt thế nào ạ?",
+   "text": "Hai nhóm cán trắng thì phân biệt thế nào ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Nhìn mã và hình lưỡi: MLR là dao LRI cho giác mạc, MDP là dao tạo rãnh cho củng mạc. Còn khi tư vấn, nói theo bước mổ là không bao giờ lẫn.",
+   "text": "Nhìn mã và hình lưỡi: MLR là dao LRI cho giác mạc, MDP là dao tạo rãnh cho củng mạc. Còn khi tư vấn, nói theo bước mổ là không bao giờ lẫn."
+  },
+  {
+   "sp": "B",
+   "say": "Còn các chữ đuôi trong mã như MK, SH, SK, AB thì sao chị?",
+   "text": "Còn các chữ đuôi trong mã như MK, SH, SK, AB thì sao chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Bốn đuôi này đáng nhớ. MK nghĩa là có vạch: ví dụ dao thẳng MST15MK có hai vạch một mi-li-mét và một phẩy hai mi-li-mét trên lưỡi, làm mốc bề rộng khi tạo cổng bên. SH là đầu ngắn: dao rạch MSL24SH có phần gập ngắn hơn mẫu thường hai mi-li-mét, hợp với người bệnh hốc mắt sâu hoặc khe mi hẹp, ít vướng panh mi; trên lưỡi có vạch ở một phẩy năm và hai mi-li-mét. SK là dao an toàn, có nắp chắn trượt che lưỡi. AB là dao rạch cong, lưỡi ba chiều, thiết kế cho đường rạch giác mạc khi dùng súng bơm thủy tinh thể nhân tạo.",
+   "text": "Bốn đuôi này đáng nhớ. MK nghĩa là có vạch: ví dụ dao thẳng MST15MK có hai vạch một mi-li-mét và một phẩy hai mi-li-mét trên lưỡi, làm mốc bề rộng khi tạo cổng bên. SH là đầu ngắn: dao rạch MSL24SH có phần gập ngắn hơn mẫu thường hai mi-li-mét, hợp với người bệnh hốc mắt sâu hoặc khe mi hẹp, ít vướng panh mi; trên lưỡi có vạch ở một phẩy năm và hai mi-li-mét. SK là dao an toàn, có nắp chắn trượt che lưỡi. AB là dao rạch cong, lưỡi ba chiều, thiết kế cho đường rạch giác mạc khi dùng súng bơm thủy tinh thể nhân tạo."
+  },
+  {
+   "sp": "B",
+   "say": "Dao rạch cong AB có lưu ý gì khi tư vấn không ạ?",
+   "text": "Dao rạch cong AB có lưu ý gì khi tư vấn không ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Có hai lưu ý quan trọng trong tài liệu hãng. Thứ nhất, vết rạch của dao cong không mở rộng thêm được sau khi rạch, nên phải chọn đúng cỡ ngay từ đầu, khớp với súng bơm thủy tinh thể đang dùng. Catalogue có ví dụ: đang dùng dao rạch MSL24 thì chọn MSL25AB. Thứ hai, vị trí rạch khác dao phẳng, cần đặt lùi vào phía giác mạc một chút để mép lưỡi không vướng kết mạc. Vì vậy catalogue khuyên bác sĩ thử trong phòng thực hành ướt trước khi dùng trên người bệnh.",
+   "text": "Có hai lưu ý quan trọng trong tài liệu hãng. Thứ nhất, vết rạch của dao cong không mở rộng thêm được sau khi rạch, nên phải chọn đúng cỡ ngay từ đầu, khớp với súng bơm thủy tinh thể đang dùng. Catalogue có ví dụ: đang dùng dao rạch MSL24 thì chọn MSL25AB. Thứ hai, vị trí rạch khác dao phẳng, cần đặt lùi vào phía giác mạc một chút để mép lưỡi không vướng kết mạc. Vì vậy catalogue khuyên bác sĩ thử trong phòng thực hành ướt trước khi dùng trên người bệnh."
+  },
+  {
+   "sp": "B",
+   "say": "Phần cuối, những điều bắt buộc phải nói khi giao hàng?",
+   "text": "Phần cuối, những điều bắt buộc phải nói khi giao hàng?"
+  },
+  {
+   "sp": "A",
+   "say": "Bốn điều. Một, dao vô trùng, tiệt trùng bằng khí ethylene oxide, chỉ dùng một lần, không tái tiệt trùng. Hai, hạn dùng năm năm kể từ ngày sản xuất, riêng dòng an toàn SK và dao LRI là ba năm. Ba, mỗi hộp sáu cái. Bốn, khi lấy dao khỏi hộp, tuyệt đối không để lưỡi chạm vào bất cứ thứ gì, vì chạm là cùn. Với dao an toàn, cầm vào cán chứ không cầm vào nắp chắn.",
+   "text": "Bốn điều. Một, dao vô trùng, tiệt trùng bằng khí ethylene oxide, chỉ dùng một lần, không tái tiệt trùng. Hai, hạn dùng năm năm kể từ ngày sản xuất, riêng dòng an toàn SK và dao LRI là ba năm. Ba, mỗi hộp sáu cái. Bốn, khi lấy dao khỏi hộp, tuyệt đối không để lưỡi chạm vào bất cứ thứ gì, vì chạm là cùn. Với dao an toàn, cầm vào cán chứ không cầm vào nắp chắn."
+  },
+  {
+   "sp": "B",
+   "say": "Em thử nói một câu với bác sĩ nhé: Dao MANI làm từ thép không gỉ bó sợi cứng nên lưỡi mỏng mà cứng, cạnh mài ngang và mặt vát MANI giúp sắc và vết rạch tự đóng tốt, xử lý chống chói giúp không lóa dưới kính hiển vi.",
+   "text": "Em thử nói một câu với bác sĩ nhé: Dao MANI làm từ thép không gỉ bó sợi cứng nên lưỡi mỏng mà cứng, cạnh mài ngang và mặt vát MANI giúp sắc và vết rạch tự đóng tốt, xử lý chống chói giúp không lóa dưới kính hiển vi."
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Rất chuẩn, và không nói quá điều tài liệu hãng ghi. Ba điều cần nhớ. Một: sắc nhờ thép bó sợi cứng, cạnh mài ngang, mặt vát MANI. Hai: chống chói làm mờ mọi phần trừ mép cắt và mặt sau. Ba: nhớ chín nhóm dao theo màu cán, và đọc được đuôi MK, SH, SK, AB. Tập sau, ta đặt từng con dao vào đúng bước mổ Phaco và mổ glôcôm. Hẹn gặp lại các bạn thứ Sáu tuần sau.",
+   "text": "Rất chuẩn, và không nói quá điều tài liệu hãng ghi. Ba điều cần nhớ. Một: sắc nhờ thép bó sợi cứng, cạnh mài ngang, mặt vát MANI. Hai: chống chói làm mờ mọi phần trừ mép cắt và mặt sau. Ba: nhớ chín nhóm dao theo màu cán, và đọc được đuôi MK, SH, SK, AB. Tập sau, ta đặt từng con dao vào đúng bước mổ Phaco và mổ glôcôm. Hẹn gặp lại các bạn thứ Sáu tuần sau."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Theo catalogue, lưỡi dao rạch và dao lưỡi liềm MANI dày bao nhiêu?",
+   "opts": [
+    "0,03 mi-li-mét",
+    "0,5 mi-li-mét",
+    "0,14 mi-li-mét",
+    "1,4 mi-li-mét"
+   ],
+   "a": 2,
+   "why": "Thép bó sợi cứng cho phép lưỡi rất mỏng mà vẫn cứng cáp.",
+   "turn": 4
+  },
+  {
+   "q": "'Cạnh cắt mài ngang' nghĩa là gì?",
+   "opts": [
+    "Hướng mài vuông góc với cạnh lưỡi, cho cạnh cắt đều",
+    "Lưỡi được phủ lớp mờ chống chói",
+    "Lưỡi gập ngang 45 độ",
+    "Lưỡi được mài ở cả hai đầu"
+   ],
+   "a": 0,
+   "why": "Những vệt mài nhỏ chạy ngang ra mép lưỡi tạo cạnh sắc, vết cắt đồng đều.",
+   "turn": 6
+  },
+  {
+   "q": "Lợi ích chính của mặt vát MANI mà bác sĩ Phaco quan tâm là gì?",
+   "opts": [
+    "Giúp dao dùng lại được nhiều lần",
+    "Giúp đọc được bề rộng vết rạch",
+    "Giúp vết rạch khép lại, tự đóng tốt hơn",
+    "Giúp lưỡi không phản xạ ánh sáng"
+   ],
+   "a": 2,
+   "why": "Mũi dao đi thẳng, hai cạnh hơi chìm, tạo đường rạch hình cung khép lại tốt khi rút dao.",
+   "turn": 8
+  },
+  {
+   "q": "Xử lý chống chói của MANI làm mờ những phần nào của dao?",
+   "opts": [
+    "Toàn bộ dao kể cả mép cắt",
+    "Chỉ mép cắt",
+    "Mọi phần trừ mép cắt và mặt sau",
+    "Chỉ cán dao"
+   ],
+   "a": 2,
+   "why": "Làm mờ mép cắt sẽ mất độ sắc; mặt sau nhẵn giúp ít ma sát.",
+   "turn": 12
+  },
+  {
+   "q": "Dao rạch MSL có màu cán gì, và số 24 trong mã MSL24 nghĩa là gì?",
+   "opts": [
+    "Cán hồng; góc lưỡi 24 độ",
+    "Cán xanh lá; 24 cái mỗi hộp",
+    "Cán vàng; dài 24 mi-li-mét",
+    "Cán đỏ; lưỡi rộng 2,4 mi-li-mét"
+   ],
+   "a": 3,
+   "why": "Với dao thẳng MST, số trong mã mới là góc đầu lưỡi.",
+   "turn": 16
+  },
+  {
+   "q": "Dao nào dùng để tạo đường hầm củng mạc và vạt củng mạc, cán vàng?",
+   "opts": [
+    "Dao lưỡi liềm (MC…)",
+    "Dao LRI (MLR)",
+    "Dao tạo cổng bên (MSP)",
+    "Dao rạch R (MRS)"
+   ],
+   "a": 0,
+   "why": "Dao lưỡi liềm có các mã MCU, MCD, MCS, MCB.",
+   "turn": 18
+  },
+  {
+   "q": "Đuôi SH trong mã MSL24SH nghĩa là gì?",
+   "opts": [
+    "Dao có lưỡi cong ba chiều",
+    "Đầu ngắn, hợp hốc mắt sâu hoặc khe mi hẹp",
+    "Dao an toàn có nắp chắn",
+    "Dao không phủ silicone"
+   ],
+   "a": 1,
+   "why": "SK mới là dao an toàn; AB là dao rạch cong.",
+   "turn": 22
+  },
+  {
+   "q": "Điều nào ĐÚNG về dao rạch cong AB?",
+   "opts": [
+    "Không mở rộng vết rạch được sau khi rạch, phải chọn đúng cỡ theo súng bơm thủy tinh thể nhân tạo",
+    "Đặt vết rạch đúng vị trí như dao phẳng",
+    "Có thể dùng dao rạch R để mở rộng vết rạch sau đó",
+    "Dùng lại được sau khi tiệt trùng"
+   ],
+   "a": 0,
+   "why": "Catalogue khuyên chọn cỡ khớp súng bơm và thử trong phòng thực hành ướt.",
+   "turn": 24
+  }
+ ],
+ "fictional": false
+}

@@ -20,7 +20,7 @@
  "key": [
   "Glôcôm là bệnh thần kinh thị giác tiến triển: mất sợi thần kinh, lõm đĩa thị, tổn hại thị trường tương ứng. Nhãn áp là yếu tố nguy cơ chính, nhưng không phải định nghĩa.",
   "Glôcôm góc mở thường âm thầm, mất thị trường từ ngoại vi; cơn glôcôm góc đóng cấp đau nhức, nhìn mờ, nhãn áp rất cao — phải xử trí cấp cứu.",
-  "Thử nghiệm EMGT và OHTS cho thấy hạ nhãn áp làm giảm nguy cơ tiến triển và giảm nguy cơ chuyển thành glôcôm."
+  "Hạ nhãn áp đã được chứng minh qua các nghiên cứu theo dõi nhiều năm: làm chậm tiến triển và giảm số người tăng nhãn áp chuyển thành glôcôm."
  ],
  "terms": [
   {
@@ -112,7 +112,7 @@
   }
  ],
  "next": "Tập 3 · Hỏi nhanh – đáp gọn: khám và chẩn đoán glôcôm — đo nhãn áp, soi góc, đo thị trường, OCT. Vì sao một con số nhãn áp không bao giờ đủ?",
- "words": 1849,
+ "words": 1813,
  "turns": [
   {
    "sp": "A",
@@ -166,8 +166,8 @@
   },
   {
    "sp": "A",
-   "say": "Bác sĩ đo lại nhiều thời điểm trong ngày. Lúc sáu giờ sáng nhãn áp lên hai mươi ba. Nhãn áp dao động theo ngày đêm, nhiều người cao nhất vào sáng sớm, lúc phòng khám chưa mở cửa. Ngoài ra, đo độ dày giác mạc trung tâm thấy giác mạc của ông mỏng. Giác mạc mỏng làm máy đo ra con số thấp hơn thực tế. Nghiên cứu OHTS còn cho thấy giác mạc mỏng là một yếu tố nguy cơ độc lập.",
-   "text": "Bác sĩ đo lại nhiều thời điểm trong ngày. Lúc sáu giờ sáng nhãn áp lên hai mươi ba. Nhãn áp dao động theo ngày đêm, nhiều người cao nhất vào sáng sớm, lúc phòng khám chưa mở cửa. Ngoài ra, đo độ dày giác mạc trung tâm thấy giác mạc của ông mỏng. Giác mạc mỏng làm máy đo ra con số thấp hơn thực tế. Nghiên cứu OHTS còn cho thấy giác mạc mỏng là một yếu tố nguy cơ độc lập."
+   "say": "Bác sĩ đo lại nhiều thời điểm trong ngày. Lúc sáu giờ sáng nhãn áp lên hai mươi ba. Nhãn áp dao động theo ngày đêm, nhiều người cao nhất vào sáng sớm, lúc phòng khám chưa mở cửa. Ngoài ra, đo độ dày giác mạc trung tâm thấy giác mạc của ông mỏng. Giác mạc mỏng làm máy đo ra con số thấp hơn thực tế. Giác mạc mỏng cũng là một yếu tố nguy cơ riêng của glôcôm.",
+   "text": "Bác sĩ đo lại nhiều thời điểm trong ngày. Lúc sáu giờ sáng nhãn áp lên hai mươi ba. Nhãn áp dao động theo ngày đêm, nhiều người cao nhất vào sáng sớm, lúc phòng khám chưa mở cửa. Ngoài ra, đo độ dày giác mạc trung tâm thấy giác mạc của ông mỏng. Giác mạc mỏng làm máy đo ra con số thấp hơn thực tế. Giác mạc mỏng cũng là một yếu tố nguy cơ riêng của glôcôm."
   },
   {
    "sp": "B",
@@ -266,8 +266,8 @@
   },
   {
    "sp": "A",
-   "say": "Một tổng quan hệ thống lớn của Tham và cộng sự, đăng trên tạp chí Ophthalmology năm 2014, ước tính khoảng ba phẩy năm phần trăm người từ bốn mươi đến tám mươi tuổi trên thế giới mắc glôcôm. Khoảng sáu mươi tư triệu người năm 2013, và dự báo tăng lên khoảng một trăm mười hai triệu người vào năm 2040, do dân số già đi. Nghiên cứu cũng cho thấy glôcôm góc đóng gặp nhiều nhất ở người châu Á. Đó là lý do bác sĩ Việt Nam rất chú ý soi góc.",
-   "text": "Một tổng quan hệ thống lớn của Tham và cộng sự, đăng trên tạp chí Ophthalmology năm 2014, ước tính khoảng ba phẩy năm phần trăm người từ bốn mươi đến tám mươi tuổi trên thế giới mắc glôcôm. Khoảng sáu mươi tư triệu người năm 2013, và dự báo tăng lên khoảng một trăm mười hai triệu người vào năm 2040, do dân số già đi. Nghiên cứu cũng cho thấy glôcôm góc đóng gặp nhiều nhất ở người châu Á. Đó là lý do bác sĩ Việt Nam rất chú ý soi góc."
+   "say": "Theo một nghiên cứu tổng hợp số liệu toàn thế giới công bố năm 2014, khoảng ba phẩy năm phần trăm người từ bốn mươi đến tám mươi tuổi trên thế giới mắc glôcôm. Khoảng sáu mươi tư triệu người năm 2013, và dự báo tăng lên khoảng một trăm mười hai triệu người vào năm 2040, do dân số già đi. Số liệu đó cũng cho thấy glôcôm góc đóng gặp nhiều nhất ở người châu Á. Đó là lý do bác sĩ Việt Nam rất chú ý soi góc.",
+   "text": "Theo một nghiên cứu tổng hợp số liệu toàn thế giới công bố năm 2014, khoảng ba phẩy năm phần trăm người từ bốn mươi đến tám mươi tuổi trên thế giới mắc glôcôm. Khoảng sáu mươi tư triệu người năm 2013, và dự báo tăng lên khoảng một trăm mười hai triệu người vào năm 2040, do dân số già đi. Số liệu đó cũng cho thấy glôcôm góc đóng gặp nhiều nhất ở người châu Á. Đó là lý do bác sĩ Việt Nam rất chú ý soi góc."
   },
   {
    "sp": "B",
@@ -286,8 +286,8 @@
   },
   {
    "sp": "A",
-   "say": "Có, và đây là bằng chứng nền của cả ngành glôcôm. Thứ nhất là thử nghiệm EMGT, công bố năm 2002. Người bệnh glôcôm góc mở giai đoạn sớm được chia ngẫu nhiên vào nhóm điều trị hạ nhãn áp và nhóm theo dõi. Sau khoảng sáu năm, nhóm điều trị ít tiến triển hơn rõ rệt. Phân tích tiếp theo năm 2003 cho thấy mỗi mi-li-mét thủy ngân nhãn áp hạ thêm làm giảm khoảng một phần mười nguy cơ tiến triển. Thứ hai là thử nghiệm OHTS, cũng năm 2002, trên người tăng nhãn áp chưa có tổn thương. Sau năm năm, điều trị làm tỷ lệ chuyển thành glôcôm giảm khoảng một nửa.",
-   "text": "Có, và đây là bằng chứng nền của cả ngành glôcôm. Thứ nhất là thử nghiệm EMGT, công bố năm 2002. Người bệnh glôcôm góc mở giai đoạn sớm được chia ngẫu nhiên vào nhóm điều trị hạ nhãn áp và nhóm theo dõi. Sau khoảng sáu năm, nhóm điều trị ít tiến triển hơn rõ rệt. Phân tích tiếp theo năm 2003 cho thấy mỗi mi-li-mét thủy ngân nhãn áp hạ thêm làm giảm khoảng một phần mười nguy cơ tiến triển. Thứ hai là thử nghiệm OHTS, cũng năm 2002, trên người tăng nhãn áp chưa có tổn thương. Sau năm năm, điều trị làm tỷ lệ chuyển thành glôcôm giảm khoảng một nửa."
+   "say": "Có. Hai nghiên cứu lớn theo dõi người bệnh nhiều năm đã trả lời câu hỏi này. Nghiên cứu thứ nhất làm trên người đã có glôcôm góc mở giai đoạn sớm: nhóm được điều trị hạ nhãn áp ít bị nặng lên hơn hẳn nhóm chỉ theo dõi. Nghiên cứu thứ hai làm trên người tăng nhãn áp chưa có tổn thương: sau năm năm, nhóm được điều trị có số người chuyển thành glôcôm giảm khoảng một nửa. Nói gọn: hạ nhãn áp thật sự giữ được thị lực.",
+   "text": "Có. Hai nghiên cứu lớn theo dõi người bệnh nhiều năm đã trả lời câu hỏi này. Nghiên cứu thứ nhất làm trên người đã có glôcôm góc mở giai đoạn sớm: nhóm được điều trị hạ nhãn áp ít bị nặng lên hơn hẳn nhóm chỉ theo dõi. Nghiên cứu thứ hai làm trên người tăng nhãn áp chưa có tổn thương: sau năm năm, nhóm được điều trị có số người chuyển thành glôcôm giảm khoảng một nửa. Nói gọn: hạ nhãn áp thật sự giữ được thị lực."
   },
   {
    "sp": "B",
@@ -306,82 +306,106 @@
   },
   {
    "sp": "A",
-   "say": "Một: glôcôm là bệnh thần kinh thị giác, nhãn áp là yếu tố nguy cơ chính chứ không phải định nghĩa. Hai: góc mở thì âm thầm, góc đóng cấp thì đau dữ dội và là cấp cứu. Ba: thử nghiệm EMGT và OHTS chứng minh hạ nhãn áp làm chậm tiến triển. Hẹn gặp lại các bạn thứ Tư tuần sau.",
-   "text": "Một: glôcôm là bệnh thần kinh thị giác, nhãn áp là yếu tố nguy cơ chính chứ không phải định nghĩa. Hai: góc mở thì âm thầm, góc đóng cấp thì đau dữ dội và là cấp cứu. Ba: thử nghiệm EMGT và OHTS chứng minh hạ nhãn áp làm chậm tiến triển. Hẹn gặp lại các bạn thứ Tư tuần sau."
+   "say": "Một: glôcôm là bệnh thần kinh thị giác, nhãn áp là yếu tố nguy cơ chính chứ không phải định nghĩa. Hai: góc mở thì âm thầm, góc đóng cấp thì đau dữ dội và là cấp cứu. Ba: hạ nhãn áp đã được chứng minh làm chậm tiến triển. Hẹn gặp lại các bạn thứ Tư tuần sau.",
+   "text": "Một: glôcôm là bệnh thần kinh thị giác, nhãn áp là yếu tố nguy cơ chính chứ không phải định nghĩa. Hai: góc mở thì âm thầm, góc đóng cấp thì đau dữ dội và là cấp cứu. Ba: hạ nhãn áp đã được chứng minh làm chậm tiến triển. Hẹn gặp lại các bạn thứ Tư tuần sau."
   }
  ],
  "quiz": [
   {
    "q": "Theo hướng dẫn của Bộ Y tế và Hội Glôcôm châu Âu, glôcôm là bệnh của cấu trúc nào?",
    "opts": [
-    "Thần kinh thị giác",
     "Giác mạc",
     "Thủy tinh thể",
-    "Thể mi"
+    "Thể mi",
+    "Thần kinh thị giác"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Glôcôm là nhóm bệnh của thần kinh thị giác; nhãn áp là yếu tố nguy cơ chính chứ không nằm trong định nghĩa.",
    "turn": 4
   },
   {
    "q": "Người có nhãn áp cao nhưng đĩa thị và thị trường bình thường được gọi là gì?",
    "opts": [
-    "Tăng nhãn áp",
     "Glôcôm nhãn áp bình thường",
     "Glôcôm góc mở nguyên phát",
-    "Glôcôm thứ phát"
+    "Glôcôm thứ phát",
+    "Tăng nhãn áp"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Tăng nhãn áp chưa phải glôcôm, chỉ là có nguy cơ, cần theo dõi.",
    "turn": 6
   },
   {
    "q": "Viền thần kinh mỏng ở phía dưới đĩa thị thường gây mất thị trường ở đâu?",
    "opts": [
+    "Phía thái dương",
     "Nửa trên thị trường",
     "Nửa dưới thị trường",
-    "Chính giữa thị trường",
-    "Phía thái dương"
+    "Chính giữa thị trường"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Hình ảnh trên võng mạc bị đảo ngược nên tổn thương phía dưới đĩa thị tương ứng với thị trường phía trên.",
    "turn": 8
   },
   {
    "q": "Dấu hiệu nào KHÔNG điển hình cho cơn glôcôm góc đóng cấp?",
    "opts": [
-    "Không đau, thị lực bình thường",
+    "Giác mạc mờ như sương, nhãn áp rất cao",
     "Đau nhức mắt và nửa đầu cùng bên",
-    "Thấy quầng màu quanh đèn",
-    "Giác mạc mờ như sương, nhãn áp rất cao"
+    "Không đau, thị lực bình thường",
+    "Thấy quầng màu quanh đèn"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Không đau, thị lực tốt là đặc điểm của glôcôm góc mở giai đoạn sớm; cơn góc đóng cấp đau dữ dội, mờ mắt.",
    "turn": 16
   },
   {
    "q": "Cơ chế chính đẩy chân mống mắt áp vào vùng bè trong glôcôm góc đóng nguyên phát là gì?",
    "opts": [
-    "Nghẽn đồng tử",
-    "Tân mạch ở góc",
     "Corticoid kéo dài",
-    "Chất lắng giả bong bao"
+    "Chất lắng giả bong bao",
+    "Nghẽn đồng tử",
+    "Tân mạch ở góc"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Nghẽn đồng tử làm áp lực sau mống mắt tăng, mống mắt phồng ra trước; ba lựa chọn còn lại là nguyên nhân glôcôm thứ phát.",
    "turn": 18
   },
   {
-   "q": "Thử nghiệm EMGT và phân tích năm 2003 cho thấy điều gì?",
+   "q": "Hai nghiên cứu lớn theo dõi người bệnh nhiều năm cho thấy điều gì?",
    "opts": [
-    "Mỗi 1 mi-li-mét thủy ngân hạ thêm giảm khoảng 10% nguy cơ tiến triển",
-    "Hạ nhãn áp không ảnh hưởng tiến triển",
     "Chỉ phẫu thuật mới làm chậm tiến triển",
-    "Laser tốt hơn thuốc ở mọi người bệnh"
+    "Hạ nhãn áp không ảnh hưởng tiến triển",
+    "Glôcôm tự khỏi nếu theo dõi đủ lâu",
+    "Hạ nhãn áp làm chậm tiến triển; ở người tăng nhãn áp, điều trị giảm khoảng một nửa số người chuyển thành glôcôm"
+   ],
+   "a": 3,
+   "why": "Đây là nền tảng của mọi điều trị glôcôm: hạ nhãn áp giữ được thị lực còn lại.",
+   "turn": 34
+  },
+  {
+   "q": "Vì sao trong cơn glôcôm góc đóng cấp giác mạc mờ như sương?",
+   "opts": [
+    "Vì đồng tử co nhỏ",
+    "Vì giác mạc bị nhiễm trùng",
+    "Vì thủy tinh thể bị đục đột ngột",
+    "Nhãn áp quá cao làm nội mô không bơm nước ra kịp, giác mạc bị phù"
+   ],
+   "a": 3,
+   "why": "Giác mạc phù làm ánh sáng tán xạ, nên người bệnh thấy quầng màu quanh đèn.",
+   "turn": 20
+  },
+  {
+   "q": "Vì sao bác sĩ thường xử trí dự phòng cả mắt bên kia của người bị cơn góc đóng cấp?",
+   "opts": [
+    "Hai mắt có cấu trúc gần giống nhau, mắt kia cũng góc hẹp, nguy cơ lên cơn cao",
+    "Vì laser chỉ làm được cùng lúc hai mắt",
+    "Vì thuốc nhỏ mắt phải dùng cho cả hai mắt",
+    "Vì mắt kia chắc chắn đã có glôcôm"
    ],
    "a": 0,
-   "why": "EMGT là thử nghiệm ngẫu nhiên nền tảng chứng minh lợi ích của hạ nhãn áp trong glôcôm góc mở giai đoạn sớm.",
-   "turn": 34
+   "why": "Laser tạo lỗ nhỏ ở chu biên mống mắt giúp thủy dịch đi thẳng sang tiền phòng, phòng cơn ở mắt còn lại.",
+   "turn": 22
   }
  ],
  "fictional": true

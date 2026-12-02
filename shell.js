@@ -30,7 +30,9 @@
   ];
   // phần trong từng mục: [khoá, VI, EN, gốc]
   const SEGS = {
-    listen: [['pod', 'Podcast', 'Podcast', '#/listen'], ['grit', 'Kỷ luật thép', 'Iron Discipline', '#/grit'], ['acad', 'Giảng đường', 'Lecture Hall', '#/acad'], ['news', 'Bản tin', 'News', '#/'], ['deep', 'Chuyên đề', 'Deep dives', '#/deep'], ['report', 'MMH Report', 'MMH Report', '#/report']],
+    listen: [['pod', 'Podcast', 'Podcast', '#/listen'], ['grit', 'Kỷ luật thép', 'Iron Discipline', '#/grit'], ['news', 'Bản tin', 'News', '#/'], ['deep', 'Chuyên đề', 'Deep dives', '#/deep'], ['report', 'MMH Report', 'MMH Report', '#/report']],
+    // 02/12/2026: mục Nghe tách 2 NHÁNH — Tiếng Anh (các phần trên) · Tiếng Việt (chuyên môn, acad.js)
+    listenVi: [['vhome', 'Tổng quan', 'Overview', '#/acad'], ['nhan', 'Nhãn khoa', 'Eye care', '#/acad/s/nhan'], ['nha', 'Nha khoa', 'Dentistry', '#/acad/s/nha'], ['mani', 'Sản phẩm MANI', 'MANI products', '#/acad/s/mani'], ['vtest', 'Kiểm tra', 'Tests', '#/acad/test']],
     speak: [['lessons', 'Bài nói', 'Lessons', 'coach/#/'], ['live', 'Phiên dịch', 'Interpreter', 'coach/#/live'], ['words', 'Sổ từ', 'Word book', 'coach/#/words']],
   };
   const TTL = 3 * 36e5, MEM = 'mmh_tab_mem';
@@ -54,15 +56,17 @@
     if (r === 'listen') return 'pod';
     if (r === 'deep') return 'deep';
     if (r === 'grit') return 'grit';
-    if (r === 'acad') return 'acad';
+    if (r === 'acad') { const x = part(h)[1] || '', y = part(h)[2] || ''; return !x ? 'vhome' : x === 's' ? y : x === 'test' ? 'vtest' : /^(nhan|nha|mani)$/.test(x) ? x : 'vhome'; }
     if (r === 'report' || r === 'noibo') return 'report';
     return 'news';
   }
   const fresh = x => x && x.h && Date.now() - x.at < TTL;
 
+  const branchOf = h => (part(h)[0] === 'acad' ? 'vi' : 'en');   // nhánh của mục Nghe
   function remember() {
     const h = here(), m = ls.get(MEM, {}), now = Date.now();
     m[tabOf(h)] = { h, at: now };
+    if (tabOf(h) === 'listen') m['br:' + branchOf(h)] = { h, at: now };
     m['seg:' + segOf(h)] = { h, at: now };
     ls.set(MEM, m);
   }
@@ -115,7 +119,9 @@
   }
   function paintSegs(h, cur, m) {
     const el = document.getElementById('segs'); if (!el) return;
-    const list = (SEGS[cur] || []).filter(([k]) => k !== 'report' || staff());
+    const vi = cur === 'listen' && branchOf(h) === 'vi';
+    paintBranch(el, h, cur, m);
+    const list = (vi ? SEGS.listenVi : SEGS[cur] || []).filter(([k]) => k !== 'report' || staff());
     if (!list.length) { el.hidden = true; el.innerHTML = ''; return; }
     const on = segOf(h);
     el.hidden = false;
@@ -127,6 +133,17 @@
     }).join('');
     const o = el.querySelector('a.on');   // thanh cuộn ngang (điện thoại) ⇒ đưa phần đang mở vào giữa
     if (o && el.scrollWidth > el.clientWidth) el.scrollLeft = o.offsetLeft - (el.clientWidth - o.offsetWidth) / 2;
+  }
+  // 2 nhánh của mục Nghe: Tiếng Anh (tin tức, podcast học tiếng Anh) · Tiếng Việt (chuyên môn + bài kiểm tra) — nhớ chỗ đang xem của từng nhánh
+  function paintBranch(el, h, cur, m) {
+    let br = document.getElementById('branch');
+    if (cur !== 'listen' || IN_COACH) { if (br) br.hidden = true; return; }
+    if (!br) { br = document.createElement('nav'); br.id = 'branch'; br.className = 'branch'; el.before(br); }
+    const b = branchOf(h), go = (k, root) => (k !== b && fresh(m['br:' + k]) ? m['br:' + k].h : root);
+    br.hidden = false;
+    br.setAttribute('aria-label', L('Nhánh nội dung', 'Content branch'));
+    br.innerHTML = [['en', L('Tiếng Anh', 'English'), L('tin tức · học tiếng Anh', 'news · learn English'), '#/listen'], ['vi', L('Tiếng Việt', 'Vietnamese'), L('chuyên môn · kiểm tra', 'clinical · tests'), '#/acad']]
+      .map(([k, t, d, root]) => `<a href="${esc(rel(go(k, root)))}" data-br="${k}" class="${k === b ? 'on' : ''}"${k === b ? ' aria-current="true"' : ''}><b>${esc(t)}</b><span>${esc(d)}</span></a>`).join('');
   }
   function dueWords() {
     const d = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);

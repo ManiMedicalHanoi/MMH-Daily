@@ -119,7 +119,7 @@
   }
  ],
  "next": "Tập 2 · Ca lâm sàng: người bệnh 62 tuổi, nhãn áp bình thường nhưng đĩa thị lõm rộng — có phải glôcôm không? Ta sẽ phân loại các thể glôcôm theo hướng dẫn của Bộ Y tế.",
- "words": 1871,
+ "words": 1829,
  "turns": [
   {
    "sp": "A",
@@ -253,8 +253,8 @@
   },
   {
    "sp": "A",
-   "say": "[thoughtful] Có một phương trình kinh điển, gọi là phương trình Goldmann. Nói bằng lời thường thế này. Nhãn áp bằng lượng nước được tạo ra, trừ đi phần thoát theo đường phụ, chia cho độ dễ thoát của đường chính, rồi cộng với áp lực của tĩnh mạch thượng củng mạc. Ta không cần nhớ công thức. Chỉ cần nhớ ba điều. Một: tạo nhiều thì áp tăng. Hai: cống càng khó thoát thì áp càng tăng. Ba: áp lực tĩnh mạch thượng củng mạc, khoảng tám đến mười mi-li-mét thủy ngân, là mức sàn. Vì thế những phẫu thuật chỉ mở lại đường tự nhiên khó đưa nhãn áp xuống quá thấp.",
-   "text": "Có một phương trình kinh điển, gọi là phương trình Goldmann. Nói bằng lời thường thế này. Nhãn áp bằng lượng nước được tạo ra, trừ đi phần thoát theo đường phụ, chia cho độ dễ thoát của đường chính, rồi cộng với áp lực của tĩnh mạch thượng củng mạc. Ta không cần nhớ công thức. Chỉ cần nhớ ba điều. Một: tạo nhiều thì áp tăng. Hai: cống càng khó thoát thì áp càng tăng. Ba: áp lực tĩnh mạch thượng củng mạc, khoảng tám đến mười mi-li-mét thủy ngân, là mức sàn. Vì thế những phẫu thuật chỉ mở lại đường tự nhiên khó đưa nhãn áp xuống quá thấp."
+   "say": "[thoughtful] Sách giáo khoa có hẳn một công thức, nhưng ta không cần nhớ công thức. Chỉ cần nhớ ba điều. Một: tạo nhiều thì áp tăng. Hai: cống càng khó thoát thì áp càng tăng. Ba: áp lực tĩnh mạch thượng củng mạc, khoảng tám đến mười mi-li-mét thủy ngân, là mức sàn. Vì thế những phẫu thuật chỉ mở lại đường tự nhiên khó đưa nhãn áp xuống quá thấp.",
+   "text": "Sách giáo khoa có hẳn một công thức, nhưng ta không cần nhớ công thức. Chỉ cần nhớ ba điều. Một: tạo nhiều thì áp tăng. Hai: cống càng khó thoát thì áp càng tăng. Ba: áp lực tĩnh mạch thượng củng mạc, khoảng tám đến mười mi-li-mét thủy ngân, là mức sàn. Vì thế những phẫu thuật chỉ mở lại đường tự nhiên khó đưa nhãn áp xuống quá thấp."
   },
   {
    "sp": "B",
@@ -311,12 +311,12 @@
   {
    "q": "Cấu trúc nào tiết ra thủy dịch?",
    "opts": [
-    "Biểu mô nếp thể mi",
-    "Mống mắt",
+    "Pars plana",
     "Giác mạc",
-    "Pars plana"
+    "Mống mắt",
+    "Biểu mô nếp thể mi"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Thủy dịch do lớp biểu mô phủ trên các nếp thể mi tiết ra, chủ yếu bằng cơ chế tiết chủ động.",
    "turn": 4
   },
@@ -325,8 +325,8 @@
    "opts": [
     "Đường Schwalbe – vùng bè – cựa củng mạc – dải thể mi – chân mống mắt",
     "Vùng bè – đường Schwalbe – dải thể mi – cựa củng mạc – chân mống mắt",
-    "Cựa củng mạc – vùng bè – đường Schwalbe – dải thể mi – chân mống mắt",
-    "Đường Schwalbe – cựa củng mạc – vùng bè – dải thể mi – chân mống mắt"
+    "Đường Schwalbe – cựa củng mạc – vùng bè – dải thể mi – chân mống mắt",
+    "Cựa củng mạc – vùng bè – đường Schwalbe – dải thể mi – chân mống mắt"
    ],
    "a": 0,
    "why": "Mẹo: kính, lọc, xương, cơ, rèm — đường Schwalbe, vùng bè, cựa củng mạc, dải thể mi, chân mống mắt.",
@@ -335,50 +335,74 @@
   {
    "q": "Phần lớn kháng lực cản dòng thoát thủy dịch nằm ở đâu?",
    "opts": [
-    "Mô cạnh ống của vùng bè, sát thành trong ống Schlemm",
     "Cựa củng mạc",
-    "Lỗ đồng tử",
-    "Tĩnh mạch thượng củng mạc"
+    "Tĩnh mạch thượng củng mạc",
+    "Mô cạnh ống của vùng bè, sát thành trong ống Schlemm",
+    "Lỗ đồng tử"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Lớp ngoài cùng của vùng bè (mô cạnh ống) đặc nhất, cùng thành trong ống Schlemm tạo phần lớn kháng lực.",
    "turn": 32
   },
   {
    "q": "Nhóm đồng vận prostaglandin hạ nhãn áp chủ yếu bằng cách nào?",
    "opts": [
-    "Tăng thoát theo đường màng bồ đào – củng mạc",
-    "Giảm tiết thủy dịch ở thể mi",
     "Co đồng tử để mở góc",
-    "Làm giảm áp lực tĩnh mạch thượng củng mạc"
+    "Tăng thoát theo đường màng bồ đào – củng mạc",
+    "Làm giảm áp lực tĩnh mạch thượng củng mạc",
+    "Giảm tiết thủy dịch ở thể mi"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Prostaglandin mở rộng đường phụ; pilocarpine mới là thuốc co cơ thể mi kéo cựa củng mạc mở vùng bè.",
    "turn": 24
   },
   {
    "q": "Vì sao các phẫu thuật chỉ mở lại đường thoát tự nhiên khó đưa nhãn áp xuống quá thấp?",
    "opts": [
-    "Vì áp lực tĩnh mạch thượng củng mạc là mức sàn của nhãn áp",
-    "Vì thể mi tiết nhiều hơn sau mổ",
     "Vì vùng bè tự liền lại ngay",
-    "Vì đường màng bồ đào – củng mạc bị đóng lại"
+    "Vì đường màng bồ đào – củng mạc bị đóng lại",
+    "Vì thể mi tiết nhiều hơn sau mổ",
+    "Vì áp lực tĩnh mạch thượng củng mạc là mức sàn của nhãn áp"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Theo phương trình Goldmann, nước qua ống Schlemm vẫn phải đổ vào tĩnh mạch thượng củng mạc có áp lực khoảng tám đến mười mi-li-mét thủy ngân.",
    "turn": 26
   },
   {
    "q": "Theo hướng dẫn của Bộ Y tế và Hội Glôcôm châu Âu, glôcôm được xác định chủ yếu dựa trên gì?",
    "opts": [
-    "Tổn thương thần kinh thị giác và thị trường",
-    "Nhãn áp trên 21 mi-li-mét thủy ngân",
     "Góc tiền phòng hẹp",
-    "Đau nhức mắt"
+    "Đau nhức mắt",
+    "Nhãn áp trên 21 mi-li-mét thủy ngân",
+    "Tổn thương thần kinh thị giác và thị trường"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Con số 21 chỉ là ngưỡng thống kê; có glôcôm nhãn áp bình thường và có tăng nhãn áp mà không tổn thương.",
    "turn": 30
+  },
+  {
+   "q": "Thủy dịch đi từ hậu phòng sang tiền phòng qua đâu?",
+   "opts": [
+    "Qua vùng bè",
+    "Qua pars plana",
+    "Qua ống Schlemm",
+    "Qua lỗ đồng tử"
+   ],
+   "a": 3,
+   "why": "Thủy dịch được tiết vào hậu phòng rồi len qua lỗ đồng tử sang tiền phòng.",
+   "turn": 10
+  },
+  {
+   "q": "Ai thường có góc tiền phòng hẹp sẵn?",
+   "opts": [
+    "Người viễn thị, nhãn cầu ngắn, tiền phòng nông",
+    "Người trẻ dưới hai mươi tuổi",
+    "Người đã mổ đục thủy tinh thể",
+    "Người cận thị nặng, nhãn cầu dài"
+   ],
+   "a": 0,
+   "why": "Nhãn cầu ngắn, tiền phòng nông làm chữ V của góc hẹp; thủy tinh thể dày lên theo tuổi càng làm góc hẹp thêm.",
+   "turn": 12
   }
  ],
  "fictional": false

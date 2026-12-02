@@ -65,3 +65,31 @@
 .ac-promo em{font-style:normal;font-size:12.5px;color:var(--dtext2)}
 @media (max-width:860px){.ac-sers,.ac-roads,.ac-cards{grid-template-columns:1fr}}
 @media (max-width:520px){.ac-ser{grid-template-columns:72px minmax(0,1fr);gap:12px}.ac-ser .cv{width:72px;height:72px}.ac-promo b{flex-basis:100%}}
+
+/* 02/12/2026 (lần 2): nhánh tiếng Việt — tiến độ, bài kiểm tra đạt / chưa đạt */
+.ac-bar{display:block;height:5px;margin-top:10px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.ac-bar i{display:block;height:100%;background:color-mix(in srgb,var(--show) 55%,#fff)}
+.ac-st{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;font:700 11px var(--sans);letter-spacing:.2px;border:1px solid var(--dline);color:var(--dtext3);white-space:nowrap;font-style:normal}
+.ac-st.ok{border-color:#3C9A6B;color:#8FD3AE;background:rgba(60,154,107,.14)}
+.ac-st.no{border-color:#B65050;color:#EBA3A3;background:rgba(182,80,80,.12)}
+.ac-road{margin-bottom:16px}
+.ac-road li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
+.ac-road li em{flex-basis:100%;order:3}
+.ac-modt{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.ac-mut{font-size:12.5px;color:var(--dtext3)}
+.ac-btn{display:inline-flex;align-items:center;padding:9px 14px;border-radius:10px;border:1px solid color-mix(in srgb,var(--show) 70%,var(--dline));background:color-mix(in srgb,var(--show) 28%,#171A20);color:var(--dtext);font:600 13.5px var(--sans);text-decoration:none;cursor:pointer}
+.ac-btn:disabled{opacity:.45;cursor:default}
+.ac-tf{margin-top:16px}
+.ac-opts button.sel{border-color:color-mix(in srgb,var(--show) 75%,#fff);background:color-mix(in srgb,var(--show) 30%,#1A1E25)}
+.ac-q>p em{display:block;font-style:normal;font-size:11.5px;color:var(--dtext3);margin-top:2px}
+.ac-score{margin:12px 0 4px;padding:12px 14px;border-radius:10px;border:1px solid var(--dline)}
+.ac-score b{display:block;font:700 18px var(--sans)}
+.ac-score span{font-size:13.5px;color:var(--dtext2)}
+.ac-score.ok{border-color:#3C9A6B;background:rgba(60,154,107,.12)}
+.ac-score.no{border-color:#B65050;background:rgba(182,80,80,.10)}
+.ac-quiz{margin-top:0;margin-bottom:16px;scroll-margin-top:80px}
+.ac-txd summary{cursor:pointer;font:700 15px var(--sans);color:var(--dtext)}
+.ac-txd summary small{margin-left:8px;font:500 12px var(--sans);color:var(--dtext3)}
+.ac-txd[open] summary{margin-bottom:12px}
+.ac-go{font-weight:700}
+.ac-top a{color:color-mix(in srgb,var(--show,#1F4D5C) 25%,#fff)}

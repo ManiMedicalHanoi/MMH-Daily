@@ -14,7 +14,7 @@ on:
     paths: ['data/editions/**', 'data/inbox/**', 'data/requests/**', 'data/grit/**', 'data/acad/**']   # phiên Claude Code vừa viết số báo / bản tin nội bộ (đã khoá) / bài Iron Discipline / Giảng đường ⇒ tạo giọng + đăng trang
   workflow_dispatch:
     inputs:
-      kind: { description: 'daily = tin hằng ngày · deep = chỉ cập nhật Chuyên đề + đăng trang · site = chỉ đăng lại trang (không viết, không tạo giọng) · weekly = MMH Report (bản tin nội bộ thứ Hai) · both = cả hai · grit = phát ngay 1 tập Iron Discipline từ kho · acad-nhan / acad-nha = phát ngay 1 tập Giảng đường MMH (Nhãn khoa / Nha khoa)', required: false, default: 'daily' }
+      kind: { description: 'daily = tin hằng ngày · deep = chỉ cập nhật Chuyên đề + đăng trang · site = chỉ đăng lại trang (không viết, không tạo giọng) · weekly = MMH Report (bản tin nội bộ thứ Hai) · both = cả hai · grit = phát ngay 1 tập Iron Discipline từ kho · acad-nhan / acad-nha / acad-mani = phát ngay 1 tập nhánh tiếng Việt (Nhãn khoa / Nha khoa / Sản phẩm MANI)', required: false, default: 'daily' }
       show: { description: 'Ép chương trình podcast (để trống = theo lịch): talk · clinicroom · lawdesk · aipulse · headlines · english · weekly', required: false }
       sources: { description: 'Chỉ lấy tin từ các báo này (tên miền, cách nhau dấu phẩy; trống = tất cả)', required: false }
       deep: { description: 'Số đi sâu một chuyên đề (deep.json: dauthau · phapquy · glaucoma · retina · cataract · endo · resto · wound; trống = theo lịch)', required: false }
@@ -122,7 +122,7 @@ jobs:
       - name: Giảng đường — đến lịch thì phát 1 tập từ kho
         if: env.DO_DAILY == 'true' || (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad'))
         continue-on-error: true
-        run: node tools/acad.mjs due ${{ (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad-')) && format('--force {0}', inputs.kind == 'acad-nha' && 'nha' || 'nhan') || '' }}
+        run: node tools/acad.mjs due ${{ (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad-')) && format('--force {0}', inputs.kind == 'acad-nha' && 'nha' || inputs.kind == 'acad-mani' && 'mani' || 'nhan') || '' }}
       - name: Giảng đường — giọng đọc cho tập chưa có giọng
         continue-on-error: true
         run: |

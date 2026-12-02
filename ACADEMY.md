@@ -1,20 +1,30 @@
-# Giảng đường MMH — cách viết bài (02/12/2026, người dùng yêu cầu)
+# Giảng đường MMH — nhánh TIẾNG VIỆT của MMH Daily Podcast (02/12/2026, người dùng yêu cầu)
 
-Podcast **học thuật TIẾNG VIỆT** trong MMH Daily Podcast, 2 series RIÊNG, mỗi tập một chuyên đề, không chen tin tức:
+App ▸ Nghe chia **2 nhánh**: **Tiếng Anh** (tin tức, podcast học tiếng Anh — như cũ) · **Tiếng Việt** (chuyên môn). Nhánh tiếng Việt gồm 3 series RIÊNG, mỗi tập một chuyên đề, không chen tin tức.
+**Người dùng chốt (02/12/2026, lần 2): đừng quá nghiên cứu — giải thích thật dễ hiểu; mỗi tập có bài KIỂM TRA CHUYÊN MÔN phải đạt (không phải kiểm tra tiếng Anh).**
 
 | Series | Ngày phát | Giảng viên (A) | Học viên (B) | Nội dung |
 |---|---|---|---|---|
 | **Nhãn khoa chuyên sâu** (`nhan`) | Thứ Tư | BS. Hiền | Phong (trình dược viên nhãn khoa) | glôcôm, đục thủy tinh thể, giác mạc, võng mạc – dịch kính, mi mắt, lác |
+| **Sản phẩm MANI** (`mani`) | Thứ Sáu | Chị Thư (chuyên viên sản phẩm) | Đức (trình dược viên) | MANI là ai, công nghệ lõi, từng dòng sản phẩm nhãn – nha – ngoại khoa, dùng ở bước nào, khách hàng là ai, câu bác sĩ hay hỏi |
 | **Nha khoa chuyên sâu** (`nha`) | Chủ nhật | BS. Lương | Mai (marketing nha khoa) | giải phẫu răng, bệnh học, nội nha, phục hồi – phục hình thẩm mỹ, phẫu thuật, nha chu |
 
-Giọng: ElevenLabs giọng người Việt có sẵn trong thư viện giọng của tài khoản (Hien · Nhật Phong · Xuan Luong · Mai, `language_code: vi`), hết credit ⇒ Microsoft `vi-VN-HoaiMyNeural` / `vi-VN-NamMinhNeural`.
-Cấu hình: `tools/shows.mjs ▸ ACAD`. Lịch + kho: `tools/acad.mjs`. App: `#/acad` (acad.js / acad.css), mục Nghe ▸ Giảng đường.
+Giọng: ElevenLabs giọng người Việt có sẵn trong thư viện giọng của tài khoản (Hien · Nhật Phong · Xuan Luong · Mai · Minh Thư · MC Anh Đức, `language_code: vi`), hết credit ⇒ Microsoft `vi-VN-HoaiMyNeural` / `vi-VN-NamMinhNeural`.
+Cấu hình: `tools/shows.mjs ▸ ACAD`. Lịch + kho: `tools/acad.mjs`. App (acad.js / acad.css, nhánh do `shell.js ▸ paintBranch`): `#/acad` tổng quan · `#/acad/s/<series>` lộ trình ·
+`#/acad/<series>/<ngày>` một tập (`/q` = mở thẳng bài kiểm tra) · `#/acad/test` · `#/acad/test/<series>/<chặng>`.
+
+## 0. Bài kiểm tra (bắt buộc mỗi tập)
+- Mỗi tập **8 câu** (tối thiểu 6), hỏi KIẾN THỨC CHUYÊN MÔN có trong lời giảng; 4 lựa chọn, người viết để đáp án đúng ở `a` — `acad.mjs add` tự xáo vị trí.
+- Làm hết rồi **Nộp bài** ⇒ chấm, **đạt từ 80%** (8 câu cần 7), hiện giải thích + "Nghe lại đoạn này"; làm lại không giới hạn, máy giữ điểm cao nhất (`localStorage mmh_acad_res`), XP qua `RANK.event('quiz')`.
+- Cuối mỗi chặng: **kiểm tra chặng** = câu hỏi các tập đã phát của chặng, xáo ngẫu nhiên, tối đa 15 câu, đạt từ 80%.
+- Câu hỏi tốt: hỏi điều người làm việc thật cần nhớ (vì sao, phân biệt, bước nào dùng gì, dấu hiệu nào), có 1–2 câu tình huống; tránh hỏi năm xuất bản, tên tác giả, con số vụn.
+
 
 ## 1. Lịch
-- Mỗi series 1 tập / tuần đúng thứ của series (bắt đầu CN 06/12/2026). **Một ngày tối đa 1 tập Giảng đường**; lượt chạy bị lỡ ⇒ ngày sau bù (≤ 3 ngày).
-  Iron Discipline (ngày ngẫu nhiên) không rơi vào thứ Tư từ tuần 07/12/2026; Chủ nhật vốn không có Iron Discipline ⇒ không ngày nào có 2 podcast phụ.
+- Mỗi series 1 tập / tuần đúng thứ của series (bắt đầu CN 06/12/2026; Sản phẩm MANI T6 11/12/2026). **Một ngày tối đa 1 tập Giảng đường**; lượt chạy bị lỡ ⇒ ngày sau bù (≤ 3 ngày).
+  Iron Discipline (ngày ngẫu nhiên) không rơi vào thứ Tư, thứ Sáu từ tuần 07/12/2026; Chủ nhật vốn không có Iron Discipline ⇒ không ngày nào có 2 podcast phụ.
 - Workflow MMH Daily mỗi sáng gọi `node tools/acad.mjs due` ⇒ lấy bài `order` nhỏ nhất của series đến lịch trong `data/acad/bank/` ⇒ `data/acad/eps/<ngày>.json` ⇒ giọng ⇒ MP3 lên Releases `acad-<ngày>`.
-- Phát ngay: Actions ▸ MMH Daily ▸ Run workflow ▸ kind = `acad-nhan` / `acad-nha`. Xem lịch: `node tools/acad.mjs plan 6`. Kho còn ≤ 1 bài ⇒ log cảnh báo; hết ⇒ không phát.
+- Phát ngay: Actions ▸ MMH Daily ▸ Run workflow ▸ kind = `acad-nhan` / `acad-nha` / `acad-mani`. Xem lịch: `node tools/acad.mjs plan 6`. Kho còn ≤ 1 bài ⇒ log cảnh báo; hết ⇒ không phát.
 
 ## 2. Viết thêm bài (phiên Claude)
 1. Đọc `data/acad/syllabus.json` (lộ trình) ⇒ viết tập kế tiếp chưa có trong `data/acad/bank` / `data/acad/eps` (đúng `slug`, `order`). Đổi / thêm tập ⇒ sửa syllabus trước.
@@ -37,19 +47,29 @@ Cấu hình: `tools/shows.mjs ▸ ACAD`. Lịch + kho: `tools/acad.mjs`. App: `#
 
 ## 3. Cách trình bày — mỗi tập một kiểu (không trùng tập liền trước của cùng series)
 `giang` Bài giảng · `ca` Ca lâm sàng (tình huống giả định, đặt `"fictional": true`) · `buoc` Từng bước thủ thuật · `phan-biet` Phân biệt · `hoi-dap` Hỏi nhanh – đáp gọn ·
-`thuat-ngu` Giải mã thuật ngữ · `nghien-cuu` Đọc một nghiên cứu · `on-tap` Ôn tập chặng (`tools/shows.mjs ▸ ACAD_FORMATS`). Cũng đổi: câu mở đầu, cách chuyển ý, câu kết, hình ảnh so sánh.
+`thuat-ngu` Giải mã thuật ngữ · `cap-nhat` Có gì mới (kỹ thuật / vật liệu mới, nói dễ hiểu) · `on-tap` Ôn tập chặng (`tools/shows.mjs ▸ ACAD_FORMATS`). Cũng đổi: câu mở đầu, cách chuyển ý, câu kết, hình ảnh so sánh.
 
 ## 4. Chuỗi bài (series = nhiều chặng, mỗi chặng đi từ nền tới điều trị)
 Giải phẫu – sinh lý → bệnh học (cơ chế, phân loại, yếu tố nguy cơ, triệu chứng) → khám và chẩn đoán → điều trị nội khoa / laser → thủ thuật – phẫu thuật theo quy trình Bộ Y tế → kỹ thuật mới + bằng chứng → ôn tập.
 Tập sau mở đầu bằng 1–2 câu nối tập trước (không kể lại). Mỗi tập kết bằng "3 điều cần nhớ" + gợi mở tập sau.
 
-## 5. Lời giảng (8–15 phút, 1.300–2.600 chữ tiếng Việt)
+## 5. Lời giảng (8–15 phút, 1.300–2.600 chữ tiếng Việt) — DỄ HIỂU TRƯỚC TIÊN
+- KHÔNG đọc tên tác giả, tạp chí, năm, tên thử nghiệm trong lời giảng ("theo một nghiên cứu theo dõi nhiều năm…" là đủ); để chi tiết ở `sources`. Tối đa 1–2 con số bằng chứng mỗi tập, làm tròn.
+- Mỗi khái niệm khó: định nghĩa 1 câu → 1 hình ảnh đời thường → vì sao quan trọng ở phòng khám / phòng mổ.
 - Giọng giảng viên: chậm, chắc, mạch lạc — "Thứ nhất… Thứ hai…", câu ngắn (≤ 30 chữ), mỗi ý khó có 1 hình ảnh đời thường. Học viên hỏi đúng chỗ người nghe vướng, thỉnh thoảng tóm lại sai một chút để giảng viên sửa.
 - Giảng viên nói ≥ 45% số lượt; mỗi lượt ≤ 170 chữ. Không đọc danh sách dài — biến thành lời nói.
 - Con số: làm tròn khi được, đọc dễ nghe ("khoảng hai đến ba micro lít mỗi phút"); mọi con số phải có trong nguồn ghi ở `sources`.
 - Liều thuốc, chỉ định cụ thể cho một người bệnh: KHÔNG đưa (chỉ nói nguyên tắc). Sản phẩm MMH: chỉ nhắc khi đúng bước thủ thuật, 1–2 câu, không quảng cáo.
 - Thẻ cảm xúc ElevenLabs (tối đa 1 / lượt, ~1/5 số lượt): `[thoughtful] [warmly] [serious] [curious] [surprised] [chuckles] [softly] [calm]`.
 - Viết số và ký hiệu để đọc: "mi-li-mét thủy ngân" thay "mmHg", "phần trăm" thay "%", "mười trên không" cho chỉ 10-0.
+
+## 5b. Tuyến Sản phẩm MANI — nguồn và giới hạn (kho + trang app là CÔNG KHAI)
+- Nguồn: MMH Library ▸ hồ sơ sản phẩm (`<Sản phẩm> document/… - Hồ sơ sản phẩm.md`, "Thuật ngữ & thông điệp chuẩn"), catalogue VN / EN, IFU, technical sheet, bằng sáng chế đã công bố,
+  báo cáo công khai của MANI (`Dental product/Company profile, other/MANI-IR2025 extract/TOM_TAT.md`), skill mmh-product. Tên sản phẩm, thuật ngữ theo catalogue tiếng Việt chính thức.
+- KHÔNG dùng thư mục `Confidential/`, giá, bảng giá NPP, số liệu bán hàng nội bộ, tên khách hàng / bệnh viện / NPP cụ thể, đánh giá KOL, so sánh có tên hãng đối thủ.
+  Khách hàng nói theo nhóm (bác sĩ phẫu thuật Phaco, khoa Răng Hàm Mặt, phòng khám nha tư nhân, khoa dược – đấu thầu, nhà phân phối).
+- Mỗi sản phẩm luôn đặt vào ĐÚNG BƯỚC của thủ thuật (nối với tập nhãn khoa / nha khoa tương ứng), nêu công nghệ bằng lời dễ hiểu + thông số của hãng, cách nói với bác sĩ không nói quá tài liệu.
+  Hiệu quả lâm sàng: chỉ nói như tài liệu hãng mô tả ("theo tài liệu hãng…"), nhắc kết quả còn phụ thuộc kỹ thuật của bác sĩ.
 
 ## 6. Mẫu file nguồn
 ```json
@@ -59,6 +79,6 @@ Tập sau mở đầu bằng 1–2 câu nối tập trước (không kể lại)
   "terms": [{ "vi": "vùng bè", "en": "trabecular meshwork", "note": "giải nghĩa ngắn" }],          // ≥ 6, phải có trong lời giảng
   "sources": [{ "kind": "byt|guide|book|study|mmh", "t": "tên đầy đủ", "url": "" }],               // ≥ 1 byt hoặc guide
   "lines": [["A", "[warmly] Lời giảng viên."], ["B", "Lời học viên."]],
-  "quiz": [{ "q": "…", "opts": ["4 lựa chọn"], "a": 0, "why": "giải thích", "at": "đoạn chữ của lượt chứa đáp án" }],   // ≥ 5
+  "quiz": [{ "q": "…", "opts": ["4 lựa chọn"], "a": 0, "why": "giải thích", "at": "đoạn chữ của lượt chứa đáp án" }],   // 8 câu (≥ 6)
   "next": "Tập sau: … + 1 câu gợi mở", "fictional": false }
 ```

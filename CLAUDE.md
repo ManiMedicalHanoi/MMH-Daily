@@ -51,12 +51,12 @@ Dự phòng: workflow cron 10:00 thứ Hai chỉ viết khi tuần đó chưa c�
 Câu chuyện có thật về kỷ luật thép của doanh nhân / vĩ nhân, 3–5 phút, người kể Adam (giọng mạnh), mỗi tuần 1–2 tập ngày ngẫu nhiên, tự phát từ kho `data/grit/bank` (`tools/grit.mjs`).
 Người dùng nhờ "viết thêm bài Iron Discipline" / kho sắp hết ⇒ làm theo **GRIT.md** (chỉ sự kiện chắc chắn, `node tools/grit.mjs add`, push main). App: `#/grit` (grit.js / grit.css).
 
-## D. Giảng đường MMH — podcast học thuật TIẾNG VIỆT (02/12/2026)
-2 series riêng: **Nhãn khoa chuyên sâu** (thứ Tư, BS. Hiền + Phong) · **Nha khoa chuyên sâu** (Chủ nhật, BS. Lương + Mai); mỗi tập 8–15 phút, một chuyên đề, đi theo chuỗi
-giải phẫu → bệnh học → chẩn đoán → thủ thuật → kỹ thuật mới; nguồn văn bản Bộ Y tế + hướng dẫn chuyên ngành + nghiên cứu; mỗi tập một cách trình bày khác tập trước.
-Tự phát từ kho `data/acad/bank` (`tools/acad.mjs`, lộ trình `data/acad/syllabus.json`), 1 tập / ngày tối đa; Iron Discipline không ra thứ Tư.
-Người dùng nhờ "viết thêm bài Giảng đường" / log báo kho sắp hết ⇒ làm theo **ACADEMY.md** (`node tools/acad.mjs add`, push main). App: `#/acad` (acad.js / acad.css).
-Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Microsoft vi-VN.
+## D. Nhánh TIẾNG VIỆT — Giảng đường MMH (02/12/2026)
+App ▸ Nghe có 2 nhánh: **Tiếng Anh** (tin tức, học tiếng Anh — mục A–C) · **Tiếng Việt** (chuyên môn, `#/acad`, acad.js / acad.css, nút nhánh `shell.js ▸ paintBranch`).
+3 series: **Nhãn khoa chuyên sâu** (T4, BS. Hiền + Phong) · **Sản phẩm MANI** (T6, chị Thư + Đức) · **Nha khoa chuyên sâu** (CN, BS. Lương + Mai); 8–15 phút, giảng DỄ HIỂU theo chuỗi
+giải phẫu → bệnh học → chẩn đoán → thủ thuật → điều mới; mỗi tập 8 câu kiểm tra chuyên môn, đạt từ 80%; kiểm tra chặng. Tự phát từ kho `data/acad/bank` (`tools/acad.mjs`, lộ trình `data/acad/syllabus.json`),
+tối đa 1 tập / ngày; Iron Discipline không ra T4, T6. Người dùng nhờ "viết thêm bài" / log báo kho sắp hết ⇒ làm theo **ACADEMY.md** (`node tools/acad.mjs add`, push main).
+Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Microsoft vi-VN. Kho công khai ⇒ không dùng tài liệu Confidential, giá, tên khách hàng cụ thể.
 
 ## Quy tắc
 - **Chuyên đề (25/11/2026, `deep.json` + `tools/deep.mjs` + `deep.js` / `deep.css`)**: 8 chuyên đề (Đấu thầu y tế — chỉ Báo Đấu thầu · Văn bản pháp quy · Glôcôm · Võng mạc · Đục thủy tinh thể & khúc xạ · Nội nha & mũi khoan · Phục hồi răng · Khâu & ghim da), kho cộng dồn `data/deep/<id>.json` (60–365 ngày, `first` = lần đầu thấy ⇒ "Mới", tin trùng gộp + "cũng đăng trên"), nguồn: Google News `site:` · Europe PMC (tạp chí theo ISSN) · văn bản Chính phủ; từ khoá phải có trong TIÊU ĐỀ (trừ nguồn `loose`). App `#/deep` · `#/deep/<id>` (lọc loại / phần / nguồn, chạm từ tiếng Anh để tra). Thử nguồn: workflow **Chuyên đề — thử nguồn** (tự chạy khi sửa deep.json / tools/deep.mjs trên nhánh claude/**). Sửa nguồn ⇒ sửa deep.json, không sửa data/deep tay.

@@ -17,6 +17,13 @@ body.dark{
 /* thanh phân đoạn trong một mục: Podcast · Bản tin · MMH Report / Bài nói · Phiên dịch · Sổ từ */
 .segs{display:flex;gap:4px;padding:4px;margin:12px auto 4px;max-width:560px;border-radius:999px;background:var(--sh-seg);border:1px solid var(--sh-line);font-family:var(--sh-sans)}
 .segs[hidden]{display:none}
+/* 02/12/2026: 2 nhánh của mục Nghe (shell.js ▸ paintBranch) */
+.branch{display:flex;gap:6px;max-width:560px;margin:12px auto 0;font-family:var(--sh-sans)}
+.branch[hidden]{display:none}
+.branch a{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 10px;border-radius:12px;text-decoration:none;border:1px solid var(--sh-line);color:var(--sh-segt);background:transparent;-webkit-tap-highlight-color:transparent}
+.branch a b{font:700 14px var(--sh-sans)}
+.branch a span{font:500 11.5px var(--sh-sans);opacity:.8}
+.branch a.on{background:var(--sh-segon);color:var(--sh-segton);border-color:transparent;box-shadow:0 1px 4px rgba(0,0,0,.14)}
 .segs a{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:6px 10px;border-radius:999px;text-decoration:none;font:600 14px var(--sh-sans);color:var(--sh-segt);white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s}
 .segs a:hover{color:var(--sh-segton)}
 .segs a.on{background:var(--sh-segon);color:var(--sh-segton);box-shadow:0 1px 4px rgba(0,0,0,.14)}
@@ -44,7 +51,8 @@ body.dark{
   .tabbar a.on::before{content:"";position:absolute;top:-5px;left:32%;right:32%;height:3px;border-radius:0 0 3px 3px;background:var(--sh-mint)}
   .tabbar a.on svg{stroke-width:2.2}
   .tb-logo{display:none!important}
-  .segs{margin:10px 0 4px;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .branch{margin:10px 0 0}
+  .segs{margin:8px 0 4px;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .segs::-webkit-scrollbar{display:none}
   .segs a{flex:0 0 auto;font-size:13.5px;padding:6px 10px}   /* 02/12/2026: 6 phần ⇒ cuộn ngang trong thanh, trang không tràn */
 }

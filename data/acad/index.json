@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:46:10.335Z",
+ "updated": "2026-12-02T01:01:08.424Z",
  "name": "Giảng đường MMH",
  "en": "MMH Lecture Hall",
  "color": "#1F4D5C",
@@ -58,8 +58,8 @@
       },
       {
        "slug": "nhan-06-migs",
-       "t": "Mở vùng bè và phẫu thuật glôcôm xâm lấn tối thiểu: bằng chứng",
-       "f": "Đọc một nghiên cứu"
+       "t": "Mở vùng bè và phẫu thuật glôcôm xâm lấn tối thiểu",
+       "f": "Có gì mới"
       },
       {
        "slug": "nhan-07-on-tap-glocom",
@@ -146,6 +146,152 @@
     }
    ]
   },
+  "mani": {
+   "id": "mani",
+   "name": "Sản phẩm MANI",
+   "short": "Sản phẩm MANI",
+   "en": "MANI products",
+   "day": 5,
+   "dayVi": "Thứ Sáu",
+   "color": "#A33A2F",
+   "desc": "MANI là ai, công nghệ lõi, từng dòng sản phẩm nhãn khoa – nha khoa – ngoại khoa, dùng ở bước nào của thủ thuật, khách hàng là ai và cần gì.",
+   "hosts": [
+    {
+     "name": "Chị Thư",
+     "role": "Chuyên viên sản phẩm"
+    },
+    {
+     "name": "Đức",
+     "role": "Trình dược viên"
+    }
+   ],
+   "bank": 2,
+   "syllabus": [
+    {
+     "id": "mani-nhan",
+     "name": "Chặng 1 · MANI và dòng nhãn khoa",
+     "why": "Công ty, triết lý, công nghệ lõi — rồi đi qua từng sản phẩm nhãn khoa theo bước mổ",
+     "eps": [
+      {
+       "slug": "mani-01-mani-la-ai",
+       "t": "MANI là ai: 70 năm, triết lý và bản đồ sản phẩm",
+       "f": "Bài giảng"
+      },
+      {
+       "slug": "mani-02-dao-nhan-khoa",
+       "t": "Dao phẫu thuật nhãn khoa MANI: lưỡi dao sắc từ đâu",
+       "f": "Giải mã thuật ngữ"
+      },
+      {
+       "slug": "mani-03-dao-theo-buoc-mo",
+       "t": "Chọn dao theo từng bước mổ Phaco và glôcôm",
+       "f": "Từng bước thủ thuật"
+      },
+      {
+       "slug": "mani-04-chi-nhan-khoa",
+       "t": "Chỉ khâu nhãn khoa MANI: chọn kim, chọn chỉ theo phẫu thuật",
+       "f": "Phân biệt"
+      },
+      {
+       "slug": "mani-05-kim-vi-phau-moc",
+       "t": "Kìm vi phẫu và móc mở vùng bè",
+       "f": "Hỏi nhanh – đáp gọn"
+      },
+      {
+       "slug": "mani-06-trocar",
+       "t": "Bộ trocar cho cắt dịch kính",
+       "f": "Bài giảng"
+      },
+      {
+       "slug": "mani-07-on-tap-nhan",
+       "t": "Ôn tập dòng nhãn khoa",
+       "f": "Ôn tập chặng"
+      }
+     ]
+    },
+    {
+     "id": "mani-nha",
+     "name": "Chặng 2 · Dòng nha khoa MANI và MMG",
+     "why": "Trâm, mũi khoan, vật liệu — sản phẩm nào dùng ở bước nào",
+     "eps": [
+      {
+       "slug": "mani-08-tram-tay",
+       "t": "Trâm tay K, H, Reamer và mã màu ISO",
+       "f": "Phân biệt"
+      },
+      {
+       "slug": "mani-09-jizai",
+       "t": "JIZAI: trâm máy NiTi của MANI",
+       "f": "Bài giảng"
+      },
+      {
+       "slug": "mani-10-dia-burs",
+       "t": "DIA-BURS: đọc mã, hạt mài, hình dạng",
+       "f": "Giải mã thuật ngữ"
+      },
+      {
+       "slug": "mani-11-carbide-1559l",
+       "t": "Mũi khoan carbide và mũi phẫu thuật 1559L",
+       "f": "Hỏi nhanh – đáp gọn"
+      },
+      {
+       "slug": "mani-12-mmg-composite-bond",
+       "t": "MMG: composite MANIFill và MANIBond",
+       "f": "Từng bước thủ thuật"
+      },
+      {
+       "slug": "mani-13-manishine",
+       "t": "Tẩy trắng răng MANIShine",
+       "f": "Có gì mới"
+      },
+      {
+       "slug": "mani-14-on-tap-nha",
+       "t": "Ôn tập dòng nha khoa",
+       "f": "Ôn tập chặng"
+      }
+     ]
+    },
+    {
+     "id": "mani-ngoai",
+     "name": "Chặng 3 · Kim khâu và ngoại khoa",
+     "why": "Công nghệ kim không lỗ, kìm đính da Manipler",
+     "eps": [
+      {
+       "slug": "mani-15-eyeless",
+       "t": "Kim khâu không lỗ Eyeless và vi gia công",
+       "f": "Giải mã thuật ngữ"
+      },
+      {
+       "slug": "mani-16-manipler",
+       "t": "Kìm đính da Manipler",
+       "f": "Từng bước thủ thuật"
+      }
+     ]
+    },
+    {
+     "id": "mani-khach",
+     "name": "Chặng 4 · Khách hàng",
+     "why": "Ai dùng sản phẩm MANI, ở đâu, cần gì — và trả lời đúng câu hỏi của họ",
+     "eps": [
+      {
+       "slug": "mani-17-khach-hang",
+       "t": "Khách hàng của MMH: ai dùng gì, ở bước nào",
+       "f": "Ca lâm sàng"
+      },
+      {
+       "slug": "mani-18-cau-hoi-bac-si",
+       "t": "Những câu bác sĩ hay hỏi về sản phẩm MANI",
+       "f": "Hỏi nhanh – đáp gọn"
+      },
+      {
+       "slug": "mani-19-on-tap",
+       "t": "Ôn tập toàn tuyến sản phẩm",
+       "f": "Ôn tập chặng"
+      }
+     ]
+    }
+   ]
+  },
   "nha": {
    "id": "nha",
    "name": "Nha khoa chuyên sâu",
@@ -199,8 +345,8 @@
       },
       {
        "slug": "nha-06-ty-le-thanh-cong",
-       "t": "Điều trị tủy thành công đến đâu: đọc tổng quan hệ thống",
-       "f": "Đọc một nghiên cứu"
+       "t": "Điều trị tủy thành công đến đâu",
+       "f": "Có gì mới"
       },
       {
        "slug": "nha-07-on-tap-noi-nha",
@@ -241,8 +387,8 @@
       },
       {
        "slug": "nha-13-tuoi-tho-phuc-hoi",
-       "t": "Phục hồi composite bền bao lâu: đọc nghiên cứu",
-       "f": "Đọc một nghiên cứu"
+       "t": "Phục hồi composite bền bao lâu",
+       "f": "Có gì mới"
       },
       {
        "slug": "nha-14-on-tap-phuc-hoi",

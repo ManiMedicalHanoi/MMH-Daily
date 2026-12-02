@@ -1,9 +1,9 @@
-// GIẢNG ĐƯỜNG MMH — podcast học thuật tiếng Việt, 2 series: Nhãn khoa (thứ Tư) · Nha khoa (Chủ nhật). Xem ACADEMY.md.
+// GIẢNG ĐƯỜNG MMH — nhánh TIẾNG VIỆT của MMH Daily Podcast, 3 series: Nhãn khoa (thứ Tư) · Sản phẩm MANI (thứ Sáu) · Nha khoa (Chủ nhật). Xem ACADEMY.md.
 // Kho bài viết sẵn: data/acad/bank/<slug>.json  ⇒  phát hành: data/acad/eps/<ngày>.json (+ data/acad/index.json)  ⇒  GitHub Actions tạo giọng (tools/audio.py).
 // Lịch: mỗi series 1 tập / tuần đúng thứ của series; lượt chạy bị lỡ ⇒ ngày sau bù (tối đa 3 ngày). Một ngày tối đa 1 tập Giảng đường.
 //
 //   node tools/acad.mjs add <nguồn.json…>        kiểm + chuẩn hoá bài ⇒ data/acad/bank/
-//   node tools/acad.mjs due [--force nhan|nha] [--date yyyy-mm-dd]   đến lịch ⇒ phát hành 1 tập (in RELEASED=<ngày>)
+//   node tools/acad.mjs due [--force nhan|nha|mani] [--date yyyy-mm-dd]   đến lịch ⇒ phát hành 1 tập (in RELEASED=<ngày>)
 //   node tools/acad.mjs pending                   các tập chưa có giọng đọc
 //   node tools/acad.mjs index                     dựng lại data/acad/index.json
 //   node tools/acad.mjs plan [số tuần]            lịch phát các tuần tới + tập nào sẽ lên
@@ -27,6 +27,7 @@ const clean = s => String(s || '').replace(/\[[a-z ,'-]+\]\s*/gi, '').replace(/\
 const norm = s => clean(s).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N} ]+/gu, ' ').replace(/\s+/g, ' ').trim();
 const syl = s => clean(s).split(/\s+/).filter(Boolean).length;   // tiếng Việt: 1 âm tiết ≈ 1 chữ cách nhau
 const SER = ACAD.series;
+function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
 
 /* ── add: nguồn ⇒ bài trong kho ── */
 function build(src, file, prevFormat) {
@@ -60,9 +61,11 @@ function build(src, file, prevFormat) {
   const find = (needle, what) => { const n = norm(needle); const i = turns.findIndex(t => norm(t.text).includes(n)); if (!n || i < 0) err(`${what}: "${needle}" không có trong lời giảng`); return i; };
   const quiz = src.quiz.map((q, k) => {
     if (!Array.isArray(q.opts) || q.opts.length !== 4 || !(q.a >= 0 && q.a < 4)) err(`câu hỏi ${k}: cần 4 lựa chọn + a 0–3`);
-    return { q: q.q, opts: q.opts, a: q.a, why: q.why || '', turn: find(q.at, 'câu hỏi ' + k) };
+    // xáo vị trí đáp án đúng (ổn định theo bài + câu) — người viết luôn để đáp án đúng ở a, người học không đoán theo vị trí
+    const right = q.opts[q.a], opts = q.opts.map(o => [hash(src.slug + k + o), o]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+    return { q: q.q, opts, a: opts.indexOf(right), why: q.why || '', turn: find(q.at, 'câu hỏi ' + k) };
   });
-  if (quiz.length < 5) err('cần ≥ 5 câu hỏi ôn tập');
+  if (quiz.length < 6) err('cần ≥ 6 câu hỏi kiểm tra (nên 8)');
   if (src.key.length < 3) err('cần 3 điều cần nhớ');
   return { slug: src.slug, series: src.series, order: src.order, module: m, format: src.format, title: src.title, intro: src.intro, goals: src.goals, key: src.key,
     terms, sources: srcs, next: src.next || '', words: W, turns, quiz, fictional: !!src.fictional };
