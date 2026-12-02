@@ -98,3 +98,7 @@ Xem thêm `WRITING.md` (chọn tin, giọng nói tự nhiên, phụ đề Việt
 
 ## 10. Iron Discipline — self-help ngắn (29/11/2026, người dùng yêu cầu)
 Không phải bản tin, không theo lịch ngày: 1–2 tập / tuần vào ngày ngẫu nhiên, mỗi tập một câu chuyện có thật về kỷ luật thép (ưu tiên doanh nhân), 3–5 phút, người kể Adam. Cách viết, cấu trúc, mẫu file: **GRIT.md**.
+
+
+## 11. Giảng đường MMH — podcast học thuật tiếng Việt (02/12/2026, người dùng yêu cầu)
+Không phải bản tin, không học tiếng Anh: 2 series Nhãn khoa (T4) · Nha khoa (CN), giảng sâu theo chuỗi, nguồn Bộ Y tế. Cách viết, lịch, mẫu file: **ACADEMY.md**.

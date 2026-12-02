@@ -242,3 +242,45 @@ export const GRIT = {
   hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'pNInz6obpgDQGcFmaJgB', role: 'Storyteller',
     bio: 'Adam, a firm, powerful storyteller and coach. Short punchy lines, real facts only, no hype words; speaks straight to the listener ("you").' }],
 };
+
+/* ── GIẢNG ĐƯỜNG MMH (02/12/2026, người dùng yêu cầu): podcast HỌC THUẬT TIẾNG VIỆT, 2 series riêng — Nhãn khoa (thứ Tư) · Nha khoa (Chủ nhật).
+   Giảng sâu theo chuỗi (giải phẫu → bệnh học → chẩn đoán → thủ thuật điều trị → kỹ thuật mới), nguồn chính thống: văn bản Bộ Y tế (hướng dẫn chẩn đoán điều trị,
+   quy trình kỹ thuật, danh mục kỹ thuật), giáo trình, hướng dẫn hội chuyên ngành, nghiên cứu quan trọng; thuật ngữ chuẩn (glossary MMH Library).
+   Mỗi tập một cách trình bày khác tập trước của cùng series (FORMATS). Viết theo ACADEMY.md, kho bài data/acad/bank, lịch tools/acad.mjs.
+   Giọng: ElevenLabs giọng người Việt (đã có trong thư viện giọng của tài khoản), dự phòng Microsoft vi-VN. ── */
+export const ACAD = {
+  id: 'acad', name: 'Giảng đường MMH', en: 'MMH Lecture Hall', color: '#1F4D5C', lang: 'vi', rate: '-2%',
+  desc: 'Podcast học thuật tiếng Việt: giải phẫu, bệnh học, thủ thuật điều trị và kỹ thuật mới trong nhãn khoa và nha khoa — theo tài liệu Bộ Y tế và nghiên cứu chính thống.',
+  start: '2026-12-06',   // tập đầu: Nha khoa CN 06/12, Nhãn khoa T4 09/12
+  series: {
+    nhan: {
+      id: 'nhan', name: 'Nhãn khoa chuyên sâu', short: 'Nhãn khoa', en: 'Ophthalmology in depth', day: 3, dayVi: 'Thứ Tư', color: '#1F6F78',
+      desc: 'Đi từ giải phẫu nhãn cầu tới bệnh học, chẩn đoán và phẫu thuật: glôcôm, đục thủy tinh thể, giác mạc, võng mạc – dịch kính, mi mắt, lác.',
+      hosts: [
+        { id: 'A', name: 'BS. Hiền', voice: 'vi-VN-HoaiMyNeural', el: 'jdlxsPOZOHdGEfcItXVu', role: 'Giảng viên nhãn khoa',
+          bio: 'Bác sĩ nhãn khoa, giảng viên lâu năm. Giọng trầm ấm, nói chậm, chắc; luôn đi từ cấu trúc tới chức năng rồi mới tới bệnh; hay dùng hình ảnh đời thường ("góc tiền phòng giống cống thoát nước ở chân tường"); nêu rõ nguồn khi đưa con số.' },
+        { id: 'B', name: 'Phong', voice: 'vi-VN-NamMinhNeural', el: '6adFm46eyy74snVn6YrT', role: 'Học viên',
+          bio: 'Trình dược viên nhãn khoa trẻ. Hỏi đúng câu người nghe đang thắc mắc, tóm lại bằng lời của mình để giảng viên sửa, kể điều bác sĩ hay nói khi đi bệnh viện.' }],
+    },
+    nha: {
+      id: 'nha', name: 'Nha khoa chuyên sâu', short: 'Nha khoa', en: 'Dentistry in depth', day: 0, dayVi: 'Chủ nhật', color: '#8C5A1F',
+      desc: 'Từ cấu trúc giải phẫu răng và mô quanh răng tới bệnh học sâu răng, tủy, quanh cuống; nội nha; phục hồi và phục hình thẩm mỹ; phẫu thuật, nha chu.',
+      hosts: [
+        { id: 'A', name: 'BS. Lương', voice: 'vi-VN-NamMinhNeural', el: 'Vr1jwoqy1MDvyAPwDY9C', role: 'Giảng viên Răng Hàm Mặt',
+          bio: 'Bác sĩ Răng Hàm Mặt, giảng viên. Giọng điềm tĩnh, mạch lạc, hay đánh số ý ("thứ nhất… thứ hai…"); giải thích tên thủ thuật đúng như văn bản Bộ Y tế rồi mới nói cách gọi quen ở phòng khám.' },
+        { id: 'B', name: 'Mai', voice: 'vi-VN-HoaiMyNeural', el: 'd5HVupAWCwe4e6GvMCAL', role: 'Học viên',
+          bio: 'Nhân viên marketing nha khoa, tò mò, nhanh nhẹn; hỏi "vì sao", nhắc lại ý để chắc mình hiểu, liên hệ điều nghe được ở hội thảo nha khoa.' }],
+    },
+  },
+};
+/** Cách trình bày (mỗi tập một cách, không trùng tập liền trước của cùng series). */
+export const ACAD_FORMATS = {
+  giang:      { vi: 'Bài giảng', d: 'Giảng viên dẫn mạch, học viên hỏi chen khi chỗ khó.' },
+  ca:         { vi: 'Ca lâm sàng', d: 'Bắt đầu từ một người bệnh cụ thể (ẩn danh, hư cấu có ghi rõ), lần theo triệu chứng → khám → chẩn đoán → điều trị.' },
+  buoc:       { vi: 'Từng bước thủ thuật', d: 'Đứng "cạnh bàn mổ / ghế nha": đi lần lượt các bước theo quy trình Bộ Y tế, vì sao làm bước đó, sai thì sao.' },
+  'phan-biet':{ vi: 'Phân biệt', d: 'Đặt 2–3 thứ dễ nhầm cạnh nhau, so theo từng tiêu chí, kết bằng mẹo nhớ.' },
+  'hoi-dap':  { vi: 'Hỏi nhanh – đáp gọn', d: 'Học viên hỏi 10–14 câu ngắn, giảng viên trả lời gọn, có câu hỏi "bẫy".' },
+  'thuat-ngu':{ vi: 'Giải mã thuật ngữ', d: 'Đi qua các thuật ngữ chuẩn của chuyên đề: tên Bộ Y tế, gốc Hán Việt / Latinh, tên tiếng Anh, cách dùng đúng – sai.' },
+  'nghien-cuu':{ vi: 'Đọc một nghiên cứu', d: 'Mổ xẻ một nghiên cứu quan trọng: câu hỏi, thiết kế, kết quả chính, giới hạn, ý nghĩa lâm sàng.' },
+  'on-tap':   { vi: 'Ôn tập chặng', d: 'Cuối mỗi chặng: nối các tập lại thành một bản đồ, kèm câu đố tình huống.' },
+};

@@ -1,0 +1,388 @@
+{
+ "slug": "nhan-02-glocom-la-gi",
+ "series": "nhan",
+ "order": 2,
+ "module": {
+  "id": "glocom",
+  "name": "Chặng 1 · Glôcôm",
+  "part": 2,
+  "of": 7
+ },
+ "format": "ca",
+ "title": "Glôcôm là gì: nhãn áp, thị thần kinh và các thể bệnh",
+ "intro": "Hai người bệnh giả định: một người đi đổi kính và được báo đĩa thị lõm rộng dù nhãn áp bình thường; một người đau nhức mắt dữ dội giữa đêm. Qua hai ca, ta định nghĩa glôcôm và phân loại các thể bệnh theo hướng dẫn của Bộ Y tế.",
+ "goals": [
+  "Định nghĩa glôcôm là bệnh của thần kinh thị giác, phân biệt với tăng nhãn áp đơn thuần.",
+  "Phân loại glôcôm: nguyên phát và thứ phát, góc mở và góc đóng, bẩm sinh.",
+  "Nhận ra dấu hiệu cơn glôcôm góc đóng cấp là cấp cứu nhãn khoa.",
+  "Kể các yếu tố nguy cơ chính và bằng chứng vì sao hạ nhãn áp làm chậm tiến triển."
+ ],
+ "key": [
+  "Glôcôm là bệnh thần kinh thị giác tiến triển: mất sợi thần kinh, lõm đĩa thị, tổn hại thị trường tương ứng. Nhãn áp là yếu tố nguy cơ chính, nhưng không phải định nghĩa.",
+  "Glôcôm góc mở thường âm thầm, mất thị trường từ ngoại vi; cơn glôcôm góc đóng cấp đau nhức, nhìn mờ, nhãn áp rất cao — phải xử trí cấp cứu.",
+  "Thử nghiệm EMGT và OHTS cho thấy hạ nhãn áp làm giảm nguy cơ tiến triển và giảm nguy cơ chuyển thành glôcôm."
+ ],
+ "terms": [
+  {
+   "vi": "đĩa thị",
+   "en": "optic disc",
+   "note": "Chỗ các sợi thần kinh võng mạc tụ lại để thành dây thần kinh thị giác; nhìn thấy khi soi đáy mắt.",
+   "said": true
+  },
+  {
+   "vi": "lõm đĩa",
+   "en": "optic disc cupping",
+   "note": "Phần lõm ở giữa đĩa thị; lõm rộng ra khi sợi thần kinh mất dần. Tỷ lệ lõm / đĩa viết tắt C/D.",
+   "said": false
+  },
+  {
+   "vi": "thị trường",
+   "en": "visual field",
+   "note": "Toàn bộ vùng nhìn thấy khi mắt nhìn thẳng một điểm; glôcôm làm mất thị trường từ ngoại vi vào.",
+   "said": true
+  },
+  {
+   "vi": "glôcôm góc mở nguyên phát",
+   "en": "primary open-angle glaucoma (POAG)",
+   "note": "Góc tiền phòng mở, không có nguyên nhân khác; tiến triển âm thầm.",
+   "said": true
+  },
+  {
+   "vi": "glôcôm góc đóng nguyên phát",
+   "en": "primary angle-closure glaucoma (PACG)",
+   "note": "Chân mống mắt áp vào vùng bè, chặn đường thoát; có thể cấp hoặc mạn.",
+   "said": false
+  },
+  {
+   "vi": "glôcôm nhãn áp bình thường",
+   "en": "normal-tension glaucoma",
+   "note": "Tổn thương glôcôm khi nhãn áp luôn trong giới hạn thống kê bình thường.",
+   "said": true
+  },
+  {
+   "vi": "tăng nhãn áp",
+   "en": "ocular hypertension",
+   "note": "Nhãn áp cao nhưng đĩa thị và thị trường bình thường — chưa phải glôcôm, cần theo dõi.",
+   "said": true
+  },
+  {
+   "vi": "nghẽn đồng tử",
+   "en": "pupillary block",
+   "note": "Cơ chế chính của góc đóng: thủy dịch khó đi qua khe giữa mống mắt và thủy tinh thể, đẩy chân mống mắt ra trước.",
+   "said": true
+  },
+  {
+   "vi": "glôcôm thứ phát",
+   "en": "secondary glaucoma",
+   "note": "Glôcôm có nguyên nhân rõ: chấn thương, viêm màng bồ đào, corticoid, tân mạch, giả bong bao.",
+   "said": true
+  },
+  {
+   "vi": "độ dày giác mạc trung tâm",
+   "en": "central corneal thickness",
+   "note": "Giác mạc mỏng làm máy đo nhãn áp ra số thấp hơn thực và là yếu tố nguy cơ độc lập (OHTS).",
+   "said": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị các bệnh về mắt (Quyết định 40/QĐ-BYT, 2015): Glôcôm góc đóng nguyên phát; Glôcôm góc mở nguyên phát; Tăng nhãn áp sau chấn thương đụng dập",
+   "url": "https://vnras.com/huong-dan-chan-doan-va-dieu-tri-cac-benh-ve-mat-theo-bo-y-te-quyet-dinh-so-40-qd-byt-ngay-12-01-2015/"
+  },
+  {
+   "kind": "guide",
+   "t": "European Glaucoma Society — Terminology and Guidelines for Glaucoma, 5th edition (2020): định nghĩa, phân loại, yếu tố nguy cơ",
+   "url": "https://www.eugs.org/eng/guidelines.asp"
+  },
+  {
+   "kind": "study",
+   "t": "Tham YC và cộng sự — Global prevalence of glaucoma and projections of glaucoma burden through 2040, Ophthalmology 2014 (tổng quan hệ thống và phân tích gộp)",
+   "url": "https://doi.org/10.1016/j.ophtha.2014.05.013"
+  },
+  {
+   "kind": "study",
+   "t": "Heijl A, Leske MC và cộng sự — Early Manifest Glaucoma Trial (EMGT), Arch Ophthalmol 2002; Leske MC và cộng sự 2003 (mỗi 1 mmHg hạ nhãn áp ~ giảm 10% nguy cơ tiến triển)",
+   "url": "https://doi.org/10.1001/archopht.120.10.1268"
+  },
+  {
+   "kind": "study",
+   "t": "Kass MA và cộng sự — Ocular Hypertension Treatment Study (OHTS), Arch Ophthalmol 2002",
+   "url": "https://doi.org/10.1001/archopht.120.6.701"
+  }
+ ],
+ "next": "Tập 3 · Hỏi nhanh – đáp gọn: khám và chẩn đoán glôcôm — đo nhãn áp, soi góc, đo thị trường, OCT. Vì sao một con số nhãn áp không bao giờ đủ?",
+ "words": 1849,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "Hôm nay không mở đầu bằng định nghĩa. Mở đầu bằng một người bệnh. Đây là tình huống giả định để học, không phải người bệnh thật. Ông Tâm, sáu mươi hai tuổi, đi khám vì đeo kính lão cũ thấy không còn rõ. Ông không đau, không đỏ mắt, thị lực mỗi mắt vẫn mười phần mười khi đeo kính. Phong, nếu em là bác sĩ, em sẽ khám gì?",
+   "text": "Hôm nay không mở đầu bằng định nghĩa. Mở đầu bằng một người bệnh. Đây là tình huống giả định để học, không phải người bệnh thật. Ông Tâm, sáu mươi hai tuổi, đi khám vì đeo kính lão cũ thấy không còn rõ. Ông không đau, không đỏ mắt, thị lực mỗi mắt vẫn mười phần mười khi đeo kính. Phong, nếu em là bác sĩ, em sẽ khám gì?"
+  },
+  {
+   "sp": "B",
+   "say": "Em là Phong. Em nghĩ đo thị lực, đo nhãn áp, rồi soi đáy mắt ạ. Nhưng ông ấy không có triệu chứng gì, chắc chỉ cần đổi kính?",
+   "text": "Em là Phong. Em nghĩ đo thị lực, đo nhãn áp, rồi soi đáy mắt ạ. Nhưng ông ấy không có triệu chứng gì, chắc chỉ cần đổi kính?"
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Đó chính là cái bẫy của glôcôm. Khi soi đáy mắt, bác sĩ thấy đĩa thị của ông có phần lõm ở giữa rất rộng, chiếm khoảng bảy phần mười đường kính đĩa. Viền thần kinh phía dưới mỏng hơn phía trên. Nhãn áp đo lúc mười giờ sáng là mười tám mi-li-mét thủy ngân, nằm trong giới hạn bình thường.",
+   "text": "Đó chính là cái bẫy của glôcôm. Khi soi đáy mắt, bác sĩ thấy đĩa thị của ông có phần lõm ở giữa rất rộng, chiếm khoảng bảy phần mười đường kính đĩa. Viền thần kinh phía dưới mỏng hơn phía trên. Nhãn áp đo lúc mười giờ sáng là mười tám mi-li-mét thủy ngân, nằm trong giới hạn bình thường."
+  },
+  {
+   "sp": "B",
+   "say": "Nhãn áp bình thường mà đĩa thị lõm thì có phải glôcôm không ạ?",
+   "text": "Nhãn áp bình thường mà đĩa thị lõm thì có phải glôcôm không ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Muốn trả lời, phải nắm định nghĩa. Theo hướng dẫn của Bộ Y tế năm 2015 và hướng dẫn của Hội Glôcôm châu Âu, glôcôm là một nhóm bệnh của thần kinh thị giác. Đặc điểm là các sợi thần kinh và tế bào hạch võng mạc chết dần, làm đĩa thị lõm rộng ra, và gây tổn hại thị trường tương ứng với chỗ đĩa thị bị mất viền. Nhãn áp là yếu tố nguy cơ quan trọng nhất có thể điều chỉnh được. Nhưng nhãn áp không nằm trong định nghĩa.",
+   "text": "Muốn trả lời, phải nắm định nghĩa. Theo hướng dẫn của Bộ Y tế năm 2015 và hướng dẫn của Hội Glôcôm châu Âu, glôcôm là một nhóm bệnh của thần kinh thị giác. Đặc điểm là các sợi thần kinh và tế bào hạch võng mạc chết dần, làm đĩa thị lõm rộng ra, và gây tổn hại thị trường tương ứng với chỗ đĩa thị bị mất viền. Nhãn áp là yếu tố nguy cơ quan trọng nhất có thể điều chỉnh được. Nhưng nhãn áp không nằm trong định nghĩa."
+  },
+  {
+   "sp": "B",
+   "say": "Tức là bệnh nằm ở dây thần kinh, còn nhãn áp chỉ là một nguyên nhân.",
+   "text": "Tức là bệnh nằm ở dây thần kinh, còn nhãn áp chỉ là một nguyên nhân."
+  },
+  {
+   "sp": "A",
+   "say": "Đúng. Vì thế có hai tình huống ngược nhau. Một là tăng nhãn áp: nhãn áp cao, nhưng đĩa thị và thị trường hoàn toàn bình thường. Người đó chưa phải glôcôm, chỉ có nguy cơ, cần theo dõi. Hai là glôcôm nhãn áp bình thường: có tổn thương thần kinh điển hình, dù nhãn áp đo nhiều lần vẫn trong giới hạn bình thường.",
+   "text": "Đúng. Vì thế có hai tình huống ngược nhau. Một là tăng nhãn áp: nhãn áp cao, nhưng đĩa thị và thị trường hoàn toàn bình thường. Người đó chưa phải glôcôm, chỉ có nguy cơ, cần theo dõi. Hai là glôcôm nhãn áp bình thường: có tổn thương thần kinh điển hình, dù nhãn áp đo nhiều lần vẫn trong giới hạn bình thường."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy với ông Tâm, bác sĩ làm gì tiếp ạ?",
+   "text": "Vậy với ông Tâm, bác sĩ làm gì tiếp ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Ba việc. Thứ nhất, đo thị trường. Kết quả cho thấy một vùng mất hình cung ở nửa trên thị trường. Phong để ý nhé: viền thần kinh mỏng ở phía dưới đĩa thị, còn thị trường mất ở phía trên. Vì hình ảnh trên võng mạc bị đảo ngược, tổn thương phía dưới đĩa sẽ gây mất thị trường phía trên. Hai dữ kiện khớp nhau. Thứ hai, chụp cắt lớp quang học OCT, thấy lớp sợi thần kinh quanh đĩa thị mỏng ở góc dưới thái dương. Thứ ba, soi góc tiền phòng: góc mở rộng, thấy rõ cựa củng mạc.",
+   "text": "Ba việc. Thứ nhất, đo thị trường. Kết quả cho thấy một vùng mất hình cung ở nửa trên thị trường. Phong để ý nhé: viền thần kinh mỏng ở phía dưới đĩa thị, còn thị trường mất ở phía trên. Vì hình ảnh trên võng mạc bị đảo ngược, tổn thương phía dưới đĩa sẽ gây mất thị trường phía trên. Hai dữ kiện khớp nhau. Thứ hai, chụp cắt lớp quang học OCT, thấy lớp sợi thần kinh quanh đĩa thị mỏng ở góc dưới thái dương. Thứ ba, soi góc tiền phòng: góc mở rộng, thấy rõ cựa củng mạc."
+  },
+  {
+   "sp": "B",
+   "say": "Còn nhãn áp mười tám thì sao ạ?",
+   "text": "Còn nhãn áp mười tám thì sao ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Bác sĩ đo lại nhiều thời điểm trong ngày. Lúc sáu giờ sáng nhãn áp lên hai mươi ba. Nhãn áp dao động theo ngày đêm, nhiều người cao nhất vào sáng sớm, lúc phòng khám chưa mở cửa. Ngoài ra, đo độ dày giác mạc trung tâm thấy giác mạc của ông mỏng. Giác mạc mỏng làm máy đo ra con số thấp hơn thực tế. Nghiên cứu OHTS còn cho thấy giác mạc mỏng là một yếu tố nguy cơ độc lập.",
+   "text": "Bác sĩ đo lại nhiều thời điểm trong ngày. Lúc sáu giờ sáng nhãn áp lên hai mươi ba. Nhãn áp dao động theo ngày đêm, nhiều người cao nhất vào sáng sớm, lúc phòng khám chưa mở cửa. Ngoài ra, đo độ dày giác mạc trung tâm thấy giác mạc của ông mỏng. Giác mạc mỏng làm máy đo ra con số thấp hơn thực tế. Nghiên cứu OHTS còn cho thấy giác mạc mỏng là một yếu tố nguy cơ độc lập."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy kết luận là gì ạ?",
+   "text": "Vậy kết luận là gì ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Góc mở, không có nguyên nhân nào khác như chấn thương, viêm, hay dùng corticoid, có tổn thương đĩa thị và thị trường khớp nhau. Đó là glôcôm góc mở nguyên phát. Chữ nguyên phát nghĩa là không tìm thấy bệnh khác gây ra. Và ông Tâm là ví dụ điển hình về vì sao glôcôm góc mở được gọi là kẻ trộm thị lực thầm lặng: mất thị trường từ ngoại vi vào, thị lực trung tâm còn tốt đến rất muộn, nên người bệnh không biết.",
+   "text": "Góc mở, không có nguyên nhân nào khác như chấn thương, viêm, hay dùng corticoid, có tổn thương đĩa thị và thị trường khớp nhau. Đó là glôcôm góc mở nguyên phát. Chữ nguyên phát nghĩa là không tìm thấy bệnh khác gây ra. Và ông Tâm là ví dụ điển hình về vì sao glôcôm góc mở được gọi là kẻ trộm thị lực thầm lặng: mất thị trường từ ngoại vi vào, thị lực trung tâm còn tốt đến rất muộn, nên người bệnh không biết."
+  },
+  {
+   "sp": "B",
+   "say": "Em nghe nói thị lực mất do glôcôm thì không lấy lại được, đúng không chị?",
+   "text": "Em nghe nói thị lực mất do glôcôm thì không lấy lại được, đúng không chị?"
+  },
+  {
+   "sp": "A",
+   "say": "[serious] Đúng. Sợi thần kinh đã chết thì không hồi phục. Điều trị chỉ để làm chậm hoặc dừng tiến triển, giữ phần còn lại. Đó là lý do phát hiện sớm quan trọng như vậy.",
+   "text": "Đúng. Sợi thần kinh đã chết thì không hồi phục. Điều trị chỉ để làm chậm hoặc dừng tiến triển, giữ phần còn lại. Đó là lý do phát hiện sớm quan trọng như vậy."
+  },
+  {
+   "sp": "B",
+   "say": "Rồi, giờ tới người bệnh thứ hai chị nói ở đầu bài ạ?",
+   "text": "Rồi, giờ tới người bệnh thứ hai chị nói ở đầu bài ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Bà Lan, năm mươi tám tuổi, cũng là tình huống giả định. Bà bị viễn thị từ trẻ, đeo kính cộng. Tối qua bà xem phim trong rạp tối khoảng hai tiếng. Về nhà, mắt phải đau nhức dữ dội, nhức lan nửa đầu cùng bên, buồn nôn, nôn, nhìn mờ, và thấy quầng xanh đỏ quanh bóng đèn. Sáng nay mắt đỏ, giác mạc mờ đục như có sương. Đồng tử giãn vừa, méo, phản xạ rất kém. Sờ nhãn cầu cứng như hòn bi. Nhãn áp đo được trên năm mươi.",
+   "text": "Bà Lan, năm mươi tám tuổi, cũng là tình huống giả định. Bà bị viễn thị từ trẻ, đeo kính cộng. Tối qua bà xem phim trong rạp tối khoảng hai tiếng. Về nhà, mắt phải đau nhức dữ dội, nhức lan nửa đầu cùng bên, buồn nôn, nôn, nhìn mờ, và thấy quầng xanh đỏ quanh bóng đèn. Sáng nay mắt đỏ, giác mạc mờ đục như có sương. Đồng tử giãn vừa, méo, phản xạ rất kém. Sờ nhãn cầu cứng như hòn bi. Nhãn áp đo được trên năm mươi."
+  },
+  {
+   "sp": "B",
+   "say": "Nghe khác hẳn ông Tâm. Đây là góc đóng phải không chị?",
+   "text": "Nghe khác hẳn ông Tâm. Đây là góc đóng phải không chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng, cơn glôcôm góc đóng cấp. Nhớ tập trước: người viễn thị có nhãn cầu ngắn, tiền phòng nông, góc hẹp sẵn. Thủy tinh thể dày lên theo tuổi. Trong bóng tối, đồng tử giãn ra, chân mống mắt dồn lên dày ở rìa. Thêm cơ chế nghẽn đồng tử: thủy dịch từ hậu phòng khó lách qua khe giữa mống mắt và thủy tinh thể, áp lực phía sau mống mắt tăng, đẩy mống mắt phồng ra trước. Chân mống mắt áp lên vùng bè. Cái cống bị bịt kín cả vòng. Thể mi vẫn tiết nước, nhãn áp vọt lên trong vài giờ.",
+   "text": "Đúng, cơn glôcôm góc đóng cấp. Nhớ tập trước: người viễn thị có nhãn cầu ngắn, tiền phòng nông, góc hẹp sẵn. Thủy tinh thể dày lên theo tuổi. Trong bóng tối, đồng tử giãn ra, chân mống mắt dồn lên dày ở rìa. Thêm cơ chế nghẽn đồng tử: thủy dịch từ hậu phòng khó lách qua khe giữa mống mắt và thủy tinh thể, áp lực phía sau mống mắt tăng, đẩy mống mắt phồng ra trước. Chân mống mắt áp lên vùng bè. Cái cống bị bịt kín cả vòng. Thể mi vẫn tiết nước, nhãn áp vọt lên trong vài giờ."
+  },
+  {
+   "sp": "B",
+   "say": "Vì sao giác mạc lại mờ như sương ạ?",
+   "text": "Vì sao giác mạc lại mờ như sương ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Vì nhãn áp quá cao làm nội mô giác mạc không bơm nước ra kịp, giác mạc bị phù. Ánh sáng đi qua giác mạc phù bị tán xạ, nên bà thấy quầng màu quanh đèn. Còn buồn nôn, nôn là phản xạ do đau dữ dội. Thực tế, có người bệnh được khám ở khoa tiêu hóa hay thần kinh trước, vì triệu chứng giống bệnh khác. [serious] Đây là cấp cứu nhãn khoa. Hướng dẫn của Bộ Y tế yêu cầu hạ nhãn áp khẩn cấp, sau đó giải quyết nghẽn đồng tử, thường bằng laser cắt mống mắt chu biên, và xử trí dự phòng cho mắt bên kia.",
+   "text": "Vì nhãn áp quá cao làm nội mô giác mạc không bơm nước ra kịp, giác mạc bị phù. Ánh sáng đi qua giác mạc phù bị tán xạ, nên bà thấy quầng màu quanh đèn. Còn buồn nôn, nôn là phản xạ do đau dữ dội. Thực tế, có người bệnh được khám ở khoa tiêu hóa hay thần kinh trước, vì triệu chứng giống bệnh khác. Đây là cấp cứu nhãn khoa. Hướng dẫn của Bộ Y tế yêu cầu hạ nhãn áp khẩn cấp, sau đó giải quyết nghẽn đồng tử, thường bằng laser cắt mống mắt chu biên, và xử trí dự phòng cho mắt bên kia."
+  },
+  {
+   "sp": "B",
+   "say": "Mắt bên kia đang khỏe cũng phải làm ạ?",
+   "text": "Mắt bên kia đang khỏe cũng phải làm ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Vì cấu trúc hai mắt gần giống nhau. Mắt bên kia cũng có góc hẹp, nguy cơ lên cơn cao. Laser tạo một lỗ nhỏ ở chu biên mống mắt để thủy dịch đi thẳng từ hậu phòng sang tiền phòng, không cần qua đồng tử. Ta sẽ nói kỹ ở tập bốn.",
+   "text": "Vì cấu trúc hai mắt gần giống nhau. Mắt bên kia cũng có góc hẹp, nguy cơ lên cơn cao. Laser tạo một lỗ nhỏ ở chu biên mống mắt để thủy dịch đi thẳng từ hậu phòng sang tiền phòng, không cần qua đồng tử. Ta sẽ nói kỹ ở tập bốn."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy góc đóng lúc nào cũng có cơn đau như bà Lan ạ?",
+   "text": "Vậy góc đóng lúc nào cũng có cơn đau như bà Lan ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Không. Góc đóng còn có thể mạn tính: góc dính dần từng đoạn, nhãn áp tăng từ từ, không đau, diễn tiến âm thầm giống góc mở. Chỉ soi góc mới phân biệt được. Nên khi nghe bác sĩ nói glôcôm, câu hỏi đầu tiên luôn là góc mở hay góc đóng, vì hướng điều trị khác nhau.",
+   "text": "Không. Góc đóng còn có thể mạn tính: góc dính dần từng đoạn, nhãn áp tăng từ từ, không đau, diễn tiến âm thầm giống góc mở. Chỉ soi góc mới phân biệt được. Nên khi nghe bác sĩ nói glôcôm, câu hỏi đầu tiên luôn là góc mở hay góc đóng, vì hướng điều trị khác nhau."
+  },
+  {
+   "sp": "B",
+   "say": "Còn những thể nào khác ngoài nguyên phát ạ?",
+   "text": "Còn những thể nào khác ngoài nguyên phát ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Nhóm thứ hai là glôcôm thứ phát, tức có nguyên nhân rõ. Thứ nhất, sau chấn thương đụng dập: máu trong tiền phòng hoặc tổn thương góc làm tắc đường thoát; hướng dẫn của Bộ Y tế có riêng một bài cho tăng nhãn áp sau chấn thương đụng dập. Thứ hai, viêm màng bồ đào: tế bào viêm làm tắc vùng bè, hoặc dính mống mắt. Thứ ba, dùng corticoid kéo dài, kể cả thuốc nhỏ mắt. Thứ tư, glôcôm tân mạch: mạch máu mới mọc ở góc, hay gặp sau tắc tĩnh mạch võng mạc hoặc bệnh võng mạc đái tháo đường. Thứ năm, hội chứng giả bong bao, chất lắng giống vảy bám vào vùng bè. Nhóm thứ ba là glôcôm bẩm sinh ở trẻ nhỏ, do góc phát triển không hoàn chỉnh.",
+   "text": "Nhóm thứ hai là glôcôm thứ phát, tức có nguyên nhân rõ. Thứ nhất, sau chấn thương đụng dập: máu trong tiền phòng hoặc tổn thương góc làm tắc đường thoát; hướng dẫn của Bộ Y tế có riêng một bài cho tăng nhãn áp sau chấn thương đụng dập. Thứ hai, viêm màng bồ đào: tế bào viêm làm tắc vùng bè, hoặc dính mống mắt. Thứ ba, dùng corticoid kéo dài, kể cả thuốc nhỏ mắt. Thứ tư, glôcôm tân mạch: mạch máu mới mọc ở góc, hay gặp sau tắc tĩnh mạch võng mạc hoặc bệnh võng mạc đái tháo đường. Thứ năm, hội chứng giả bong bao, chất lắng giống vảy bám vào vùng bè. Nhóm thứ ba là glôcôm bẩm sinh ở trẻ nhỏ, do góc phát triển không hoàn chỉnh."
+  },
+  {
+   "sp": "B",
+   "say": "Em tóm lại: chia theo nguyên nhân thì có nguyên phát và thứ phát. Chia theo góc thì có góc mở và góc đóng. Thêm glôcôm bẩm sinh. Và glôcôm nhãn áp bình thường thuộc nhóm góc mở.",
+   "text": "Em tóm lại: chia theo nguyên nhân thì có nguyên phát và thứ phát. Chia theo góc thì có góc mở và góc đóng. Thêm glôcôm bẩm sinh. Và glôcôm nhãn áp bình thường thuộc nhóm góc mở."
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Chính xác. Hội Glôcôm châu Âu xếp glôcôm nhãn áp bình thường trong nhóm góc mở nguyên phát.",
+   "text": "Chính xác. Hội Glôcôm châu Âu xếp glôcôm nhãn áp bình thường trong nhóm góc mở nguyên phát."
+  },
+  {
+   "sp": "B",
+   "say": "Bệnh này phổ biến đến mức nào ạ?",
+   "text": "Bệnh này phổ biến đến mức nào ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Một tổng quan hệ thống lớn của Tham và cộng sự, đăng trên tạp chí Ophthalmology năm 2014, ước tính khoảng ba phẩy năm phần trăm người từ bốn mươi đến tám mươi tuổi trên thế giới mắc glôcôm. Khoảng sáu mươi tư triệu người năm 2013, và dự báo tăng lên khoảng một trăm mười hai triệu người vào năm 2040, do dân số già đi. Nghiên cứu cũng cho thấy glôcôm góc đóng gặp nhiều nhất ở người châu Á. Đó là lý do bác sĩ Việt Nam rất chú ý soi góc.",
+   "text": "Một tổng quan hệ thống lớn của Tham và cộng sự, đăng trên tạp chí Ophthalmology năm 2014, ước tính khoảng ba phẩy năm phần trăm người từ bốn mươi đến tám mươi tuổi trên thế giới mắc glôcôm. Khoảng sáu mươi tư triệu người năm 2013, và dự báo tăng lên khoảng một trăm mười hai triệu người vào năm 2040, do dân số già đi. Nghiên cứu cũng cho thấy glôcôm góc đóng gặp nhiều nhất ở người châu Á. Đó là lý do bác sĩ Việt Nam rất chú ý soi góc."
+  },
+  {
+   "sp": "B",
+   "say": "Còn yếu tố nguy cơ thì sao ạ?",
+   "text": "Còn yếu tố nguy cơ thì sao ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Với góc mở: tuổi cao, tiền sử gia đình có người glôcôm, nhãn áp cao, giác mạc mỏng, cận thị. Với góc đóng: người châu Á, nữ giới, tuổi cao, viễn thị, tiền phòng nông, thủy tinh thể dày. Ngoài ra, dùng corticoid kéo dài là nguy cơ cho glôcôm thứ phát.",
+   "text": "Với góc mở: tuổi cao, tiền sử gia đình có người glôcôm, nhãn áp cao, giác mạc mỏng, cận thị. Với góc đóng: người châu Á, nữ giới, tuổi cao, viễn thị, tiền phòng nông, thủy tinh thể dày. Ngoài ra, dùng corticoid kéo dài là nguy cơ cho glôcôm thứ phát."
+  },
+  {
+   "sp": "B",
+   "say": "Chị nói hạ nhãn áp làm chậm tiến triển. Có bằng chứng thật không, hay chỉ là suy luận ạ?",
+   "text": "Chị nói hạ nhãn áp làm chậm tiến triển. Có bằng chứng thật không, hay chỉ là suy luận ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Có, và đây là bằng chứng nền của cả ngành glôcôm. Thứ nhất là thử nghiệm EMGT, công bố năm 2002. Người bệnh glôcôm góc mở giai đoạn sớm được chia ngẫu nhiên vào nhóm điều trị hạ nhãn áp và nhóm theo dõi. Sau khoảng sáu năm, nhóm điều trị ít tiến triển hơn rõ rệt. Phân tích tiếp theo năm 2003 cho thấy mỗi mi-li-mét thủy ngân nhãn áp hạ thêm làm giảm khoảng một phần mười nguy cơ tiến triển. Thứ hai là thử nghiệm OHTS, cũng năm 2002, trên người tăng nhãn áp chưa có tổn thương. Sau năm năm, điều trị làm tỷ lệ chuyển thành glôcôm giảm khoảng một nửa.",
+   "text": "Có, và đây là bằng chứng nền của cả ngành glôcôm. Thứ nhất là thử nghiệm EMGT, công bố năm 2002. Người bệnh glôcôm góc mở giai đoạn sớm được chia ngẫu nhiên vào nhóm điều trị hạ nhãn áp và nhóm theo dõi. Sau khoảng sáu năm, nhóm điều trị ít tiến triển hơn rõ rệt. Phân tích tiếp theo năm 2003 cho thấy mỗi mi-li-mét thủy ngân nhãn áp hạ thêm làm giảm khoảng một phần mười nguy cơ tiến triển. Thứ hai là thử nghiệm OHTS, cũng năm 2002, trên người tăng nhãn áp chưa có tổn thương. Sau năm năm, điều trị làm tỷ lệ chuyển thành glôcôm giảm khoảng một nửa."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy điều trị cho ông Tâm và bà Lan sẽ khác nhau nhiều ạ?",
+   "text": "Vậy điều trị cho ông Tâm và bà Lan sẽ khác nhau nhiều ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Rất khác. Ông Tâm cần đặt nhãn áp đích, tức mức nhãn áp mà ở đó bệnh được kỳ vọng không tiến triển, rồi đạt nó bằng thuốc, laser hoặc phẫu thuật, và theo dõi thị trường, OCT định kỳ. Bà Lan cần cắt cơn, mở đường cho thủy dịch, kiểm tra mắt còn lại. Trước khi điều trị, bác sĩ phải khám thật đủ. Tập sau ta sẽ đi qua từng phương tiện khám: đo nhãn áp, soi góc, đo thị trường, OCT, theo kiểu hỏi nhanh đáp gọn.",
+   "text": "Rất khác. Ông Tâm cần đặt nhãn áp đích, tức mức nhãn áp mà ở đó bệnh được kỳ vọng không tiến triển, rồi đạt nó bằng thuốc, laser hoặc phẫu thuật, và theo dõi thị trường, OCT định kỳ. Bà Lan cần cắt cơn, mở đường cho thủy dịch, kiểm tra mắt còn lại. Trước khi điều trị, bác sĩ phải khám thật đủ. Tập sau ta sẽ đi qua từng phương tiện khám: đo nhãn áp, soi góc, đo thị trường, OCT, theo kiểu hỏi nhanh đáp gọn."
+  },
+  {
+   "sp": "B",
+   "say": "Chị cho em ba điều cần nhớ nhé.",
+   "text": "Chị cho em ba điều cần nhớ nhé."
+  },
+  {
+   "sp": "A",
+   "say": "Một: glôcôm là bệnh thần kinh thị giác, nhãn áp là yếu tố nguy cơ chính chứ không phải định nghĩa. Hai: góc mở thì âm thầm, góc đóng cấp thì đau dữ dội và là cấp cứu. Ba: thử nghiệm EMGT và OHTS chứng minh hạ nhãn áp làm chậm tiến triển. Hẹn gặp lại các bạn thứ Tư tuần sau.",
+   "text": "Một: glôcôm là bệnh thần kinh thị giác, nhãn áp là yếu tố nguy cơ chính chứ không phải định nghĩa. Hai: góc mở thì âm thầm, góc đóng cấp thì đau dữ dội và là cấp cứu. Ba: thử nghiệm EMGT và OHTS chứng minh hạ nhãn áp làm chậm tiến triển. Hẹn gặp lại các bạn thứ Tư tuần sau."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Theo hướng dẫn của Bộ Y tế và Hội Glôcôm châu Âu, glôcôm là bệnh của cấu trúc nào?",
+   "opts": [
+    "Thần kinh thị giác",
+    "Giác mạc",
+    "Thủy tinh thể",
+    "Thể mi"
+   ],
+   "a": 0,
+   "why": "Glôcôm là nhóm bệnh của thần kinh thị giác; nhãn áp là yếu tố nguy cơ chính chứ không nằm trong định nghĩa.",
+   "turn": 4
+  },
+  {
+   "q": "Người có nhãn áp cao nhưng đĩa thị và thị trường bình thường được gọi là gì?",
+   "opts": [
+    "Tăng nhãn áp",
+    "Glôcôm nhãn áp bình thường",
+    "Glôcôm góc mở nguyên phát",
+    "Glôcôm thứ phát"
+   ],
+   "a": 0,
+   "why": "Tăng nhãn áp chưa phải glôcôm, chỉ là có nguy cơ, cần theo dõi.",
+   "turn": 6
+  },
+  {
+   "q": "Viền thần kinh mỏng ở phía dưới đĩa thị thường gây mất thị trường ở đâu?",
+   "opts": [
+    "Nửa trên thị trường",
+    "Nửa dưới thị trường",
+    "Chính giữa thị trường",
+    "Phía thái dương"
+   ],
+   "a": 0,
+   "why": "Hình ảnh trên võng mạc bị đảo ngược nên tổn thương phía dưới đĩa thị tương ứng với thị trường phía trên.",
+   "turn": 8
+  },
+  {
+   "q": "Dấu hiệu nào KHÔNG điển hình cho cơn glôcôm góc đóng cấp?",
+   "opts": [
+    "Không đau, thị lực bình thường",
+    "Đau nhức mắt và nửa đầu cùng bên",
+    "Thấy quầng màu quanh đèn",
+    "Giác mạc mờ như sương, nhãn áp rất cao"
+   ],
+   "a": 0,
+   "why": "Không đau, thị lực tốt là đặc điểm của glôcôm góc mở giai đoạn sớm; cơn góc đóng cấp đau dữ dội, mờ mắt.",
+   "turn": 16
+  },
+  {
+   "q": "Cơ chế chính đẩy chân mống mắt áp vào vùng bè trong glôcôm góc đóng nguyên phát là gì?",
+   "opts": [
+    "Nghẽn đồng tử",
+    "Tân mạch ở góc",
+    "Corticoid kéo dài",
+    "Chất lắng giả bong bao"
+   ],
+   "a": 0,
+   "why": "Nghẽn đồng tử làm áp lực sau mống mắt tăng, mống mắt phồng ra trước; ba lựa chọn còn lại là nguyên nhân glôcôm thứ phát.",
+   "turn": 18
+  },
+  {
+   "q": "Thử nghiệm EMGT và phân tích năm 2003 cho thấy điều gì?",
+   "opts": [
+    "Mỗi 1 mi-li-mét thủy ngân hạ thêm giảm khoảng 10% nguy cơ tiến triển",
+    "Hạ nhãn áp không ảnh hưởng tiến triển",
+    "Chỉ phẫu thuật mới làm chậm tiến triển",
+    "Laser tốt hơn thuốc ở mọi người bệnh"
+   ],
+   "a": 0,
+   "why": "EMGT là thử nghiệm ngẫu nhiên nền tảng chứng minh lợi ích của hạ nhãn áp trong glôcôm góc mở giai đoạn sớm.",
+   "turn": 34
+  }
+ ],
+ "fictional": true
+}

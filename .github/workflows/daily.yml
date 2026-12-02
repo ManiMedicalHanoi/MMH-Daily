@@ -11,10 +11,10 @@ on:
     - cron: '0 3 * * 1'
   push:
     branches: [main]
-    paths: ['data/editions/**', 'data/inbox/**', 'data/requests/**', 'data/grit/**']   # phiên Claude Code vừa viết số báo / bản tin nội bộ (đã khoá) / bài Iron Discipline ⇒ tạo giọng + đăng trang
+    paths: ['data/editions/**', 'data/inbox/**', 'data/requests/**', 'data/grit/**', 'data/acad/**']   # phiên Claude Code vừa viết số báo / bản tin nội bộ (đã khoá) / bài Iron Discipline / Giảng đường ⇒ tạo giọng + đăng trang
   workflow_dispatch:
     inputs:
-      kind: { description: 'daily = tin hằng ngày · deep = chỉ cập nhật Chuyên đề + đăng trang · site = chỉ đăng lại trang (không viết, không tạo giọng) · weekly = MMH Report (bản tin nội bộ thứ Hai) · both = cả hai · grit = phát ngay 1 tập Iron Discipline từ kho', required: false, default: 'daily' }
+      kind: { description: 'daily = tin hằng ngày · deep = chỉ cập nhật Chuyên đề + đăng trang · site = chỉ đăng lại trang (không viết, không tạo giọng) · weekly = MMH Report (bản tin nội bộ thứ Hai) · both = cả hai · grit = phát ngay 1 tập Iron Discipline từ kho · acad-nhan / acad-nha = phát ngay 1 tập Giảng đường MMH (Nhãn khoa / Nha khoa)', required: false, default: 'daily' }
       show: { description: 'Ép chương trình podcast (để trống = theo lịch): talk · clinicroom · lawdesk · aipulse · headlines · english · weekly', required: false }
       sources: { description: 'Chỉ lấy tin từ các báo này (tên miền, cách nhau dấu phẩy; trống = tất cả)', required: false }
       deep: { description: 'Số đi sâu một chuyên đề (deep.json: dauthau · phapquy · glaucoma · retina · cataract · endo · resto · wound; trống = theo lịch)', required: false }
@@ -33,8 +33,8 @@ jobs:
       HAS_INKEY: ${{ secrets.DAILY_INTERNAL_KEY != '' }}
       GH_TOKEN: ${{ github.token }}
       IS_REQ: ${{ github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/')) }}
-      DO_DEEP: ${{ github.event.schedule == '45 22 * * *' || (github.event_name == 'workflow_dispatch' && inputs.kind != 'weekly' && inputs.kind != 'site' && inputs.kind != 'grit') || (github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/'))) }}
-      DO_DAILY: ${{ github.event.schedule == '45 22 * * *' || (github.event_name == 'workflow_dispatch' && inputs.kind != 'weekly' && inputs.kind != 'site' && inputs.kind != 'deep' && inputs.kind != 'grit') || (github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/'))) }}
+      DO_DEEP: ${{ github.event.schedule == '45 22 * * *' || (github.event_name == 'workflow_dispatch' && inputs.kind != 'weekly' && inputs.kind != 'site' && inputs.kind != 'grit' && !startsWith(inputs.kind, 'acad')) || (github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/'))) }}
+      DO_DAILY: ${{ github.event.schedule == '45 22 * * *' || (github.event_name == 'workflow_dispatch' && inputs.kind != 'weekly' && inputs.kind != 'site' && inputs.kind != 'deep' && inputs.kind != 'grit' && !startsWith(inputs.kind, 'acad')) || (github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/'))) }}
       DO_AUDIO: ${{ github.event_name == 'push' && !(contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/')) }}
       DAILY_VOICE: ${{ inputs.voice || vars.DAILY_VOICE || '' }}
       DAILY_VOICES: ${{ inputs.voices || vars.DAILY_VOICES || '' }}
@@ -118,6 +118,23 @@ jobs:
           done
           node tools/grit.mjs index
 
+      # ── GIẢNG ĐƯỜNG MMH (podcast học thuật tiếng Việt, ACADEMY.md): Nhãn khoa thứ Tư · Nha khoa Chủ nhật, lấy từ kho data/acad/bank ──
+      - name: Giảng đường — đến lịch thì phát 1 tập từ kho
+        if: env.DO_DAILY == 'true' || (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad'))
+        continue-on-error: true
+        run: node tools/acad.mjs due ${{ (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad-')) && format('--force {0}', inputs.kind == 'acad-nha' && 'nha' || 'nhan') || '' }}
+      - name: Giảng đường — giọng đọc cho tập chưa có giọng
+        continue-on-error: true
+        run: |
+          for D in $(node tools/acad.mjs pending); do
+            python3 tools/audio.py --ed "data/acad/eps/$D.json" --out audio/acad || continue
+            URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/acad-$D/$D.mp3"
+            node -e "const f='data/acad/eps/$D.json',fs=require('fs'),e=JSON.parse(fs.readFileSync(f));e.podcast.audio.alt='$URL';fs.writeFileSync(f,JSON.stringify(e,null,1))"
+            gh release delete "acad-$D" -y --cleanup-tag 2>/dev/null || true
+            gh release create "acad-$D" "audio/acad/$D.mp3" --title "Giảng đường MMH $D" --notes "Giảng đường MMH — podcast học thuật $D" --latest=false
+          done
+          node tools/acad.mjs index
+
       # ── số báo do Claude Code viết (push) ⇒ chỉ tạo lại giọng đọc ──
       - name: Giọng đọc cho số báo Claude Code viết
         if: env.DO_AUDIO == 'true'
@@ -196,7 +213,7 @@ jobs:
       - name: Dựng trang (kèm MP3 21 ngày + bản tin nội bộ 8 tuần, đã mã hoá)
         run: |
           mkdir -p _site/audio
-          cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css sw.js manifest.webmanifest icons coach data _site/
+          cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css acad.js acad.css sw.js manifest.webmanifest icons coach data _site/
           mkdir -p _site/context && cp context/glossary.tsv _site/context/
           [ -d media ] && cp -r media _site/ || true
           rm -f _site/data/pool.json
@@ -207,6 +224,10 @@ jobs:
           mkdir -p _site/audio/grit && cp audio/grit/*.mp3 _site/audio/grit/ 2>/dev/null || true
           for d in $(node -e "try{console.log(require('./data/grit/index.json').eps.map(e=>e.date).join(' '))}catch{}"); do   # Iron Discipline: giữ mọi tập (ngắn, không theo ngày)
             [ -f "_site/audio/grit/$d.mp3" ] || gh release download "grit-$d" -p "$d.mp3" -D _site/audio/grit 2>/dev/null || true
+          done
+          mkdir -p _site/audio/acad && cp audio/acad/*.mp3 _site/audio/acad/ 2>/dev/null || true
+          for d in $(node -e "try{console.log(require('./data/acad/index.json').eps.map(e=>e.date).join(' '))}catch{}"); do   # Giảng đường: giữ mọi tập (học lại cả chuỗi)
+            [ -f "_site/audio/acad/$d.mp3" ] || gh release download "acad-$d" -p "$d.mp3" -D _site/audio/acad 2>/dev/null || true
           done
           for d in $(node -e "try{console.log(require('./data/internal/index.json').weeks.slice(0,8).map(w=>w.date).join(' '))}catch{}"); do
             [ -f "_site/audio/internal-$d.mp3.enc" ] || gh release download "in-$d" -p "internal-$d.mp3.enc" -D _site/audio 2>/dev/null || true

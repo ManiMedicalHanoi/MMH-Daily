@@ -21,6 +21,7 @@ CHORDS = {  # nhạc hiệu: nốt gốc (Hz) theo chương trình
     'notes': [261.6, 311.1, 392.0], 'clinic': [369.99, 440.0, 554.4], 'story': [220.0, 277.2, 329.6], 'quickfive': [440.0, 554.4, 659.3],
     'thisweek': [349.2, 440.0, 523.3, 659.3], 'notes': [261.6, 311.1, 392.0], 'roundup': [293.7, 370.0, 440.0, 587.3], 'desk': [329.6, 392.0, 493.9], 'report': [392.0, 523.3, 659.3, 784.0],
     'grit': [110.0, 146.8, 220.0, 293.7],   # Iron Discipline: hợp âm trầm + tiếng trống (boom)
+    'acad-nhan': [261.6, 329.6, 392.0, 523.3], 'acad-nha': [293.7, 349.2, 440.0, 587.3],   # Giảng đường MMH (tiếng Việt)
 }
 PIPER = {'A': 'en_US-lessac-medium', 'B': 'en_GB-alan-medium'}
 TAGGED = {'eleven_v3', 'eleven_v4', 'eleven_v4_turbo'}   # mẫu đọc được thẻ cảm xúc [curious]…
@@ -45,13 +46,15 @@ def eleven_voices(hosts):
     return out, cfg.get('model', 'eleven_multilingual_v2')
 
 
-def tts_eleven(text, voice_id, out, model, prev_text='', next_text=''):
+def tts_eleven(text, voice_id, out, model, prev_text='', next_text='', lang=''):
     import urllib.request, urllib.error
     if model in TAGGED:                               # v3 / v4: cảm xúc theo thẻ trong lời; 0.5 = "Natural" (thấp hơn = biểu cảm hơn, dễ lệch)
         body = {'text': text, 'model_id': model, 'voice_settings': {'stability': 0.5, 'similarity_boost': 0.8}}
     else:
         body = {'text': text, 'model_id': model, 'previous_text': prev_text[-600:], 'next_text': next_text[:600],
                 'voice_settings': {'stability': 0.38, 'similarity_boost': 0.8, 'style': 0.3, 'use_speaker_boost': True}}
+    if lang:                                          # podcast tiếng Việt (Giảng đường MMH): ép ngôn ngữ đọc
+        body['language_code'] = lang
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128', data=json.dumps(body).encode(),
                                  headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json', 'Accept': 'audio/mpeg'})
     for i in range(3):
@@ -164,7 +167,7 @@ async def main():
                 same = lambda j: 0 <= j < len(turns) and turns[j]['sp'] == t['sp']
                 mp3 = tmp / f'e{i:03d}.mp3'
                 ok = tts_eleven(line(t), ev.get(t['sp'], list(ev.values())[0]), mp3, model,
-                                turns[i - 1]['text'] if same(i - 1) else '', turns[i + 1]['text'] if same(i + 1) else '')
+                                turns[i - 1]['text'] if same(i - 1) else '', turns[i + 1]['text'] if same(i + 1) else '', pod.get('lang', ''))
                 return mp3 if ok else None
             esem = asyncio.Semaphore(3)               # ElevenLabs giới hạn số lượt song song theo gói
             async def el_async(i):

@@ -30,7 +30,7 @@
   ];
   // phần trong từng mục: [khoá, VI, EN, gốc]
   const SEGS = {
-    listen: [['pod', 'Podcast', 'Podcast', '#/listen'], ['grit', 'Kỷ luật thép', 'Iron Discipline', '#/grit'], ['news', 'Bản tin', 'News', '#/'], ['deep', 'Chuyên đề', 'Deep dives', '#/deep'], ['report', 'MMH Report', 'MMH Report', '#/report']],
+    listen: [['pod', 'Podcast', 'Podcast', '#/listen'], ['grit', 'Kỷ luật thép', 'Iron Discipline', '#/grit'], ['acad', 'Giảng đường', 'Lecture Hall', '#/acad'], ['news', 'Bản tin', 'News', '#/'], ['deep', 'Chuyên đề', 'Deep dives', '#/deep'], ['report', 'MMH Report', 'MMH Report', '#/report']],
     speak: [['lessons', 'Bài nói', 'Lessons', 'coach/#/'], ['live', 'Phiên dịch', 'Interpreter', 'coach/#/live'], ['words', 'Sổ từ', 'Word book', 'coach/#/words']],
   };
   const TTL = 3 * 36e5, MEM = 'mmh_tab_mem';
@@ -54,6 +54,7 @@
     if (r === 'listen') return 'pod';
     if (r === 'deep') return 'deep';
     if (r === 'grit') return 'grit';
+    if (r === 'acad') return 'acad';
     if (r === 'report' || r === 'noibo') return 'report';
     return 'news';
   }
@@ -124,6 +125,8 @@
       const n = k === 'words' ? dueWords() : 0;
       return `<a href="${esc(rel(href))}" data-seg="${k}" class="${k === on ? 'on' : ''}"${k === on ? ' aria-current="page"' : ''}>${esc(L(vi, en))}${n ? `<i>${n}</i>` : ''}</a>`;
     }).join('');
+    const o = el.querySelector('a.on');   // thanh cuộn ngang (điện thoại) ⇒ đưa phần đang mở vào giữa
+    if (o && el.scrollWidth > el.clientWidth) el.scrollLeft = o.offsetLeft - (el.clientWidth - o.offsetWidth) / 2;
   }
   function dueWords() {
     const d = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);

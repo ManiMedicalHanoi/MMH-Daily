@@ -1,0 +1,385 @@
+{
+ "slug": "nhan-01-goc-tien-phong",
+ "series": "nhan",
+ "order": 1,
+ "module": {
+  "id": "glocom",
+  "name": "Chặng 1 · Glôcôm",
+  "part": 1,
+  "of": 7
+ },
+ "format": "giang",
+ "title": "Góc tiền phòng và vòng tuần hoàn thủy dịch",
+ "intro": "Trước khi nói về glôcôm, phải hiểu mắt tự tạo ra nước và tự thoát nước như thế nào. Tập mở đầu đi theo một giọt thủy dịch từ thể mi, qua đồng tử, tới góc tiền phòng, vùng bè và ống Schlemm.",
+ "goals": [
+  "Mô tả nơi tạo ra thủy dịch, đường đi của thủy dịch và hai đường thoát chính.",
+  "Kể đúng thứ tự các mốc giải phẫu của góc tiền phòng khi soi góc.",
+  "Giải thích vì sao nhãn áp là kết quả của cân bằng giữa tạo và thoát thủy dịch.",
+  "Nối mỗi nhóm điều trị glôcôm với đúng chỗ nó tác động trên đường đi của thủy dịch."
+ ],
+ "key": [
+  "Thủy dịch do thể mi tiết ra ở hậu phòng, qua đồng tử sang tiền phòng rồi thoát ở góc tiền phòng.",
+  "Phần lớn thủy dịch thoát qua vùng bè vào ống Schlemm; phần còn lại theo đường màng bồ đào – củng mạc. Kháng lực chính nằm ở lớp vùng bè sát ống Schlemm.",
+  "Nhãn áp tăng khi tạo nhiều hơn thoát; mọi thuốc, laser, phẫu thuật glôcôm đều hoặc giảm tạo, hoặc tăng thoát."
+ ],
+ "terms": [
+  {
+   "vi": "thủy dịch",
+   "en": "aqueous humour",
+   "note": "Chất lỏng trong suốt ở tiền phòng và hậu phòng, nuôi giác mạc, thủy tinh thể và giữ áp lực trong mắt.",
+   "said": true
+  },
+  {
+   "vi": "thể mi",
+   "en": "ciliary body",
+   "note": "Phần giữa của màng bồ đào, sau mống mắt; biểu mô nếp thể mi tiết thủy dịch, cơ thể mi điều tiết thủy tinh thể.",
+   "said": true
+  },
+  {
+   "vi": "hậu phòng",
+   "en": "posterior chamber",
+   "note": "Khoang hẹp giữa mống mắt và thủy tinh thể.",
+   "said": true
+  },
+  {
+   "vi": "tiền phòng",
+   "en": "anterior chamber",
+   "note": "Khoang giữa giác mạc và mống mắt.",
+   "said": true
+  },
+  {
+   "vi": "góc tiền phòng",
+   "en": "anterior chamber angle",
+   "note": "Chỗ giao giữa giác mạc – củng mạc và chân mống mắt, nơi thủy dịch thoát ra.",
+   "said": true
+  },
+  {
+   "vi": "vùng bè",
+   "en": "trabecular meshwork",
+   "note": "Mô dạng lưới ở góc tiền phòng, như bộ lọc; có lớp bè màng bồ đào, bè củng giác mạc và mô cạnh ống.",
+   "said": true
+  },
+  {
+   "vi": "ống Schlemm",
+   "en": "Schlemm's canal",
+   "note": "Ống vòng quanh chu vi góc, nhận thủy dịch sau vùng bè rồi đổ vào kênh góp và tĩnh mạch.",
+   "said": true
+  },
+  {
+   "vi": "cựa củng mạc",
+   "en": "scleral spur",
+   "note": "Gờ củng mạc nhô vào trong, chỗ bám của cơ thể mi; mốc quan trọng khi soi góc.",
+   "said": true
+  },
+  {
+   "vi": "đường Schwalbe",
+   "en": "Schwalbe's line",
+   "note": "Mốc trước nhất của góc, nơi màng Descemet của giác mạc kết thúc.",
+   "said": true
+  },
+  {
+   "vi": "đường màng bồ đào – củng mạc",
+   "en": "uveoscleral outflow",
+   "note": "Đường thoát phụ: thủy dịch thấm qua cơ thể mi ra khoang trên hắc mạc.",
+   "said": true
+  },
+  {
+   "vi": "tĩnh mạch thượng củng mạc",
+   "en": "episcleral veins",
+   "note": "Tĩnh mạch nhận máu và thủy dịch từ ống Schlemm; áp lực của chúng là mức sàn của nhãn áp.",
+   "said": true
+  },
+  {
+   "vi": "soi góc tiền phòng",
+   "en": "gonioscopy",
+   "note": "Dùng kính đặt trên giác mạc để nhìn trực tiếp góc tiền phòng.",
+   "said": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị các bệnh về mắt (Quyết định 40/QĐ-BYT, 2015), phần glôcôm góc mở và góc đóng nguyên phát",
+   "url": "https://vnras.com/huong-dan-chan-doan-va-dieu-tri-cac-benh-ve-mat-theo-bo-y-te-quyet-dinh-so-40-qd-byt-ngay-12-01-2015/"
+  },
+  {
+   "kind": "guide",
+   "t": "European Glaucoma Society — Terminology and Guidelines for Glaucoma, 5th edition (2020): giải phẫu góc, soi góc, sinh lý thủy dịch",
+   "url": "https://www.eugs.org/eng/guidelines.asp"
+  },
+  {
+   "kind": "book",
+   "t": "American Academy of Ophthalmology — Basic and Clinical Science Course, Section 10: Glaucoma (sinh lý thủy dịch, phương trình Goldmann)",
+   "url": ""
+  },
+  {
+   "kind": "mmh",
+   "t": "MMH Library — Thủ thuật nhãn khoa EP01 Giải phẫu nhãn cầu, EP05 Phẫu thuật glôcôm; glossary nhãn khoa",
+   "url": ""
+  }
+ ],
+ "next": "Tập 2 · Ca lâm sàng: người bệnh 62 tuổi, nhãn áp bình thường nhưng đĩa thị lõm rộng — có phải glôcôm không? Ta sẽ phân loại các thể glôcôm theo hướng dẫn của Bộ Y tế.",
+ "words": 1871,
+ "turns": [
+  {
+   "sp": "A",
+   "say": "[warmly] Chào các bạn, đây là Giảng đường MMH, series Nhãn khoa chuyên sâu. Tôi là bác sĩ Hiền. Hôm nay chúng ta bắt đầu chặng đầu tiên: glôcôm. Nhưng tập này chưa nói về bệnh. Tập này nói về nước.",
+   "text": "Chào các bạn, đây là Giảng đường MMH, series Nhãn khoa chuyên sâu. Tôi là bác sĩ Hiền. Hôm nay chúng ta bắt đầu chặng đầu tiên: glôcôm. Nhưng tập này chưa nói về bệnh. Tập này nói về nước."
+  },
+  {
+   "sp": "B",
+   "say": "Nước ạ? Em là Phong. Em tưởng mở đầu glôcôm thì phải nói nhãn áp, thần kinh thị giác chứ chị?",
+   "text": "Nước ạ? Em là Phong. Em tưởng mở đầu glôcôm thì phải nói nhãn áp, thần kinh thị giác chứ chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng, rồi sẽ tới. Nhưng nhãn áp chỉ là con số. Muốn hiểu vì sao con số đó tăng, ta phải biết mắt tự tạo ra nước ở đâu, nước chảy đi đâu, và thoát ra ở cửa nào. Hình dung nhãn cầu như một căn phòng kín có vòi nước chảy liên tục và một cái cống ở chân tường. Nước trong phòng cao hay thấp phụ thuộc vào vòi mở to hay nhỏ, và cống thông hay tắc.",
+   "text": "Đúng, rồi sẽ tới. Nhưng nhãn áp chỉ là con số. Muốn hiểu vì sao con số đó tăng, ta phải biết mắt tự tạo ra nước ở đâu, nước chảy đi đâu, và thoát ra ở cửa nào. Hình dung nhãn cầu như một căn phòng kín có vòi nước chảy liên tục và một cái cống ở chân tường. Nước trong phòng cao hay thấp phụ thuộc vào vòi mở to hay nhỏ, và cống thông hay tắc."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy cái vòi nước là gì ạ?",
+   "text": "Vậy cái vòi nước là gì ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Cái vòi là thể mi. Thể mi là phần giữa của màng bồ đào, nằm ngay sau mống mắt. Thể mi có hai phần. Phần phía trước có nhiều nếp gấp, gọi là nếp thể mi. Lớp biểu mô phủ trên các nếp này tiết ra thủy dịch. Phần phía sau phẳng, gọi là pars plana, là cửa đi vào buồng dịch kính trong phẫu thuật bán phần sau. Hôm nay ta chỉ quan tâm phần có nếp.",
+   "text": "Cái vòi là thể mi. Thể mi là phần giữa của màng bồ đào, nằm ngay sau mống mắt. Thể mi có hai phần. Phần phía trước có nhiều nếp gấp, gọi là nếp thể mi. Lớp biểu mô phủ trên các nếp này tiết ra thủy dịch. Phần phía sau phẳng, gọi là pars plana, là cửa đi vào buồng dịch kính trong phẫu thuật bán phần sau. Hôm nay ta chỉ quan tâm phần có nếp."
+  },
+  {
+   "sp": "B",
+   "say": "Thủy dịch được tiết ra kiểu nào ạ? Có phải lọc từ máu ra như nước tiểu ở thận không?",
+   "text": "Thủy dịch được tiết ra kiểu nào ạ? Có phải lọc từ máu ra như nước tiểu ở thận không?"
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Một phần nhỏ là lọc và khuếch tán từ mạch máu. Nhưng phần chính là tiết chủ động: tế bào biểu mô thể mi dùng năng lượng để bơm ion, rồi nước đi theo. Chính vì là tiết chủ động nên thuốc có thể làm giảm nó. Ví dụ thuốc ức chế men carbonic anhydrase, thuốc chẹn beta đều làm vòi nước nhỏ lại. Tốc độ tiết ở người trưởng thành chỉ khoảng hai đến ba micro lít mỗi phút. Rất ít. Nhưng vì tiền phòng cũng nhỏ, nên toàn bộ thủy dịch trong tiền phòng được thay mới chỉ trong khoảng một đến hai giờ.",
+   "text": "Một phần nhỏ là lọc và khuếch tán từ mạch máu. Nhưng phần chính là tiết chủ động: tế bào biểu mô thể mi dùng năng lượng để bơm ion, rồi nước đi theo. Chính vì là tiết chủ động nên thuốc có thể làm giảm nó. Ví dụ thuốc ức chế men carbonic anhydrase, thuốc chẹn beta đều làm vòi nước nhỏ lại. Tốc độ tiết ở người trưởng thành chỉ khoảng hai đến ba micro lít mỗi phút. Rất ít. Nhưng vì tiền phòng cũng nhỏ, nên toàn bộ thủy dịch trong tiền phòng được thay mới chỉ trong khoảng một đến hai giờ."
+  },
+  {
+   "sp": "B",
+   "say": "Nước được thay liên tục như vậy để làm gì ạ?",
+   "text": "Nước được thay liên tục như vậy để làm gì ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Để nuôi những mô không có mạch máu. Giác mạc phải trong suốt nên không có mạch máu. Thủy tinh thể cũng vậy. Hai mô này nhận dinh dưỡng và thải chất cặn qua thủy dịch. Việc thứ hai là giữ áp lực, để nhãn cầu căng tròn, giữ đúng hình dạng quang học.",
+   "text": "Để nuôi những mô không có mạch máu. Giác mạc phải trong suốt nên không có mạch máu. Thủy tinh thể cũng vậy. Hai mô này nhận dinh dưỡng và thải chất cặn qua thủy dịch. Việc thứ hai là giữ áp lực, để nhãn cầu căng tròn, giữ đúng hình dạng quang học."
+  },
+  {
+   "sp": "B",
+   "say": "Rồi, vòi nước nằm ở thể mi. Nước chảy đi đâu tiếp ạ?",
+   "text": "Rồi, vòi nước nằm ở thể mi. Nước chảy đi đâu tiếp ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Thủy dịch được tiết vào hậu phòng. Hậu phòng là khe hẹp giữa mặt sau mống mắt và mặt trước thủy tinh thể. Từ đó nước len qua lỗ đồng tử, sang tiền phòng. Tiền phòng là khoang giữa giác mạc và mống mắt, sâu khoảng ba mi-li-mét ở trung tâm. Trong tiền phòng, thủy dịch đối lưu theo nhiệt độ, rồi đi ra rìa, tới chỗ giác mạc gặp mống mắt. Chỗ đó gọi là góc tiền phòng. Đây chính là cái cống ở chân tường.",
+   "text": "Thủy dịch được tiết vào hậu phòng. Hậu phòng là khe hẹp giữa mặt sau mống mắt và mặt trước thủy tinh thể. Từ đó nước len qua lỗ đồng tử, sang tiền phòng. Tiền phòng là khoang giữa giác mạc và mống mắt, sâu khoảng ba mi-li-mét ở trung tâm. Trong tiền phòng, thủy dịch đối lưu theo nhiệt độ, rồi đi ra rìa, tới chỗ giác mạc gặp mống mắt. Chỗ đó gọi là góc tiền phòng. Đây chính là cái cống ở chân tường."
+  },
+  {
+   "sp": "B",
+   "say": "Em hay nghe bác sĩ nói góc mở, góc đóng. Có phải là cái góc này không chị?",
+   "text": "Em hay nghe bác sĩ nói góc mở, góc đóng. Có phải là cái góc này không chị?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng cái góc này. Nhìn mặt cắt, giác mạc và mống mắt tạo thành một chữ V nằm ngang. Góc mở là khi chữ V rộng, nước vào cống dễ dàng. Góc hẹp hay góc đóng là khi chân mống mắt áp sát vào thành cống, nước không vào được. Người viễn thị, nhãn cầu ngắn, tiền phòng nông, thì chữ V này hẹp sẵn. Thủy tinh thể dày lên theo tuổi cũng đẩy mống mắt ra trước, làm góc hẹp thêm. Đó là nền tảng của glôcôm góc đóng, ta sẽ gặp lại ở tập sau.",
+   "text": "Đúng cái góc này. Nhìn mặt cắt, giác mạc và mống mắt tạo thành một chữ V nằm ngang. Góc mở là khi chữ V rộng, nước vào cống dễ dàng. Góc hẹp hay góc đóng là khi chân mống mắt áp sát vào thành cống, nước không vào được. Người viễn thị, nhãn cầu ngắn, tiền phòng nông, thì chữ V này hẹp sẵn. Thủy tinh thể dày lên theo tuổi cũng đẩy mống mắt ra trước, làm góc hẹp thêm. Đó là nền tảng của glôcôm góc đóng, ta sẽ gặp lại ở tập sau."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy trong góc có những gì? Em hình dung nó chỉ là một khe hở.",
+   "text": "Vậy trong góc có những gì? Em hình dung nó chỉ là một khe hở."
+  },
+  {
+   "sp": "A",
+   "say": "Không phải khe hở trống. Nếu ta đặt kính soi góc lên giác mạc và nhìn vào, sẽ thấy các dải mô xếp lần lượt. Tôi đọc theo thứ tự từ phía giác mạc đi vào phía mống mắt. Thứ nhất là đường Schwalbe, một đường mảnh, là chỗ màng Descemet của giác mạc kết thúc. Thứ hai là vùng bè, dải mô hơi xám hoặc có sắc tố nâu. Thứ ba là cựa củng mạc, một dải trắng sáng. Thứ tư là dải thể mi, màu xám nâu. Cuối cùng là chân mống mắt.",
+   "text": "Không phải khe hở trống. Nếu ta đặt kính soi góc lên giác mạc và nhìn vào, sẽ thấy các dải mô xếp lần lượt. Tôi đọc theo thứ tự từ phía giác mạc đi vào phía mống mắt. Thứ nhất là đường Schwalbe, một đường mảnh, là chỗ màng Descemet của giác mạc kết thúc. Thứ hai là vùng bè, dải mô hơi xám hoặc có sắc tố nâu. Thứ ba là cựa củng mạc, một dải trắng sáng. Thứ tư là dải thể mi, màu xám nâu. Cuối cùng là chân mống mắt."
+  },
+  {
+   "sp": "B",
+   "say": "Năm mốc. Có mẹo nào nhớ không chị?",
+   "text": "Năm mốc. Có mẹo nào nhớ không chị?"
+  },
+  {
+   "sp": "A",
+   "say": "[chuckles] Mẹo của tôi là đi từ kính vào thịt. Giác mạc là kính, nên mốc đầu tiên thuộc giác mạc: đường Schwalbe. Kế đó là bộ lọc: vùng bè. Rồi tới khung xương cứng: cựa củng mạc. Rồi tới cơ: thể mi. Cuối cùng là tấm rèm: mống mắt. Kính, lọc, xương, cơ, rèm. Khi soi góc, bác sĩ đánh giá góc mở hay đóng bằng cách xem mình nhìn thấy được tới mốc nào. Thấy được cựa củng mạc và dải thể mi thì góc thường là mở. Chỉ thấy đường Schwalbe thì góc rất hẹp.",
+   "text": "Mẹo của tôi là đi từ kính vào thịt. Giác mạc là kính, nên mốc đầu tiên thuộc giác mạc: đường Schwalbe. Kế đó là bộ lọc: vùng bè. Rồi tới khung xương cứng: cựa củng mạc. Rồi tới cơ: thể mi. Cuối cùng là tấm rèm: mống mắt. Kính, lọc, xương, cơ, rèm. Khi soi góc, bác sĩ đánh giá góc mở hay đóng bằng cách xem mình nhìn thấy được tới mốc nào. Thấy được cựa củng mạc và dải thể mi thì góc thường là mở. Chỉ thấy đường Schwalbe thì góc rất hẹp."
+  },
+  {
+   "sp": "B",
+   "say": "Giờ tới bộ lọc. Vùng bè cấu tạo thế nào ạ?",
+   "text": "Giờ tới bộ lọc. Vùng bè cấu tạo thế nào ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Vùng bè là một tấm lưới nhiều lớp, các lỗ nhỏ dần từ trong ra ngoài, giống như ba lớp lưới lọc chồng lên nhau. Lớp trong cùng, giáp tiền phòng, là bè màng bồ đào, lỗ to. Lớp giữa là bè củng giác mạc, lỗ nhỏ hơn. Lớp ngoài cùng, nằm sát ống Schlemm, là mô cạnh ống. Lớp này đặc nhất. Phần lớn kháng lực cản dòng thoát nằm ở đây, cùng với thành trong của ống Schlemm. Nhớ điểm này, vì đến tập phẫu thuật, móc mở vùng bè chính là để rạch qua lớp cản này.",
+   "text": "Vùng bè là một tấm lưới nhiều lớp, các lỗ nhỏ dần từ trong ra ngoài, giống như ba lớp lưới lọc chồng lên nhau. Lớp trong cùng, giáp tiền phòng, là bè màng bồ đào, lỗ to. Lớp giữa là bè củng giác mạc, lỗ nhỏ hơn. Lớp ngoài cùng, nằm sát ống Schlemm, là mô cạnh ống. Lớp này đặc nhất. Phần lớn kháng lực cản dòng thoát nằm ở đây, cùng với thành trong của ống Schlemm. Nhớ điểm này, vì đến tập phẫu thuật, móc mở vùng bè chính là để rạch qua lớp cản này."
+  },
+  {
+   "sp": "B",
+   "say": "Còn ống Schlemm thì giống cái gì ạ?",
+   "text": "Còn ống Schlemm thì giống cái gì ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Ống Schlemm là một ống vòng tròn chạy quanh toàn bộ chu vi góc tiền phòng, giống ống máng chạy vòng quanh mái nhà. Nước qua vùng bè thì đổ vào ống này. Từ ống Schlemm có khoảng vài chục kênh góp dẫn ra ngoài, nối vào các tĩnh mạch nước rồi đổ vào tĩnh mạch thượng củng mạc. Từ đây thủy dịch trở về hệ tuần hoàn. Đường đi này gọi là đường thoát chính, hay đường vùng bè.",
+   "text": "Ống Schlemm là một ống vòng tròn chạy quanh toàn bộ chu vi góc tiền phòng, giống ống máng chạy vòng quanh mái nhà. Nước qua vùng bè thì đổ vào ống này. Từ ống Schlemm có khoảng vài chục kênh góp dẫn ra ngoài, nối vào các tĩnh mạch nước rồi đổ vào tĩnh mạch thượng củng mạc. Từ đây thủy dịch trở về hệ tuần hoàn. Đường đi này gọi là đường thoát chính, hay đường vùng bè."
+  },
+  {
+   "sp": "B",
+   "say": "Đường thoát chính thì chắc còn đường phụ?",
+   "text": "Đường thoát chính thì chắc còn đường phụ?"
+  },
+  {
+   "sp": "A",
+   "say": "Đúng. Đường thứ hai gọi là đường màng bồ đào – củng mạc. Thủy dịch thấm qua các bó cơ thể mi, ra khoang trên hắc mạc, rồi thoát qua củng mạc. Đường này không đi qua ống Schlemm. Ở người trẻ, nó có thể chiếm tới khoảng một phần ba lượng thoát; tuổi càng cao, phần này càng giảm, và đường vùng bè gánh phần lớn. Các tài liệu thường nêu đường vùng bè chiếm khoảng bảy tới chín phần mười.",
+   "text": "Đúng. Đường thứ hai gọi là đường màng bồ đào – củng mạc. Thủy dịch thấm qua các bó cơ thể mi, ra khoang trên hắc mạc, rồi thoát qua củng mạc. Đường này không đi qua ống Schlemm. Ở người trẻ, nó có thể chiếm tới khoảng một phần ba lượng thoát; tuổi càng cao, phần này càng giảm, và đường vùng bè gánh phần lớn. Các tài liệu thường nêu đường vùng bè chiếm khoảng bảy tới chín phần mười."
+  },
+  {
+   "sp": "B",
+   "say": "Em nhớ thuốc nhỏ mắt nhóm prostaglandin là thuốc hạ nhãn áp rất phổ biến. Nó tác động lên đường nào ạ?",
+   "text": "Em nhớ thuốc nhỏ mắt nhóm prostaglandin là thuốc hạ nhãn áp rất phổ biến. Nó tác động lên đường nào ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Câu hỏi hay. Nhóm đồng vận prostaglandin chủ yếu làm tăng thoát theo đường màng bồ đào – củng mạc, tức là mở rộng đường phụ. Còn pilocarpine làm co cơ thể mi, cơ này kéo cựa củng mạc, căng vùng bè ra, nên tăng thoát theo đường chính. Thấy chưa, biết giải phẫu thì nhớ thuốc dễ hơn hẳn.",
+   "text": "Câu hỏi hay. Nhóm đồng vận prostaglandin chủ yếu làm tăng thoát theo đường màng bồ đào – củng mạc, tức là mở rộng đường phụ. Còn pilocarpine làm co cơ thể mi, cơ này kéo cựa củng mạc, căng vùng bè ra, nên tăng thoát theo đường chính. Thấy chưa, biết giải phẫu thì nhớ thuốc dễ hơn hẳn."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy cuối cùng nhãn áp được quyết định bởi cái gì ạ?",
+   "text": "Vậy cuối cùng nhãn áp được quyết định bởi cái gì ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "[thoughtful] Có một phương trình kinh điển, gọi là phương trình Goldmann. Nói bằng lời thường thế này. Nhãn áp bằng lượng nước được tạo ra, trừ đi phần thoát theo đường phụ, chia cho độ dễ thoát của đường chính, rồi cộng với áp lực của tĩnh mạch thượng củng mạc. Ta không cần nhớ công thức. Chỉ cần nhớ ba điều. Một: tạo nhiều thì áp tăng. Hai: cống càng khó thoát thì áp càng tăng. Ba: áp lực tĩnh mạch thượng củng mạc, khoảng tám đến mười mi-li-mét thủy ngân, là mức sàn. Vì thế những phẫu thuật chỉ mở lại đường tự nhiên khó đưa nhãn áp xuống quá thấp.",
+   "text": "Có một phương trình kinh điển, gọi là phương trình Goldmann. Nói bằng lời thường thế này. Nhãn áp bằng lượng nước được tạo ra, trừ đi phần thoát theo đường phụ, chia cho độ dễ thoát của đường chính, rồi cộng với áp lực của tĩnh mạch thượng củng mạc. Ta không cần nhớ công thức. Chỉ cần nhớ ba điều. Một: tạo nhiều thì áp tăng. Hai: cống càng khó thoát thì áp càng tăng. Ba: áp lực tĩnh mạch thượng củng mạc, khoảng tám đến mười mi-li-mét thủy ngân, là mức sàn. Vì thế những phẫu thuật chỉ mở lại đường tự nhiên khó đưa nhãn áp xuống quá thấp."
+  },
+  {
+   "sp": "B",
+   "say": "Còn phẫu thuật tạo đường thoát mới thì sao ạ?",
+   "text": "Còn phẫu thuật tạo đường thoát mới thì sao ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Thì vượt qua được mức sàn đó. Cắt bè củng giác mạc tạo một lỗ thông từ tiền phòng ra dưới kết mạc, thành một bọng thấm. Nước không cần đi qua ống Schlemm và tĩnh mạch nữa. Vì vậy hạ nhãn áp mạnh hơn, nhưng đổi lại có nguy cơ nhãn áp quá thấp. Ta sẽ đi kỹ từng bước ở tập năm.",
+   "text": "Thì vượt qua được mức sàn đó. Cắt bè củng giác mạc tạo một lỗ thông từ tiền phòng ra dưới kết mạc, thành một bọng thấm. Nước không cần đi qua ống Schlemm và tĩnh mạch nữa. Vì vậy hạ nhãn áp mạnh hơn, nhưng đổi lại có nguy cơ nhãn áp quá thấp. Ta sẽ đi kỹ từng bước ở tập năm."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy nhãn áp bình thường là bao nhiêu ạ?",
+   "text": "Vậy nhãn áp bình thường là bao nhiêu ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "Trong cộng đồng, nhãn áp phần lớn người nằm trong khoảng mười đến hai mươi mốt mi-li-mét thủy ngân. Nhưng có hai lưu ý. Thứ nhất, nhãn áp dao động trong ngày, thường vài mi-li-mét. Thứ hai, và quan trọng hơn, con số hai mươi mốt chỉ là ngưỡng thống kê, không phải ranh giới bệnh. Có người nhãn áp cao mà thần kinh thị giác vẫn khỏe. Có người nhãn áp bình thường mà vẫn tổn thương. Vì vậy hướng dẫn của Bộ Y tế, cũng như hướng dẫn châu Âu, đều định nghĩa glôcôm dựa trên tổn thương thần kinh thị giác và thị trường, chứ không chỉ dựa vào nhãn áp.",
+   "text": "Trong cộng đồng, nhãn áp phần lớn người nằm trong khoảng mười đến hai mươi mốt mi-li-mét thủy ngân. Nhưng có hai lưu ý. Thứ nhất, nhãn áp dao động trong ngày, thường vài mi-li-mét. Thứ hai, và quan trọng hơn, con số hai mươi mốt chỉ là ngưỡng thống kê, không phải ranh giới bệnh. Có người nhãn áp cao mà thần kinh thị giác vẫn khỏe. Có người nhãn áp bình thường mà vẫn tổn thương. Vì vậy hướng dẫn của Bộ Y tế, cũng như hướng dẫn châu Âu, đều định nghĩa glôcôm dựa trên tổn thương thần kinh thị giác và thị trường, chứ không chỉ dựa vào nhãn áp."
+  },
+  {
+   "sp": "B",
+   "say": "Em tóm lại xem em hiểu đúng chưa nhé. Thể mi là vòi, tiết thủy dịch vào hậu phòng. Nước qua đồng tử sang tiền phòng. Rồi thoát ở góc, chủ yếu qua vùng bè vào ống Schlemm, ra tĩnh mạch thượng củng mạc. Đường phụ thì qua cơ thể mi. Và chỗ cản nhiều nhất là... cựa củng mạc ạ?",
+   "text": "Em tóm lại xem em hiểu đúng chưa nhé. Thể mi là vòi, tiết thủy dịch vào hậu phòng. Nước qua đồng tử sang tiền phòng. Rồi thoát ở góc, chủ yếu qua vùng bè vào ống Schlemm, ra tĩnh mạch thượng củng mạc. Đường phụ thì qua cơ thể mi. Và chỗ cản nhiều nhất là... cựa củng mạc ạ?"
+  },
+  {
+   "sp": "A",
+   "say": "[warmly] Gần đúng hết, trừ câu cuối. Cựa củng mạc chỉ là mốc và chỗ bám của cơ thể mi. Chỗ cản nhiều nhất là lớp mô cạnh ống của vùng bè, sát thành trong ống Schlemm. Nhầm chỗ này thì sau này nghe bác sĩ nói về mở vùng bè sẽ khó hiểu.",
+   "text": "Gần đúng hết, trừ câu cuối. Cựa củng mạc chỉ là mốc và chỗ bám của cơ thể mi. Chỗ cản nhiều nhất là lớp mô cạnh ống của vùng bè, sát thành trong ống Schlemm. Nhầm chỗ này thì sau này nghe bác sĩ nói về mở vùng bè sẽ khó hiểu."
+  },
+  {
+   "sp": "B",
+   "say": "Em nhớ rồi. Mô cạnh ống, sát ống Schlemm.",
+   "text": "Em nhớ rồi. Mô cạnh ống, sát ống Schlemm."
+  },
+  {
+   "sp": "A",
+   "say": "Một điểm cuối liên quan tới dụng cụ. Trong phẫu thuật mở vùng bè từ trong ra, phẫu thuật viên nhìn góc qua kính soi góc, đưa một móc rất nhỏ qua đường rạch cổng bên ở giác mạc, cài vào vùng bè rồi rạch dọc theo chu vi. Muốn làm được thì phải nhận ra đúng các mốc ta vừa học: vùng bè nằm ngay trước cựa củng mạc. Đầu móc phải đi vào lòng ống Schlemm mà không chọc thủng thành ngoài.",
+   "text": "Một điểm cuối liên quan tới dụng cụ. Trong phẫu thuật mở vùng bè từ trong ra, phẫu thuật viên nhìn góc qua kính soi góc, đưa một móc rất nhỏ qua đường rạch cổng bên ở giác mạc, cài vào vùng bè rồi rạch dọc theo chu vi. Muốn làm được thì phải nhận ra đúng các mốc ta vừa học: vùng bè nằm ngay trước cựa củng mạc. Đầu móc phải đi vào lòng ống Schlemm mà không chọc thủng thành ngoài."
+  },
+  {
+   "sp": "B",
+   "say": "Vậy là cả bài hôm nay chính là bản đồ để hiểu mọi thứ về glôcôm.",
+   "text": "Vậy là cả bài hôm nay chính là bản đồ để hiểu mọi thứ về glôcôm."
+  },
+  {
+   "sp": "A",
+   "say": "Đúng vậy. Ba điều cần nhớ. Một, thủy dịch do thể mi tiết ra, qua đồng tử, thoát ở góc tiền phòng. Hai, đường chính qua vùng bè vào ống Schlemm, kháng lực lớn nhất ở mô cạnh ống; đường phụ qua màng bồ đào – củng mạc. Ba, mọi điều trị glôcôm hoặc giảm tạo, hoặc tăng thoát. Tập sau, ta gặp một người bệnh sáu mươi hai tuổi đi khám mắt vì đổi kính, và được bác sĩ báo đĩa thị lõm rộng. Câu hỏi là: nhãn áp của ông ấy bình thường, vậy có phải glôcôm không? Hẹn gặp các bạn thứ Tư tuần sau.",
+   "text": "Đúng vậy. Ba điều cần nhớ. Một, thủy dịch do thể mi tiết ra, qua đồng tử, thoát ở góc tiền phòng. Hai, đường chính qua vùng bè vào ống Schlemm, kháng lực lớn nhất ở mô cạnh ống; đường phụ qua màng bồ đào – củng mạc. Ba, mọi điều trị glôcôm hoặc giảm tạo, hoặc tăng thoát. Tập sau, ta gặp một người bệnh sáu mươi hai tuổi đi khám mắt vì đổi kính, và được bác sĩ báo đĩa thị lõm rộng. Câu hỏi là: nhãn áp của ông ấy bình thường, vậy có phải glôcôm không? Hẹn gặp các bạn thứ Tư tuần sau."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Cấu trúc nào tiết ra thủy dịch?",
+   "opts": [
+    "Biểu mô nếp thể mi",
+    "Mống mắt",
+    "Giác mạc",
+    "Pars plana"
+   ],
+   "a": 0,
+   "why": "Thủy dịch do lớp biểu mô phủ trên các nếp thể mi tiết ra, chủ yếu bằng cơ chế tiết chủ động.",
+   "turn": 4
+  },
+  {
+   "q": "Thứ tự đúng các mốc khi soi góc, từ phía giác mạc vào phía mống mắt?",
+   "opts": [
+    "Đường Schwalbe – vùng bè – cựa củng mạc – dải thể mi – chân mống mắt",
+    "Vùng bè – đường Schwalbe – dải thể mi – cựa củng mạc – chân mống mắt",
+    "Cựa củng mạc – vùng bè – đường Schwalbe – dải thể mi – chân mống mắt",
+    "Đường Schwalbe – cựa củng mạc – vùng bè – dải thể mi – chân mống mắt"
+   ],
+   "a": 0,
+   "why": "Mẹo: kính, lọc, xương, cơ, rèm — đường Schwalbe, vùng bè, cựa củng mạc, dải thể mi, chân mống mắt.",
+   "turn": 16
+  },
+  {
+   "q": "Phần lớn kháng lực cản dòng thoát thủy dịch nằm ở đâu?",
+   "opts": [
+    "Mô cạnh ống của vùng bè, sát thành trong ống Schlemm",
+    "Cựa củng mạc",
+    "Lỗ đồng tử",
+    "Tĩnh mạch thượng củng mạc"
+   ],
+   "a": 0,
+   "why": "Lớp ngoài cùng của vùng bè (mô cạnh ống) đặc nhất, cùng thành trong ống Schlemm tạo phần lớn kháng lực.",
+   "turn": 32
+  },
+  {
+   "q": "Nhóm đồng vận prostaglandin hạ nhãn áp chủ yếu bằng cách nào?",
+   "opts": [
+    "Tăng thoát theo đường màng bồ đào – củng mạc",
+    "Giảm tiết thủy dịch ở thể mi",
+    "Co đồng tử để mở góc",
+    "Làm giảm áp lực tĩnh mạch thượng củng mạc"
+   ],
+   "a": 0,
+   "why": "Prostaglandin mở rộng đường phụ; pilocarpine mới là thuốc co cơ thể mi kéo cựa củng mạc mở vùng bè.",
+   "turn": 24
+  },
+  {
+   "q": "Vì sao các phẫu thuật chỉ mở lại đường thoát tự nhiên khó đưa nhãn áp xuống quá thấp?",
+   "opts": [
+    "Vì áp lực tĩnh mạch thượng củng mạc là mức sàn của nhãn áp",
+    "Vì thể mi tiết nhiều hơn sau mổ",
+    "Vì vùng bè tự liền lại ngay",
+    "Vì đường màng bồ đào – củng mạc bị đóng lại"
+   ],
+   "a": 0,
+   "why": "Theo phương trình Goldmann, nước qua ống Schlemm vẫn phải đổ vào tĩnh mạch thượng củng mạc có áp lực khoảng tám đến mười mi-li-mét thủy ngân.",
+   "turn": 26
+  },
+  {
+   "q": "Theo hướng dẫn của Bộ Y tế và Hội Glôcôm châu Âu, glôcôm được xác định chủ yếu dựa trên gì?",
+   "opts": [
+    "Tổn thương thần kinh thị giác và thị trường",
+    "Nhãn áp trên 21 mi-li-mét thủy ngân",
+    "Góc tiền phòng hẹp",
+    "Đau nhức mắt"
+   ],
+   "a": 0,
+   "why": "Con số 21 chỉ là ngưỡng thống kê; có glôcôm nhãn áp bình thường và có tăng nhãn áp mà không tổn thương.",
+   "turn": 30
+  }
+ ],
+ "fictional": false
+}
