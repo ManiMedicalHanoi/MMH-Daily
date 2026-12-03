@@ -12,7 +12,7 @@
   const mins = s => (s ? Math.max(1, Math.round(s / 60)) : 0);
   const need = n => Math.ceil(n * PASS - 1e-9);
   const KIND = { byt: 'Văn bản Bộ Y tế', guide: 'Hướng dẫn chuyên ngành', book: 'Giáo trình', study: 'Nghiên cứu', mmh: 'Tài liệu MANI / MMH' };
-  const dateVi = d => { const x = new Date(day(d) + 'T00:00:00Z'); return `${x.getUTCDate()}/${x.getUTCMonth() + 1}/${x.getUTCFullYear()}`; };
+  const dateVi = d => { if (!/^\d{4}-\d\d-\d\d$/.test(day(d))) return 'Bản nháp'; const x = new Date(day(d) + 'T00:00:00Z'); return `${x.getUTCDate()}/${x.getUTCMonth() + 1}/${x.getUTCFullYear()}`; };
   const parts = () => location.hash.replace(/^#\/?/, '').split('/').slice(1);
   const epHref = e => `#/acad/${e.series}/${e.date}`;
 
@@ -28,6 +28,14 @@
     if (!r.ok) throw new Error('episode ' + r.status);
     const ed = await r.json(); ed.date = 'a-' + ed.date;
     return (A.eds[date] = ed);
+  }
+  /* bản nháp chờ duyệt (data/acad/bank/<slug>.json, "draft": true): xem trước video + bài kiểm tra trước khi đăng */
+  async function loadDraft(slug, idx) {
+    const r = await fetch(`data/acad/bank/${encodeURIComponent(slug)}.json`, { cache: 'no-cache' });
+    if (!r.ok) throw new Error('draft ' + r.status);
+    const b = await r.json(), s = idx.series[b.series] || {}, A0 = (s.hosts || [])[0] || { name: 'Giảng viên', role: '' };
+    return { ...b, draft: true, date: 'nhap-' + b.slug, ep: b.order, formatVi: b.video ? 'Video bài giảng' : b.format,
+      podcast: { show: 'acad-' + b.series, name: `${idx.name} · ${s.name}`, hosts: [{ id: 'A', name: A0.name, role: A0.role }], color: s.color, turns: b.turns, words: b.words } };
   }
   const heard = () => D.store.get('mmh_dy_lis', {}) || {};
   const RES = () => D.store.get('mmh_acad_res', {}) || {};
@@ -51,11 +59,12 @@
     return `<section class="ac-top"><span class="ac-k">Nhánh tiếng Việt · chuyên môn</span><h1>${esc(idx.name)}</h1>
         <p>Kiến thức chuyên môn nhãn khoa, nha khoa và sản phẩm MANI — giải thích dễ hiểu, theo tài liệu Bộ Y tế và tài liệu hãng. Nghe xong làm bài kiểm tra: đạt từ 80% là qua.</p>
         <p class="ac-note"><b>Nhãn khoa</b> thứ Tư · <b>Sản phẩm MANI</b> thứ Sáu · <b>Nha khoa</b> Chủ nhật · mỗi tập 8–15 phút · <a href="#/acad/test">Bài kiểm tra chặng</a></p></section>
+      ${(idx.drafts || []).length && document.documentElement.classList.contains('is-admin') ? `<div class="ls-box ac-drafts"><h3>Bản nháp chờ duyệt<small>chỉ Admin thấy</small></h3><div class="eps">${idx.drafts.map(b => `<a class="ep" href="#/acad/nhap/${esc(b.slug)}"><div><b>${esc(b.title)}</b><span>${esc(idx.series[b.series]?.short || b.series)} · bài ${b.order}${b.video ? ' · video' : ''}</span></div><em>Xem trước ›</em></a>`).join('')}</div></div>` : ''}
       <div class="ac-sers">${ser.map(card).join('')}</div>
       ${idx.eps.length ? `<div class="ls-box"><h3>Tập mới<small>${idx.eps.length} tập</small></h3><div class="eps">${idx.eps.slice(0, 8).map(e => epRow(e, idx)).join('')}</div></div>` : ''}`;
   }
   const epRow = (e, idx, cur) => { const s = idx.series[e.series], h = heard();
-    return `<a class="ep${e.date === cur ? ' on' : ''}" href="${epHref(e)}"><div class="cv">${D.cover({ name: s.name, color: s.color }, e.date)}</div><div><b>${esc(e.title)}</b><span>${esc(s.short)} · Tập ${e.ep} · ${esc(e.formatVi || '')} · ${dateVi(e.date)}${h['a-' + e.date] ? ' · đã nghe' : ''}</span></div><em>${badge(resOf('ep:' + e.date)) || (e.dur ? mins(e.dur) + ' ph' : '')}</em></a>`; };
+    return `<a class="ep${e.date === cur ? ' on' : ''}" href="${epHref(e)}"><div class="cv">${D.cover({ name: s.name, color: s.color }, e.date)}</div><div><b>${esc(e.title)}</b><span>${esc(s.short)} · ${e.video ? 'Video' : 'Tập'} ${e.ep} · ${esc(e.formatVi || '')} · ${dateVi(e.date)}${h['a-' + e.date] ? ' · đã nghe' : ''}</span></div><em>${badge(resOf('ep:' + e.date)) || (e.dur ? mins(e.dur) + ' ph' : '')}</em></a>`; };
 
   /* ── trang một series: lộ trình theo chặng ── */
   function seriesPage(idx, sid) {
@@ -125,8 +134,9 @@
   function epPage(ed, idx) {
     const p = ed.podcast, a = p.audio, s = idx.series[ed.series], turns = (p.turns || []).filter(t => t.text), hosts = Object.fromEntries(p.hosts.map(h => [h.id, h]));
     const d = day(ed.date), same = idx.eps.filter(e => e.series === ed.series);
-    return `<section class="ls-hero"><div class="cv">${D.cover({ name: s.name, color: s.color }, d, true)}</div><div>
-        <div class="ls-k">${esc(s.name)} · Tập ${ed.ep} · ${esc(ed.module.name)}</div>
+    const vid = !!(ed.video && window.VID);
+    return `${vid ? '<div id="vs-host"></div>' : ''}<section class="ls-hero${vid ? ' ac-vhero' : ''}"><div class="cv">${D.cover({ name: s.name, color: s.color }, d, true)}</div><div>
+        <div class="ls-k">${esc(s.name)} · ${vid ? 'Video bài giảng' : 'Tập'} ${esc(String(ed.ep))} · ${esc(ed.module.name)}</div>
         <h1 class="ls-t ac-t">${esc(ed.title)}</h1>
         <p class="ls-d">${esc(ed.intro)}</p>
         <div class="ls-meta"><span>${p.hosts.map(x => `${esc(x.name)} (${esc(x.role.toLowerCase())})`).join(' · ')}</span>${a ? `<span>${mins(a.dur)} phút</span>` : ''}<span>${esc(ed.formatVi)}</span><span>${dateVi(d)}</span></div>
@@ -137,9 +147,9 @@
         <button class="ibtn" id="ls-fwd" type="button" aria-label="Tới 15 giây">${$('#mini-fwd').innerHTML}</button>
         <button class="spd" id="ls-spd" type="button" title="Tốc độ đọc">${(D.store.get('mmh_daily_rate', 1)).toFixed(2).replace(/0$/, '')}×</button>
         <a class="dl ac-go" href="#ac-quiz">Làm bài kiểm tra</a>
-        ${a ? `<a class="dl" href="${esc(a.file + '?v=' + (a.bytes || ''))}" download>Tải MP3</a>` : `<span class="dl">Giọng đọc đang được tạo — mở lại sau ít phút</span>`}
+        ${a ? `<a class="dl" href="${esc(a.file + '?v=' + (a.bytes || ''))}" download>Tải MP3</a>` : ed.draft ? `<span class="dl">Bản nháp — chưa có giọng đọc</span>` : `<span class="dl">Giọng đọc đang được tạo — mở lại sau ít phút</span>`}
       </div>
-      <div class="nowsub" id="nowsub" aria-live="off"><span class="en"></span><span class="vi"></span></div>
+      ${vid ? '' : '<div class="nowsub" id="nowsub" aria-live="off"><span class="en"></span><span class="vi"></span></div>'}
       <div class="seek"><span id="ls-cur">0:00</span><div class="tr" id="ls-tr"><i id="ls-prog" style="width:0"></i></div><span id="ls-dur">${a ? D.mmss(a.dur) : '--:--'}</span></div>
       <div class="ac-cards">
         <div class="ac-card"><span class="ac-lb">Mục tiêu bài học</span><ul>${ed.goals.map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
@@ -192,6 +202,17 @@
       foot('Kiểm tra chặng'); return;
     }
     if (x === 'test') { root.innerHTML = testsPage(idx); foot('Bài kiểm tra chuyên môn'); return; }
+    if (x === 'nhap' && y) {
+      let ed; try { ed = await loadDraft(y, idx); } catch { root.innerHTML = `<div class="empty">Không tìm thấy bản nháp này (có thể đã được đăng).</div>`; return; }
+      if (!$('#ac-root')) return;
+      D.S.cur = null; root.style.setProperty('--show', ed.podcast.color || '#1F4D5C');
+      root.innerHTML = `<p class="ac-draftbar"><b>Bản nháp chờ duyệt</b> — chưa đăng cho mọi người. Hình và chữ chạy theo thời gian ước tính; giọng đọc được tạo khi bài được duyệt.</p>` + epPage(ed, idx);
+      $('#ls-play').onclick = () => window.VID && VID.toggle();
+      $('.ac-go').onclick = e => { e.preventDefault(); $('#ac-quiz').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+      if (ed.video && window.VID) VID.mount(ed, $('#vs-host'));
+      testBox($('#ac-quiz'), { key: 'draft:' + y, title: 'Bài kiểm tra chuyên môn', qs: ed.quiz, show: ed.podcast.show, date: ed.date });
+      foot('Bản nháp · xem trước'); return;
+    }
     const date = /^\d{4}-\d\d-\d\d$/.test(y || '') ? y : /^\d{4}-\d\d-\d\d$/.test(x || '') ? x : null;
     if (!date || !idx.eps.some(e => e.date === date)) { root.innerHTML = hub(idx); foot('Nguồn: văn bản Bộ Y tế, hướng dẫn chuyên ngành, giáo trình, tài liệu MANI'); return; }
     let ed;
@@ -203,6 +224,7 @@
     $('#ls-play').onclick = () => { if (!D.setEp(ed)) return; D.audio.paused ? D.audio.play() : D.audio.pause(); };
     $('.ac-go').onclick = e => { e.preventDefault(); $('#ac-quiz').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
     D.wireListen(ed);
+    if (ed.video && window.VID) VID.mount(ed, $('#vs-host'));
     testBox($('#ac-quiz'), { key: 'ep:' + date, title: 'Bài kiểm tra chuyên môn', qs: ed.quiz, show: ed.podcast.show, date,
       seek: i => { const t = ed.podcast.turns[ed.quiz[i].turn]?.t; if (t != null && D.setEp(ed)) { D.audio.currentTime = t; D.audio.play(); } } });
     D.syncUi();

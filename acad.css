@@ -93,3 +93,10 @@
 .ac-txd[open] summary{margin-bottom:12px}
 .ac-go{font-weight:700}
 .ac-top a{color:color-mix(in srgb,var(--show,#1F4D5C) 25%,#fff)}
+
+/* video bài giảng (vid.js) + bản nháp chờ duyệt */
+.ac-vhero{grid-template-columns:1fr!important;padding-top:4px}
+.ac-vhero>.cv{display:none}
+.ac-draftbar{margin:0 0 12px;padding:10px 14px;border-radius:10px;border:1px dashed color-mix(in srgb,#E3A33B 70%,var(--dline));background:rgba(227,163,59,.08);color:var(--dtext2);font-size:13.5px}
+.ac-draftbar b{color:#F0C27A}
+.ac-drafts{border-color:color-mix(in srgb,#E3A33B 50%,var(--dline))}

@@ -1,0 +1,56 @@
+name: Video bài giảng — giọng tự đọc
+# Người dùng tự đọc kịch bản video ⇒ phiên Claude đặt file ghi âm vào data/acad/rec/<slug>/ (01.m4a, 02.m4a… theo thứ tự) trên NHÁNH LÀM VIỆC (không phải main).
+# Workflow: lọc tạp âm ⇒ nhận dạng giọng (faster-whisper) ⇒ khớp kịch bản (mốc từng từ, cắt đoạn đọc vấp) ⇒ MP3 lên Releases "acad-rec-<slug>"
+# ⇒ ghi mốc + đường dẫn vào data/acad/bank/<slug>.json và XOÁ file ghi âm khỏi nhánh (gộp squash vào main không mang file âm thanh).
+on:
+  push:
+    branches-ignore: [main]
+    paths: ['data/acad/rec/**']
+  workflow_dispatch:
+    inputs:
+      model: { description: 'Mẫu nhận dạng: small (nhanh) · medium (chính xác hơn)', required: false, default: 'small' }
+permissions:
+  contents: write
+concurrency:
+  group: vid-rec-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  rec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Cài ffmpeg + faster-whisper
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper
+      - name: Xử lý giọng tự đọc
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          shopt -s nullglob
+          for dir in data/acad/rec/*/; do
+            slug=$(basename "$dir")
+            f="data/acad/bank/$slug.json"
+            [ -f "$f" ] || f=$(grep -l "\"slug\": *\"$slug\"" data/acad/eps/*.json | head -1)
+            [ -n "$f" ] && [ -f "$f" ] || { echo "::error::Không tìm thấy bài $slug"; continue; }
+            recs=$(ls "$dir" | sort | sed "s#^#$dir#")
+            python3 tools/vid_rec.py --ed "$f" --rec $recs --out "audio/rec-$slug.mp3" --model "${{ inputs.model || 'small' }}" | tee "rec-$slug.log"
+            gh release delete "acad-rec-$slug" -y --cleanup-tag 2>/dev/null || true
+            gh release create "acad-rec-$slug" "audio/rec-$slug.mp3" --title "Giảng đường MMH — giọng tự đọc: $slug" --notes "Âm thanh video bài giảng (giọng tự đọc)" --latest=false
+            URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/acad-rec-$slug/rec-$slug.mp3"
+            node -e "const fs=require('fs'),f='$f',e=JSON.parse(fs.readFileSync(f));e.rec.url='$URL';if(e.podcast&&e.podcast.audio){e.podcast.audio.file='$URL';e.podcast.audio.alt='$URL'}fs.writeFileSync(f,JSON.stringify(e,null,1)+'\n')"
+            case "$f" in data/acad/eps/*) node tools/vidtime.mjs "$f";; esac
+            git rm -rq "$dir"
+          done
+          node tools/acad.mjs index
+      - name: Ghi kết quả vào nhánh
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A data/acad
+          git diff --cached --quiet && exit 0
+          git commit -qm "Video bài giảng: giọng tự đọc đã khớp kịch bản ($(ls rec-*.log | sed 's/rec-//;s/.log//' | tr '\n' ' '))"
+          for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done

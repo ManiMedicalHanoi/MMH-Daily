@@ -98,3 +98,22 @@ Mục tiêu của tuyến bài: người nghe hiểu **giải phẫu, bệnh lý
   "next": "Tập sau: … + 1 câu gợi mở", "fictional": false,
   "push": "≤ 150 ký tự: tóm tắt hấp dẫn cho thông báo đẩy (không có ⇒ lấy câu đầu của intro)" }
 ```
+
+## 7. VIDEO BÀI GIẢNG (03/12/2026, người dùng yêu cầu — bài chuyên môn dạng video, podcast dùng chung tiếng của video)
+App tự vẽ từng cảnh theo giây của giọng đọc (`vid.js` / `vid.css`) — không phải file MP4: hình giải phẫu SVG nét ở mọi màn hình, ~5 MB / bài, sửa 1 câu không phải dựng lại.
+Âm thanh = MP3 của tập (nghe như podcast khi tắt màn hình / rời trang). **Một giảng viên** trình bày, văn phong bài giảng học thuật, dễ hiểu (không trò chuyện 2 người).
+Quy trình mỗi bài (người dùng duyệt 2 lần, Claude làm trong phiên do người dùng mở — không tự động):
+1. Đọc lộ trình (`data/acad/syllabus.json`) + bài đã phát / trong kho ⇒ đề xuất 2–3 chủ đề nối tiếp ⇒ **dàn ý** (`docs/video/<slug>-dan-y.md`: mục tiêu, các phần + hình từng cảnh, 8 câu kiểm tra) ⇒ người dùng duyệt.
+2. Hình: SVG trong `media/fig/<series>/` do script sinh (`tools/fig/<series>_<chủ đề>.py`, dùng lại được cho bài sau). Quy ước id: phần giải phẫu = tên ngắn (lớp `.dim` = mờ khi làm nổi phần khác) ·
+   nhãn `L-…` (lớp `.lbl`; nhãn cho khung phóng to dùng hệ số `k`) · lớp tuỳ chọn `.opt` (dòng chảy, vòng khoanh, dụng cụ…) — ẩn cho tới khi lời giảng gọi. Không dùng ảnh người bệnh, tài liệu `Confidential/`.
+3. File nguồn `docs/video/<slug>.json` (mẫu: `nhan-01-goc-tien-phong.json`): như mục 6 + `"video": true`, `"draft": true`, `scenes` (lay = title | list | key | refs | fig | cmp; views {tên:[x,y,w,h]}), lời giảng chỉ người nói "A" với dấu cảnh:
+   `{s:<cảnh>}` sang cảnh · `{+<id>}` hiện · `{x:<id>}` ẩn · `{*<id>[,<id>]}` làm nổi · `{-}` bỏ làm nổi · `{z:<khung>}` phóng / thu · `{i}` hiện mục kế · `{t:<thuật ngữ>}` thẻ thuật ngữ (phải có trong terms).
+   Dấu đặt ĐÚNG chỗ lời nói tới phần đó. `node tools/acad.mjs add docs/video/<slug>.json` kiểm: cảnh, id có trong SVG, khung nhìn, thuật ngữ, số mục; 1.300–2.800 chữ (8–16 phút).
+4. Kiểm hình: `python3 -m http.server 8791` ⇒ `#/acad/nhap/<slug>` (bản nháp, chạy theo giờ ước tính), chụp khung máy tính + điện thoại (mọi cảnh), sửa tới khi không có nhãn bị cắt / chồng.
+   Gửi người dùng: ảnh các cảnh + **kịch bản đọc** `node tools/vid_script.mjs data/acad/bank/<slug>.json` (PDF: đoạn theo cảnh, cách đọc tên riêng) ⇒ duyệt lần 2.
+5. Duyệt xong: bỏ `"draft"` (giọng ElevenLabs) hoặc đặt `"voice": "self"` (người dùng tự đọc) ⇒ add lại ⇒ commit + push main. `due` không phát bài nháp / bài chờ giọng tự đọc, và không phát bài sau trước bài đó.
+   - ElevenLabs: `tools/audio.py` gọi bản `/with-timestamps` ⇒ mốc từng từ (`turns[i].w`) ⇒ `tools/vidtime.mjs` gắn giây cho cảnh — cảnh khớp lời chính xác. ~900 ký tự / phút giọng Việt.
+   - Tự đọc: người dùng gửi file ghi âm vào phiên ⇒ đặt vào `data/acad/rec/<slug>/01.m4a…` trên NHÁNH LÀM VIỆC (phiên Claude không tạo được Releases) ⇒ workflow **Video bài giảng — giọng tự đọc**
+     (`tools/vid_rec.py`: lọc tạp âm, faster-whisper, khớp kịch bản, cắt đoạn đọc vấp, MP3 lên Releases `acad-rec-<slug>`) ghi mốc + `rec` vào bài trong kho và xoá file ghi âm khỏi nhánh ⇒ xem log
+     (tỉ lệ khớp, câu "chưa thấy trong bản ghi" ⇒ đọc bổ sung hoặc sửa lời cho khớp) ⇒ gộp main (squash: không mang file âm thanh).
+6. App: trang tập có khung video phía trên (chương, phụ đề bật / tắt, thẻ thuật ngữ, toàn màn hình, phím F), lời giảng + thuật ngữ + bài kiểm tra như cũ. Admin thấy "Bản nháp chờ duyệt" ở trang Giảng đường.

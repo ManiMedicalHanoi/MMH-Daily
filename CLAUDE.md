@@ -59,6 +59,7 @@ tối đa 1 tập / ngày; Iron Discipline không ra T4, T6. Người dùng nh�
 Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Microsoft vi-VN. Kho công khai ⇒ không dùng tài liệu Confidential, giá, tên khách hàng cụ thể.
 
 ## Quy tắc
+- **Video bài giảng (03/12/2026, `vid.js` / `vid.css`, ACADEMY.md ▸ 7)**: nhánh Tiếng Việt có bài dạng video — app vẽ cảnh SVG (`media/fig/<series>/`) theo giây của giọng đọc, podcast dùng chung MP3. Bài nguồn `docs/video/<slug>.json` (dấu cảnh `{s:…}{+id}{*id}{z:…}{i}{t:…}` trong lời giảng), bản nháp `"draft": true` xem ở `#/acad/nhap/<slug>`, duyệt 2 lần (dàn ý ⇒ kịch bản + hình). Giọng: ElevenLabs `/with-timestamps` hoặc người dùng tự đọc (workflow **Video bài giảng — giọng tự đọc**). Sửa vid.js / vid.css ⇒ tăng `?v=`.
 - **Giao diện v2 (03/12/2026, người dùng: "phần trên rối, Học lặp với Nghe, mở app phải chờ / nhập lại đăng nhập")**:
   ① Đầu trang = tên app + nút ⋯ (`ui2.js` ▸ menu: ngôn ngữ giao diện, hồ sơ, cài app, hướng dẫn, Tổng hợp ngay của Admin — các nút cũ `#lang` `#inst-btn` `#help-btn` `#upd-btn` vẫn trong trang, ẩn, menu bấm hộ).
   Mục Nghe: công tắc nhỏ Tiếng Anh | Tiếng Việt + các phần dạng gạch chân (`shell.js` ▸ `.subnav`, máy tính cùng 1 hàng). Thẻ chào + "Tập mới" gom vào `.ls-side` (máy tính ≥ 1180px = cột phải dính).

@@ -46,8 +46,9 @@ def eleven_voices(hosts):
     return out, cfg.get('model', 'eleven_multilingual_v2')
 
 
-def tts_eleven(text, voice_id, out, model, prev_text='', next_text='', lang=''):
-    import urllib.request, urllib.error
+def tts_eleven(text, voice_id, out, model, prev_text='', next_text='', lang='', timing=False):
+    """timing=True (video bài giảng): gọi bản /with-timestamps ⇒ lưu thêm giờ từng ký tự vào <out>.json để cảnh khớp lời (cùng giá credit)."""
+    import urllib.request, urllib.error, base64
     if model in TAGGED:                               # v3 / v4: cảm xúc theo thẻ trong lời; 0.5 = "Natural" (thấp hơn = biểu cảm hơn, dễ lệch)
         body = {'text': text, 'model_id': model, 'voice_settings': {'stability': 0.5, 'similarity_boost': 0.8}}
     else:
@@ -55,12 +56,20 @@ def tts_eleven(text, voice_id, out, model, prev_text='', next_text='', lang=''):
                 'voice_settings': {'stability': 0.38, 'similarity_boost': 0.8, 'style': 0.3, 'use_speaker_boost': True}}
     if lang:                                          # podcast tiếng Việt (Giảng đường MMH): ép ngôn ngữ đọc
         body['language_code'] = lang
-    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128', data=json.dumps(body).encode(),
-                                 headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json', 'Accept': 'audio/mpeg'})
+    url = f'https://api.elevenlabs.io/v1/text-to-speech/{voice_id}{"/with-timestamps" if timing else ""}?output_format=mp3_44100_128'
+    req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                 headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json', 'Accept': 'application/json' if timing else 'audio/mpeg'})
     for i in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
-                out.write_bytes(r.read())
+            with urllib.request.urlopen(req, timeout=180) as r:
+                raw = r.read()
+            if timing:
+                j = json.loads(raw)
+                out.write_bytes(base64.b64decode(j['audio_base64']))
+                al = j.get('alignment') or j.get('normalized_alignment') or {}
+                out.with_suffix('.json').write_text(json.dumps({'chars': al.get('characters', []), 'start': al.get('character_start_times_seconds', [])}))
+            else:
+                out.write_bytes(raw)
             return out.stat().st_size > 1000
         except urllib.error.HTTPError as e:
             msg = e.read().decode(errors='ignore')[:200]
@@ -71,6 +80,34 @@ def tts_eleven(text, voice_id, out, model, prev_text='', next_text='', lang=''):
             print(f'  ElevenLabs lỗi mạng (lần {i+1}): {e}')
         time.sleep(3 * (i + 1))
     return False
+
+
+VIDEO = False
+
+
+def word_anchors(text, align_path, t0):
+    """Giờ ký tự của ElevenLabs ⇒ mốc đầu từng từ [[vị trí ký tự trong text, giây trong cả bài], …]. Lời gửi có thẻ cảm xúc [..] ⇒ bỏ thẻ rồi khớp theo chữ (không tính khoảng trắng)."""
+    try:
+        al = json.loads(Path(align_path).read_text())
+    except Exception:
+        return None
+    chars, start = al.get('chars') or [], al.get('start') or []
+    if not chars or len(chars) != len(start):
+        return None
+    sent, keep, depth = ''.join(chars), [], 0
+    for i, c in enumerate(chars):                    # bỏ ký tự nằm trong thẻ [..]
+        if c == '[': depth += 1; continue
+        if c == ']' and depth: depth -= 1; continue
+        if not depth and not c.isspace(): keep.append((c.lower(), start[i]))
+    pos = [(i, c.lower()) for i, c in enumerate(text) if not c.isspace()]
+    if not keep or abs(len(keep) - len(pos)) > max(3, len(pos) * 0.02):
+        return None                                  # lệch nhiều (chuẩn hoá chữ khác) ⇒ để vidtime ước tính theo lượt
+    out, k = [], 0
+    for j, (i, c) in enumerate(pos):
+        if j >= len(keep): break
+        if i == 0 or text[i - 1].isspace():          # đầu một từ
+            out.append([i, round(t0 + keep[j][1], 2)])
+    return out
 
 
 def run(cmd):
@@ -134,6 +171,8 @@ async def main():
         date = args[0] if args and not args[0].startswith('--') else sorted(p.stem for p in eds.glob('*.json'))[-1]
         ed_path = eds / f'{date}.json'
     ed = json.loads(ed_path.read_text())
+    global VIDEO
+    VIDEO = bool(ed.get('video'))                     # video bài giảng: cần mốc từng từ để cảnh khớp lời (tools/vidtime.mjs)
     date = ed['date']
     pod = ed['podcast']
     voices = {h['id']: h['voice'] for h in pod['hosts']}
@@ -167,7 +206,7 @@ async def main():
                 same = lambda j: 0 <= j < len(turns) and turns[j]['sp'] == t['sp']
                 mp3 = tmp / f'e{i:03d}.mp3'
                 ok = tts_eleven(line(t), ev.get(t['sp'], list(ev.values())[0]), mp3, model,
-                                turns[i - 1]['text'] if same(i - 1) else '', turns[i + 1]['text'] if same(i + 1) else '', pod.get('lang', ''))
+                                turns[i - 1]['text'] if same(i - 1) else '', turns[i + 1]['text'] if same(i + 1) else '', pod.get('lang', ''), timing=VIDEO)
                 return mp3 if ok else None
             esem = asyncio.Semaphore(3)               # ElevenLabs giới hạn số lượt song song theo gói
             async def el_async(i):
@@ -226,6 +265,11 @@ async def main():
             g = gaps['s'] if prev == turn['sp'] else gaps['m']
             seq.append(g); t += dur(g)
         turn['t'] = round(t, 2)
+        if VIDEO:
+            turn['d'] = round(dur(wav), 2)
+            w = word_anchors(turn['text'], Path(str(f)).with_suffix('.json'), t)
+            if w: turn['w'] = w
+            else: turn.pop('w', None)
         seq.append(wav); t += dur(wav)
         if turn.get('rep'):
             seq.append(gaps['r']); t += dur(gaps['r'])

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 10 620 440" font-family="Lexend,Inter,'Segoe UI',Roboto,sans-serif"><style>
+ .lbl text{font-family:Lexend,Inter,'Segoe UI',Roboto,sans-serif;font-size:calc(20px*var(--lk,1)*var(--k,1));font-weight:600;fill:#14232B}
+ .lbl text.en{font-size:calc(15px*var(--lk,1)*var(--k,1));font-weight:400;font-style:italic;fill:#4A5B66}
+ .lbl line,.lbl polyline{stroke:#4A5B66;stroke-width:1.5;fill:none}
+ .lbl circle{fill:#4A5B66}
+ .lbl text.big{font-size:24px}
+ .tag text{font-family:Lexend,Inter,'Segoe UI',Roboto,sans-serif;font-size:19px;font-weight:600}
+ .flowline{fill:none;stroke-linecap:round;stroke-linejoin:round}
+ .dash{stroke-dasharray:3 9;animation:fdash 1.2s linear infinite}
+ @keyframes fdash{to{stroke-dashoffset:-24}}
+ .hl-ring{fill:none;stroke:#1F6F78;stroke-width:3;stroke-dasharray:7 6}
+</style><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1D86A2"/></marker><linearGradient id="gi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9A694C"/><stop offset="1" stop-color="#7A4D35"/></linearGradient></defs><rect x="-20" y="0" width="660" height="470" fill="#F1F6F8"/><ellipse cx="240" cy="400" rx="250" ry="126" fill="#EEF2F6" stroke="#A3B3C2" stroke-width="2"/><path d="M -10 115 C 150 119 300 133 442 151 L 500 200 L 515 238 C 500 204 474 170 446 160 C 380 168 260 196 -10 226 L -10 115 Z" fill="#D6EEF5"/><path d="M 470 66 L 610 74 L 610 222 L 520 230 L 500 200 L 442 151 Z" fill="#fff" stroke="#9DB0BB" stroke-width="2"/><path d="M -10 30 C 150 34 330 48 470 66 L 442 151 C 300 133 150 119 -10 115 Z" fill="#E4F2F7" stroke="#86B3C3" stroke-width="2"/><path d="M 500 200 L 610 222 L 610 430 L 548 430 C 536 350 530 296 524 264 L 515 238 Z" fill="#C98572" stroke="#94523F" stroke-width="2"/><path d="M 444 153 L 499 199" stroke="#CF9A57" stroke-width="10" stroke-linecap="round"/><path d="M 514 238 C 500 204 474 170 446 160 C 380 168 260 196 -10 226 L -10 270 C 260 242 380 216 452 202 C 482 214 504 240 524 264 Z" fill="url(#gi)" stroke="#5E3A27" stroke-width="2"/><path class="flowline" d="M 120 170 C 230 164 330 160 392 160" stroke="#1D86A2" stroke-width="4.5" stroke-dasharray="3 9"/><path d="M 400 146 l 26 26 M 426 146 l -26 26" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/></svg>

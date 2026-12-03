@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:23:13.724Z",
+ "updated": "2026-12-03T01:40:13.298Z",
  "name": "Giảng đường MMH",
  "en": "MMH Lecture Hall",
  "color": "#1F4D5C",
@@ -457,6 +457,16 @@
    ]
   }
  },
+ "drafts": [
+  {
+   "slug": "nhan-01-goc-tien-phong",
+   "series": "nhan",
+   "order": 1,
+   "title": "Góc tiền phòng và vòng tuần hoàn thủy dịch",
+   "video": 1,
+   "words": 2193
+  }
+ ],
  "eps": [
   {
    "date": "2026-12-03",

@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ACAD, ACAD_FORMATS } from './shows.mjs';
+import { vidTime } from './vidtime.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'data', 'acad'), BANK = path.join(DIR, 'bank'), EPS = path.join(DIR, 'eps');
@@ -38,9 +39,12 @@ function build(src, file, prevFormat) {
   if (!ACAD_FORMATS[src.format]) err('format phải là ' + Object.keys(ACAD_FORMATS).join(' | '));
   if (prevFormat && prevFormat === src.format) err(`format "${src.format}" trùng tập liền trước của series — đổi cách trình bày (ACADEMY.md ▸ 3)`);
   const m = src.module; if (!m.id || !m.name || !m.part) err('module cần id, name, part');
-  const hosts = SER[src.series].hosts.map(h => h.id);
+  const hosts = src.video ? ['A'] : SER[src.series].hosts.map(h => h.id);   // video bài giảng: một giảng viên trình bày
+  const cues = [];
   const turns = src.lines.map((l, i) => {
-    const [sp, say] = Array.isArray(l) ? l : [l.sp, l.say];
+    let [sp, say] = Array.isArray(l) ? l : [l.sp, l.say];
+    if (src.video) { const r = marks(say, i, err); say = r.say; cues.push(...r.cues); }
+    else if (/\{[s+*\-zitx]:?[^}]*\}/.test(say)) err(`lượt ${i}: có dấu cảnh {…} nhưng bài không đặt "video": true`);
     if (!hosts.includes(sp)) err(`lượt ${i}: người nói phải là ${hosts.join(' / ')}`);
     if (!say || !String(say).trim()) err(`lượt ${i}: trống`);
     const tags = String(say).match(/\[([a-z ,'-]+)\]/gi) || [];
@@ -50,7 +54,7 @@ function build(src, file, prevFormat) {
     return { sp, say: String(say).trim(), text: clean(say) };
   });
   const W = turns.reduce((a, t) => a + syl(t.text), 0);
-  if (W < 1300 || W > 2600) err(`kịch bản ${W} chữ — cần 1.300–2.600 (khoảng 8–15 phút)`);
+  if (W < 1300 || W > (src.video ? 2800 : 2600)) err(`kịch bản ${W} chữ — cần 1.300–${src.video ? '2.800' : '2.600'} (khoảng 8–${src.video ? 16 : 15} phút)`);
   const A = turns.filter(t => t.sp === 'A').length; if (A < turns.length * 0.45) err('giảng viên (A) phải nói ≥ 45% số lượt');
   const all = norm(turns.map(t => t.text).join(' '));
   const terms = src.terms.map(t => { if (!t.vi || !t.en) err('thuật ngữ cần vi + en'); return { vi: t.vi, en: t.en, note: t.note || '', said: all.includes(norm(t.vi)) }; });
@@ -67,8 +71,72 @@ function build(src, file, prevFormat) {
   });
   if (quiz.length < 6) err('cần ≥ 6 câu hỏi kiểm tra (nên 8)');
   if (src.key.length < 3) err('cần 3 điều cần nhớ');
+  const video = src.video ? videoOf(src, cues, terms, err) : null;
   return { slug: src.slug, series: src.series, order: src.order, module: m, format: src.format, title: src.title, intro: src.intro, goals: src.goals, key: src.key,
-    terms, sources: srcs, next: src.next || '', words: W, turns, quiz, fictional: !!src.fictional, push: pushSum(src) };
+    terms, sources: srcs, next: src.next || '', words: W, turns, quiz, fictional: !!src.fictional, push: pushSum(src), ...(video ? { video } : {}), ...(src.draft ? { draft: true } : {}), ...(src.voice === 'self' ? { voice: 'self' } : {}) };
+}
+
+
+/* ── VIDEO BÀI GIẢNG (vid.js) ──
+   Trong lời giảng, dấu {…} điều khiển màn hình, không được đọc thành tiếng:
+   {s:<cảnh>} sang cảnh · {+<id>} hiện phần hình / nhãn · {x:<id>} ẩn · {*<id>[,<id>]} làm nổi (phần khác mờ) · {-} bỏ làm nổi · {z:<khung nhìn>} phóng / thu · {i} hiện mục kế tiếp · {t:<thuật ngữ>} thẻ thuật ngữ.
+   Vị trí của dấu trong câu = lúc lệnh chạy (tools/vidtime.mjs đổi ra giây theo giọng đọc). */
+const MARK = /\{([s+*\-zitx])(?::([^}]*))?\}|\{([+*])([^}:]+)\}/g;
+function marks(say, turn, err) {
+  const ops = []; let k = 0;
+  const raw = String(say).replace(MARK, (m, op, a, op2, a2) => { ops.push({ op: op || op2, a: (a ?? a2 ?? '').trim() }); return `\u0001${k++}\u0001`; });
+  const sayOut = raw.replace(/\u0001\d+\u0001/g, '').replace(/[ \t]{2,}/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
+  // vị trí ký tự trong lời sạch (text): làm sạch như clean() nhưng giữ dấu ghi chỗ
+  const marked = String(raw).replace(/\[[a-z ,'-]+\]\s*/gi, '').replace(/\s+/g, ' ').trim();
+  const cues = []; let out = '';
+  for (let i = 0; i < marked.length; i++) {
+    if (marked[i] === '\u0001') { const j = marked.indexOf('\u0001', i + 1); const o = ops[+marked.slice(i + 1, j)]; cues.push({ turn, ch: out.length, op: o.op, a: o.a }); i = j; continue; }
+    out += marked[i];
+  }
+  const tidy = out.replace(/ {2,}/g, ' ');
+  if (tidy !== out) { // khoảng trắng đôi do bỏ dấu: dời vị trí cho khớp clean()
+    for (const c of cues) { const before = out.slice(0, c.ch); c.ch = before.replace(/ {2,}/g, ' ').length; }
+  }
+  for (const c of cues) if (!c.a && c.op !== '-' && c.op !== 'i') err(`lượt ${turn}: dấu {${c.op}} thiếu tên`);
+  return { say: sayOut, cues };
+}
+const figCache = {};
+function figIds(series, name, err) {
+  const k = series + '/' + name;
+  if (!figCache[k]) {
+    const f = path.join(ROOT, 'media', 'fig', series, name + '.svg');
+    if (!fs.existsSync(f)) err(`thiếu hình media/fig/${series}/${name}.svg`);
+    const svg = fs.readFileSync(f, 'utf8');
+    figCache[k] = { ids: new Set([...svg.matchAll(/\sid="([^"]+)"/g)].map(m => m[1])), svg };
+  }
+  return figCache[k];
+}
+function videoOf(src, cues, terms, err) {
+  const sc = src.scenes; if (!Array.isArray(sc) || !sc.length) err('bài video cần "scenes"');
+  const ids = new Set();
+  for (const s of sc) {
+    if (!s.id || ids.has(s.id)) err(`cảnh trùng / thiếu id: ${s.id}`); ids.add(s.id);
+    if (!['title', 'list', 'key', 'refs', 'fig', 'cmp'].includes(s.lay)) err(`cảnh ${s.id}: lay phải là title | list | key | refs | fig | cmp`);
+    if (s.lay === 'fig') figIds(src.series, s.fig, err);
+    if (s.lay === 'cmp') for (const f of s.figs || []) figIds(src.series, f.fig, err);
+    if (s.view && !(s.views || {})[s.view]) err(`cảnh ${s.id}: khung nhìn "${s.view}" chưa khai báo trong views`);
+  }
+  if (cues[0]?.op !== 's' || cues[0].turn !== 0 || cues[0].ch !== 0) err('lượt đầu phải mở bằng {s:<cảnh đầu>}');
+  let cur = null, items = 0; const figsOf = s => (s.lay === 'fig' ? [s.fig] : s.lay === 'cmp' ? s.figs.map(f => f.fig) : []);
+  const seen = new Set();
+  for (const c of cues) {
+    if (c.op === 's') { cur = sc.find(s => s.id === c.a); if (!cur) err(`{s:${c.a}}: không có cảnh này`); seen.add(cur.id); items = 0; continue; }
+    if (c.op === '+' || c.op === '*' || c.op === 'x') {
+      const have = new Set([...figsOf(cur).flatMap(n => [...figIds(src.series, n, err).ids]), ...((cur.figs || []).map(f => f.id))]);
+      for (const a of c.a.split(',')) if (!have.has(a.trim())) err(`lượt ${c.turn}: {${c.op}${a}} — cảnh "${cur.id}" không có phần "${a}"`);
+    }
+    if (c.op === 'z' && !(cur.views || {})[c.a]) err(`lượt ${c.turn}: {z:${c.a}} — cảnh "${cur.id}" chưa khai báo khung nhìn này`);
+    if (c.op === 't' && !terms.some(t => t.vi.toLowerCase() === c.a.toLowerCase())) err(`lượt ${c.turn}: {t:${c.a}} — thuật ngữ chưa có trong "terms"`);
+    if (c.op === 'i' && ++items > (cur.items || cur.figs || []).length) err(`lượt ${c.turn}: {i} vượt số mục của cảnh "${cur.id}"`);
+  }
+  const unused = sc.filter(s => !seen.has(s.id)).map(s => s.id); if (unused.length) err('cảnh không được dùng: ' + unused.join(', '));
+  const figv = hash(sc.flatMap(figsOf).map(n => figCache[src.series + '/' + n]?.svg || '').join('')).toString(36);
+  return { scenes: sc, cues, figv };
 }
 
 /** Tóm tắt ngắn cho thông báo đẩy (≤ 150 ký tự): trường push của bài, không có thì câu đầu của intro. */
@@ -85,9 +153,15 @@ function release(b, date) {
   const ed = {
     date, series: b.series, ep: n, slug: b.slug, module: b.module, format: b.format, formatVi: ACAD_FORMATS[b.format].vi, title: b.title, intro: b.intro,
     goals: b.goals, key: b.key, push: b.push || '', terms: b.terms, sources: b.sources, next: b.next, quiz: b.quiz, fictional: b.fictional, updated: new Date().toISOString(),
-    podcast: { show: 'acad-' + b.series, name: `${ACAD.name} · ${S.name}`, lang: 'vi', hosts: S.hosts, color: S.color, rate: ACAD.rate,
-      title: `${S.name} — Tập ${n}: ${b.title}`, desc: S.desc, words: b.words, turns: b.turns },
+    podcast: { show: 'acad-' + b.series, name: `${ACAD.name} · ${S.name}`, lang: 'vi', hosts: b.video ? S.hosts.filter(h => h.id === 'A') : S.hosts, color: S.color, rate: ACAD.rate,
+      title: `${S.name} — ${b.video ? 'Video bài' : 'Tập'} ${n}: ${b.title}`, desc: S.desc, words: b.words, turns: b.turns },
+    ...(b.video ? { video: b.video } : {}),
   };
+  if (b.rec?.url) {   // giọng tự đọc đã xử lý (tools/vid_rec.py): dùng luôn file trên Releases, không tạo giọng máy
+    ed.podcast.audio = { file: b.rec.url, alt: b.rec.url, dur: b.rec.dur, bytes: b.rec.bytes, engine: { self: 1 } };
+    ed.podcast.voice = { engine: 'self' }; ed.rec = b.rec;
+  }
+  if (ed.video) vidTime(ed);
   wr(path.join(EPS, date + '.json'), ed);
   fs.unlinkSync(path.join(BANK, b.slug + '.json'));
   index();
@@ -100,8 +174,9 @@ function index() {
   const o = { updated: new Date().toISOString(), name: ACAD.name, en: ACAD.en, color: ACAD.color, desc: ACAD.desc,
     series: Object.fromEntries(Object.values(SER).map(s => [s.id, { id: s.id, name: s.name, short: s.short, en: s.en, day: s.day, dayVi: s.dayVi, color: s.color, desc: s.desc,
       hosts: s.hosts.map(h => ({ name: h.name, role: h.role })), bank: bank.filter(b => b.series === s.id).length, syllabus: syl[s.id] || [] }])),
+    drafts: bank.filter(b => b.draft).map(b => ({ slug: b.slug, series: b.series, order: b.order, title: b.title, video: b.video ? 1 : 0, words: b.words })),
     eps: eps.map(e => ({ date: e.date, series: e.series, ep: e.ep, slug: e.slug, module: e.module, format: e.format, formatVi: e.formatVi, title: e.title, sum: e.push || '',
-      words: e.podcast.words, dur: e.podcast.audio?.dur || 0, quiz: e.quiz?.length || 0 })) };
+      words: e.podcast.words, dur: e.podcast.audio?.dur || 0, quiz: e.quiz?.length || 0, ...(e.video ? { video: 1 } : {}) })) };
   wr(path.join(DIR, 'index.json'), o);
   return o;
 }
@@ -123,7 +198,8 @@ function dueSeries(today) {
 
 const [cmd, ...args] = process.argv.slice(2);
 const opt = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
-const next = s => bankAll().filter(b => b.series === s).sort((a, b) => a.order - b.order)[0];
+const waiting = b => b.draft || (b.voice === 'self' && !b.rec?.url);   // bản nháp chưa duyệt / chờ người dùng gửi giọng tự đọc
+const next = s => { const b = bankAll().filter(b => b.series === s).sort((a, b) => a.order - b.order)[0]; return b && waiting(b) ? null : b; };   // chưa sẵn sàng ⇒ chờ, không phát bài sau trước
 if (cmd === 'add') {
   const files = args.filter(a => a.endsWith('.json'));
   if (!files.length) { console.error('Cần file nguồn .json'); process.exit(1); }
@@ -134,8 +210,11 @@ if (cmd === 'add') {
       if (epsAll().some(e => e.slug === s.slug)) throw new Error(`${s.slug}: đã phát hành rồi`);
       const before = [...epsAll(), ...bankAll()].filter(x => x.series === s.series && x.slug !== s.slug && (x.order ?? 0) < s.order).sort((a, b) => b.order - a.order)[0];
       const b = build(s, f, before?.format);
+      const old = fs.existsSync(path.join(BANK, b.slug + '.json')) ? rd(path.join(BANK, b.slug + '.json')) : null;
+      if (old?.rec?.url) console.log(`  ⚠ ${b.slug}: bản cũ đã có giọng tự đọc — sửa lời giảng thì cần đọc lại đoạn đã sửa (mốc cũ bị bỏ)`);
+      if (b.video) vidTime({ podcast: { turns: b.turns }, video: b.video });   // giây ước tính ⇒ xem trước được ngay
       wr(path.join(BANK, b.slug + '.json'), b);
-      console.log(`✓ ${b.series} #${b.order} ${b.slug} · ${ACAD_FORMATS[b.format].vi} · ${b.words} chữ (~${Math.round(b.words / 165)} phút) · ${b.turns.length} lượt · ${b.terms.length} thuật ngữ · ${b.quiz.length} câu hỏi · ${b.sources.length} nguồn`);
+      console.log(`✓ ${b.series} #${b.order} ${b.slug} · ${b.video ? `VIDEO ${b.video.scenes.length} cảnh · ${b.video.cues.length} lệnh · ` : ''}${ACAD_FORMATS[b.format].vi} · ${b.words} chữ (~${Math.round(b.words / 165)} phút) · ${b.turns.length} lượt · ${b.terms.length} thuật ngữ · ${b.quiz.length} câu hỏi · ${b.sources.length} nguồn`);
     } catch (e) { bad++; console.error('✗ ' + e.message); }
   }
   index();
@@ -147,7 +226,11 @@ if (cmd === 'add') {
   const due = force ? [{ s: SER[force] ? force : 'nhan', slot: today }] : dueSeries(today);
   for (const { s } of due) {
     const b = next(s);
-    if (!b) { console.log(`::warning::Giảng đường · ${SER[s].name}: hết bài trong kho data/acad/bank — cần viết thêm (ACADEMY.md)`); continue; }
+    if (!b) {
+      const d = bankAll().filter(x => x.series === s && waiting(x)).sort((a, b) => a.order - b.order)[0];
+      console.log(d ? `::warning::Giảng đường · ${SER[s].name}: bài #${d.order} "${d.title}" ${d.draft ? 'đang là bản nháp chờ duyệt' : 'chờ file giọng tự đọc'} — chưa phát` : `::warning::Giảng đường · ${SER[s].name}: hết bài trong kho data/acad/bank — cần viết thêm (ACADEMY.md)`);
+      continue;
+    }
     const ed = release(b, today);
     const left = bankAll().filter(x => x.series === s).length;
     console.log(`Giảng đường · ${SER[s].name} tập ${ed.ep}: ${ed.title} (còn ${left} bài trong kho)`);
@@ -164,7 +247,8 @@ if (cmd === 'add') {
   const q = Object.fromEntries(Object.keys(SER).map(s => [s, bankAll().filter(b => b.series === s).sort((a, b) => a.order - b.order)]));
   let d = vnToday() < ACAD.start ? ACAD.start : vnToday();
   for (let i = 0; i < 7 * (+args[0] || 4); i++, d = addDays(d, 1)) for (const s of Object.values(SER)) if (wd(d) === s.day) {
-    const b = q[s.id].shift(); console.log(d, s.dayVi.padEnd(9), s.short.padEnd(9), b ? `#${b.order} ${b.title} (${ACAD_FORMATS[b.format].vi})` : '— (kho hết bài)');
+    const b = q[s.id][0] && waiting(q[s.id][0]) ? null : q[s.id].shift();
+    console.log(d, s.dayVi.padEnd(9), s.short.padEnd(9), b ? `#${b.order} ${b.title} (${b.video ? 'video · ' : ''}${ACAD_FORMATS[b.format].vi})` : q[s.id][0] ? `— chờ ${q[s.id][0].draft ? 'duyệt bản nháp' : 'giọng tự đọc'} #${q[s.id][0].order} "${q[s.id][0].title}"` : '— (kho hết bài)');
   }
 } else if (cmd === 'status') {
   const o = index(); console.log(`Giảng đường: ${o.eps.length} tập đã phát`); for (const s of Object.values(o.series)) console.log(`  ${s.name} (${s.dayVi}): kho ${s.bank} bài`);

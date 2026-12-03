@@ -128,6 +128,7 @@ jobs:
         run: |
           for D in $(node tools/acad.mjs pending); do
             python3 tools/audio.py --ed "data/acad/eps/$D.json" --out audio/acad || continue
+            node tools/vidtime.mjs "data/acad/eps/$D.json"   # video bài giảng: gắn giây cho từng cảnh theo giọng đọc (bài thường: bỏ qua)
             URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/acad-$D/$D.mp3"
             node -e "const f='data/acad/eps/$D.json',fs=require('fs'),e=JSON.parse(fs.readFileSync(f));e.podcast.audio.alt='$URL';fs.writeFileSync(f,JSON.stringify(e,null,1))"
             gh release delete "acad-$D" -y --cleanup-tag 2>/dev/null || true
@@ -213,7 +214,7 @@ jobs:
       - name: Dựng trang (kèm MP3 21 ngày + bản tin nội bộ 8 tuần, đã mã hoá)
         run: |
           mkdir -p _site/audio
-          cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css acad.js acad.css practice.js practice.css ui2.js ui2.css sw.js manifest.webmanifest icons coach data _site/
+          cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css acad.js acad.css vid.js vid.css practice.js practice.css ui2.js ui2.css sw.js manifest.webmanifest icons coach data _site/
           mkdir -p _site/context && cp context/glossary.tsv _site/context/
           [ -d media ] && cp -r media _site/ || true
           rm -f _site/data/pool.json
