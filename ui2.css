@@ -1,0 +1,93 @@
+/* MMH Daily Podcast — GIAO DIỆN v2 (03/12/2026, ui2.js): đầu trang gọn + menu ⋯, khối "Hôm nay" (thẻ chào + tập mới),
+   trang Nghe 2 cột trên máy tính rộng. Nạp SAU app.css / shell.css để ghi đè. */
+
+/* ── đầu trang: tên app + nút menu ── */
+.mast-r .help-btn,.mast-r #inst-btn,.mast-r #upd-btn,.mast-r #lang{display:none!important}
+.more-btn{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--hair,#D9D3C7);background:transparent;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s}
+.more-btn svg{width:20px;height:20px}
+.more-btn:hover,.more-btn[aria-expanded="true"]{background:rgba(127,127,127,.14)}
+body.dark .more-btn{border-color:var(--dline);color:var(--dtext)}
+.mast-top{min-height:44px}
+.mast-r{display:flex!important;flex:1;justify-content:flex-end;align-items:center;gap:6px}
+body.dark .mast-top{min-height:44px}
+.mast-r{display:flex!important;flex:1;justify-content:flex-end;align-items:center;gap:6px}
+
+.more-pop{position:fixed;z-index:80;width:min(300px,calc(100vw - 20px));padding:6px;border-radius:16px;background:#fff;color:#14161A;
+  box-shadow:0 18px 50px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font-family:Inter,system-ui,sans-serif;animation:mpIn .14s ease-out}
+body.dark .more-pop{background:#1A1E24;color:#F2F3F5;box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+@keyframes mpIn{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:none}}
+.more-pop>button{display:flex;gap:12px;align-items:center;width:100%;padding:10px 10px;border:0;background:none;color:inherit;text-align:left;border-radius:11px;cursor:pointer;font:inherit}
+.more-pop>button:hover,.more-pop>button:focus-visible{background:rgba(127,127,127,.12);outline:none}
+.more-pop svg{width:20px;height:20px;flex:none;opacity:.85}
+.more-pop b{display:block;font:600 14px/1.3 Inter,sans-serif}
+.more-pop small{display:block;font:500 12px/1.3 Inter,sans-serif;opacity:.65;margin-top:1px}
+.mp-lang{padding:8px 10px 10px;border-bottom:1px solid rgba(127,127,127,.18);margin-bottom:4px}
+.mp-lang>span{display:flex;gap:12px;align-items:center;font:600 14px Inter,sans-serif;margin-bottom:8px}
+.mp-seg{display:flex;padding:3px;gap:2px;border-radius:999px;background:rgba(127,127,127,.14)}
+.mp-seg button{flex:1;min-height:32px;border:0;border-radius:999px;background:none;color:inherit;font:600 13px Inter,sans-serif;cursor:pointer;opacity:.75}
+.mp-seg button.on{background:#fff;color:#111;opacity:1;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+
+/* app.css cũ đặt khoảng cách cho thanh phần — dùng khối .subnav mới */
+body.dark .segs{margin-top:0}
+.mast .segs{margin-left:0;margin-right:0}
+.mast .subnav:not(.has-br) .segs{margin-left:auto;margin-right:auto}
+.mast{text-align:left}
+
+/* ── khối "Hôm nay" trên trang Nghe ── */
+.ls-side{display:grid;gap:10px;margin-bottom:14px}
+.ls-side:empty{display:none}
+.ls-side .dy-hello{margin:0}
+.ls-side .dy-avb{text-decoration:none}
+.ls-new{display:grid;gap:6px}
+.ls-new-h{margin:2px 2px 0;font:700 11px Inter,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:var(--dtext2,#8A919C)}
+.ls-new .ac-promo,.ls-new .gr-promo{margin:0}
+
+/* điện thoại: thẻ chào gọn, "tập mới" thành dòng mảnh */
+@media (max-width:760px){
+  .mast{padding-left:16px;padding-right:16px}
+  .ls-side .dy-hello{padding:12px 14px}
+  .ls-side .dy-hello .dy-av{--s:46px}
+  .ls-side .dy-hm b{font-size:16px}
+  .ls-side .dy-hm span{font-size:13px;line-height:1.35}
+  .ls-new .ac-promo,.ls-new .gr-promo{padding:10px 12px;gap:2px 10px}
+  .ls-new .ac-promo b,.ls-new .gr-promo b{flex-basis:auto;flex:1 1 0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ls-new .ac-promo-k,.ls-new .gr-promo-k{flex-basis:100%;font-size:10px}
+}
+
+/* máy tính: đầu trang + điều hướng phụ trên 1 dải, menu ở góc phải */
+@media (min-width:761px){
+  .mast{position:relative;max-width:1180px;padding:12px 28px 0}
+  body.dark .mast{max-width:1180px}
+  .mast-top{position:absolute;top:12px;right:28px;left:28px;min-height:0;pointer-events:none}
+  .mast-top>*{pointer-events:auto}
+  .mast-top #m-date,.mast-top .mast-mid{display:none!important}   /* trang báo sáng: dòng ngày nằm đè hàng điều hướng ⇒ ẩn (ngày đã có trong từng bài) */
+  .mast .subnav{max-width:none;margin:0;padding-right:56px;min-height:0}
+  .mast .subnav:has(> :not([hidden])){min-height:44px}
+  .mast .subnav:not(.has-br){justify-content:center}
+  .mast .mlogo,body.dark .mast .mlogo{display:none!important}
+}
+@media (min-width:761px) and (max-width:1179px){
+  .mast .subnav{padding-left:0}
+}
+
+/* máy tính rộng: trang Nghe 2 cột — nội dung chính trái, "Hôm nay" phải (dính khi cuộn) */
+@media (min-width:1180px){
+  #view>.ls{display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:28px;align-items:start;max-width:1180px;margin-left:auto;margin-right:auto}
+  #view>.ls>*{grid-column:1;min-width:0}
+  #view>.ls>.ls-side{grid-column:2;grid-row:1 / span 30;position:sticky;top:16px;margin:0;max-height:calc(100vh - 32px);overflow:auto;scrollbar-width:none}
+  #view>.ls>.ls-side::-webkit-scrollbar{display:none}
+  .ls-side .dy-hl{flex-wrap:wrap}
+  .ls-side .dy-hs{margin-left:auto}
+  .ls-side .dy-rec{grid-template-columns:1fr}
+  .ls-new .ac-promo,.ls-new .gr-promo{flex-wrap:wrap}
+  .ls-new .ac-promo b,.ls-new .gr-promo b{flex-basis:100%}
+  #view>.ls .ls-hero{grid-template-columns:200px minmax(0,1fr);padding:24px;gap:24px}
+  #view>.ls .ls-grid{grid-template-columns:1fr}
+}
+
+/* hồ sơ: đổi nhân vật bằng nút chữ dưới ảnh (không còn bút chì đè lên ảnh) */
+.dy-avw{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.dy-avchg{border:1px solid var(--dline,#2B3038);background:none;color:var(--dtext2,#A9B0BB);border-radius:999px;padding:5px 12px;font:600 12px Inter,sans-serif;cursor:pointer}
+.dy-avchg:hover{color:var(--dtext,#fff);border-color:var(--dtext2,#A9B0BB)}
+.dy-avb>i{display:none}
+

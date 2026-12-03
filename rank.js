@@ -26,7 +26,7 @@
     return r.json();
   }
   function authFail(d) { if (d && d.code === 'AUTH') { D.tkSet(''); store.set('mmh_dy_me', null); paintTab(); return true; } return false; }
-  function logout() { try { localStorage.removeItem('mmh_daily_tk'); localStorage.setItem('mmh_daily_out', '1'); } catch { /* riêng tư */ } store.set('mmh_dy_me', null); paintTab(); }
+  function logout() { try { localStorage.removeItem('mmh_daily_tk'); localStorage.removeItem('mmh_in_k'); localStorage.setItem('mmh_daily_out', '1'); } catch { /* riêng tư */ } try { navigator.credentials && navigator.credentials.preventSilentAccess && navigator.credentials.preventSilentAccess(); } catch { /* */ } store.set('mmh_dy_me', null); paintTab(); }
   const av = (k, size = 40, mood = 'happy') => {   // nhân vật vẽ bằng SVG (chars.js); chưa tải được ⇒ vòng tròn chữ cái
     if (window.CHARS) return `<span class="dy-av" style="--s:${size}px" aria-hidden="true">${CHARS.svg(k || 'chip', mood, { bg: '#F3EFE7', round: true })}</span>`;
     const a = AV[k] || AV.chip;
@@ -41,7 +41,8 @@
 
   /* ── đăng nhập / tạo tài khoản ── */
   let dlg = null;
-  function login(why) {
+  function login(why) { return silent().then(ok => (ok ? (D.toast(L('Đã đăng nhập', 'Signed in')), true) : loginForm(why))); }
+  function loginForm(why) {
     return new Promise(done => {
       dlg?.remove();
       dlg = document.createElement('div'); dlg.className = 'rk-dlg'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true');
@@ -95,12 +96,13 @@
             return await sendCode('new');
           }
           if (st.step === 'pw') {
+            st.pw = f.pw.value;
             const d = await post('dyLogin', { email: st.email, pw: f.pw.value });
             if (d.ok) return ok(d);
             if (d.code === 'NOPW' || d.code === 'NOUSER') return await sendCode('new');
             throw new Error(d.error || L('Không đăng nhập được', 'Could not sign in'));
           }
-          const p = { email: st.email, code: f.code.value.trim(), pw: f.pw.value };
+          const p = { email: st.email, code: f.code.value.trim(), pw: f.pw.value }; st.pw = p.pw;
           if (f.nick) { p.nick = f.nick.value.trim(); p.avatar = st.avatar; if (p.nick.length < 2) throw new Error(L('Biệt danh cần ít nhất 2 ký tự.', 'Nickname needs at least 2 characters.')); }
           if (p.pw.length < 6) throw new Error(L('Mật khẩu cần ít nhất 6 ký tự.', 'Password needs at least 6 characters.'));
           const d = await post('dyVerify', p);
@@ -116,13 +118,31 @@
         try { if (k === 'forgot') await sendCode('reset'); if (k === 'resend') await sendCode(st.why); } catch (er) { paint(er.message); }
       });
       const ok = d => {
-        D.tkSet(d.token); setMe(d.me); dlg.remove(); if (d.isNew && R.onNew) setTimeout(() => R.onNew(d.me), 400);
+        D.tkSet(d.token); setMe(d.me); credSave(st.email, st.pw, d.me && d.me.nick); dlg.remove(); if (d.isNew && R.onNew) setTimeout(() => R.onNew(d.me), 400);
         D.toast(d.isNew ? L('Chào mừng bạn! Bắt đầu học thôi.', 'Welcome! Let’s start learning.') : L('Đã đăng nhập', 'Signed in'));
         flush(); done(true);
       };
       paint(); document.body.appendChild(dlg);
     });
   }
+
+  /* ── 03/12/2026: nhớ đăng nhập (người dùng: "mở app không phải nhập lại") ──
+     Phiên dy… sống 365 ngày + tự gia hạn (dyMe). Thêm: lưu email + mật khẩu vào trình quản lý mật khẩu của trình duyệt (Chrome / Edge / Android),
+     mất phiên (xoá dữ liệu, máy mới, app cài riêng) ⇒ tự đăng nhập im lặng bằng mật khẩu đã lưu, không hiện form. */
+  function credSave(email, pw, name) {
+    try { if (email && pw && window.PasswordCredential && navigator.credentials) navigator.credentials.store(new PasswordCredential({ id: email, password: pw, name: name || email })).catch(() => {}); } catch { /* */ }
+  }
+  async function silent() {
+    if (tok() || !window.PasswordCredential || !navigator.credentials) return false;
+    try {
+      const c = await navigator.credentials.get({ password: true, mediation: 'silent' });
+      if (!c || !c.password) return false;
+      const d = await post('dyLogin', { email: c.id, pw: c.password });
+      if (!d.ok || !d.token) return false;
+      D.tkSet(d.token); setMe(d.me); store.set('mmh_daily_email', c.id); flush(); return true;
+    } catch { return false; }
+  }
+  R.silent = silent;
 
   /* ── hoạt động học ⇒ XP (dyEvent), có hàng chờ ── */
   const Q = () => store.get('mmh_dy_q', []);
@@ -256,7 +276,7 @@
     const max = Math.max(goal, ...week.map(w => w.xp), 1), wd = s => new Date(s + 'T00:00:00').toLocaleDateString(D.S.lang === 'en' ? 'en-US' : 'vi-VN', { weekday: 'short' });
     const roll = d.roll && d.roll.to !== d.roll.from ? `<div class="dy-roll ${d.roll.to > d.roll.from ? 'up' : 'down'}">${d.roll.to > d.roll.from ? L(`Chúc mừng! Bạn đã lên giải ${lgN(d.roll.to)} (${d.roll.xp} XP tuần trước).`, `Congrats! You moved up to ${lgN(d.roll.to)} (${d.roll.xp} XP last week).`) : L(`Tuần trước ${d.roll.xp} XP — bạn xuống giải ${lgN(d.roll.to)}. Tuần này lấy lại nhé!`, `Last week ${d.roll.xp} XP — you moved down to ${lgN(d.roll.to)}. Win it back this week!`)}</div>` : '';
     const acc = me.asked ? Math.round(me.right / me.asked * 100) : null;
-    return `${roll}<section class="dy-hero"><button type="button" class="dy-avb" data-dys="avpick" aria-label="${L('Đổi nhân vật', 'Change character')}">${av(me.avatar, 88, 'wave')}<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></i></button><div class="dy-hi"><p class="ls-k">${esc(me.email)}</p><h1 class="ls-t">${esc(me.nick)}</h1>
+    return `${roll}<section class="dy-hero"><div class="dy-avw"><button type="button" class="dy-avb" data-dys="avpick" aria-label="${L('Đổi nhân vật', 'Change character')}">${av(me.avatar, 88, 'wave')}</button><button type="button" class="dy-avchg" data-dys="avpick">${L('Đổi nhân vật', 'Change')}</button></div><div class="dy-hi"><p class="ls-k">${esc(me.email)}</p><h1 class="ls-t">${esc(me.nick)}</h1>
         <div class="dy-chips"><span class="dy-chip" style="--lg:${LEAGUES[me.league][2]}">${L('Giải ', '')}${esc(lgN(me.league))}${L('', ' League')}</span><span class="dy-chip">${L('Cấp', 'Level')} ${me.lvl}</span>${me.admin ? `<span class="dy-chip">Admin</span>` : ''}</div>
         <div class="dy-xpbar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>
         <p class="dy-xpt">${num(me.xp)} XP · ${L('còn', '')} ${num(me.lvlTo - me.xp)} XP ${L('lên cấp', 'to level')} ${me.lvl + 1}</p></div></section>
@@ -339,7 +359,7 @@
   // mở app: gửi hàng chờ + gia hạn phiên + cập nhật ảnh nhân vật / chuỗi ngày
   paintTab();
   setTimeout(async () => {
-    if (!tok()) return;
+    if (!tok() && !(await silent())) return;
     await flush();
     try { const d = await D.hub('dyMe', { tk: tok(), log: 1 }); if (authFail(d)) return; if (d.ok) { if (d.token) D.tkSet(d.token); setMe(d.me); if (!ME) ME = d; } } catch { /* mạng */ }
   }, 3000);

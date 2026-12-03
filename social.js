@@ -195,7 +195,7 @@
     const mood = !me ? 'wave' : me.studiedToday ? 'cheer' : me.gap > 2 ? 'sad' : me.gap > 1 ? 'sleepy' : 'wave';
     const askPush = pushOk() && !ios() && Notification.permission === 'default' && !store.get('mmh_dy_push_no', 0);
     const el = document.createElement('section'); el.className = 'dy-hello';
-    el.innerHTML = `<div class="dy-hl">${me ? `<button type="button" class="dy-avb" data-dys="avpick" aria-label="${L('Đổi nhân vật', 'Change character')}">${R.av(me.avatar, 58, mood)}<i>${PEN}</i></button>` : R.av('chip', 58, mood)}<div class="dy-hm">
+    el.innerHTML = `<div class="dy-hl">${me ? `<a class="dy-avb" href="#/me" aria-label="${L('Hồ sơ của tôi', 'My profile')}">${R.av(me.avatar, 58, mood)}</a>` : R.av('chip', 58, mood)}<div class="dy-hm">
         ${me ? `<b>${esc(L('Chào ' + me.nick + '!', 'Hi ' + me.nick + '!'))}</b><span>${me.studiedToday ? L('Hôm nay bạn đã học rồi — giỏi quá!', 'You studied today — great job!') : me.gap > 1 ? L('Lâu rồi chưa gặp, học 1 bài ngắn nhé!', 'Long time no see — try a short lesson!') : L('Nghe số hôm nay để giữ chuỗi nhé.', 'Listen today to keep your streak.')}</span>`
           : `<b>${L('Chíp chào bạn!', 'Hi, I\'m Chíp!')}</b><span>${L('Tạo tài khoản để lưu XP, giữ chuỗi ngày học và thi đua cùng đồng nghiệp.', 'Create an account to save XP, keep your streak and compete with colleagues.')}</span>`}</div>
         ${me ? `<a class="dy-hs" href="#/me"><span class="dy-fl">${R.flame}${me.streak}</span><span class="dy-ring sm" style="--p:${gp}"><b>${todayXp}</b></span></a>` : `<button type="button" class="st-go" data-rk="login">${L('Bắt đầu', 'Start')}</button>`}</div>

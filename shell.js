@@ -134,16 +134,19 @@
     const o = el.querySelector('a.on');   // thanh cuộn ngang (điện thoại) ⇒ đưa phần đang mở vào giữa
     if (o && el.scrollWidth > el.clientWidth) el.scrollLeft = o.offsetLeft - (el.clientWidth - o.offsetWidth) / 2;
   }
-  // 2 nhánh của mục Nghe: Tiếng Anh (tin tức, podcast học tiếng Anh) · Tiếng Việt (chuyên môn + bài kiểm tra) — nhớ chỗ đang xem của từng nhánh
+  // 2 nhánh của mục Nghe: Tiếng Anh (tin tức, podcast học tiếng Anh) · Tiếng Việt (chuyên môn + bài kiểm tra) — nhớ chỗ đang xem của từng nhánh.
+  // 03/12/2026 (người dùng: "phần trên hơi rối"): công tắc 2 lựa chọn gọn, cùng 1 hàng với các phần (máy tính) / ngay trên các phần (điện thoại).
   function paintBranch(el, h, cur, m) {
+    let wrap = el.parentElement && el.parentElement.classList.contains('subnav') ? el.parentElement : null;
+    if (!wrap && !IN_COACH) { wrap = document.createElement('div'); wrap.className = 'subnav'; el.before(wrap); wrap.appendChild(el); }
     let br = document.getElementById('branch');
-    if (cur !== 'listen' || IN_COACH) { if (br) br.hidden = true; return; }
+    if (cur !== 'listen' || IN_COACH) { if (br) br.hidden = true; if (wrap) wrap.classList.remove('has-br'); return; }
     if (!br) { br = document.createElement('nav'); br.id = 'branch'; br.className = 'branch'; el.before(br); }
     const b = branchOf(h), go = (k, root) => (k !== b && fresh(m['br:' + k]) ? m['br:' + k].h : root);
-    br.hidden = false;
+    br.hidden = false; wrap && wrap.classList.add('has-br');
     br.setAttribute('aria-label', L('Nhánh nội dung', 'Content branch'));
-    br.innerHTML = [['en', L('Tiếng Anh', 'English'), L('tin tức · học tiếng Anh', 'news · learn English'), '#/listen'], ['vi', L('Tiếng Việt', 'Vietnamese'), L('chuyên môn · kiểm tra', 'clinical · tests'), '#/acad']]
-      .map(([k, t, d, root]) => `<a href="${esc(rel(go(k, root)))}" data-br="${k}" class="${k === b ? 'on' : ''}"${k === b ? ' aria-current="true"' : ''}><b>${esc(t)}</b><span>${esc(d)}</span></a>`).join('');
+    br.innerHTML = [['en', L('Tiếng Anh', 'English'), L('Tin tức · học tiếng Anh', 'News · learn English'), '#/listen'], ['vi', L('Tiếng Việt', 'Vietnamese'), L('Chuyên môn · bài kiểm tra', 'Clinical · tests'), '#/acad']]
+      .map(([k, t, d, root]) => `<a href="${esc(rel(go(k, root)))}" data-br="${k}" title="${esc(d)}" class="${k === b ? 'on' : ''}"${k === b ? ' aria-current="true"' : ''}>${esc(t)}</a>`).join('');
   }
   function dueWords() {
     const d = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10);

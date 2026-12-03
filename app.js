@@ -66,18 +66,46 @@
   }
 
   // ── dữ liệu ──
+  // 03/12/2026 (người dùng: "vào là thấy luôn, không delay"): bản lưu trên máy vẽ NGAY, bản mạng cập nhật phía sau.
+  // index ⇒ localStorage mmh_c_idx · 3 số gần nhất ⇒ mmh_c_ed:<ngày> (số đổi sau khi đăng — vd. vừa có giọng đọc — tự thay khi về).
+  const CE = d => 'mmh_c_ed:' + d;
+  function cacheEd(date, txt) {
+    try {
+      localStorage.setItem(CE(date), txt);
+      const ks = (store.get('mmh_c_eds', []) || []).filter(x => x !== date); ks.unshift(date);
+      ks.slice(3).forEach(x => localStorage.removeItem(CE(x))); store.set('mmh_c_eds', ks.slice(0, 3));
+    } catch { /* đầy bộ nhớ / riêng tư */ }
+  }
+  const prep = ed => { for (const id in ed.stories || {}) ed.stories[id].id = id; return ed; };
   async function loadIndex() {
     const r = await fetch('data/index.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error('index ' + r.status);
     S.index = await r.json();
+    store.set('mmh_c_idx', S.index);
+  }
+  async function fetchEd(date) {
+    const r = await fetch(`data/editions/${date}.json`, { cache: 'no-cache' });
+    if (!r.ok) throw new Error('edition ' + r.status);
+    return r.text();
   }
   async function loadEd(date) {
     if (S.eds[date]) return S.eds[date];
-    const r = await fetch(`data/editions/${date}.json`, { cache: 'no-cache' });
-    if (!r.ok) throw new Error('edition ' + r.status);
-    const ed = await r.json();
-    for (const id in ed.stories) ed.stories[id].id = id;
-    return (S.eds[date] = ed);
+    let old = null; try { old = localStorage.getItem(CE(date)); } catch { /* riêng tư */ }
+    if (old) {
+      try {
+        const ed = (S.eds[date] = prep(JSON.parse(old)));
+        fetchEd(date).then(t => {   // kiểm lại phía sau
+          if (!t || t === old) return;
+          cacheEd(date, t); const nw = prep(JSON.parse(t)), gotAudio = !ed.podcast?.audio && nw.podcast?.audio;
+          S.eds[date] = nw;
+          if (gotAudio && S.cur && S.cur.date === date && audio.paused && !document.getElementById('pq') && !document.querySelector('.ls2')) route();
+        }).catch(() => {});
+        return ed;
+      } catch { /* bản lưu hỏng ⇒ tải mới */ }
+    }
+    const t = await fetchEd(date);
+    cacheEd(date, t);
+    return (S.eds[date] = prep(JSON.parse(t)));
   }
   const story = (ed, id) => ed.stories[id];
   const H = x => (S.lang === 'en' ? (x.h_en || (x.lang === 'en' ? x.t : '') || x.h_vi || x.t) : (x.h_vi || (x.lang === 'vi' ? x.t : '') || x.t));
@@ -463,10 +491,24 @@
   async function boot() {
     paintLang();
     $('#view').innerHTML = '<div class="skel" style="height:44px;width:70%"></div><div class="skel"></div><div class="skel" style="width:85%"></div><div class="skel" style="width:60%"></div>';
-    try { await loadIndex(); }
-    catch { $('#view').innerHTML = '<div class="empty">Chưa có dữ liệu. Thử tải lại sau ít phút.</div>'; return; }
+    const cached = store.get('mmh_c_idx', null);
     if (!location.hash || location.hash === '#' || location.hash === '#/') history.replaceState(null, '', '#/listen');   // mở app ⇒ vào thẳng podcast (người dùng yêu cầu 24/11/2026)
-    await route();
+    if (cached && cached.editions && cached.editions.length) {   // 03/12/2026: có bản lưu ⇒ vẽ ngay, kiểm số mới phía sau
+      S.index = cached;
+      await route();
+      loadIndex().then(() => {
+        const was = cached.editions[0]?.date, now = S.index.editions[0]?.date;
+        if (now && now !== was) {
+          const h = location.hash.replace(/^#\/?/, '');
+          if ((h === 'listen' || h === '') && audio.paused && !document.getElementById('pq')) route(); else toast(L('Đã có số mới', 'A new episode is out'));
+        }
+      }).catch(() => {});
+    } else {
+      try { await loadIndex(); }
+      catch { $('#view').innerHTML = '<div class="empty">Chưa có dữ liệu. Thử tải lại sau ít phút.</div>'; return; }
+      await route();
+    }
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});   // xin trình duyệt giữ dữ liệu (phiên đăng nhập) không tự xoá
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !(window.DAILY_CFG || {}).demo) navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 
@@ -481,6 +523,7 @@
     try {
       if (t) { localStorage.setItem(t.startsWith('dy') ? 'mmh_daily_tk' : 'mmh_tk', t); localStorage.removeItem('mmh_daily_out'); return; }
       const cur = tkGet(); localStorage.removeItem('mmh_daily_tk'); if (cur && !cur.startsWith('dy')) localStorage.removeItem('mmh_tk');   // phiên hỏng
+      localStorage.removeItem('mmh_in_k');
     } catch { /* riêng tư */ }
   };
   async function hub(action, params) {
@@ -504,11 +547,24 @@
     const u = new Uint8Array(buf);
     return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.slice(0, 12) }, k, u.slice(12));
   }
+  // 03/12/2026: khoá giải mã nhớ trên máy theo phiên (mmh_in_k) ⇒ mở MMH Report không phải chờ máy chủ; kiểm lại phía sau mỗi 6 giờ.
+  const tkTag = tk => String(tk).slice(-24);
+  async function keyFetch(tk) {
+    const d = await hub('dailyKey', { tk });
+    if (!d.ok) { if (d.code === 'AUTH') { tkSet(''); store.set('mmh_in_k', null); } throw new Error(d.error || 'Không lấy được khoá'); }
+    store.set('mmh_in_k', { t: tkTag(tk), key: d.key, kid: d.kid, admin: !!d.admin, pic: d.pic || '', at: Date.now() });
+    return d;
+  }
   async function inKey() {
     if (IN.key) return true;
     const tk = tkGet(); if (!tk) return false;
-    const d = await hub('dailyKey', { tk });
-    if (!d.ok) { if (d.code === 'AUTH') tkSet(''); throw new Error(d.error || 'Không lấy được khoá'); }
+    const c = store.get('mmh_in_k', null);
+    if (c && c.key && c.t === tkTag(tk)) {
+      Object.assign(IN, { key: c.key, kid: c.kid, admin: c.admin, pic: c.pic, fromCache: true });
+      if (Date.now() - (c.at || 0) > 6 * 36e5) keyFetch(tk).then(d => { if (d.key !== IN.key) { Object.assign(IN, { key: d.key, kid: d.kid, admin: d.admin, pic: d.pic }); IN.eds = {}; } }).catch(() => {});
+      return true;
+    }
+    const d = await keyFetch(tk);
     Object.assign(IN, { key: d.key, kid: d.kid, admin: d.admin, pic: d.pic });
     return true;
   }
@@ -610,9 +666,14 @@
     document.body.classList.remove('dark');
     document.querySelector('meta[name=theme-color]').content = '#FBF9F4';
     $('#view').innerHTML = '<div class="skel" style="height:40px;width:60%"></div><div class="skel"></div>';
-    try { if (!(await inKey())) { $('#view').innerHTML = loginHtml(); wireLogin(); return; } }
+    try { if (!(await inKey())) { if (window.RANK?.silent && await RANK.silent()) return route(); $('#view').innerHTML = loginHtml(); wireLogin(); return; } }
     catch (e) { $('#view').innerHTML = loginHtml(e.message); wireLogin(); return; }
-    if (!IN.idx) { try { IN.idx = await (await fetch('data/internal/index.json?t=' + Date.now(), { cache: 'no-store' })).json(); } catch { IN.idx = { weeks: [] }; } }
+    if (!IN.idx) {   // 03/12/2026: danh sách tập lưu trên máy ⇒ vẽ ngay, cập nhật phía sau
+      const getIdx = () => fetch('data/internal/index.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(j => { store.set('mmh_c_inidx', j); return j; });
+      const c = store.get('mmh_c_inidx', null);
+      if (c && c.weeks) { IN.idx = c; getIdx().then(j => { const was = (c.weeks[0] || {}).date, now = (j.weeks[0] || {}).date; IN.idx = j; if (now !== was && /^#\/report\/?$/.test(location.hash)) route(); }).catch(() => {}); }
+      else { try { IN.idx = await getIdx(); } catch { IN.idx = { weeks: [] }; } }
+    }
     const eps = (IN.idx.weeks || []).filter(x => x.series === 'report');
     const want = location.hash.split('/')[2] || eps[0]?.date;
     if (!want) {
@@ -620,7 +681,9 @@
       wireAdmin(); return;
     }
     let ed;
-    try { ed = await loadInEd(want); } catch (e) { $('#view').innerHTML = `<div class="in"><div class="empty">${esc(e.message)}${IN.idx.kid && IN.idx.kid !== IN.kid ? L(' — khoá đã đổi, Admin cần cập nhật khoá trên GitHub.', ' — the key changed; Admin must update it on GitHub.') : ''}</div>${IN.admin ? adminBox(true) : ''}</div>`; wireAdmin(); return; }
+    try { ed = await loadInEd(want); } catch (e) {
+      if (IN.fromCache) { store.set('mmh_in_k', null); Object.assign(IN, { key: null, fromCache: false }); IN.eds = {}; return internalPage(); }   /* khoá lưu trên máy đã cũ ⇒ lấy lại từ máy chủ 1 lần */
+      $('#view').innerHTML = `<div class="in"><div class="empty">${esc(e.message)}${IN.idx.kid && IN.idx.kid !== IN.kid ? L(' — khoá đã đổi, Admin cần cập nhật khoá trên GitHub.', ' — the key changed; Admin must update it on GitHub.') : ''}</div>${IN.admin ? adminBox(true) : ''}</div>`; wireAdmin(); return; }
     if (ed.series !== 'report') { location.replace('#/report'); return; }
     S.cur = ed;
     $('#view').innerHTML = inPage(ed);

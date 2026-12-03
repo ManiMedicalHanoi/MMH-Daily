@@ -59,6 +59,16 @@ tối đa 1 tập / ngày; Iron Discipline không ra T4, T6. Người dùng nh�
 Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Microsoft vi-VN. Kho công khai ⇒ không dùng tài liệu Confidential, giá, tên khách hàng cụ thể.
 
 ## Quy tắc
+- **Giao diện v2 (03/12/2026, người dùng: "phần trên rối, Học lặp với Nghe, mở app phải chờ / nhập lại đăng nhập")**:
+  ① Đầu trang = tên app + nút ⋯ (`ui2.js` ▸ menu: ngôn ngữ giao diện, hồ sơ, cài app, hướng dẫn, Tổng hợp ngay của Admin — các nút cũ `#lang` `#inst-btn` `#help-btn` `#upd-btn` vẫn trong trang, ẩn, menu bấm hộ).
+  Mục Nghe: công tắc nhỏ Tiếng Anh | Tiếng Việt + các phần dạng gạch chân (`shell.js` ▸ `.subnav`, máy tính cùng 1 hàng). Thẻ chào + "Tập mới" gom vào `.ls-side` (máy tính ≥ 1180px = cột phải dính).
+  Thẻ chào không còn bút chì; đổi nhân vật chỉ ở Tôi (nút chữ "Đổi nhân vật").
+  ② **Học = Luyện tập theo kỹ năng** (`practice.js` + `practice.css`): chọn Từ vựng · Ngữ pháp · Nghe · Câu hỏi bài nghe · Đọc · Viết · Nói (nhớ `mmh_pr_pref`), số câu, nội dung (mới nhất / 7 ngày) ⇒ 1 lượt trộn;
+  câu hỏi dựng từ `ed.study` / `ed.vocab` / lời thoại + giờ MP3 / `ed.stories.s_en` / `ed.coach.lessons`; XP qua `RANK.event` mỗi kỹ năng; thống kê trên máy `mmh_pr_stat`. Lộ trình cũ: `#/learn/path`. Kỹ năng mới ⇒ thêm vào `SK` + `GEN`.
+  ③ **Mở tức thì**: `app.js` vẽ từ bản lưu (`mmh_c_idx`, 3 số gần nhất `mmh_c_ed:<ngày>`, danh sách MMH Report `mmh_c_inidx`) rồi kiểm mạng phía sau; khoá MMH Report nhớ theo phiên (`mmh_in_k`, kiểm lại 6 giờ / lần, khoá cũ ⇒ tự lấy lại).
+  `sw.js` (V v24): file .js / .css có `?v=` lấy BẢN ĐÃ LƯU ⇒ **sửa file .js / .css BẮT BUỘC tăng `?v=`** trong index.html / coach/index.html; trang + .json mạng trước, quá 3,5 giây ⇒ bản lưu.
+  ④ **Nhớ đăng nhập**: đăng nhập xong lưu email + mật khẩu vào trình quản lý mật khẩu (PasswordCredential); mất phiên ⇒ `RANK.silent()` tự đăng nhập im lặng (cả khi mở MMH Report); `navigator.storage.persist()`.
+  File mới phải thêm vào bước `cp` của workflow (đã có practice.* ui2.*).
 - **Chuyên đề (25/11/2026, `deep.json` + `tools/deep.mjs` + `deep.js` / `deep.css`)**: 8 chuyên đề (Đấu thầu y tế — chỉ Báo Đấu thầu · Văn bản pháp quy · Glôcôm · Võng mạc · Đục thủy tinh thể & khúc xạ · Nội nha & mũi khoan · Phục hồi răng · Khâu & ghim da), kho cộng dồn `data/deep/<id>.json` (60–365 ngày, `first` = lần đầu thấy ⇒ "Mới", tin trùng gộp + "cũng đăng trên"), nguồn: Google News `site:` · Europe PMC (tạp chí theo ISSN) · văn bản Chính phủ; từ khoá phải có trong TIÊU ĐỀ (trừ nguồn `loose`). App `#/deep` · `#/deep/<id>` (lọc loại / phần / nguồn, chạm từ tiếng Anh để tra). Thử nguồn: workflow **Chuyên đề — thử nguồn** (tự chạy khi sửa deep.json / tools/deep.mjs trên nhánh claude/**). Sửa nguồn ⇒ sửa deep.json, không sửa data/deep tay.
 - **Chống trùng số báo (25/11/2026)**: `data/seen.json` (14 ngày) — tin / sự kiện đã lên số không lên lại; tin cùng sự kiện trong 1 số gộp làm 1; tin `rel = 0` (Claude chấm) bị bỏ ở apply.mjs.
 - **24/11/2026**: nút VI · EN đổi CẢ giao diện (mục, nhãn chủ đề, ngày, tên báo không dấu / tên tiếng Anh) — chữ giao diện mới phải có 2 bản (`L(vi, en)` trong app.js, `data-en` trong index.html).
