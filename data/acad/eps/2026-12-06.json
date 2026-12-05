@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-06",
+ "series": "nha",
+ "ep": 2,
+ "slug": "nha-02-sau-rang-toi-tuy",
+ "module": {
+  "id": "nen-noi-nha",
+  "name": "Chặng 1 · Giải phẫu và nội nha",
+  "part": 2,
+  "of": 7
+ },
+ "format": "ca",
+ "formatVi": "Ca lâm sàng",
+ "title": "Từ sâu răng tới viêm tủy và viêm quanh cuống",
+ "intro": "Theo một người bệnh giả định qua bốn lần tới phòng khám trong nửa năm: từ ê buốt thoáng qua, tới đau về đêm, tới đau khi cắn và sưng má. Mỗi lần là một giai đoạn bệnh, một cách khám, một hướng điều trị khác nhau.",
+ "goals": [
+  "Giải thích cơ chế sâu răng và vì sao vi khuẩn từ lỗ sâu đi tới tủy.",
+  "Phân biệt viêm tủy có hồi phục, viêm tủy không hồi phục, hoại tử tủy, viêm quanh cuống và áp xe quanh cuống qua triệu chứng.",
+  "Kể các nghiệm pháp chẩn đoán: thử lạnh, thử điện, gõ, sờ, phim cận chóp — và giới hạn của chúng.",
+  "Nối từng chẩn đoán với hướng điều trị: trám, điều trị tủy sống, điều trị tủy toàn bộ."
+ ],
+ "key": [
+  "Đau do lạnh hết ngay khi bỏ kích thích gợi ý viêm tủy có hồi phục; đau tự phát, đau đêm, đau kéo dài sau kích thích gợi ý viêm tủy không hồi phục.",
+  "Tủy không định vị được đau; khi viêm lan tới dây chằng quanh răng ở chóp, người bệnh mới chỉ đúng răng đau và đau khi cắn, gõ.",
+  "Thử tủy đo đáp ứng thần kinh, không đo cấp máu; chẩn đoán phải ghép triệu chứng, nghiệm pháp và phim X-quang."
+ ],
+ "push": "Một cơn đau răng qua 4 giai đoạn: viêm tủy có hồi phục, không hồi phục, hoại tử tủy, áp xe — nhận biết từng giai đoạn thế nào.",
+ "terms": [
+  {
+   "vi": "sâu răng",
+   "en": "dental caries",
+   "note": "Bệnh mất khoáng mô cứng do axit từ mảng bám vi khuẩn chuyển hóa đường.",
+   "said": true
+  },
+  {
+   "vi": "viêm tủy có hồi phục",
+   "en": "reversible pulpitis",
+   "note": "Tủy viêm nhẹ, đau ngắn khi có kích thích; loại bỏ nguyên nhân thì tủy hồi phục.",
+   "said": true
+  },
+  {
+   "vi": "viêm tủy không hồi phục",
+   "en": "irreversible pulpitis",
+   "note": "Tủy viêm không tự lành; đau tự phát, đau đêm, đau kéo dài sau kích thích.",
+   "said": true
+  },
+  {
+   "vi": "hoại tử tủy",
+   "en": "pulp necrosis",
+   "note": "Tủy chết; không đáp ứng thử tủy.",
+   "said": true
+  },
+  {
+   "vi": "viêm quanh cuống",
+   "en": "apical periodontitis",
+   "note": "Viêm mô quanh chóp chân răng do vi khuẩn và độc tố từ ống tủy; có thể cấp (có triệu chứng) hoặc mạn.",
+   "said": true
+  },
+  {
+   "vi": "áp xe quanh cuống",
+   "en": "apical abscess",
+   "note": "Ổ mủ ở vùng chóp; cấp thì sưng đau, có thể sốt; mạn thì thường có lỗ dò.",
+   "said": true
+  },
+  {
+   "vi": "thử lạnh",
+   "en": "cold test",
+   "note": "Đặt chất làm lạnh lên răng để đánh giá đáp ứng của thần kinh tủy.",
+   "said": true
+  },
+  {
+   "vi": "thử điện",
+   "en": "electric pulp test",
+   "note": "Dòng điện nhỏ kích thích thần kinh tủy; có hay không có đáp ứng.",
+   "said": true
+  },
+  {
+   "vi": "gõ răng",
+   "en": "percussion test",
+   "note": "Gõ nhẹ lên răng; đau gợi ý viêm dây chằng quanh răng vùng chóp.",
+   "said": true
+  },
+  {
+   "vi": "lấy tủy buồng",
+   "en": "pulpotomy",
+   "note": "Lấy phần tủy viêm ở buồng tủy, giữ tủy ống còn sống — một kỹ thuật điều trị tủy sống.",
+   "said": true
+  },
+  {
+   "vi": "lấy mô sâu chọn lọc",
+   "en": "selective caries removal",
+   "note": "Lấy hết ngà sâu ở thành xoang nhưng để lại một lớp ngà mềm sát tủy để tránh lộ tủy.",
+   "said": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "byt",
+   "t": "Bộ Y tế — Hướng dẫn chẩn đoán và điều trị một số bệnh về Răng Hàm Mặt (Quyết định 3108/QĐ-BYT ngày 28/07/2015): sâu răng, bệnh lý tủy, bệnh lý vùng quanh cuống",
+   "url": "https://vnras.com/huong-dan-chan-doan-va-dieu-tri-mot-so-benh-ve-rang-ham-mat-theo-bo-y-te-quyet-dinh-so-3108-qd-byt-ngay-28-07-2015/"
+  },
+  {
+   "kind": "guide",
+   "t": "American Association of Endodontists — Consensus conference on diagnostic terminology (J Endod 2009): phân loại chẩn đoán tủy và vùng quanh chóp",
+   "url": "https://doi.org/10.1016/j.joen.2009.09.035"
+  },
+  {
+   "kind": "guide",
+   "t": "European Society of Endodontology — S3-level clinical practice guideline: treatment of pulpal and apical disease (Int Endod J 2023)",
+   "url": "https://doi.org/10.1111/iej.13974"
+  },
+  {
+   "kind": "study",
+   "t": "Schwendicke F và cộng sự — Managing carious lesions: consensus recommendations on carious tissue removal (ICCC), Adv Dent Res 2016",
+   "url": "https://doi.org/10.1177/0022034516639271"
+  },
+  {
+   "kind": "mmh",
+   "t": "MMH Library — Thủ thuật nha khoa EP03 Điều trị sâu ngà, EP07 Bệnh lý tủy, mở tủy và lấy tủy; glossary nha khoa",
+   "url": ""
+  }
+ ],
+ "next": "Tập 3 · Giải mã thuật ngữ: hình thái hệ thống ống tủy từng nhóm răng — miệng ống tủy, ống tủy phụ, ống gần ngoài thứ hai, phân loại Vertucci.",
+ "quiz": [
+  {
+   "q": "Độ pH ở bề mặt răng xuống dưới khoảng bao nhiêu thì men bắt đầu mất khoáng?",
+   "opts": [
+    "Khoảng 7,5",
+    "Khoảng 8,0",
+    "Khoảng 5,5",
+    "Khoảng 3,0"
+   ],
+   "a": 2,
+   "why": "Dưới khoảng 5,5 men bắt đầu mất khoáng; nước bọt trung hòa và giúp tái khoáng.",
+   "turn": 4
+  },
+  {
+   "q": "Triệu chứng nào gợi ý viêm tủy có hồi phục?",
+   "opts": [
+    "Đau tự phát về đêm",
+    "Đau khi cắn, chỉ đúng một răng",
+    "Buốt khi uống lạnh, hết ngay khi bỏ kích thích",
+    "Đau kéo dài cả phút sau kích thích lạnh"
+   ],
+   "a": 2,
+   "why": "Đau ngắn, không đau tự phát là đặc điểm của viêm tủy có hồi phục.",
+   "turn": 2
+  },
+  {
+   "q": "Vì sao người bị viêm tủy thường không chỉ được đúng răng đau?",
+   "opts": [
+    "Vì tủy không có thần kinh",
+    "Tủy gần như chỉ có sợi thần kinh cảm nhận đau, không có thụ thể định vị",
+    "Vì đau tủy luôn lan sang hàm đối diện",
+    "Vì men răng che mất cảm giác"
+   ],
+   "a": 1,
+   "why": "Dây chằng quanh răng mới có thụ thể cảm nhận áp lực để định vị; khi viêm lan tới chóp, người bệnh mới chỉ đúng răng.",
+   "turn": 12
+  },
+  {
+   "q": "Giai đoạn 'tự hết đau' sau một thời gian đau nhiều thường gợi ý điều gì?",
+   "opts": [
+    "Viêm tủy chuyển thành có hồi phục",
+    "Lỗ sâu đã tự đóng lại",
+    "Tủy đã hoại tử",
+    "Tủy đã tự lành"
+   ],
+   "a": 2,
+   "why": "Thần kinh tủy chết nên hết đau, nhưng ống tủy trở thành ổ vi khuẩn gây viêm quanh cuống.",
+   "turn": 22
+  },
+  {
+   "q": "Chẩn đoán đầy đủ ở lần khám thứ ba (viết hai vế: tủy và vùng quanh chóp) là gì?",
+   "opts": [
+    "Hoại tử tủy kèm viêm quanh cuống có triệu chứng",
+    "Áp xe quanh cuống mạn",
+    "Viêm tủy không hồi phục không triệu chứng",
+    "Viêm tủy có hồi phục"
+   ],
+   "a": 0,
+   "why": "Chẩn đoán gồm hai vế: tình trạng tủy và tình trạng vùng quanh chóp.",
+   "turn": 24
+  },
+  {
+   "q": "Điều nào ĐÚNG về thử lạnh và thử điện?",
+   "opts": [
+    "Chỉ đo đáp ứng thần kinh, không đo dòng máu nuôi tủy",
+    "Luôn dương tính khi tủy còn sống",
+    "Đo chính xác lượng máu trong tủy",
+    "Thay thế được phim X-quang"
+   ],
+   "a": 0,
+   "why": "Răng vừa chấn thương có thể tạm thời không đáp ứng dù tủy còn sống; phải ghép với triệu chứng và phim.",
+   "turn": 30
+  },
+  {
+   "q": "'Lấy mô sâu chọn lọc' ở tổn thương sâu gần tủy nghĩa là gì?",
+   "opts": [
+    "Lấy hết mọi ngà mềm kể cả khi lộ tủy",
+    "Chỉ trám đè lên lỗ sâu mà không lấy mô",
+    "Lấy sạch ngà sâu ở thành xoang, có thể để lại lớp ngà mềm sát tủy để tránh lộ tủy",
+    "Lấy tủy buồng ngay từ đầu"
+   ],
+   "a": 2,
+   "why": "Mục đích là tránh lộ tủy; xoang trám kín sẽ cô lập vi khuẩn còn lại.",
+   "turn": 8
+  },
+  {
+   "q": "Vì sao viêm tủy hay đau nhiều về đêm?",
+   "opts": [
+    "Vì men răng mềm đi vào ban đêm",
+    "Vì ban đêm nước bọt tiết nhiều hơn",
+    "Khi nằm, máu dồn lên đầu, áp lực trong buồng tủy đang phù nề tăng thêm",
+    "Vì vi khuẩn chỉ hoạt động ban đêm"
+   ],
+   "a": 2,
+   "why": "Buồng tủy là thành cứng không giãn ra được, áp lực tăng thì đau.",
+   "turn": 14
+  }
+ ],
+ "fictional": true,
+ "updated": "2026-12-05T22:48:25.516Z",
+ "podcast": {
+  "show": "acad-nha",
+  "name": "Giảng đường MMH · Nha khoa chuyên sâu",
+  "lang": "vi",
+  "hosts": [
+   {
+    "id": "A",
+    "name": "BS. Lương",
+    "voice": "vi-VN-NamMinhNeural",
+    "el": "Vr1jwoqy1MDvyAPwDY9C",
+    "role": "Giảng viên Răng Hàm Mặt",
+    "bio": "Bác sĩ Răng Hàm Mặt, giảng viên. Giọng điềm tĩnh, mạch lạc, hay đánh số ý (\"thứ nhất… thứ hai…\"); giải thích tên thủ thuật đúng như văn bản Bộ Y tế rồi mới nói cách gọi quen ở phòng khám."
+   },
+   {
+    "id": "B",
+    "name": "Mai",
+    "voice": "vi-VN-HoaiMyNeural",
+    "el": "d5HVupAWCwe4e6GvMCAL",
+    "role": "Học viên",
+    "bio": "Nhân viên marketing nha khoa, tò mò, nhanh nhẹn; hỏi \"vì sao\", nhắc lại ý để chắc mình hiểu, liên hệ điều nghe được ở hội thảo nha khoa."
+   }
+  ],
+  "color": "#8C5A1F",
+  "rate": "-2%",
+  "title": "Nha khoa chuyên sâu — Tập 2: Từ sâu răng tới viêm tủy và viêm quanh cuống",
+  "desc": "Từ cấu trúc giải phẫu răng và mô quanh răng tới bệnh học sâu răng, tủy, quanh cuống; nội nha; phục hồi và phục hình thẩm mỹ; phẫu thuật, nha chu.",
+  "words": 1779,
+  "turns": [
+   {
+    "sp": "A",
+    "say": "Tập trước ta đã nói tủy răng nằm trong một chiếc hộp cứng. Hôm nay ta xem điều gì xảy ra khi vi khuẩn gõ cửa chiếc hộp đó. Tôi kể một ca giả định, không phải người bệnh thật. Anh Hùng, ba mươi lăm tuổi, nhân viên văn phòng, uống trà sữa gần như mỗi chiều. Anh tới phòng khám bốn lần trong nửa năm. Mỗi lần là một giai đoạn bệnh.",
+    "text": "Tập trước ta đã nói tủy răng nằm trong một chiếc hộp cứng. Hôm nay ta xem điều gì xảy ra khi vi khuẩn gõ cửa chiếc hộp đó. Tôi kể một ca giả định, không phải người bệnh thật. Anh Hùng, ba mươi lăm tuổi, nhân viên văn phòng, uống trà sữa gần như mỗi chiều. Anh tới phòng khám bốn lần trong nửa năm. Mỗi lần là một giai đoạn bệnh.",
+    "t": 3.2
+   },
+   {
+    "sp": "B",
+    "say": "Em là Mai. Lần thứ nhất anh ấy bị sao ạ?",
+    "text": "Em là Mai. Lần thứ nhất anh ấy bị sao ạ?",
+    "t": 23.82
+   },
+   {
+    "sp": "A",
+    "say": "Lần thứ nhất, anh kể răng hàm dưới bên trái ê buốt khi uống nước đá. Buốt một hai giây rồi hết ngay khi nuốt nước đi. Không đau tự nhiên, không đau đêm. Khám thấy răng ba mươi sáu, tức răng hàm lớn thứ nhất hàm dưới bên trái, có một lỗ sâu ở mặt nhai, đáy là ngà mềm màu nâu. Thử lạnh: buốt rõ, nhưng hết ngay sau vài giây. Gõ răng không đau. Phim X-quang cận chóp: lỗ sâu chưa sát buồng tủy, vùng chóp bình thường.",
+    "text": "Lần thứ nhất, anh kể răng hàm dưới bên trái ê buốt khi uống nước đá. Buốt một hai giây rồi hết ngay khi nuốt nước đi. Không đau tự nhiên, không đau đêm. Khám thấy răng ba mươi sáu, tức răng hàm lớn thứ nhất hàm dưới bên trái, có một lỗ sâu ở mặt nhai, đáy là ngà mềm màu nâu. Thử lạnh: buốt rõ, nhưng hết ngay sau vài giây. Gõ răng không đau. Phim X-quang cận chóp: lỗ sâu chưa sát buồng tủy, vùng chóp bình thường.",
+    "t": 27.8
+   },
+   {
+    "sp": "B",
+    "say": "Trước khi chẩn đoán, anh giải thích giúp em răng sâu thế nào đã ạ.",
+    "text": "Trước khi chẩn đoán, anh giải thích giúp em răng sâu thế nào đã ạ.",
+    "t": 54.5
+   },
+   {
+    "sp": "A",
+    "say": "Được. Sâu răng là bệnh mất khoáng do axit. Vi khuẩn trong mảng bám, tiêu biểu là Streptococcus mutans và Lactobacillus, chuyển hóa đường thành axit. Khi độ pH ở bề mặt răng xuống dưới khoảng năm phẩy năm, men bắt đầu mất khoáng. Nước bọt sau đó trung hòa và giúp tái khoáng. Nếu chu kỳ axit lặp lại dày đặc, như uống đồ ngọt nhấm nháp cả buổi chiều, phần mất nhiều hơn phần bù, và men thủng thành lỗ. Qua men rồi, vi khuẩn lan theo ngà nhanh hơn nhiều, vì ngà ít khoáng hơn và có ống ngà dẫn đường vào tủy.",
+    "text": "Được. Sâu răng là bệnh mất khoáng do axit. Vi khuẩn trong mảng bám, tiêu biểu là Streptococcus mutans và Lactobacillus, chuyển hóa đường thành axit. Khi độ pH ở bề mặt răng xuống dưới khoảng năm phẩy năm, men bắt đầu mất khoáng. Nước bọt sau đó trung hòa và giúp tái khoáng. Nếu chu kỳ axit lặp lại dày đặc, như uống đồ ngọt nhấm nháp cả buổi chiều, phần mất nhiều hơn phần bù, và men thủng thành lỗ. Qua men rồi, vi khuẩn lan theo ngà nhanh hơn nhiều, vì ngà ít khoáng hơn và có ống ngà dẫn đường vào tủy.",
+    "t": 59.12
+   },
+   {
+    "sp": "B",
+    "say": "Vậy là tủy bị ảnh hưởng ngay cả khi vi khuẩn chưa tới tủy?",
+    "text": "Vậy là tủy bị ảnh hưởng ngay cả khi vi khuẩn chưa tới tủy?",
+    "t": 90.7
+   },
+   {
+    "sp": "A",
+    "say": "[thoughtful] Đúng, nhớ lại phức hợp tủy – ngà. Độc tố và sản phẩm của vi khuẩn đi theo ống ngà tới tủy từ rất sớm. Tủy phản ứng bằng viêm nhẹ và đắp thêm ngà phản ứng. Với lần khám thứ nhất của anh Hùng, đau ngắn, hết ngay khi bỏ kích thích, không đau tự phát. Chẩn đoán là viêm tủy có hồi phục. Chữ có hồi phục nghĩa là nếu loại bỏ nguyên nhân, tủy sẽ trở lại bình thường.",
+    "text": "Đúng, nhớ lại phức hợp tủy – ngà. Độc tố và sản phẩm của vi khuẩn đi theo ống ngà tới tủy từ rất sớm. Tủy phản ứng bằng viêm nhẹ và đắp thêm ngà phản ứng. Với lần khám thứ nhất của anh Hùng, đau ngắn, hết ngay khi bỏ kích thích, không đau tự phát. Chẩn đoán là viêm tủy có hồi phục. Chữ có hồi phục nghĩa là nếu loại bỏ nguyên nhân, tủy sẽ trở lại bình thường.",
+    "t": 95.16
+   },
+   {
+    "sp": "B",
+    "say": "Điều trị là trám răng ạ?",
+    "text": "Điều trị là trám răng ạ?",
+    "t": 117.7
+   },
+   {
+    "sp": "A",
+    "say": "Là lấy mô sâu và phục hồi. Nhưng có một thay đổi quan trọng trong cách lấy mô sâu mà Mai nên biết. Các chuyên gia sâu răng quốc tế hiện khuyến nghị: với tổn thương sâu gần tủy, lấy sạch ngà sâu ở thành xoang để mối dán kín, nhưng có thể để lại một lớp ngà mềm sát tủy. Gọi là lấy mô sâu chọn lọc. Mục đích là tránh làm lộ tủy. Khi xoang được trám kín, vi khuẩn còn lại bị cô lập, mất nguồn đường, và hoạt động giảm hẳn.",
+    "text": "Là lấy mô sâu và phục hồi. Nhưng có một thay đổi quan trọng trong cách lấy mô sâu mà Mai nên biết. Các chuyên gia sâu răng quốc tế hiện khuyến nghị: với tổn thương sâu gần tủy, lấy sạch ngà sâu ở thành xoang để mối dán kín, nhưng có thể để lại một lớp ngà mềm sát tủy. Gọi là lấy mô sâu chọn lọc. Mục đích là tránh làm lộ tủy. Khi xoang được trám kín, vi khuẩn còn lại bị cô lập, mất nguồn đường, và hoạt động giảm hẳn.",
+    "t": 120.4
+   },
+   {
+    "sp": "B",
+    "say": "Nhưng em đoán anh Hùng không quay lại trám?",
+    "text": "Nhưng em đoán anh Hùng không quay lại trám?",
+    "t": 145.9
+   },
+   {
+    "sp": "A",
+    "say": "[chuckles] Đúng vậy, anh bận. Lần thứ hai, ba tháng sau. Lần này anh tới vì đau. Đau tự nhiên không cần kích thích, đau nhiều về đêm, nằm xuống đau hơn. Uống nước lạnh thì đau và đau kéo dài cả phút sau khi đã nuốt. Cơn đau lan lên tai và thái dương bên trái. Hỏi đau răng nào, anh chỉ chung chung cả hàm trên lẫn hàm dưới bên trái.",
+    "text": "Đúng vậy, anh bận. Lần thứ hai, ba tháng sau. Lần này anh tới vì đau. Đau tự nhiên không cần kích thích, đau nhiều về đêm, nằm xuống đau hơn. Uống nước lạnh thì đau và đau kéo dài cả phút sau khi đã nuốt. Cơn đau lan lên tai và thái dương bên trái. Hỏi đau răng nào, anh chỉ chung chung cả hàm trên lẫn hàm dưới bên trái.",
+    "t": 149.56
+   },
+   {
+    "sp": "B",
+    "say": "Vì sao anh ấy không chỉ được răng đau ạ? Đau như thế mà lại không biết ở đâu.",
+    "text": "Vì sao anh ấy không chỉ được răng đau ạ? Đau như thế mà lại không biết ở đâu.",
+    "t": 172.5
+   },
+   {
+    "sp": "A",
+    "say": "Đây là một điểm giải phẫu rất đẹp. Trong tủy gần như chỉ có các sợi thần kinh cảm nhận đau, không có thụ thể cho biết vị trí. Còn dây chằng quanh răng thì có thụ thể cảm nhận áp lực, nên định vị được rất chính xác. Vì thế chừng nào viêm còn khu trú trong tủy, người bệnh thấy đau lan, mơ hồ, có khi tưởng đau răng hàm trên. Khám lần này, thử lạnh gây đau dữ dội, kéo dài sau khi bỏ kích thích. Gõ răng hơi khó chịu. Phim: lỗ sâu đã sát sừng tủy, vùng chóp chưa có tổn thương rõ.",
+    "text": "Đây là một điểm giải phẫu rất đẹp. Trong tủy gần như chỉ có các sợi thần kinh cảm nhận đau, không có thụ thể cho biết vị trí. Còn dây chằng quanh răng thì có thụ thể cảm nhận áp lực, nên định vị được rất chính xác. Vì thế chừng nào viêm còn khu trú trong tủy, người bệnh thấy đau lan, mơ hồ, có khi tưởng đau răng hàm trên. Khám lần này, thử lạnh gây đau dữ dội, kéo dài sau khi bỏ kích thích. Gõ răng hơi khó chịu. Phim: lỗ sâu đã sát sừng tủy, vùng chóp chưa có tổn thương rõ.",
+    "t": 178.16
+   },
+   {
+    "sp": "B",
+    "say": "Vậy chẩn đoán là viêm tủy không hồi phục ạ?",
+    "text": "Vậy chẩn đoán là viêm tủy không hồi phục ạ?",
+    "t": 208.22
+   },
+   {
+    "sp": "A",
+    "say": "Đúng, viêm tủy không hồi phục có triệu chứng. Ba dấu hiệu then chốt là đau tự phát, đau về đêm và đau kéo dài sau kích thích. Sở dĩ đau đêm là vì khi nằm, máu dồn lên đầu nhiều hơn, áp lực trong buồng tủy vốn đã phù nề lại tăng thêm. Không giãn ra được, nên đau.",
+    "text": "Đúng, viêm tủy không hồi phục có triệu chứng. Ba dấu hiệu then chốt là đau tự phát, đau về đêm và đau kéo dài sau kích thích. Sở dĩ đau đêm là vì khi nằm, máu dồn lên đầu nhiều hơn, áp lực trong buồng tủy vốn đã phù nề lại tăng thêm. Không giãn ra được, nên đau.",
+    "t": 211.72
+   },
+   {
+    "sp": "B",
+    "say": "Vậy chắc chắn phải lấy tủy ạ?",
+    "text": "Vậy chắc chắn phải lấy tủy ạ?",
+    "t": 229.06
+   },
+   {
+    "sp": "A",
+    "say": "Theo cách làm kinh điển và hướng dẫn chẩn đoán điều trị trong nước, viêm tủy không hồi phục ở răng vĩnh viễn trưởng thành thường được điều trị tủy toàn bộ: lấy toàn bộ tủy, làm sạch, tạo hình và trám bít hệ thống ống tủy. Nhưng có một hướng mới mà ta cần biết. Hướng dẫn mới của Hội Nội nha châu Âu ghi nhận các kỹ thuật điều trị tủy sống, như lấy tủy buồng, là một lựa chọn ở một số răng được chẩn đoán viêm tủy không hồi phục, khi phần tủy còn lại ở ống tủy vẫn khỏe. Bác sĩ lấy phần tủy viêm ở buồng, cầm máu, che phủ bằng vật liệu sinh học, rồi phục hồi kín. Quyết định cụ thể phụ thuộc vào đánh giá trong lúc làm, như tình trạng chảy máu khi lấy tủy, và thuộc về bác sĩ điều trị.",
+    "text": "Theo cách làm kinh điển và hướng dẫn chẩn đoán điều trị trong nước, viêm tủy không hồi phục ở răng vĩnh viễn trưởng thành thường được điều trị tủy toàn bộ: lấy toàn bộ tủy, làm sạch, tạo hình và trám bít hệ thống ống tủy. Nhưng có một hướng mới mà ta cần biết. Hướng dẫn mới của Hội Nội nha châu Âu ghi nhận các kỹ thuật điều trị tủy sống, như lấy tủy buồng, là một lựa chọn ở một số răng được chẩn đoán viêm tủy không hồi phục, khi phần tủy còn lại ở ống tủy vẫn khỏe. Bác sĩ lấy phần tủy viêm ở buồng, cầm máu, che phủ bằng vật liệu sinh học, rồi phục hồi kín. Quyết định cụ thể phụ thuộc vào đánh giá trong lúc làm, như tình trạng chảy máu khi lấy tủy, và thuộc về bác sĩ điều trị.",
+    "t": 231.84
+   },
+   {
+    "sp": "B",
+    "say": "Em ghi lại: chữ không hồi phục là nói về tủy viêm, chứ không có nghĩa lúc nào cũng phải lấy hết tủy.",
+    "text": "Em ghi lại: chữ không hồi phục là nói về tủy viêm, chứ không có nghĩa lúc nào cũng phải lấy hết tủy.",
+    "t": 271.5
+   },
+   {
+    "sp": "A",
+    "say": "[warmly] Chính xác hơn cả cách nhiều người hiểu. Còn anh Hùng thì sao? Bác sĩ hẹn ngày điều trị. Anh uống thuốc giảm đau, thấy đỡ, rồi lại không tới.",
+    "text": "Chính xác hơn cả cách nhiều người hiểu. Còn anh Hùng thì sao? Bác sĩ hẹn ngày điều trị. Anh uống thuốc giảm đau, thấy đỡ, rồi lại không tới.",
+    "t": 278.68
+   },
+   {
+    "sp": "B",
+    "say": "Lần thứ ba thì sao ạ?",
+    "text": "Lần thứ ba thì sao ạ?",
+    "t": 288.5
+   },
+   {
+    "sp": "A",
+    "say": "Lần thứ ba, khoảng một tháng sau. Anh kể có mấy hôm tự nhiên hết đau, nghĩ là khỏi. Rồi một tuần nay, anh đau khi cắn, có cảm giác răng ba mươi sáu cao hơn các răng khác, chạm vào là đau. Lần này anh chỉ đúng một răng. Khám: thử lạnh và thử điện đều không đáp ứng. Gõ dọc đau rõ. Sờ vùng ngách lợi phía ngoài chóp răng đau nhẹ. Phim: khoảng dây chằng quanh răng ở chóp giãn rộng, mờ lá cứng.",
+    "text": "Lần thứ ba, khoảng một tháng sau. Anh kể có mấy hôm tự nhiên hết đau, nghĩ là khỏi. Rồi một tuần nay, anh đau khi cắn, có cảm giác răng ba mươi sáu cao hơn các răng khác, chạm vào là đau. Lần này anh chỉ đúng một răng. Khám: thử lạnh và thử điện đều không đáp ứng. Gõ dọc đau rõ. Sờ vùng ngách lợi phía ngoài chóp răng đau nhẹ. Phim: khoảng dây chằng quanh răng ở chóp giãn rộng, mờ lá cứng.",
+    "t": 290.8
+   },
+   {
+    "sp": "B",
+    "say": "Hết đau rồi lại đau kiểu khác. Có phải tủy đã chết rồi không anh?",
+    "text": "Hết đau rồi lại đau kiểu khác. Có phải tủy đã chết rồi không anh?",
+    "t": 317.26
+   },
+   {
+    "sp": "A",
+    "say": "Đúng. Giai đoạn tự hết đau rất đáng sợ: đó thường là lúc tủy hoại tử, thần kinh không còn truyền tín hiệu. Người bệnh tưởng khỏi. Nhưng ống tủy giờ là một ổ vi khuẩn không còn hàng rào miễn dịch. Vi khuẩn và độc tố thoát qua lỗ chóp, gây viêm ở dây chằng quanh răng và xương vùng chóp. Đây là viêm quanh cuống. Vì dây chằng có thụ thể định vị, nên lần này anh chỉ đúng răng, đau khi cắn và khi gõ. Cảm giác răng trồi lên là do dây chằng phù nề đẩy răng lên một chút.",
+    "text": "Đúng. Giai đoạn tự hết đau rất đáng sợ: đó thường là lúc tủy hoại tử, thần kinh không còn truyền tín hiệu. Người bệnh tưởng khỏi. Nhưng ống tủy giờ là một ổ vi khuẩn không còn hàng rào miễn dịch. Vi khuẩn và độc tố thoát qua lỗ chóp, gây viêm ở dây chằng quanh răng và xương vùng chóp. Đây là viêm quanh cuống. Vì dây chằng có thụ thể định vị, nên lần này anh chỉ đúng răng, đau khi cắn và khi gõ. Cảm giác răng trồi lên là do dây chằng phù nề đẩy răng lên một chút.",
+    "t": 322.68
+   },
+   {
+    "sp": "B",
+    "say": "Chẩn đoán đầy đủ lần này là gì ạ?",
+    "text": "Chẩn đoán đầy đủ lần này là gì ạ?",
+    "t": 351.06
+   },
+   {
+    "sp": "A",
+    "say": "Hai vế, một về tủy và một về vùng quanh chóp. Cách viết chẩn đoán hai vế này rất dễ dùng: hoại tử tủy, kèm viêm quanh cuống có triệu chứng. Điều trị lúc này không còn câu hỏi giữ tủy nữa. Phải điều trị tủy toàn bộ: làm sạch và sát khuẩn hệ thống ống tủy, rồi trám bít kín.",
+    "text": "Hai vế, một về tủy và một về vùng quanh chóp. Cách viết chẩn đoán hai vế này rất dễ dùng: hoại tử tủy, kèm viêm quanh cuống có triệu chứng. Điều trị lúc này không còn câu hỏi giữ tủy nữa. Phải điều trị tủy toàn bộ: làm sạch và sát khuẩn hệ thống ống tủy, rồi trám bít kín.",
+    "t": 354
+   },
+   {
+    "sp": "B",
+    "say": "Và em đoán có lần thứ tư.",
+    "text": "Và em đoán có lần thứ tư.",
+    "t": 371.02
+   },
+   {
+    "sp": "A",
+    "say": "[serious] Lần thứ tư là cấp cứu. Hai tuần sau, anh tới vì má trái sưng to, đau nhức dữ dội, sốt nhẹ, há miệng hơi hạn chế. Ngách lợi vùng răng ba mươi sáu phồng, căng, ấn thấy lùng nhùng. Đó là áp xe quanh cuống cấp. Mủ hình thành ở chóp, phá qua xương ra mô mềm. Xử trí trước tiên là dẫn lưu: mở ống tủy và hoặc rạch tháo mủ, kết hợp điều trị theo chỉ định của bác sĩ. Nhiễm trùng răng hàm dưới có thể lan xuống vùng sàn miệng và cổ. Vì vậy sưng lan nhanh, khó nuốt, khó thở là dấu hiệu phải đi viện ngay.",
+    "text": "Lần thứ tư là cấp cứu. Hai tuần sau, anh tới vì má trái sưng to, đau nhức dữ dội, sốt nhẹ, há miệng hơi hạn chế. Ngách lợi vùng răng ba mươi sáu phồng, căng, ấn thấy lùng nhùng. Đó là áp xe quanh cuống cấp. Mủ hình thành ở chóp, phá qua xương ra mô mềm. Xử trí trước tiên là dẫn lưu: mở ống tủy và hoặc rạch tháo mủ, kết hợp điều trị theo chỉ định của bác sĩ. Nhiễm trùng răng hàm dưới có thể lan xuống vùng sàn miệng và cổ. Vì vậy sưng lan nhanh, khó nuốt, khó thở là dấu hiệu phải đi viện ngay.",
+    "t": 373.96
+   },
+   {
+    "sp": "B",
+    "say": "Nếu không sưng to như vậy thì có thể diễn tiến thế nào ạ?",
+    "text": "Nếu không sưng to như vậy thì có thể diễn tiến thế nào ạ?",
+    "t": 404.98
+   },
+   {
+    "sp": "A",
+    "say": "Có thể thành mạn tính. Viêm quanh cuống mạn thường không đau, chỉ thấy vùng thấu quang ở chóp trên phim. Đôi khi mủ tự tìm đường thoát ra ngoài, tạo một lỗ dò nhỏ ở lợi, như một mụn nhọt, lúc xẹp lúc phồng. Đó là áp xe quanh cuống mạn. Người bệnh không đau nên càng dễ bỏ qua.",
+    "text": "Có thể thành mạn tính. Viêm quanh cuống mạn thường không đau, chỉ thấy vùng thấu quang ở chóp trên phim. Đôi khi mủ tự tìm đường thoát ra ngoài, tạo một lỗ dò nhỏ ở lợi, như một mụn nhọt, lúc xẹp lúc phồng. Đó là áp xe quanh cuống mạn. Người bệnh không đau nên càng dễ bỏ qua.",
+    "t": 408.96
+   },
+   {
+    "sp": "B",
+    "say": "Em thấy mỗi lần bác sĩ đều thử lạnh và gõ răng. Những nghiệm pháp này có tin cậy hoàn toàn không ạ?",
+    "text": "Em thấy mỗi lần bác sĩ đều thử lạnh và gõ răng. Những nghiệm pháp này có tin cậy hoàn toàn không ạ?",
+    "t": 426.86
+   },
+   {
+    "sp": "A",
+    "say": "Không hoàn toàn, và đây là điều người làm trong ngành nên hiểu. Thứ nhất, thử lạnh và thử điện chỉ đo đáp ứng của thần kinh, không đo dòng máu nuôi tủy. Một răng vừa bị chấn thương có thể tạm thời không đáp ứng dù tủy vẫn sống. Răng người cao tuổi, buồng tủy thu nhỏ, đáp ứng cũng yếu. Thứ hai, phim X-quang thường chỉ thấy tổn thương chóp khi xương đã mất một lượng đáng kể, nên phim bình thường chưa chắc chóp bình thường. Vì vậy chẩn đoán luôn ghép ba thứ: lời kể triệu chứng, nghiệm pháp lâm sàng, và hình ảnh.",
+    "text": "Không hoàn toàn, và đây là điều người làm trong ngành nên hiểu. Thứ nhất, thử lạnh và thử điện chỉ đo đáp ứng của thần kinh, không đo dòng máu nuôi tủy. Một răng vừa bị chấn thương có thể tạm thời không đáp ứng dù tủy vẫn sống. Răng người cao tuổi, buồng tủy thu nhỏ, đáp ứng cũng yếu. Thứ hai, phim X-quang thường chỉ thấy tổn thương chóp khi xương đã mất một lượng đáng kể, nên phim bình thường chưa chắc chóp bình thường. Vì vậy chẩn đoán luôn ghép ba thứ: lời kể triệu chứng, nghiệm pháp lâm sàng, và hình ảnh.",
+    "t": 433.96
+   },
+   {
+    "sp": "B",
+    "say": "Em tóm lại hành trình của anh Hùng: ê buốt ngắn là viêm tủy có hồi phục, trám là xong. Đau tự phát, đau đêm, đau kéo dài là viêm tủy không hồi phục. Hết đau tự nhiên rồi đau khi cắn là tủy hoại tử và viêm quanh cuống. Sưng má, sốt là áp xe cấp.",
+    "text": "Em tóm lại hành trình của anh Hùng: ê buốt ngắn là viêm tủy có hồi phục, trám là xong. Đau tự phát, đau đêm, đau kéo dài là viêm tủy không hồi phục. Hết đau tự nhiên rồi đau khi cắn là tủy hoại tử và viêm quanh cuống. Sưng má, sốt là áp xe cấp.",
+    "t": 464.34
+   },
+   {
+    "sp": "A",
+    "say": "[warmly] Rất chuẩn. Và chi phí điều trị, thời gian ngồi ghế, lẫn khả năng giữ được răng, đều xấu đi theo từng lần anh Hùng hẹn rồi không tới. Ba điều cần nhớ. Một: đau ngắn hết ngay là có hồi phục, đau tự phát, đau đêm, đau kéo dài là không hồi phục. Hai: tủy không định vị được đau; dây chằng quanh răng thì định vị được. Ba: thử tủy đo thần kinh, không đo máu; chẩn đoán phải ghép triệu chứng, nghiệm pháp và phim. Tập sau ta đi vào bên trong chân răng: hình thái hệ thống ống tủy từng nhóm răng, và vì sao răng ba mươi sáu của anh Hùng có thể có tới bốn ống tủy. Hẹn gặp các bạn Chủ nhật tuần sau.",
+    "text": "Rất chuẩn. Và chi phí điều trị, thời gian ngồi ghế, lẫn khả năng giữ được răng, đều xấu đi theo từng lần anh Hùng hẹn rồi không tới. Ba điều cần nhớ. Một: đau ngắn hết ngay là có hồi phục, đau tự phát, đau đêm, đau kéo dài là không hồi phục. Hai: tủy không định vị được đau; dây chằng quanh răng thì định vị được. Ba: thử tủy đo thần kinh, không đo máu; chẩn đoán phải ghép triệu chứng, nghiệm pháp và phim. Tập sau ta đi vào bên trong chân răng: hình thái hệ thống ống tủy từng nhóm răng, và vì sao răng ba mươi sáu của anh Hùng có thể có tới bốn ống tủy. Hẹn gặp các bạn Chủ nhật tuần sau.",
+    "t": 483.92
+   }
+  ],
+  "voice": {
+   "engine": "eleven",
+   "model": "eleven_v4_turbo",
+   "preset": "",
+   "chars": 7995
+  },
+  "audio": {
+   "file": "audio/acad/2026-12-06.mp3",
+   "dur": 524.3,
+   "bytes": 4195028,
+   "engine": {
+    "edge": 0,
+    "piper": 0,
+    "fail": 0,
+    "eleven": 33
+   },
+   "alt": "https://github.com/ManiMedicalHanoi/MMH-Daily/releases/download/acad-2026-12-06/2026-12-06.mp3"
+  }
+ }
+}

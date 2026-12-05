@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:51:31.038Z",
+ "updated": "2026-12-05T22:49:08.290Z",
  "name": "Giảng đường MMH",
  "en": "MMH Lecture Hall",
  "color": "#1F4D5C",
@@ -331,7 +331,7 @@
      "role": "Học viên"
     }
    ],
-   "bank": 1,
+   "bank": 0,
    "syllabus": [
     {
      "id": "nen-noi-nha",
@@ -458,6 +458,25 @@
   }
  },
  "eps": [
+  {
+   "date": "2026-12-06",
+   "series": "nha",
+   "ep": 2,
+   "slug": "nha-02-sau-rang-toi-tuy",
+   "module": {
+    "id": "nen-noi-nha",
+    "name": "Chặng 1 · Giải phẫu và nội nha",
+    "part": 2,
+    "of": 7
+   },
+   "format": "ca",
+   "formatVi": "Ca lâm sàng",
+   "title": "Từ sâu răng tới viêm tủy và viêm quanh cuống",
+   "sum": "Một cơn đau răng qua 4 giai đoạn: viêm tủy có hồi phục, không hồi phục, hoại tử tủy, áp xe — nhận biết từng giai đoạn thế nào.",
+   "words": 1779,
+   "dur": 524.3,
+   "quiz": 8
+  },
   {
    "date": "2026-12-03",
    "series": "nha",
