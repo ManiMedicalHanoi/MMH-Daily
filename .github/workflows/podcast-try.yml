@@ -11,7 +11,7 @@ on:
     inputs:
       shows: { description: 'Các chương trình (cách nhau dấu cách)', required: false, default: 'clinicroom dentalroom productlab discipline talk lawdesk' }
 permissions: { contents: read }
-concurrency: { group: podcast-try-${{ github.ref }}, cancel-in-progress: true }
+concurrency: { group: 'podcast-try-${{ github.ref }}', cancel-in-progress: true }
 jobs:
   try:
     runs-on: ubuntu-latest
