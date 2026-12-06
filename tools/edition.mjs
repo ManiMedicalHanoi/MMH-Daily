@@ -346,6 +346,15 @@ with the English technical term in brackets the first time (e.g. "cửa sổ ng�
   const G = await import('./ground.mjs');
   let KIND = kindOf(ed.podcast.show);
   const PROG = G.loadProgress();
+  // Tin mới (chưa lên sóng) quá ít ⇒ KHÔNG làm số tin rỗng (chạy thử 06/12/2026 ra số "hôm nay không có tin") ⇒ chuyển sang bài kiến thức tuyến đang chậm hơn
+  if (KIND === 'news' && !show0.ai && ed.podcast.show !== 'english' && ed.podcast.show !== 'weekly') {
+    const nFresh = ['health', 'economy'].flatMap(sec => picked.sections[sec] || []).concat(picked.docs || []).filter(x => !picked.AIR?.is(x) && (x.rel ?? 1) >= 1).length;
+    if (nFresh < 3) {
+      const alt = (PROG.know.nhan || []).length <= (PROG.know.nha || []).length ? 'clinicroom' : 'dentalroom';
+      console.log(`Chỉ có ${nFresh} tin mới chưa lên sóng ⇒ đổi ${ed.podcast.show} sang ${alt}`);
+      setShow(ed, alt); KIND = 'know';
+    }
+  }
   let EP = null, MAT = '', REFS = [];
   if (KIND === 'know') {
     EP = G.nextKnow(SHOWS[ed.podcast.show].track, PROG);
