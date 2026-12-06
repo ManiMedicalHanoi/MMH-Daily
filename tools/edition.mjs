@@ -118,8 +118,8 @@ export function deepPick(showId, AIR, hist, want = process.env.DAILY_DEEP) {
 // ── chữ cho giọng đọc ──
 // Thẻ cảm xúc cho ElevenLabs v3 ([curious], [chuckles]…): "say" = lời có thẻ (đưa cho giọng đọc), "text" = lời sạch (phụ đề, giọng miễn phí).
 const TAG = /\s*\[[a-z][a-z ,'-]{1,28}\]\s*/gi;
-const voiceTurn = t => { const raw = speech(t.text), text = raw.replace(TAG, ' ').replace(/\s+([,.?!])/g, '$1').replace(/\s+/g, ' ').trim();
-  const o = { sp: t.sp, text, vi: String(t.vi || '').replace(TAG, ' ').replace(/\s+/g, ' ').trim() };
+const voiceTurn = t => { const raw = speech(String(t.text || '').replace(/^\s*(?:\[[a-z ,'-]+\]\s*)?[AB]\s*:\s*/i, m => m.replace(/[AB]\s*:\s*$/i, ''))), text = raw.replace(TAG, ' ').replace(/\s+([,.?!])/g, '$1').replace(/\s+/g, ' ').trim();
+  const o = { sp: t.sp, text, vi: String(t.vi || '').replace(/^\s*[AB]\s*:\s*/, '').replace(TAG, ' ').replace(/\s+/g, ' ').trim() };
   if (raw !== text && !t.rep) o.say = raw;
   if (t.rep) o.rep = true;
   return o; };
@@ -356,7 +356,7 @@ with the English technical term in brackets the first time (e.g. "cửa sổ ng�
       schema: J.obj({ title_en: J.str, wiki: J.arr(J.str) }),
       user: `Episode topic (Vietnamese): "${EP.t}" — module "${EP.module}". Give title_en = a short, natural English episode title (max 9 words), and wiki = 3 English Wikipedia search queries (article-style titles, most useful first) that cover the medical background of this topic${EP.series === 'mani' ? ' (generic device / technique names only, e.g. "Endodontic files", "Surgical suture" — never brand names)' : ''}.` });
     EP.title_en = prep.title_en;
-    const src = G.acadSource(EP.slug), kb = G.kbFor(EP.slug), wk = await G.wiki(prep.wiki, { per: 6500, n: EP.series === 'mani' ? 2 : 3 });
+    const src = G.acadSource(EP.slug), kb = G.kbFor(EP.slug), wk = EP.series === 'mani' && (src || kb.length) ? [] : await G.wiki(prep.wiki, { per: 6500, n: 3 });
     REFS = wk.map(w => ({ t: 'Wikipedia: ' + w.title, u: w.url }));
     if (src) MAT += `\nCHECKED LECTURE in Vietnamese on this exact topic (most reliable — follow its facts and order, but write a NEW English episode, do not translate line by line):\nTitle: ${src.title}\nKey points: ${(src.key || []).join(' | ')}\nTerms: ${src.terms.join('; ')}\n${src.text}\n`;
     for (const k of kb) MAT += `\nMANI PRODUCT DOCUMENT (${k.f}; public catalogue / IFU / technical sheet facts in Vietnamese — the ONLY allowed source for product specifications):\n${k.text.slice(0, 30000)}\n`;
@@ -496,9 +496,32 @@ society: ${JSON.stringify(pick('society'))}` : `Today's news (for items 1–2 ON
   const { PROVIDER, usedModel } = await import('./ai.mjs');
   ed.writer = PROVIDER || 'claude'; ed.model = usedModel();
   ed._material = MAT || [...['health', 'economy', 'politics', 'society'].flatMap(pick), ...(KIND === 'news' && !AI_SHOW ? docList() : [])].map(x => `- ${x.headline}: ${x.summary}${x.full_text ? '\n  ORIGINAL ARTICLE: ' + x.full_text : ''}`).join('\n') + (AI_SHOW ? '\n' + aiList.map(x => `- ${x.headline} (${x.source}): ${x.summary}`).join('\n') : '');
+  try { await fitLength(ed, SYSTEM); } catch (e) { console.log('Bỏ qua chỉnh độ dài: ' + e.message); }
   try { await reviewScript(ed, SYSTEM); } catch (e) { console.log('Bỏ qua soát kịch bản: ' + e.message); }
   try { await coachWrite(ed, all, SYSTEM); } catch (e) { console.log('Bỏ qua soạn sẵn bài luyện / tóm tắt: ' + e.message); }
   try { await studyWrite(ed, SYSTEM, AV.vocab); } catch (e) { console.log('Bỏ qua bài học từ podcast: ' + e.message); }
+}
+
+/* Chỉnh độ dài (06/12/2026): mục tiêu 7–8 phút ≈ 950–1.100 từ. Chạy thử: Haiku viết lệch 730–1.390 từ ⇒ ngoài 880–1.200 từ thì viết lại MỘT lần
+   (dài ⇒ cắt chi tiết phụ, giữ mạch; ngắn ⇒ đào sâu phần chính bằng chi tiết CÓ trong tư liệu, không thêm chuyện mới). */
+async function fitLength(ed, SYSTEM) {
+  const T = ed.podcast.turns, words = T.reduce((n, t) => n + t.text.split(/\s+/).length, 0);
+  if (words >= 880 && words <= 1200) return;
+  const { askJson, S: J } = await import('./ai.mjs');
+  const long = words > 1200;
+  const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 64000,
+    schema: J.obj({ turns: J.arr(J.obj({ sp: { type: 'string', enum: ed.podcast.hosts.map(h => h.id) }, text: J.str, vi: J.str, rep: { type: 'boolean' } })) }),
+    user: `This podcast script is ${words} words; it must be 950–1,100 words (7–8 minutes). Return the FULL script again, every turn, with its Vietnamese subtitle.
+${long ? 'TOO LONG: cut side details, repeated points and extra examples; keep the opening, the main line of the story or lesson, the learning segment and the ending.'
+  : 'TOO SHORT: go deeper on the main part — more concrete detail, a clearer explanation, one more natural follow-up question — using ONLY facts in the material below. Do not add new stories or invent facts.'}
+Keep the same speakers, personalities, delivery tags (max one per turn), repeat-after-me lines (rep=true) and B1 language. Do not start a turn with "A:" or "B:".
+${ed._material ? `\nMATERIAL (shortened):${ed._material.slice(0, 40000)}\n` : ''}
+Script:
+${T.map(t => `${t.sp}${t.rep ? ' (rep)' : ''}: ${t.say || t.text}`).join('\n')}` });
+  const N = (out.turns || []).map(t => voiceTurn(t)).filter(t => t.text);
+  const w2 = N.reduce((n, t) => n + t.text.split(/\s+/).length, 0);
+  if (N.length >= 8 && Math.abs(w2 - 1025) < Math.abs(words - 1025)) { ed.podcast.turns = N; console.log(`Chỉnh độ dài: ${words} ⇒ ${w2} từ`); }
+  else console.log(`Chỉnh độ dài: giữ bản cũ (${words} từ; bản mới ${w2} từ)`);
 }
 
 /* Soát kịch bản TRƯỚC khi tạo giọng (đỡ tốn credit ElevenLabs). 06/12/2026: bỏ luật "mọi tin phải gắn MMH" — nay soát NGƯỢC lại: xoá câu nối MMH gượng ép / bịa,
@@ -514,7 +537,7 @@ async function reviewScript(ed, SYSTEM) {
 (a) FORCED OR INVENTED MMH LINKS: remove or rewrite any line that ties a story to MMH without a direct reason in the material ("every surgery uses knives, so…", "the product team should watch…", "our distributors will…"),
     and any claim about MMH itself (tenders won or lost, customers, distributors, orders, what doctors told MMH) that is not in the material. At most two natural MMH mentions may stay.${SHOWS[ed.podcast.show]?.ai ? ' The optional "MMH corner" may stay if short (≤ 120 words) and practical.' : ''}
 (b) FACTS: numbers, names, studies, dates, quotes and product specifications must come from the material${ed._material ? '' : ' (the story summaries)'}; soften or remove anything invented; opinions must sound like opinions ("my guess is…").${K === 'know' ? ' No drug doses or individual treatment advice.' : ''}
-(c) NATURAL TALK: cut filler reactions ("Huh.", "Fair.", "Right.", "Got it.") beyond three in total; the same speaker must not have two turns in a row; replies must follow from the previous line.
+(c) NATURAL TALK: cut filler reactions ("Huh.", "Fair.", "Right.", "Got it.") beyond three in total; ${ed.podcast.hosts.length > 1 ? 'two consecutive turns of the same speaker are merged automatically — do not report them; ' : 'one-host show: ignore speaker alternation; '}replies must follow from the previous line.
 (d) delivery tags: at most one per turn, none in repeat-after-me turns, never cheerful tags on sad news; (e) B1 rhythm: no three long sentences in a row;
 (f) each character speaks in line with the fixed cast; at most ONE brief mention of an earlier episode.
 Only return turns that need changing ("fixes": full new English text with tags + its Vietnamese subtitle; "remove": turn numbers to delete). Keep changes as few as possible. If fine, return empty arrays.
