@@ -5,8 +5,8 @@
 (function () {
   const D = window.DAILY, R = window.RANK; if (!D || !R) return;
   const esc = D.esc, store = D.store, L = (vi, en) => (D.L ? D.L(vi, en) : vi);
-  const SHOW = { talk: 'MMH Talk', clinicroom: 'The Clinic Room', lawdesk: 'Law & Tender Desk', headlines: 'Morning Headlines', english: 'English at Work', aipulse: 'AI Pulse', weekly: 'Week in Review' };
-  const COL = { talk: '#1F5E8C', clinicroom: '#2E7D8C', lawdesk: '#5B3F8C', headlines: '#A23B3B', english: '#8A5A00', aipulse: '#3949AB', weekly: '#B8641B' };
+  const SHOW = { talk: 'MMH Talk', clinicroom: 'The Clinic Room', dentalroom: 'The Dental Chair', productlab: 'MANI Product Lab', discipline: 'Iron Discipline', lawdesk: 'Law & Tender Desk', headlines: 'Morning Headlines', english: 'English at Work', aipulse: 'AI Pulse', weekly: 'Week in Review' };
+  const COL = { talk: '#1F5E8C', clinicroom: '#2E7D8C', dentalroom: '#8C5A1F', productlab: '#A33A2F', discipline: '#8A2B12', lawdesk: '#5B3F8C', headlines: '#A23B3B', english: '#8A5A00', aipulse: '#3949AB', weekly: '#B8641B' };
   const ICON = {
     play: '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>',
     star: '<svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3l-5.6 2.9 1.1-6.3L2.9 9.5l6.3-.9z" fill="currentColor"/></svg>',

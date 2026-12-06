@@ -14,21 +14,49 @@ export const SHOWS = {
     color: '#1F5E8C',
   },
   clinicroom: {
-    name: 'The Clinic Room', vi: 'Phòng khám', style: 'duo', mode: 'duo', rate: '-6%', series: true,
-    desc: 'Dr. Sarah explains eye care and dentistry — conditions, techniques, instruments — while Minh asks the questions.',
+    name: 'The Clinic Room', vi: 'Phòng khám · Nhãn khoa', style: 'duo', mode: 'duo', rate: '-6%', series: true, kind: 'know', track: 'nhan',
+    desc: 'Eye care, one topic at a time: Dr. Sarah teaches anatomy, disease and surgery step by step, and Minh asks what everyone is wondering.',
     hosts: [
       { id: 'A', name: 'Sarah', voice: 'en-GB-SoniaNeural', el: 'Xb7hH8MSUJpSbSDYk0k2', role: 'Clinical educator',
-        bio: 'Dr. Sarah, a British clinician who teaches ophthalmology and dentistry workshops. Clear, patient, uses simple images ("think of the cornea as a window"); always explains which step of the procedure an instrument is used in.' },
+        bio: 'Dr. Sarah, a British eye surgeon who teaches workshops. Clear, patient, uses simple images ("think of the cornea as a window"); explains WHY before HOW; says which step of the operation each instrument is for; admits uncertainty plainly.' },
       { id: 'B', name: 'Minh', voice: 'en-US-AndrewMultilingualNeural', el: 'bIHbv24MWmeRgasZH58o', role: 'Sales rep, learning',
-        bio: 'Minh, a young MMH sales rep who visits eye and dental clinics. Friendly, honest about what he does not know, asks the questions a B1 listener would ask, connects the answer to what doctors tell him on visits.' }],
+        bio: 'Minh, a young MMH sales rep who visits eye hospitals. Friendly, honest about what he does not know, sometimes sums up slightly wrong so Sarah can correct him, tells what surgeons said to him on visits only in general terms.' }],
     color: '#2E7D8C',
+  },
+  /* ── 06/12/2026 (người dùng: "1 ngày 1 bài 7–8 phút, nhiều định dạng — tin · kiến thức · self-help, tiếng Anh hết") — Giảng đường chuyển sang tiếng Anh ── */
+  dentalroom: {
+    name: 'The Dental Chair', vi: 'Ghế nha · Nha khoa', style: 'duo', mode: 'duo', rate: '-6%', series: true, kind: 'know', track: 'nha',
+    desc: 'Dentistry, one topic at a time: Dr. James explains teeth, disease and treatment step by step, and Linh asks the questions.',
+    hosts: [
+      { id: 'A', name: 'James', voice: 'en-GB-RyanNeural', el: 'CwhRBWXzGAHq8TQ4Fs17', role: 'Dental educator',
+        bio: 'Dr. James, a calm, experienced dentist and lecturer. Numbers his points ("first… second…"), gives the correct clinical name first and then the everyday name, likes small hands-on images ("a root canal is a tunnel, not a pipe"), dry humour.' },
+      { id: 'B', name: 'Linh', voice: 'en-US-AriaNeural', el: 'FGY2WhTYpPnrIDTdsKH5', role: 'Dental marketing, learning',
+        bio: 'Linh, MMH\'s dental marketing executive. Quick, curious, asks "why" a lot, repeats ideas in her own words to check, links answers to what she hears at dental workshops.' }],
+    color: '#8C5A1F',
+  },
+  productlab: {
+    name: 'MANI Product Lab', vi: 'Phòng thí nghiệm sản phẩm MANI', style: 'duo', mode: 'duo', rate: '-6%', series: true, kind: 'know', track: 'mani',
+    desc: 'One MANI product line per episode: what it is, the technology inside, which step of the procedure it is used in, and how to explain it to a doctor.',
+    hosts: [
+      { id: 'A', name: 'Hannah', voice: 'en-GB-LibbyNeural', el: 'pFZP5JQG7iQjIQuC4Bku', role: 'Product specialist',
+        bio: 'Hannah, MMH\'s product specialist. Knows the catalogue by heart but always starts from what the doctor needs; precise with specifications, never says more than the documents say.' },
+      { id: 'B', name: 'Duc', voice: 'en-US-ChristopherNeural', el: 'cjVigY5qzO86Huf0OWal', role: 'Sales rep',
+        bio: 'Duc, a sales rep who visits hospitals and clinics every day; asks the questions customers ask him, tries out his own one-line pitch and lets Hannah sharpen it.' }],
+    color: '#A33A2F',
+  },
+  discipline: {
+    name: 'Iron Discipline', vi: 'Kỷ luật thép', style: 'solo', mode: 'm', rate: '-4%', series: true, kind: 'story',
+    desc: 'One true story of iron discipline, told from start to finish — what the person did every day, what it cost, what it built, and one move you can make today.',
+    hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'pNInz6obpgDQGcFmaJgB', role: 'Storyteller',
+      bio: 'Adam, a firm, warm storyteller. Builds scenes with concrete details, lets silence work, short lines at the key moments, speaks straight to the listener ("you"), no hype words.' }],
+    color: '#8A2B12',
   },
   lawdesk: {
     name: 'Law & Tender Desk', vi: 'Bàn luật & thầu', style: 'solo', mode: 'm', rate: '-7%', series: true,
     desc: 'Thomas walks through new laws, decrees and tender rules — what changed, who is affected, from when, what MMH should do.',
     hosts: [
       { id: 'A', name: 'Thomas', voice: 'en-GB-ThomasNeural', el: 'JBFqnCBsd6RMkjVDRZzb', role: 'Legal explainer',
-        bio: 'Thomas, a calm British legal explainer. Speaks slowly and precisely, numbers his points ("First… Second…"), translates legal language into plain English, ends each item with one practical step for MMH.' }],
+        bio: 'Thomas, a calm British legal explainer. Speaks slowly and precisely, numbers his points ("First… Second…"), translates legal language into plain English, ends each item with what to watch next.' }],
     color: '#5B3F8C',
   },
   headlines: {
@@ -36,7 +64,7 @@ export const SHOWS = {
     desc: 'Andrew, news anchor: the hottest economy, politics, society and health headlines — and what each means for MMH.',
     hosts: [
       { id: 'A', name: 'Andrew', voice: 'en-GB-RyanNeural', el: 'onwK4e9ZLuTAKqWW03F9', role: 'News anchor',
-        bio: 'Andrew, a steady broadcast anchor. Crisp, confident, slightly faster pace; short punchy sentences; every headline gets a one-line "for MMH, this means…".' }],
+        bio: 'Andrew, a steady broadcast anchor. Crisp, confident, slightly faster pace; short punchy sentences; ' }],
     color: '#A23B3B',
   },
   english: {
@@ -158,17 +186,22 @@ export function reportShow(ep) {
 }
 export const SHOWS_INTERNAL = { report: REPORT };
 
-/* Lịch tuần (0 = CN): T2 MMH Talk · T3 The Clinic Room · T4 Law & Tender Desk · T5 AI Pulse · T6 Morning Headlines · T7 English at Work · CN Week in Review.
-   (24/11/2026: T5 đổi từ MMH Talk sang AI Pulse — người dùng yêu cầu thêm chủ đề AI, các series luân phiên.) */
-export const SCHEDULE = ['weekly', 'talk', 'clinicroom', 'lawdesk', 'aipulse', 'headlines', 'english'];
-const ROTATION = ['talk', 'clinicroom', 'lawdesk', 'headlines'];
-const DAILY_SHOWS = [...ROTATION];
+/* Lịch tuần (06/12/2026, người dùng: "mỗi ngày MỘT bài 7–8 phút, tiếng Anh, nhiều định dạng — giảm tin, tăng kiến thức, self-help thỉnh thoảng"):
+   CN MANI Product Lab · T2 MMH Talk · T3 The Clinic Room (nhãn khoa) · T4 Law & Tender Desk · T5 The Dental Chair (nha khoa) · T6 AI Pulse ·
+   T7 Iron Discipline (tuần lẻ) / English at Work (tuần chẵn). Tin: 3 ngày, kiến thức: 3 ngày, self-help / lớp tiếng Anh: xen kẽ T7. */
+export const SCHEDULE = ['productlab', 'talk', 'clinicroom', 'lawdesk', 'dentalroom', 'aipulse', 'sat'];
+export const kindOf = id => SHOWS[id]?.kind || (id === 'english' ? 'class' : 'news');
+const isoWeek = ds => { const d = new Date(ds + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7)); return Math.ceil(((d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7); };
 /* Cách trình bày từng chương trình (đưa vào lời dặn AI). */
 export const HOW = {
-  talk: 'MMH Talk: Emma and Daniel in a real conversation about the 2–3 stories that matter most for MMH, then a quick round of 2–3 shorter items. Emma asks, Daniel brings the hospital-procurement view; they may disagree a little, then agree on what it means for MMH.',
-  clinicroom: 'The Clinic Room: a teaching episode on eye care or dentistry built on today\'s clinical / hospital stories (or, if few, one condition or procedure linked to the news). Dr. Sarah explains the condition, the procedure step by step and where instruments are used (ophthalmic knives, sutures, micro forceps, trabeculotomy hook, endo files, diamond burs, composites); Minh asks plain questions and says what he hears from doctors. Other news: at most two sentences at the end.',
-  lawdesk: 'Law & Tender Desk: Thomas alone. For each legal item (law, decree, circular, tender rule, insurance price list): 1) what changed, 2) who is affected, 3) from when, 4) one practical step for MMH. Explain every legal term in plain English. If there are few legal items, explain one in depth and add the most relevant tender / hospital-procurement news.',
-  headlines: 'Morning Headlines: Andrew alone, broadcast style. 5–7 headlines across health, economy, policy and society — only those with a link to MMH — each 3–5 sentences ending with "for MMH, this means…" (vary the wording). Lead with the most important one.',
+  talk: 'MMH Talk: Emma and Daniel in a real conversation about the 2–3 stories that matter most for MMH, told properly (what happened, why, who wins and loses, what to watch), then a quick round of 2–3 shorter items. Emma asks, Daniel brings the hospital-procurement view; they may disagree a little. Mention MMH only where a story touches its products, customers or tenders directly — never as a ritual line after every story.',
+  clinicroom_old: 'The Clinic Room: a teaching episode on eye care or dentistry built on today\'s clinical / hospital stories (or, if few, one condition or procedure linked to the news). Dr. Sarah explains the condition, the procedure step by step and where instruments are used (ophthalmic knives, sutures, micro forceps, trabeculotomy hook, endo files, diamond burs, composites); Minh asks plain questions and says what he hears from doctors. Other news: at most two sentences at the end.',
+  lawdesk: 'Law & Tender Desk: Thomas alone. For each legal item (law, decree, circular, tender rule, insurance price list): 1) what changed, 2) who is affected, 3) from when, 4) what a company that sells medical devices to hospitals would check (only when it really applies). Explain every legal term in plain English. If there are few legal items, explain one in depth and add the most relevant tender / hospital-procurement news.',
+  headlines: 'Morning Headlines: Andrew alone, broadcast style. 5–7 headlines across health, economy, policy and society — only those with a link to MMH — each 3–5 sentences. Lead with the most important one.',
+  clinicroom: 'The Clinic Room (eye care): a teaching episode on ONE topic from the learning path. Dr. Sarah teaches, Minh asks. Go from structure to function to what goes wrong to how doctors find it and treat it, as far as today\'s topic needs. Each hard idea: one-sentence definition, one everyday image, why it matters in the clinic or operating room.',
+  dentalroom: 'The Dental Chair (dentistry): a teaching episode on ONE topic from the learning path. Dr. James teaches, Linh asks. Same method as a good lecture: structure, then what goes wrong, then diagnosis and treatment, as far as today\'s topic needs. Correct clinical names first, everyday names second.',
+  productlab: 'MANI Product Lab: ONE product line from the learning path. Hannah explains what it is, the technology in plain words, the specifications that matter, which step of which procedure it is used in, and how a rep can explain it to a doctor without overclaiming. Duc asks customer questions and tries his own pitch.',
+  discipline: 'Iron Discipline: Adam tells ONE true story from beginning to end like a short documentary: an opening scene, who the person was before, the hard moment, the daily discipline in concrete detail (times, habits, numbers that are in the material), the cost, the turning point, what it built, then the lesson and one small move the listener can make today.',
   english: 'English at Work (Saturday class): NOT a news show. Ms. Olivia teaches Minh using words, phrases and grammar from THIS WEEK\'s episodes (list given) plus one or two of this week\'s MMH stories as context: warm-up recap, 3 phrase drills, one role-play of a real MMH situation (calling a hospital, a distributor meeting, a tender email), quick quiz. Minh makes typical B1 mistakes; Olivia corrects gently. Mark 3–5 drill sentences for the listener with rep=true.',
   briefing: 'One male anchor. Clear, warm, steady. Lead story in depth, then 3–4 shorter stories with smooth links.',
   notes: 'One female host, calm and friendly, like a colleague summarising the morning for you. Short sections, each ends with one plain-English takeaway.',
@@ -190,31 +223,34 @@ export const LEARN = {
   spotlight: 'Word Spotlight: pick ONE useful word or phrase from today\'s stories; explain it simply and give two short example sentences from MMH work.',
   phrase: 'Phrase for Work: teach ONE sentence pattern useful in meetings, emails or presentations, inspired by today\'s news, with two examples.',
   repeat: 'Listen & Repeat: say "Say it with me." then three short sentences (max 10 words each) taken from today\'s stories; mark those three turns with rep=true.',
+  terms: 'Key Terms: near the end, the teacher goes back over THREE key terms from today — each with a plain meaning and one sentence a rep could say to a doctor — then "three things to remember" in one breath each.',
+  story: 'Say It With Me: just before the goodbye, say "Say it with me." then TWO short lines (max 10 words) that carry the lesson; mark those two turns with rep=true.',
   quiz: 'Quick Quiz: ask the listener two short questions about stories in this episode, give a beat ("Think about it…"), then answer each.',
   tech: 'Tech Talk English: pick TWO AI / tech terms heard today (e.g. "context window", "open-weight", "agent", "rolled out", "benchmark"); explain each in plain words and give one example sentence an MMH colleague could say at work.'
 };
-export const learnFor = (dateStr, show) => { if (show === 'english') return 'class'; if (show === 'lawdesk') return 'legal'; if (show === 'aipulse') return 'tech'; const k = ['spotlight', 'phrase', 'repeat', 'quiz']; return k[Math.floor(new Date(dateStr + 'T00:00:00Z') / 864e5) % k.length]; };
+export const learnFor = (dateStr, show) => { if (show === 'english') return 'class'; if (SHOWS[show]?.kind === 'know') return 'terms'; if (SHOWS[show]?.kind === 'story') return 'story'; if (show === 'lawdesk') return 'legal'; if (show === 'aipulse') return 'tech'; const k = ['spotlight', 'phrase', 'repeat', 'quiz']; return k[Math.floor(new Date(dateStr + 'T00:00:00Z') / 864e5) % k.length]; };
 
-/* Chọn series: theo lịch tuần (SCHEDULE); nội dung đặc biệt được đổi chỗ — nhiều văn bản luật ⇒ Law & Tender Desk, nhiều tin nhãn / nha khoa ⇒ The Clinic Room —
-   miễn series đó chưa phát trong 2 ngày gần nhất và không trùng hôm qua. T7 (English at Work) và CN (Week in Review) không đổi. */
+/* Chọn chương trình (06/12/2026): theo lịch tuần, KHÔNG còn đổi chỗ vì "nhiều tin luật / nhãn khoa" (trước đây làm Law & Tender Desk + The Clinic Room chiếm gần hết tuần).
+   Chỉ đổi khi thiếu tư liệu: Law & Tender Desk cần ≥ 2 văn bản / tin thầu chưa lên sóng, AI Pulse cần ≥ 3 tin AI chưa lên sóng ⇒ thiếu thì MMH Talk (hoặc The Clinic Room nếu MMH Talk vừa phát hôm qua). */
 export function pickShow(dateStr, picked, history = []) {
-  const day = new Date(dateStr + 'T00:00:00Z').getUTCDay(), base = SCHEDULE[day];
-  if (day === 0 || day === 6) return base;
-  const xs = Object.values(picked.sections || {}).flat();
-  const has = t => xs.filter(x => (x.tags || []).includes(t)).length;
-  const legal = (picked.docs || []).length + has('policy') + has('tender');
-  const clinicN = has('eye') + has('dental');
-  const recent = history.slice(0, 2).map(h => h.show), yday = history[0]?.show;
-  const free = id => !recent.includes(id);
-  if (base === 'aipulse') return (picked.aiPod || []).length >= 3 ? 'aipulse' : 'talk';   // T5: đủ tin AI mới (chưa lên sóng) ⇒ AI Pulse, không thì MMH Talk
-  if (base !== 'lawdesk' && legal >= 4 && free('lawdesk')) return 'lawdesk';
-  if (base !== 'clinicroom' && clinicN >= 4 && free('clinicroom')) return 'clinicroom';
-  if (base === yday) return ROTATION.find(id => id !== yday && free(id)) || base;
+  const day = new Date(dateStr + 'T00:00:00Z').getUTCDay();
+  let base = SCHEDULE[day];
+  if (base === 'sat') base = isoWeek(dateStr) % 2 ? 'discipline' : 'english';
+  const yday = history[0]?.show;
+  const newsBackup = () => (yday === 'talk' ? 'clinicroom' : 'talk');
+  if (base === 'aipulse') return (picked.aiPod || []).length >= 3 ? 'aipulse' : newsBackup();
+  if (base === 'lawdesk') {
+    const fresh = x => !picked.AIR?.is?.(x);
+    const xs = Object.values(picked.sections || {}).flat();
+    const legal = (picked.docs || []).filter(fresh).length + xs.filter(x => fresh(x) && (x.tags || []).some(t => t === 'tender' || t === 'policy')).length;
+    return legal >= 2 ? 'lawdesk' : newsBackup();
+  }
   return base;
 }
 /** Chủ nhật = Week in Review; ngày khác xoay vòng theo số ngày, không trùng hôm trước. */
 export function showFor(dateStr) {
-  return SCHEDULE[new Date(dateStr + 'T00:00:00Z').getUTCDay()];   // dự phòng khi không có dữ liệu tin
+  const b = SCHEDULE[new Date(dateStr + 'T00:00:00Z').getUTCDay()];
+  return b === 'sat' ? (isoWeek(dateStr) % 2 ? 'discipline' : 'english') : b;   // dự phòng khi không có dữ liệu tin
 }
 
 // Thuật ngữ Anh – Việt hay gặp trong tin (dùng cho mục "Học từ vựng" khi chưa có AI).

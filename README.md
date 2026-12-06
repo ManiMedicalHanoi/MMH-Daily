@@ -1,4 +1,7 @@
 # MMH Daily Podcast
+## Một số / ngày, 7–8 phút, toàn tiếng Anh (06/12/2026)
+- CN MANI Product Lab · T2 MMH Talk · T3 The Clinic Room (nhãn khoa) · T4 Law & Tender Desk · T5 The Dental Chair (nha khoa) · T6 AI Pulse · T7 Iron Discipline / English at Work (xen kẽ tuần).
+- Claude Haiku 5.5 viết từ tư liệu thật (bài gốc, Wikipedia, bài giảng đã kiểm, gói sản phẩm `context/kb`), bài kiến thức theo lộ trình `data/acad/syllabus.json`. Chi tiết: CLAUDE.md ▸ E, PODCAST.md.
 
 ## Iron Discipline — Kỷ luật thép (29/11/2026)
 - Podcast self-help ngắn (3–5 phút): câu chuyện có thật về kỷ luật thép của doanh nhân, vĩ nhân (Kazuo Inamori, Sam Walton, Benjamin Franklin, Soichiro Honda…); người kể **Adam** (ElevenLabs "Adam – Dominant, Firm").

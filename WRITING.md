@@ -16,16 +16,12 @@ Thứ tự ưu tiên:
 5. **Thị trường**: Nhật Bản – Việt Nam, tỷ giá yên / USD, thuế nhập khẩu, y tế tư nhân, đầu tư bệnh viện, đầu tư công cho y tế.
 6. Bệnh viện lớn: đổi lãnh đạo, kỹ thuật mới, đầu tư (khách hàng / đầu mối thầu).
 
-### Luôn gắn với MMH (người dùng chốt 23/11/2026 — luật cứng)
-- MMH Daily Podcast là podcast **của MMH**: mọi tin được tổng hợp và mọi tin vào podcast phải có đường nối tới việc kinh doanh của MMH
-  (nhóm sản phẩm, khách hàng bệnh viện / phòng khám, bước thầu, nhà phân phối, giá vốn, giá bán).
-- Tin y tế, pháp luật, kinh tế, vĩ mô đều được — miễn nói rõ **chuỗi ảnh hưởng**: "Yên giảm ⇒ giá vốn hàng MANI nhập từ Nhật giảm ⇒ dư địa giá thầu tốt hơn";
-  "Luật Đấu thầu sửa ⇒ bệnh viện tự mua sắm ⇒ sales làm việc trực tiếp với khoa phòng nhiều hơn".
-- Tin **không nối được** tới MMH (tai nạn, hình sự, giải trí, thể thao, chính trị nước ngoài không tác động kinh tế, tin địa phương không liên quan y tế / kinh doanh) ⇒ **bỏ, không tổng hợp**.
-- Máy chấm `rel` 0–3 cho từng tin (3 trực tiếp · 2 hệ thống y tế · 1 gián tiếp có chuỗi ảnh hưởng · 0 không liên quan ⇒ bỏ). `why_vi` = 1 câu ảnh hưởng tới MMH, BẮT BUỘC khi rel ≥ 1 — chỉ dùng làm ý cho podcast, KHÔNG hiện trên trang (người dùng bỏ 23/11/2026).
-- Trong PODCAST, mỗi tin kết bằng một câu "chuyện này liên quan gì tới MMH" — cụ thể, sinh động. Trước khi tạo giọng, kịch bản được soát lại (`reviewScript`) theo luật này.
-- **Ngoại lệ: mục AI & Công nghệ / series AI Pulse** (24/11/2026, người dùng yêu cầu): tin AI quốc tế KHÔNG bị bỏ theo `rel`, không ép câu "liên quan MMH" vào từng tin.
-  Chỉ có **góc MMH tuỳ chọn** cuối chương trình (60–120 từ, 2–3 ý ứng dụng thực tế), luân phiên — số trước có thì số này chỉ đưa khi ý thật sự mạnh (xem PODCAST.md ▸ 8).
+### Liên hệ MMH — chỉ khi THẬT (06/12/2026, người dùng: "đang gượng ép gắn MMH, không tự nhiên, không sâu" — thay luật cứng 23/11/2026)
+- Số báo (trang đọc) vẫn chỉ giữ tin có liên quan tới MMH: máy chấm `rel` 0–3 (3 trực tiếp · 2 hệ thống y tế · 1 gián tiếp có chuỗi ảnh hưởng · 0 bỏ). `why_vi` = 1 câu ảnh hưởng, chỉ làm ý tham khảo.
+- PODCAST: kể tin cho HAY và ĐÚNG trước đã. Nhắc MMH tối đa 1–2 lần cả số, chỉ ở tin chạm thẳng sản phẩm / khách hàng / bước thầu của MMH, bằng 1 câu cụ thể có trong tư liệu.
+  KHÔNG thêm câu "chuyện này liên quan gì tới MMH" sau mỗi tin; KHÔNG suy diễn kiểu "có mổ là có dùng dao của ta"; KHÔNG kể chuyện về MMH (gói thầu, khách, NPP, đơn hàng, bác sĩ hỏi gì) không có trong tư liệu.
+- Bài kiến thức: sản phẩm chỉ nhắc đúng bước thủ thuật dùng nó, 1–2 câu, không quảng cáo. Câu chuyện self-help: không nhắc MMH (trừ 1 câu "việc của bạn hôm nay" có thể là việc văn phòng / sales).
+- Mục AI & Công nghệ / AI Pulse: góc MMH tuỳ chọn cuối chương trình (PODCAST.md ▸ 7).
 
 ## 2. Giọng nói — như hai đồng nghiệp nói chuyện, không như máy đọc tin
 - Câu ngắn. Rút gọn (it's, we're, that's). Mỗi lượt 1–3 câu; thỉnh thoảng một lượt chỉ 1–3 từ ("Wait, really?", "Huh.", "Fair.").
@@ -36,7 +32,8 @@ Thứ tự ưu tiên:
 - Chuyển tin bằng nối ý, không bằng câu khuôn ("Speaking of prices…", "Which brings us to…").
 - Tin buồn (tử vong, tai nạn): giọng trầm, không đùa.
 - Mở đầu mỗi số **khác** các số gần đây (xem `recentShows`). Không mở bằng "Welcome to…" lặp lại; có thể mở bằng chính tin hay nhất.
-- Kết: 1 câu "điều đáng nhớ hôm nay" + chào ngắn.
+- Kết: 1 câu đáng nhớ (không phải câu khuôn) + chào ngắn.
+- Ít câu đệm: "Huh.", "Fair.", "Right." tối đa vài lần cả số — người dẫn phản ứng bằng NỘI DUNG (hỏi tiếp, nói lại theo ý mình, phản biện), không bằng tiếng đệm.
 
 **Cấm** (máy soát `apply.mjs` sẽ từ chối): delve, landscape, navigate/navigating, tapestry, testament, pivotal, robust, seamless, game-changer,
 "it's worth noting", "it is important to note", "in today's fast-paced", "let's dive in", "dive into", "buckle up", "stay tuned", "unpack",
@@ -46,19 +43,19 @@ Ví dụ — **không nên**:
 > A: On the policy front. The Ministry of Health has issued a draft decree on medical equipment management. It aims to improve transparency.
 > B: That's a significant development that underscores the importance of regulatory compliance.
 
-**Nên**:
-> A: Okay, this one's going to land on somebody's desk at MMH.
-> B: The device rules?
-> A: Yeah. The Health Ministry wants hospitals to publish what they pay for equipment. Not just the winning bid, the actual price.
-> B: Huh. So everyone sees everyone's prices.
-> A: Pretty much. Which changes how you price a tender, right? You can't quote high in one province and low in the next.
-> B: Fair. Who's affected first?
-> A: Big public hospitals. So, our eye knives in the central hospitals, for a start.
+**Nên** (ví dụ CÁCH NÓI, không phải tin thật — kể bằng lời mình, hỏi điều người nghe đang nghĩ, không câu khuôn "liên quan MMH"):
+> A: Here's a rule that sounds dull but isn't.
+> B: Go on.
+> A: Hospitals will have to publish what they actually pay for equipment. Not the bid. The final price.
+> B: So anyone can compare one province with the next.
+> A: Exactly. And a supplier who quotes high in Hanoi and low in Hue gets noticed.
+> B: Who checks it?
+> A: The draft says the provincial health department. It's still a draft, though. Comments close at the end of the month.
 
 ## 3. Phụ đề Việt (`vi`)
 Dịch **ý**, tự nhiên như người Việt nói, không dịch từng chữ. Giữ tên sản phẩm (JIZAI, MVR, phaco), tên người dẫn.
 "Huh." ⇒ "Ồ."; "Fair." ⇒ "Cũng phải."; "Wait, really?" ⇒ "Khoan, thật à?".
 
 ## 4. Đúng sự thật
-Chỉ dùng thông tin có trong brief (tin) / facts (nội bộ). Không bịa số, tên, trích dẫn, ngày. Ý kiến / nhận định phải nói rõ là nhận định ("My guess is…").
+Chỉ dùng thông tin có trong tư liệu gửi kèm (tin + bài gốc, Wikipedia, gói sản phẩm, bài giảng đã kiểm) / facts (nội bộ). Kiến thức phổ thông của ngành (giải phẫu cơ bản, định nghĩa) được dùng, nhưng con số, tên nghiên cứu, thông số sản phẩm, năm, câu nói của người thật PHẢI có trong tư liệu. Không bịa số, tên, trích dẫn, ngày. Ý kiến / nhận định phải nói rõ là nhận định ("My guess is…").
 Bản tin nội bộ: dùng tên như trong facts; không nhắc số điện thoại, email; khách hàng chỉ nêu tên cơ sở + tỉnh.

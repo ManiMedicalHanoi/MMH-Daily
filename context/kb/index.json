@@ -1,0 +1,57 @@
+{
+ "note": "Tư liệu sản phẩm MANI cho bài MANI Product Lab — trích từ trang wiki CÔNG KHAI của MMH Library (catalogue, IFU, technical sheet). Không giá, không tài liệu mật. Cập nhật: chép lại từ mmh-library/wiki (nguon/*.json, src/content/products/*.mdx).",
+ "updated": "2026-12-06",
+ "slugs": {
+  "mani-02-dao-nhan-khoa": [
+   "dao-nhan-khoa.json"
+  ],
+  "mani-03-dao-theo-buoc-mo": [
+   "dao-nhan-khoa.json"
+  ],
+  "mani-04-chi-nhan-khoa": [
+   "chi-nhan-khoa.json"
+  ],
+  "mani-05-kim-vi-phau-moc": [
+   "kim-vi-phau.md",
+   "moc-mo-vung-be.md",
+   "vi-phau-nhan-khoa.json"
+  ],
+  "mani-07-on-tap-nhan": [
+   "dao-nhan-khoa.json",
+   "chi-nhan-khoa.json",
+   "kim-vi-phau.md",
+   "moc-mo-vung-be.md"
+  ],
+  "mani-08-tram-tay": [
+   "tram-tay.md"
+  ],
+  "mani-09-jizai": [
+   "jizai.md"
+  ],
+  "mani-10-dia-burs": [
+   "mui-khoan-kim-cuong.json"
+  ],
+  "mani-14-on-tap-nha": [
+   "tram-tay.md",
+   "jizai.md",
+   "mui-khoan-kim-cuong.json",
+   "chi-khau-nha-khoa.md"
+  ],
+  "mani-15-eyeless": [
+   "eyeless.json"
+  ],
+  "mani-16-manipler": [
+   "manipler.md"
+  ],
+  "mani-17-khach-hang": [
+   "../MMH.md"
+  ],
+  "mani-19-on-tap": [
+   "jizai.md",
+   "manipler.md",
+   "kim-vi-phau.md",
+   "moc-mo-vung-be.md",
+   "../MMH.md"
+  ]
+ }
+}
