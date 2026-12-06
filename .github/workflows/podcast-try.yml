@@ -37,6 +37,9 @@ jobs:
             echo "::endgroup::"
           done
           ls -la out
+      - name: Kịch bản (đọc trong log)
+        if: always()
+        run: for f in out/*.txt; do echo "::group::$f"; cat "$f"; echo "::endgroup::"; done
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: podcast-try, path: out/, retention-days: 14, if-no-files-found: warn }

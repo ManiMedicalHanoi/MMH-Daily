@@ -388,6 +388,7 @@ with the English technical term in brackets the first time (e.g. "cửa sổ ng�
     console.log(`Bài gốc đọc được: ${FULL.size}/${top.length} tin`);
   }
   const pick = sec => (picked.sections[sec] || []).filter(fresh).slice(0, sec === 'health' ? 8 : 4).map(x => ({ id: x.id, tags: x.tags, source: x.src, headline: x.h_en || x.t, summary: x.s_en || x.sum, mmh_relevance: x.rel, mmh_note: x.why || '', full_text: FULL.get(x.id) || undefined }));
+  const docList = () => (picked.docs || []).filter(fresh).slice(0, 8).map(x => ({ id: x.id, docs: x.docs, source: x.src, headline: x.h_en || x.t, summary: x.s_en || x.sum, full_text: FULL.get(x.id) || undefined }));
   const KIND_AI = { yt: 'YouTube video', lab: 'official lab blog / video', voice: 'written or said by the person themselves', people: 'press report of what a leader said or posted', salesmkt: 'AI in sales & marketing', tech: 'tech press', talk: 'long interview / podcast' };
   const aiList = (picked.aiPod || []).map(x => ({ id: x.id, tags: x.tags, source: x.src, kind: KIND_AI[x.fk] || x.fk || '', date: x.d.slice(0, 10), views: x.views || undefined,
     headline: x.h_en || x.t, summary: x.s_en || x.sum, mmh_use: x.why || '' }));
@@ -455,7 +456,8 @@ ${COMMON}`;
    ${CAST}
    ${MEM.text}${ed.podcast.show === 'english' ? `\n   THIS WEEK'S LANGUAGE (build the class on these): ${WEEK.join(', ') || 'choose useful work English from today\'s stories'}` : ''}
 ${COMMON}`;
-  const out = await askJson({ system: SYSTEM, effort: 'high', maxTokens: 64000,
+  // effort 'high' trên Haiku dùng tới ~60k token chỉ để suy nghĩ ⇒ bị cắt (chạy thử 06/12/2026); 'medium' + trần 100k là đủ
+  const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 100000,
     schema: J.obj({ note: J.obj({ en: J.str, vi: J.str }), health: J.obj({ en: J.str, vi: J.str }), vocab: J.arr(J.obj({ en: J.str, vi: J.str, ex: J.str })),
       podcast: J.obj({ title: J.str, desc: J.str, recap: J.arr(J.obj({ topic: J.str, gist: J.str })), covered: J.arr(J.str), mmh: { type: 'boolean' },
         plan: J.obj({ opener: { type: 'string', enum: DEV.length ? DEV : OPENERS }, angle: J.str, beats: J.arr(J.str) }),
@@ -472,7 +474,7 @@ ${picked.deep && KIND === 'news' && !AI_SHOW ? `DEEP DIVE — "${picked.deep.en}
    deep: ${JSON.stringify(picked.deep.items.map(x => ({ id: x.id, kind: x.kind, source: x.src, date: x.d.slice(0, 10), headline: x.h_en || x.t, summary: x.s_en || x.sum || '' })))}
 ` : ''}${AI_SHOW ? `AI stories for the podcast — ai: ${JSON.stringify(aiList)}
 Health stories (for items 1–2 ONLY, not the podcast): ${JSON.stringify(pick('health').slice(0, 6).map(x => ({ ...x, full_text: undefined })))}` : KIND === 'news' ? `Stories — health: ${JSON.stringify(pick('health'))}
-economy: ${JSON.stringify(pick('economy'))}
+${(picked.docs || []).filter(fresh).length ? `documents (new laws, decrees, circulars): ${JSON.stringify(docList())}\n` : ''}economy: ${JSON.stringify(pick('economy'))}
 politics: ${JSON.stringify(pick('politics'))}
 society: ${JSON.stringify(pick('society'))}` : `Today's news (for items 1–2 ONLY, NOT the podcast): ${JSON.stringify(pick('health').slice(0, 8).map(x => ({ id: x.id, headline: x.headline, summary: x.summary })))}`}` });
   ed.note = out.note; ed.healthDesk.analysis = out.health; ed.vocab = out.vocab;
@@ -493,7 +495,7 @@ society: ${JSON.stringify(pick('society'))}` : `Today's news (for items 1–2 ON
   ed._progress = () => { if (KIND === 'know') { (PROG.know[EP.series] ||= []).push(EP.slug); G.saveProgress(PROG); } else if (KIND === 'story') { (PROG.people ||= []).push(EP.name); G.saveProgress(PROG); } };
   const { PROVIDER, usedModel } = await import('./ai.mjs');
   ed.writer = PROVIDER || 'claude'; ed.model = usedModel();
-  ed._material = MAT || ['health', 'economy', 'politics', 'society'].flatMap(pick).map(x => `- ${x.headline}: ${x.summary}${x.full_text ? '\n  ORIGINAL ARTICLE: ' + x.full_text : ''}`).join('\n') + (AI_SHOW ? '\n' + aiList.map(x => `- ${x.headline} (${x.source}): ${x.summary}`).join('\n') : '');
+  ed._material = MAT || [...['health', 'economy', 'politics', 'society'].flatMap(pick), ...(KIND === 'news' && !AI_SHOW ? docList() : [])].map(x => `- ${x.headline}: ${x.summary}${x.full_text ? '\n  ORIGINAL ARTICLE: ' + x.full_text : ''}`).join('\n') + (AI_SHOW ? '\n' + aiList.map(x => `- ${x.headline} (${x.source}): ${x.summary}`).join('\n') : '');
   try { await reviewScript(ed, SYSTEM); } catch (e) { console.log('Bỏ qua soát kịch bản: ' + e.message); }
   try { await coachWrite(ed, all, SYSTEM); } catch (e) { console.log('Bỏ qua soạn sẵn bài luyện / tóm tắt: ' + e.message); }
   try { await studyWrite(ed, SYSTEM, AV.vocab); } catch (e) { console.log('Bỏ qua bài học từ podcast: ' + e.message); }
