@@ -31,7 +31,7 @@ Phiên do app mở có khối `<routine-fire-payload>` chứa JSON `{kind, sourc
 4. `node tools/apply.mjs <ngày> /tmp/out.json` (báo lỗi ⇒ sửa rồi chạy lại) ⇒ `git add data && git commit -m "Số báo <ngày> — Claude viết" && git push origin HEAD:main`.
 5. Đẩy lên main ⇒ workflow tự tạo giọng + đăng trang (≈ 5 phút). Báo người dùng: chương trình, số tin, độ dài, link trang.
 
-## B. MMH REPORT — bản tin nội bộ sáng thứ Hai (người dùng yêu cầu lại 24/11/2026; lịch hẹn thứ Hai mở phiên này)
+## B. MMH REPORT — bản tin nội bộ sáng thứ Hai (24/11/2026) — TẠM DỪNG từ 06/12/2026 (người dùng: mỗi ngày MỘT bài): đã tắt lịch hẹn phiên Claude thứ Hai + lịch dự phòng trong workflow; chỉ làm khi người dùng yêu cầu
 Chỉ nhóm VIỆT NAM (Sales Dental · Surgical · Eyeless, Marketing, Back office) — không đưa nhóm Thái. Mỗi tập 1 người dẫn khác (`tools/shows.mjs ▸ REPORT.anchors`, xoay theo số tập),
 kiểu MC thời sự giàu năng lượng; series nối tiếp (số tập, đối chiếu kế hoạch tuần trước). Cách viết: **REPORT.md** (đọc trước khi viết).
 Cần mạng tới `script.google.com` (môi trường Claude Code này gọi được) + kho có `data/inbox.pub.json`. Phiên Claude KHÔNG có khoá — chỉ khoá bản tin bằng khoá công khai.

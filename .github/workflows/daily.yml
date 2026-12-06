@@ -8,7 +8,7 @@ name: MMH Daily
 on:
   schedule:
     - cron: '45 22 * * *'
-    - cron: '0 3 * * 1'
+    # 06/12/2026 (người dùng: mỗi ngày MỘT bài): bỏ lịch dự phòng MMH Report 10:00 thứ Hai ('0 3 * * 1'); chỉ còn chạy tay kind = weekly
   push:
     branches: [main]
     paths: ['data/editions/**', 'data/inbox/**', 'data/requests/**', 'data/grit/**', 'data/acad/**']   # phiên Claude Code vừa viết số báo / bản tin nội bộ (đã khoá) / bài Iron Discipline / Giảng đường ⇒ tạo giọng + đăng trang
