@@ -1,0 +1,42 @@
+# Podcast — chạy thử kịch bản (06/12/2026). Viết kịch bản THẬT bằng Claude Haiku (tải bài gốc, Wikipedia như lượt sáng) nhưng:
+#  • KHÔNG tạo giọng (không tốn ElevenLabs) · KHÔNG ghi data/, không commit, không đăng trang (DAILY_DRY=1).
+#  • Kết quả: artifact "podcast-try" (mỗi chương trình 1 file .txt dễ đọc + .json). Chi phí Claude ≈ 0,05 USD / chương trình.
+# Tự chạy khi push nhánh claude/** hoặc ccr-** có sửa tools/ hoặc PODCAST.md / WRITING.md; chạy tay: Actions ▸ Podcast — chạy thử ▸ Run workflow.
+name: Podcast — chạy thử
+on:
+  push:
+    branches: ['claude/**', 'ccr-**']
+    paths: ['tools/edition.mjs', 'tools/ground.mjs', 'tools/shows.mjs', 'tools/ai.mjs', 'PODCAST.md', 'WRITING.md', 'context/**', '.github/workflows/podcast-try.yml']
+  workflow_dispatch:
+    inputs:
+      shows: { description: 'Các chương trình (cách nhau dấu cách)', required: false, default: 'clinicroom dentalroom productlab discipline talk lawdesk' }
+permissions: { contents: read }
+concurrency: { group: podcast-try-${{ github.ref }}, cancel-in-progress: true }
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Kho tin gần nhất (đệm của lượt sáng, chỉ đọc)
+        uses: actions/cache/restore@v4
+        with: { path: data/pool.json, key: 'pool-try-none', restore-keys: 'pool-' }
+      - name: Gom tin (khi chưa có đệm)
+        run: '[ -f data/pool.json ] || node tools/collect.mjs'
+      - name: Cài thư viện Claude
+        run: npm i --no-save --no-audit --no-fund @anthropic-ai/sdk >/dev/null
+      - name: Viết thử kịch bản
+        env: { ANTHROPIC_API_KEY: '${{ secrets.ANTHROPIC_API_KEY }}', DAILY_DRY: '1', DAILY_OUT: 'out' }
+        run: |
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Chưa có secret ANTHROPIC_API_KEY"; exit 1; }
+          for S in ${{ inputs.shows || 'clinicroom dentalroom productlab discipline talk lawdesk' }}; do
+            echo "::group::$S"
+            DAILY_SHOW=$S node tools/edition.mjs 2>&1 | grep -vE '^\s*$' | grep -E "Claude|Bài|Câu chuyện|Soát|CHẠY THỬ|lỗi|Thiếu|Tin|Chuyên đề|Error" || true
+            echo "::endgroup::"
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: podcast-try, path: out/, retention-days: 14, if-no-files-found: warn }

@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DAY, vnDay, iso } from './lib.mjs';
-import { SHOWS, showFor, pickShow, HOW, LEARN, learnFor, GLOSSARY } from './shows.mjs';
+import { SHOWS, showFor, pickShow, HOW, LEARN, learnFor, GLOSSARY, kindOf } from './shows.mjs';
 import { translateStories, translate } from './translate.mjs';
 import { airedCheck, inferCovered, recordAired, loadAired, AIRED_F, seenCheck, recordSeen, clusterSame } from './aired.mjs';
 
@@ -134,6 +134,24 @@ function dateEn(ds) {
   return `${d.toLocaleDateString('en-US', { weekday: 'long', timeZone: 'UTC' })}, ${d.toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' })} ${ordinal(d.getUTCDate())}`;
 }
 function seedRand(seed) { let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507), h ^= h >>> 13, (h >>> 0) / 4294967296)); }
+
+/* 06/12/2026: kiểu mở đầu (mỗi số một kiểu, khác 4 số gần nhất — data/history.json ▸ dev) + cách trình bày bài kiến thức (theo lộ trình) */
+const OPENERS = ['scene', 'question', 'surprising-number', 'common-myth', 'moment-in-the-clinic', 'then-and-now', 'listener-problem', 'mini-story'];
+const FORMAT_EN = {
+  'Bài giảng': 'Lecture: the teacher leads, the learner jumps in where it gets hard.',
+  'Ca lâm sàng': 'Case: start from one imagined patient (say clearly it is an example), follow symptoms → examination → diagnosis → treatment, explaining each step.',
+  'Từng bước thủ thuật': 'Step by step: stand "next to the operating table / dental chair" and go through the procedure in order — why each step, what goes wrong if it is skipped, which instrument is used.',
+  'Phân biệt': 'Tell them apart: put 2–3 things that are easy to confuse side by side, compare them point by point, end with a memory trick.',
+  'Hỏi nhanh – đáp gọn': 'Rapid Q&A: the learner fires 10–14 short questions (one or two are trick questions), the teacher answers briefly and clearly.',
+  'Giải mã thuật ngữ': 'Decoding the terms: go through the key terms of the topic — official name, Latin / Greek roots, everyday name, right and wrong use.',
+  'Có gì mới': 'What\'s new: one newer technique or material — what it is, how it differs from the old way, benefits and limits, in plain words.',
+  'Thị trường & thực tế lâm sàng': 'Market and real life: the topic seen from three sides — what doctors need and do, the rules (procedure lists, insurance), and what the products offer; only facts from the material.',
+  'Ôn tập': 'Review: connect the episodes of this module into one map, with two or three short case puzzles for the listener.',
+};
+function setShow(ed, id) {
+  const sh = SHOWS[id];
+  Object.assign(ed.podcast, { show: id, name: sh.name, hosts: sh.hosts, color: sh.color, rate: sh.rate || '-5%', learn: learnFor(ed.date, id) });
+}
 
 // ── viết bằng mẫu (miễn phí, không cần AI): tin tiếng Anh + tin tiếng Việt đã dịch máy ──
 const words = s => new Set(String(s || '').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(w => w.length > 3));
@@ -279,23 +297,23 @@ function templateWrite(ed, picked) {
 // ── viết bằng Claude (gói Tiết kiệm: Haiku 5.5) — 2 lượt: tin song ngữ; podcast + phụ đề Việt + phân tích ──
 async function claudeWrite(ed, picked) {
   const { askJson, S: J } = await import('./ai.mjs');
-  const show = SHOWS[ed.podcast.show];
+  const show0 = SHOWS[ed.podcast.show];
   const deskX = Object.values(picked.desk).flat().map(id => picked.cand.find(y => y.id === id)).filter(Boolean);
-  const AI_SHOW = !!show.ai;
+  const AI_SHOW = !!show0.ai;
   const all = [...new Map(Object.values(picked.sections).flat().concat(picked.docs, deskX, AI_SHOW ? picked.aiPod || [] : []).map(x => [x.id, x])).values()];
   const list = all.map(x => ({ id: x.id, sec: x.sec, tags: x.tags, lang: x.lang, source: x.src, date: x.d.slice(0, 10), title: x.t, summary: (x.sum || '').slice(0, 450) }));
   const prev = (readJson(path.join(ROOT, 'data', 'index.json'), { editions: [] }).editions || []).slice(0, 5).map(e => `${e.date}: ${e.show} — ${e.lead}`);
   const AV = historyAvoid(readJson(HIST_F, []));
-  const MEM = memRecall(picked, ed.podcast.show, ed.date);
+  const MEM = kindOf(ed.podcast.show) === 'news' ? memRecall(picked, ed.podcast.show, ed.date) : { used: [], text: '' };
   const WEEK = [...new Set(readJson(HIST_F, []).filter(h => h.date !== ed.date).slice(0, 6).flatMap(h => [...(h.vocab || []), ...(h.phr || [])]))].slice(0, 40);
   if (MEM.used.length) console.log('Sổ ghi nhớ: gợi ý nhắc lại ' + MEM.used.map(m => m.date + ' ' + m.topic).join(' · '));
-  const SYSTEM = `You are the editor of MMH Daily Podcast, a morning news podcast for staff of MANI Medical Hanoi (MMH) who are learning English (level B1). Follow these house guides exactly
+  const SYSTEM = `You are the editor and script writer of MMH Daily Podcast, ONE 7–8 minute English episode a day (news, teaching episodes on eye care / dentistry / MANI products, or a true story about discipline) for staff of MANI Medical Hanoi (MMH) who are learning English (level B1). Follow these house guides exactly
 (they are in Vietnamese; write stories and scripts in English with Vietnamese where asked):\n\n${fs.readFileSync(path.join(ROOT, 'context', 'MMH.md'), 'utf8')}\n\n${fs.readFileSync(path.join(ROOT, 'WRITING.md'), 'utf8')}\n\n${fs.readFileSync(path.join(ROOT, 'PODCAST.md'), 'utf8')}`;
   const GL = glossaryFor(all);   // chỉ thuật ngữ xuất hiện trong tin hôm nay (tiết kiệm token)
   if (GL.n) console.log(`Thuật ngữ MMH gửi kèm: ${GL.n}`);
   // 1. tin song ngữ
   const st = await askJson({ system: SYSTEM, effort: 'low', schema: J.obj({ stories: J.arr(J.obj({ id: J.str, rel: { type: 'integer', enum: [0, 1, 2, 3] }, h_en: J.str, h_vi: J.str, dek_en: J.str, s_vi: J.str, s_en: J.str, why_vi: J.str })) }),
-    user: `For EVERY story below first rate rel = how much it matters to MMH's business (WRITING.md ▸ "Luôn gắn với MMH"):
+    user: `For EVERY story below first rate rel = how much it matters to MMH's business (WRITING.md ▸ 1):
 3 = direct (ophthalmic / dental / surgical products, medical-device tenders and procurement, distributors, MMH's hospital and clinic customers, competitors);
 2 = health system (hospitals, health insurance, health policy, medical devices / pharma regulation, medical societies, health investment);
 1 = indirect but real (exchange rate yen / USD, import duties and customs, public investment and hospital budgets, laws on bidding, tax, business, labour;
@@ -324,125 +342,194 @@ with the English technical term in brackets the first time (e.g. "cửa sổ ng�
   }
 
   // 2. podcast + phụ đề + lời biên tập + phân tích y tế + từ vựng
-  // Không đọc lại tin đã lên sóng ở bất kỳ series nào (data/aired.json, 30 ngày). Week in Review (CN) là số nhìn lại tuần nên được phép.
+  // 06/12/2026: 3 loại bài (tin · kiến thức · câu chuyện self-help), MỘT số / ngày, 7–8 phút; Haiku viết từ TƯ LIỆU THẬT (bài gốc, Wikipedia, gói sản phẩm, bài giảng đã kiểm).
+  const G = await import('./ground.mjs');
+  let KIND = kindOf(ed.podcast.show);
+  const PROG = G.loadProgress();
+  let EP = null, MAT = '', REFS = [];
+  if (KIND === 'know') {
+    EP = G.nextKnow(SHOWS[ed.podcast.show].track, PROG);
+    if (!EP) { console.log('Hết bài kiến thức có tư liệu ⇒ MMH Talk'); setShow(ed, 'talk'); KIND = 'news'; }
+  }
+  if (KIND === 'know') {
+    const prep = await askJson({ system: 'You prepare research for an English-language teaching podcast on ophthalmology, dentistry and MANI medical products. Reply in JSON only.', effort: 'low', maxTokens: 4000,
+      schema: J.obj({ title_en: J.str, wiki: J.arr(J.str) }),
+      user: `Episode topic (Vietnamese): "${EP.t}" — module "${EP.module}". Give title_en = a short, natural English episode title (max 9 words), and wiki = 3 English Wikipedia search queries (article-style titles, most useful first) that cover the medical background of this topic${EP.series === 'mani' ? ' (generic device / technique names only, e.g. "Endodontic files", "Surgical suture" — never brand names)' : ''}.` });
+    EP.title_en = prep.title_en;
+    const src = G.acadSource(EP.slug), kb = G.kbFor(EP.slug), wk = await G.wiki(prep.wiki, { per: 6500, n: EP.series === 'mani' ? 2 : 3 });
+    REFS = wk.map(w => ({ t: 'Wikipedia: ' + w.title, u: w.url }));
+    if (src) MAT += `\nCHECKED LECTURE in Vietnamese on this exact topic (most reliable — follow its facts and order, but write a NEW English episode, do not translate line by line):\nTitle: ${src.title}\nKey points: ${(src.key || []).join(' | ')}\nTerms: ${src.terms.join('; ')}\n${src.text}\n`;
+    for (const k of kb) MAT += `\nMANI PRODUCT DOCUMENT (${k.f}; public catalogue / IFU / technical sheet facts in Vietnamese — the ONLY allowed source for product specifications):\n${k.text.slice(0, 30000)}\n`;
+    for (const w of wk) MAT += `\nWIKIPEDIA — ${w.title}:\n${w.text}\n`;
+    const DEEPMAP = { nhan: [['glôcôm|glocom', 'glaucoma'], ['thủy tinh thể|phaco|đục', 'cataract'], ['võng mạc|dịch kính', 'retina']], nha: [['tủy|trâm|ống tủy', 'endo'], ['composite|phục hồi|dán|veneer|mão|men', 'resto']] };
+    const dId = (DEEPMAP[EP.series] || []).find(([re]) => new RegExp(re, 'i').test(EP.t + ' ' + EP.module))?.[1];
+    picked.deep = dId ? deepPick(ed.podcast.show, picked.AIR, readJson(HIST_F, []), dId) : null;
+    if (picked.deep) picked.deep.items = picked.deep.items.slice(0, 3);
+    ed.deepDive = picked.deep ? { ids: picked.deep.ids, vi: picked.deep.vi, en: picked.deep.en, items: picked.deep.items.map(x => x.id) } : undefined;
+    console.log(`Bài kiến thức: ${EP.series} · ${EP.slug} · "${EP.title_en}" · tư liệu: ${src ? 'bài giảng đã kiểm · ' : ''}${kb.length} gói SP · ${wk.length} Wikipedia (${wk.map(w => w.title).join(', ')}) · ${MAT.length} ký tự`);
+    if (!src && !kb.length && wk.length < 2) throw new Error('Thiếu tư liệu cho bài kiến thức (Wikipedia không trả lời)');
+  } else if (KIND === 'story') {
+    EP = G.nextPerson(PROG);
+    const wk = await G.wiki([EP.name], { per: 14000, n: 1 });
+    REFS = wk.map(w => ({ t: 'Wikipedia: ' + w.title, u: w.url }));
+    if (EP.facts.length) MAT += `\nCHECKED FACTS (verified earlier): ${EP.facts.join(' | ')}\nEarlier short version of this story (for its angle; expand it with details from Wikipedia only): ${EP.story || ''}\nLesson used before: ${EP.lesson || ''}\n`;
+    for (const w of wk) MAT += `\nWIKIPEDIA — ${w.title}:\n${w.text}\n`;
+    console.log(`Câu chuyện self-help: ${EP.name} (${EP.src}) · ${wk.length ? 'có' : 'KHÔNG có'} Wikipedia · ${MAT.length} ký tự`);
+    if (!wk.length && !EP.facts.length) throw new Error('Thiếu tư liệu cho câu chuyện (Wikipedia không trả lời)');
+  }
+  const show = SHOWS[ed.podcast.show];
+  // Tin: đọc bài gốc của 3 tin chính để kể sâu (thay vì chỉ 450 ký tự tóm tắt)
   const fresh = x => ed.podcast.show === 'weekly' || !picked.AIR?.is(x);
-  const pick = sec => (picked.sections[sec] || []).filter(fresh).slice(0, sec === 'health' ? 8 : 4).map(x => ({ id: x.id, tags: x.tags, source: x.src, headline: x.h_en || x.t, summary: x.s_en || x.sum, mmh_relevance: x.rel, mmh_impact: x.why || '' }));
-  const KIND = { yt: 'YouTube video', lab: 'official lab blog / video', voice: 'written or said by the person themselves', people: 'press report of what a leader said or posted', salesmkt: 'AI in sales & marketing', tech: 'tech press', talk: 'long interview / podcast' };
-  const aiList = (picked.aiPod || []).map(x => ({ id: x.id, tags: x.tags, source: x.src, kind: KIND[x.fk] || x.fk || '', date: x.d.slice(0, 10), views: x.views || undefined,
+  const FULL = new Map();
+  if (KIND === 'news' && !show.ai && ed.podcast.show !== 'english') {
+    const top = [...(picked.sections.health || []).filter(fresh)].sort((a, b) => (b.rel ?? 1) - (a.rel ?? 1)).slice(0, 3)
+      .concat(ed.podcast.show === 'lawdesk' ? (picked.docs || []).filter(fresh).slice(0, 2) : []);
+    await Promise.all(top.map(async x => { const t = await G.fetchText(x.u); if (t) FULL.set(x.id, t); }));
+    console.log(`Bài gốc đọc được: ${FULL.size}/${top.length} tin`);
+  }
+  const pick = sec => (picked.sections[sec] || []).filter(fresh).slice(0, sec === 'health' ? 8 : 4).map(x => ({ id: x.id, tags: x.tags, source: x.src, headline: x.h_en || x.t, summary: x.s_en || x.sum, mmh_relevance: x.rel, mmh_note: x.why || '', full_text: FULL.get(x.id) || undefined }));
+  const KIND_AI = { yt: 'YouTube video', lab: 'official lab blog / video', voice: 'written or said by the person themselves', people: 'press report of what a leader said or posted', salesmkt: 'AI in sales & marketing', tech: 'tech press', talk: 'long interview / podcast' };
+  const aiList = (picked.aiPod || []).map(x => ({ id: x.id, tags: x.tags, source: x.src, kind: KIND_AI[x.fk] || x.fk || '', date: x.d.slice(0, 10), views: x.views || undefined,
     headline: x.h_en || x.t, summary: x.s_en || x.sum, mmh_use: x.why || '' }));
   const lastAI = readJson(HIST_F, []).find(h => h.show === 'aipulse' && h.date < ed.date);
   const hosts = show.hosts.map(h => `${h.id} = ${h.name} (${h.role})`).join('; ');
-  const COMMON = `   LEARNING SEGMENT (60–90 seconds, near the end): ${LEARN[ed.podcast.learn]}
-   LANGUAGE FOR B1 LEARNERS: average 10–14 words per sentence, max about 18; everyday words; explain any industry term in plain words the first time; paraphrase each story's key point once; no hard idioms.
-   VARIETY: the opening line, the hand-offs and the sign-off must be different from recent episodes. Recent openings: ${AV.opens.map(o => '"' + o + '"').join(' | ') || 'none'}.
-   Recent sign-offs: ${AV.closes.map(o => '"' + o + '"').join(' | ') || 'none'}. Avoid these phrases that were overused recently: ${AV.phrases.join('; ') || 'none'}.
-   NO REPEATS ACROSS SHOWS: every story below is new to the listeners — none of them has been on any MMH series before. Do not retell earlier episodes.
-   Sound like real people talking, not reading: contractions, short sentences, natural reactions and hand-offs, a light personal touch; numbers written to be spoken;
-   no URLs or lists. Never sound cheerful about accidents or deaths. For every turn also give "vi": a natural Vietnamese subtitle of that turn, and "rep": true only for Listen & Repeat sentences (else false).
-   WRITE FOR THE VOICE (PODCAST.md ▸ 6): mix very short reactions (2–5 words) with medium sentences so the rhythm is never flat; each story has ONE key point said
-   with weight (a short sentence of its own, often after "Here's the thing." or a question); use "..." at most twice per story for a real pause.
-   Delivery tags for the voice engine, in square brackets inside "text": [curious] [surprised] [thoughtful] [warmly] [excited] [serious] [chuckles] [sighs].
-   At most one tag per turn, roughly one turn in three, placed where a real host would change tone; [serious] only for accidents, deaths, disease;
-   no tags in Listen & Repeat turns; never write tags in "vi".`;
-  const POD = AI_SHOW ? `4. podcast: title, one-line desc, recap (2–5 items: topic = 2–5 words, gist = one sentence), covered (ids of the AI stories you actually talk about),
-   mmh (true only if you include the MMH corner), and turns for a 1,100–1,400 word script (about 8–10 minutes).
+  const HISTR = readJson(HIST_F, []);
+  const usedDev = HISTR.slice(0, 4).map(h => h.dev).filter(Boolean);
+  const DEV = OPENERS.filter(d => !usedDev.includes(d));
+  const CAST = `FIXED CAST (a running series — keep each personality and way of speaking; do not re-introduce their background, just let it show): ${show.hosts.map(h => `${h.id} = ${h.bio || h.name + ' (' + h.role + ')'}`).join(' | ')}`;
+  const COMMON = `   LENGTH: 950–1,100 words of dialogue (7–8 minutes). Not shorter, not longer.
+   PLAN FIRST: fill "plan" before the turns — opener = one of [${DEV.join(', ')}] (different from recent episodes), angle = the one question or tension that carries the whole episode, beats = 4–7 short beats in order. Then write turns that follow the plan.
+   DEPTH OVER BREADTH: fewer things, told properly, with concrete details from the material. If the material is thin on a point, say less — never pad, never invent.
+   LEARNING SEGMENT (60–90 seconds, near the end): ${LEARN[ed.podcast.learn]}
+   LANGUAGE FOR B1 LEARNERS: average 10–15 words per sentence, max about 20; everyday words; explain any technical term in plain words the first time; no hard idioms.
+   NATURAL TALK: contractions; hosts react with CONTENT (a follow-up question, saying it back in their own words, a gentle challenge) — filler reactions like "Huh.", "Fair.", "Right.", "Got it." at most 3 times in the whole script; numbers written to be spoken; no URLs or lists.
+   VARIETY: opening line, hand-offs and sign-off must differ from recent episodes. Recent openings: ${AV.opens.map(o => '"' + o + '"').join(' | ') || 'none'}.
+   Recent sign-offs: ${AV.closes.map(o => '"' + o + '"').join(' | ') || 'none'}. Avoid these overused phrases: ${AV.phrases.join('; ') || 'none'}.
+   For every turn also give "vi": a natural Vietnamese subtitle (meaning, not word for word), and "rep": true only for repeat-after-me lines (else false).
+   WRITE FOR THE VOICE: mix very short lines (2–5 words) with medium ones; each part has ONE key point said with weight; "..." at most twice per part.
+   Delivery tags in square brackets inside "text": ${KIND === 'story' ? '[intense] [firmly] [softly] [thoughtful] [warmly] [serious]' : '[curious] [surprised] [thoughtful] [warmly] [excited] [serious] [chuckles] [sighs]'}; at most one per turn, about one turn in three;
+   [serious] for accidents, deaths, disease; no tags in repeat-after-me turns; never write tags in "vi".`;
+  const MMH_RULE = `MMH (the listeners' company) — mention it at most twice in the whole episode, and only where the material directly touches its products (ophthalmic knives and sutures, micro forceps, trabeculotomy hook, Manipler skin staplers, JIZAI and hand files, DIA-BURS, MMG composite / bond), its hospital and clinic customers or a tender step. Never add a ritual "what this means for MMH" line after each story, never stretch a link ("every operation uses knives, so…"), and never invent anything about MMH (tenders, customers, distributors, orders, what doctors told MMH).`;
+  let POD;
+  if (KIND === 'know') POD = `4. podcast: title (use or improve "${EP.title_en}"), one-line desc, recap (2–4 items: topic = 2–5 words, gist = one sentence), covered (ids of deep items you use; [] if none), mmh (false), plan, and turns.
+   THIS IS "${show.name}", A TEACHING EPISODE — NOT a news show. Topic of the day (from the learning path, module "${EP.module}", part ${EP.part} of ${EP.of}): "${EP.t}" (Vietnamese title). Format: ${EP.f || 'Bài giảng'} — ${FORMAT_EN[EP.f] || FORMAT_EN['Bài giảng']}
+   ${EP.prev ? `Previous episode was "${EP.prev}": connect to it in ONE sentence, do not retell it.` : 'This is the first episode of the path.'} ${EP.next ? `End with one line that makes people want the next episode: "${EP.next}".` : ''}
+   HOW TO PRESENT: ${HOW[ed.podcast.show]}
+   ${CAST}
+   FACTS: use ONLY the material below plus basic textbook knowledge. Every number, study, product specification and claim of benefit must be in the material. No drug doses or individual treatment advice. A case must be presented as an example ("imagine a patient…").
+   ${ed.podcast.show === 'productlab' ? 'PRODUCT RULES: specifications exactly as in the product document; clinical benefit only "according to the manufacturer"; no prices; no competitor brand names; keep Vietnamese product names in "vi" as in the document.' : 'Mention a MANI / MMG product only at the exact step where it is used, in one or two sentences, never as an advert.'}
+   ${picked.deep ? `"WHAT'S NEW" (optional, max 120 words near the end): you may use 1–2 of these specialist items — say the source name and the kind of study in plain words; company news = "the company says"; put the ids you use in covered: ${JSON.stringify(picked.deep.items.map(x => ({ id: x.id, kind: x.kind, source: x.src, date: x.d.slice(0, 10), headline: x.h_en || x.t, summary: x.s_en || x.sum || '' })))}` : ''}
+${COMMON}
+${glossaryFor([{ t: MAT.slice(0, 60000) }]).text}
+MATERIAL:${MAT}`;
+  else if (KIND === 'story') POD = `4. podcast: title ("${EP.name}: …" — a short promise), one-line desc, recap (2–3 items), covered ([]), mmh (false), plan, and turns (speaker A only).
+   THIS IS "${show.name}" — ONE TRUE STORY about ${EP.name}${EP.field ? ' (' + EP.field + ')' : ''}, 7–8 minutes, told by Adam alone. NOT a news show.
+   HOW TO PRESENT: ${HOW.discipline}
+   ${CAST}
+   Start with "I'm Adam, and this is Iron Discipline." only AFTER a cold-open scene of 2–4 lines. Speak to the listener as "you"; Vietnamese subtitles use "bạn".
+   FACTS: ONLY what is in the material below (years, ages, numbers, events, places). No invented quotes or private thoughts; a famous line you are not sure about ⇒ "he often said, in effect, …" or leave it out. Do not exaggerate. Do not mention MMH except, optionally, in "Your move today" (one small action at work).
+   End: "So here is the lesson…" (1–2 sentences) → "Your move today:" (one small action) → "Say it with me." + 2 short repeat lines (rep=true) → a one-line closing order, different from recent episodes.
+${COMMON}
+MATERIAL:${MAT}`;
+  else if (show.ai) POD = `4. podcast: title, one-line desc, recap (2–5 items: topic = 2–5 words, gist = one sentence), covered (ids of the AI stories you actually talk about),
+   mmh (true only if you include the MMH corner), plan, and turns.
    THIS IS "${show.name}", THE AI & TECH EPISODE — NOT a health show. Use ONLY the stories under "ai" below (international sources). The health stories are only for item 2.
    Priorities: (1) what the leaders and builders at OpenAI, Anthropic, Meta, Google DeepMind, NVIDIA, Microsoft said, wrote or posted, and what it signals;
-   (2) the newest models, features and techniques — GO DEEP: for the 2–3 biggest items explain what is new, HOW it works in plain words (reasoning models that "think" before
-   answering, context window, agents that use tools, open-weight vs closed, multimodal, on-device, pricing…), what it can and cannot do yet, who can use it and when;
-   (3) how sales and marketing teams around the world use AI — from the creators and sources given, name them ("In a video this week, … showed…");
-   (4) quick hits. Always separate "announced" from "available today" and "rumour" from "confirmed". Credit every claim to its source. Never invent features, numbers,
-   prices, dates or quotes — paraphrase only what the summaries say; if a summary is thin, say less. Prefer stories with kind "written or said by the person themselves".
-   MMH CORNER (OPTIONAL — it rotates, not every episode): only if there is a realistic, practical use for MMH's daily work — e.g. sales visit notes and CRM, tender documents
-   and checklists, translating IFUs / catalogues, training material, customer emails, market research, reports between departments, analysing product feedback —
-   add a short "MMH corner" near the end: 60–120 words, 2–3 concrete ideas, one sentence each. If nothing is practical, skip it.
-   ${lastAI?.mmh ? 'The previous AI Pulse HAD an MMH corner, so this time include one only if an idea is genuinely strong and new.' : 'The previous AI Pulse had no MMH corner — include one if there is a practical idea.'}
-   Outside that corner do NOT force links to MMH.
-   HOW TO PRESENT: ${HOW[ed.podcast.show] || ''}
-   STYLE: a popular tech YouTuber's weekly AI review — energetic, curious, quick hand-offs ("Okay, next up…", "Here's why this matters…", "Quick reality check…"),
-   one vivid everyday image per big tech item, a punchy one-line takeaway after each segment. Still B1 English. No hype words ("insane", "game-changer").
-   FIXED CAST (a running series — keep the personality, do not re-introduce the background every time): ${show.hosts.map(h => `${h.id} = ${h.bio || h.name}`).join(' | ')}
+   (2) the newest models, features and techniques — GO DEEP on the 2–3 biggest: what is new, HOW it works in plain words, what it can and cannot do yet, who can use it and when;
+   (3) how sales and marketing teams use AI — from the creators and sources given, name them; (4) quick hits. Always separate "announced" from "available today" and "rumour" from "confirmed".
+   Credit every claim to its source. Never invent features, numbers, prices, dates or quotes; if a summary is thin, say less.
+   MMH CORNER (OPTIONAL — it rotates): only if there is a realistic, practical use for MMH's daily work (visit notes and CRM, tender documents, translating IFUs / catalogues, training material,
+   customer emails, market research, reports, product feedback) add a short "MMH corner" near the end: 60–120 words, 2–3 concrete ideas, one sentence each. If nothing is practical, skip it.
+   ${lastAI?.mmh ? 'The previous AI Pulse HAD an MMH corner, so include one only if an idea is genuinely strong and new.' : 'The previous AI Pulse had no MMH corner — include one if there is a practical idea.'}
+   Outside that corner do NOT link to MMH. HOW TO PRESENT: ${HOW[ed.podcast.show] || ''}
+   STYLE: a popular tech YouTuber's weekly AI review — energetic, curious, quick hand-offs, one vivid everyday image per big tech item, a punchy one-line takeaway after each segment. Still B1 English. No hype words.
+   ${CAST}
    ${MEM.text}
-${COMMON}` : `4. podcast: title, one-line desc, recap (2–5 items for the series' memory: topic = 2–5 words, gist = one sentence on what the episode said or concluded, incl. anything to follow up),
-   covered (ids of the stories you actually talk about), mmh (false), and turns for a 1,100–1,400 word script (about 8–10 minutes at a relaxed pace). Listener priorities, in this order: (1) the hottest, most-read health news;
-   (2) new laws, decrees and circulars on medical-device tenders and procurement, health insurance and hospitals; (3) treatment trends in ophthalmology and dentistry;
-   (4) news from hospitals and medical societies. Stories that touch MMH's business come first and deepest.
-   ALWAYS TIE IT TO MMH (house rule): this is MMH's own podcast. EVERY story you include must end with a concrete link to MMH — a product group (ophthalmic knives,
-   sutures, Manipler, micro forceps, trabeculotomy hook, JIZAI files, DIA-BURS, MMG composite / bond), a customer (eye / dental / surgical hospitals and clinics), a tender step,
-   a distributor, a cost or price. Use mmh_impact as your starting point and make it vivid. Economy, law and macro stories (exchange rate, import rules, public investment,
-   bidding or tax law) are welcome only with the impact chain spelled out ("…so our import cost from Japan…"). If you cannot link a story to MMH, leave it out.
-   No entertainment or celebrity news. ${show.style === 'solo' ? 'One anchor only.' : show.style === 'qa' ? 'A asks short listener-style questions; B answers.' : show.style === 'desk' ? 'B is the health correspondent and carries health in depth; A wraps up other news briefly.' : show.style === 'deep' ? 'Spend half the show explaining the lead story step by step, then a quick round-up.' : 'Two hosts in real conversation.'}
+${COMMON}`;
+  else POD = `4. podcast: title, one-line desc, recap (2–5 items for the series' memory: topic = 2–5 words, gist = one sentence on what the episode said or concluded, incl. anything to follow up),
+   covered (ids of the stories you actually talk about), mmh (false), plan, and turns.
+   ${ed.podcast.show === 'english' ? '' : `STORY CHOICE: at most 3 main stories told properly — prefer the stories that come with full_text (the original article) and use its concrete details: what happened, why, who is affected, what is still unclear, what to watch next. Then 2–4 quick items in one or two sentences each. Priorities: hot health news, new laws / decrees / circulars on device tenders, procurement, insurance and hospitals, eye care and dentistry, big hospitals and medical societies.`}
+   ${MMH_RULE}
+   No entertainment or celebrity news. ${show.style === 'solo' ? 'One anchor only.' : 'Two hosts in real conversation.'}
    HOW TO PRESENT TODAY'S SHOW: ${HOW[ed.podcast.show] || ''}
-   FIXED CAST (a running series — keep each character's personality and way of speaking exactly; do not re-introduce their background every time, just let it show):
-   ${show.hosts.map(h => `${h.id} = ${h.bio || h.name + ' (' + h.role + ')'}`).join(' | ')}
+   ${CAST}
    ${MEM.text}${ed.podcast.show === 'english' ? `\n   THIS WEEK'S LANGUAGE (build the class on these): ${WEEK.join(', ') || 'choose useful work English from today\'s stories'}` : ''}
 ${COMMON}`;
-  const out = await askJson({ system: SYSTEM, effort: 'medium',
+  const out = await askJson({ system: SYSTEM, effort: 'high', maxTokens: 64000,
     schema: J.obj({ note: J.obj({ en: J.str, vi: J.str }), health: J.obj({ en: J.str, vi: J.str }), vocab: J.arr(J.obj({ en: J.str, vi: J.str, ex: J.str })),
       podcast: J.obj({ title: J.str, desc: J.str, recap: J.arr(J.obj({ topic: J.str, gist: J.str })), covered: J.arr(J.str), mmh: { type: 'boolean' },
+        plan: J.obj({ opener: { type: 'string', enum: DEV.length ? DEV : OPENERS }, angle: J.str, beats: J.arr(J.str) }),
         turns: J.arr(J.obj({ sp: { type: 'string', enum: show.hosts.map(h => h.id) }, text: J.str, vi: J.str, rep: { type: 'boolean' } })) }) }),
     user: `Date: ${dateEn(DATE)} (${DATE}). Today's show: "${show.name}" — ${show.desc} Format: ${show.style}. Hosts: ${hosts}.
 Recent editions (do not repeat their angle or opening): ${prev.join(' | ') || 'none'}.
-1. note: editor's note (60–90 words) in English and Vietnamese.
-2. health: analysis for MMH (180–240 words) in English and Vietnamese: dental, eye care, tenders, devices, insurance, market — what changed, who is affected, what MMH should watch.
+1. note: editor's note on today's NEWS (60–90 words) in English and Vietnamese.
+2. health: analysis of today's health NEWS for MMH (180–240 words) in English and Vietnamese: dental, eye care, tenders, devices, insurance, market — what changed, who is affected, what to watch.
 3. vocab: 8 useful English terms used in the script, with Vietnamese meaning and a short example from the script. Do NOT reuse these terms taught in the last 14 days: ${AV.vocab.join(', ') || 'none'}.
 ${POD}
 
 ${GL.text}
-${picked.deep && !AI_SHOW ? `DEEP DIVE — "${picked.deep.en}" (the core of today's episode; specialist sources collected over the last weeks, none aired before):
-   build the main part of the show on 3–5 of these items — explain the condition / rule / technique simply, what is NEW, the evidence (journal or source by name, study design in plain words,
-   the key finding), and the concrete link to MMH products or customers. kind "pr" = company news: say "the company says"; never present it as proven. kind "study" = peer-reviewed:
-   say what kind of study it is. Today's other news only briefly at the end. Never invent numbers beyond the summaries. Include the ids you use in covered.
+${picked.deep && KIND === 'news' && !AI_SHOW ? `DEEP DIVE — "${picked.deep.en}" (specialist sources collected over the last weeks, none aired before): build the main part of the show on 3–5 of these items — what is NEW, the evidence (source by name, study design in plain words, key finding). kind "pr" = company news: "the company says"; kind "study" = say what kind of study. Never invent numbers beyond the summaries. Include the ids you use in covered.
    deep: ${JSON.stringify(picked.deep.items.map(x => ({ id: x.id, kind: x.kind, source: x.src, date: x.d.slice(0, 10), headline: x.h_en || x.t, summary: x.s_en || x.sum || '' })))}
 ` : ''}${AI_SHOW ? `AI stories for the podcast — ai: ${JSON.stringify(aiList)}
-Health stories (for items 1–2 ONLY, not the podcast): ${JSON.stringify(pick('health').slice(0, 6))}` : `Stories — health: ${JSON.stringify(pick('health'))}
+Health stories (for items 1–2 ONLY, not the podcast): ${JSON.stringify(pick('health').slice(0, 6).map(x => ({ ...x, full_text: undefined })))}` : KIND === 'news' ? `Stories — health: ${JSON.stringify(pick('health'))}
 economy: ${JSON.stringify(pick('economy'))}
 politics: ${JSON.stringify(pick('politics'))}
-society: ${JSON.stringify(pick('society'))}`}` });
+society: ${JSON.stringify(pick('society'))}` : `Today's news (for items 1–2 ONLY, NOT the podcast): ${JSON.stringify(pick('health').slice(0, 8).map(x => ({ id: x.id, headline: x.headline, summary: x.summary })))}`}` });
   ed.note = out.note; ed.healthDesk.analysis = out.health; ed.vocab = out.vocab;
   ed.podcast.title = out.podcast.title; ed.podcast.desc = out.podcast.desc; ed.podcast.recap = (out.podcast.recap || []).slice(0, 6);
-  if (MEM.used.length) ed.podcast.recall = MEM.used.map(m => ({ date: m.date, show: m.show, topic: m.topic }));
+  ed.podcast.plan = out.podcast.plan; ed.podcast.kind = KIND;
+  if (REFS.length) ed.podcast.refs = REFS;
+  if (EP) ed.podcast.ep = KIND === 'know' ? { track: EP.series, slug: EP.slug, vi: EP.t, en: EP.title_en, module: EP.module, part: EP.part, of: EP.of, format: EP.f } : { person: EP.name, field: EP.field };
+  if (MEM.used.length && KIND === 'news') ed.podcast.recall = MEM.used.map(m => ({ date: m.date, show: m.show, topic: m.topic }));
   ed.podcast.turns = out.podcast.turns.map(t => voiceTurn({ sp: t.sp, text: t.text, vi: t.vi, rep: t.rep }));
   // tin thật sự được nói trong kịch bản ⇒ sổ "đã lên sóng" (không series nào đọc lại)
-  const passed = AI_SHOW ? (picked.aiPod || []) : ['health', 'economy', 'politics', 'society'].flatMap(sec => (picked.sections[sec] || []).filter(fresh));
+  const passed = KIND === 'know' ? (picked.deep?.items || []) : KIND === 'story' ? [] : AI_SHOW ? (picked.aiPod || []) : ['health', 'economy', 'politics', 'society'].flatMap(sec => (picked.sections[sec] || []).filter(fresh)).concat(picked.deep?.items || []);
   const okIds = new Set(passed.map(x => x.id));
   let cov = (out.podcast.covered || []).filter(id => okIds.has(id));
-  if (!cov.length) cov = inferCovered(ed.podcast.turns, passed);
+  if (!cov.length && KIND === 'news') cov = inferCovered(ed.podcast.turns, passed);
   ed.podcast.covered = [...new Set(cov)];
   if (AI_SHOW) ed.podcast.mmh = !!out.podcast.mmh;
+  // tiến độ tuyến bài (bài kiến thức đã học / người đã kể) — ghi ở main() khi lưu số
+  ed._progress = () => { if (KIND === 'know') { (PROG.know[EP.series] ||= []).push(EP.slug); G.saveProgress(PROG); } else if (KIND === 'story') { (PROG.people ||= []).push(EP.name); G.saveProgress(PROG); } };
   const { PROVIDER, usedModel } = await import('./ai.mjs');
   ed.writer = PROVIDER || 'claude'; ed.model = usedModel();
+  ed._material = MAT || ['health', 'economy', 'politics', 'society'].flatMap(pick).map(x => `- ${x.headline}: ${x.summary}${x.full_text ? '\n  ORIGINAL ARTICLE: ' + x.full_text : ''}`).join('\n') + (AI_SHOW ? '\n' + aiList.map(x => `- ${x.headline} (${x.source}): ${x.summary}`).join('\n') : '');
   try { await reviewScript(ed, SYSTEM); } catch (e) { console.log('Bỏ qua soát kịch bản: ' + e.message); }
   try { await coachWrite(ed, all, SYSTEM); } catch (e) { console.log('Bỏ qua soạn sẵn bài luyện / tóm tắt: ' + e.message); }
   try { await studyWrite(ed, SYSTEM, AV.vocab); } catch (e) { console.log('Bỏ qua bài học từ podcast: ' + e.message); }
 }
 
-/* Soát kịch bản TRƯỚC khi tạo giọng (đỡ tốn credit ElevenLabs): mọi tin phải gắn MMH, thẻ cảm xúc đúng luật, không bịa — sửa / bỏ đúng lượt hỏng. */
+/* Soát kịch bản TRƯỚC khi tạo giọng (đỡ tốn credit ElevenLabs). 06/12/2026: bỏ luật "mọi tin phải gắn MMH" — nay soát NGƯỢC lại: xoá câu nối MMH gượng ép / bịa,
+   đối chiếu tư liệu, bớt câu đệm, kiểm độ dài. */
 async function reviewScript(ed, SYSTEM) {
   const { askJson, S: J } = await import('./ai.mjs');
-  const T = ed.podcast.turns, I = { type: 'integer' };
-  const script = T.map((t, i) => `${i}. ${t.sp}${t.rep ? ' (Listen & Repeat)' : ''}: ${t.say || t.text}`).join('\n');
-  const out = await askJson({ system: SYSTEM, effort: 'low', maxTokens: 16000,
+  const T = ed.podcast.turns, I = { type: 'integer' }, K = ed.podcast.kind || 'news';
+  const script = T.map((t, i) => `${i}. ${t.sp}${t.rep ? ' (repeat-after-me)' : ''}: ${t.say || t.text}`).join('\n');
+  const words = T.reduce((n, t) => n + t.text.split(/\s+/).length, 0);
+  const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 24000,
     schema: J.obj({ issues: J.arr(J.str), fixes: J.arr(J.obj({ turn: I, text: J.str, vi: J.str })), remove: J.arr(I) }),
-    user: `Review this MMH Daily Podcast script before it is sent to the paid voice engine. Check against the house rules:
-${SHOWS[ed.podcast.show]?.ai ? `(a) this is the AI & tech episode: technical explanations are correct, plain and concrete; "announced" vs "available" and "rumour" vs "confirmed" are clear;
-every claim is credited to its source; do NOT add links to MMH outside the optional "MMH corner"; if the MMH corner exists it is short (≤ 120 words) and practical —
-fix it or remove it (list its turns in "remove") if it is vague or forced;
-(b) remove nothing else for "lack of MMH link"; remove hype ("insane", "game-changer");` : `(a) every story is clearly linked to MMH's business (products, customers, tenders, distributors, costs) — add a short concrete link where it is missing;
-(b) stories with no possible link to MMH are removed (list their turn numbers in "remove");`}
-(c) delivery tags: at most one per turn, only [curious] [surprised] [thoughtful] [warmly] [excited] [serious] [chuckles] [sighs], none in Listen & Repeat turns, never cheerful tags on sad news;
-(d) spoken rhythm: no three long sentences in a row, one clear key point per story; (e) nothing invented beyond what is already stated;
-(f) each character speaks in line with the fixed cast (personality, role); at most ONE brief, natural mention of an earlier episode — remove extra ones and any retelling of old content.
-Only return turns that need changing ("fixes": full new English text with tags + its Vietnamese subtitle). Keep fixes few and small. If the script is fine return empty arrays.
-
+    user: `Review this MMH Daily Podcast script (${K === 'know' ? 'teaching episode' : K === 'story' ? 'true-story episode' : SHOWS[ed.podcast.show]?.ai ? 'AI & tech episode' : 'news episode'}, ${words} words) before it is sent to the paid voice engine.
+(a) FORCED OR INVENTED MMH LINKS: remove or rewrite any line that ties a story to MMH without a direct reason in the material ("every surgery uses knives, so…", "the product team should watch…", "our distributors will…"),
+    and any claim about MMH itself (tenders won or lost, customers, distributors, orders, what doctors told MMH) that is not in the material. At most two natural MMH mentions may stay.${SHOWS[ed.podcast.show]?.ai ? ' The optional "MMH corner" may stay if short (≤ 120 words) and practical.' : ''}
+(b) FACTS: numbers, names, studies, dates, quotes and product specifications must come from the material${ed._material ? '' : ' (the story summaries)'}; soften or remove anything invented; opinions must sound like opinions ("my guess is…").${K === 'know' ? ' No drug doses or individual treatment advice.' : ''}
+(c) NATURAL TALK: cut filler reactions ("Huh.", "Fair.", "Right.", "Got it.") beyond three in total; the same speaker must not have two turns in a row; replies must follow from the previous line.
+(d) delivery tags: at most one per turn, none in repeat-after-me turns, never cheerful tags on sad news; (e) B1 rhythm: no three long sentences in a row;
+(f) each character speaks in line with the fixed cast; at most ONE brief mention of an earlier episode.
+Only return turns that need changing ("fixes": full new English text with tags + its Vietnamese subtitle; "remove": turn numbers to delete). Keep changes as few as possible. If fine, return empty arrays.
+${ed._material ? `\nMATERIAL (shortened):${ed._material.slice(0, 40000)}\n` : ''}
 Script:
 ${script}` });
   const drop = new Set((out.remove || []).filter(i => Number.isInteger(i) && i >= 0 && i < T.length && !T[i].rep));
   if (drop.size > T.length / 4) drop.clear();                   // phòng hờ: không để bản soát cắt quá nhiều
   for (const f of out.fixes || []) if (Number.isInteger(f.turn) && T[f.turn] && !drop.has(f.turn) && f.text.trim())
     T[f.turn] = voiceTurn({ sp: T[f.turn].sp, text: f.text, vi: f.vi || T[f.turn].vi, rep: T[f.turn].rep });
-  ed.podcast.turns = T.filter((_, i) => !drop.has(i));
-  console.log(`Soát kịch bản: sửa ${(out.fixes || []).length} lượt · bỏ ${drop.size} lượt${out.issues?.length ? ' · ' + out.issues.slice(0, 5).join(' | ') : ''}`);
+  // gộp 2 lượt liền nhau của cùng người (sau khi xoá)
+  const kept = T.filter((_, i) => !drop.has(i)), merged = [];
+  for (const t of kept) { const p = merged[merged.length - 1];
+    if (p && p.sp === t.sp && !p.rep && !t.rep && ed.podcast.hosts.length > 1) { const n = voiceTurn({ sp: p.sp, text: (p.say || p.text) + ' ' + (t.say || t.text), vi: p.vi + ' ' + t.vi }); merged[merged.length - 1] = n; }
+    else merged.push(t); }
+  ed.podcast.turns = merged;
+  console.log(`Soát kịch bản: sửa ${(out.fixes || []).length} lượt · bỏ ${drop.size} lượt${out.issues?.length ? ' · ' + out.issues.slice(0, 6).join(' | ') : ''}`);
 }
 
 /* Bài học từ podcast (trang Nghe ▸ "Học từ số này"): từ mới, cụm hay / câu móc, ngữ pháp, bài kiểm tra nghe — gắn với lượt lời để bấm nghe lại. */
@@ -603,8 +690,8 @@ async function main() {
   if (SHOWS[showId].ai) picked.sections.ai = [...new Map([...picked.aiPod, ...picked.sections.ai].map(x => [x.id, x])).values()].slice(0, 12);
   console.log(`Tin AI: ${picked.sections.ai.length} trên báo · ${picked.aiPod.length} chưa lên sóng · sổ đã lên sóng ${picked.AIR.n} số / ${picked.AIR.ids.size} tin`);
   // chuyên đề đi sâu: ép chuyên đề (DAILY_DEEP) ⇒ chương trình hợp với chuyên đề đó
-  if (process.env.DAILY_DEEP && !process.env.DAILY_SHOW) { const t = DEEP_CFG.topics.find(x => x.id === process.env.DAILY_DEEP); if (t && SHOWS[t.show]) showId = t.show; }
-  picked.deep = deepPick(showId, picked.AIR, HIST);
+  if (process.env.DAILY_DEEP && !process.env.DAILY_SHOW) { const t = DEEP_CFG.topics.find(x => x.id === process.env.DAILY_DEEP); if (t && SHOWS[t.show]) showId = kindOf(t.show) === 'news' ? t.show : 'talk'; }
+  picked.deep = kindOf(showId) === 'news' || process.env.DAILY_DEEP ? deepPick(showId === 'talk' && process.env.DAILY_DEEP ? 'talk' : showId, picked.AIR, HIST) : null;
   if (picked.deep) console.log(`Chuyên đề cho podcast: ${picked.deep.en} · ${picked.deep.items.length} bài (${picked.deep.items.map(x => x.kind).join(', ')})`);
   const useAI = !!(process.env.ANTHROPIC_API_KEY || process.env.GEMINI_API_KEY);
   const index = readJson(path.join(ROOT, 'data', 'index.json'), { editions: [] });
@@ -648,11 +735,25 @@ async function main() {
   ed.used = [...keep.keys()];
   const words = ed.podcast.turns.reduce((s, t) => s + t.text.split(/\s+/).length, 0);
   ed.podcast.words = words;
+  const progress = ed._progress; delete ed._progress; delete ed._material;
+  // Chạy thử (DAILY_DRY=1, workflow "Podcast — chạy thử"): chỉ ghi kịch bản ra DAILY_OUT, KHÔNG đổi data/ (sổ lên sóng, lịch sử, tiến độ, index)
+  if (process.env.DAILY_DRY === '1') {
+    const OUT = process.env.DAILY_OUT || path.join(ROOT, 'out'); fs.mkdirSync(OUT, { recursive: true });
+    const base = path.join(OUT, `${DATE}-${ed.podcast.show}`);
+    fs.writeFileSync(base + '.json', JSON.stringify(ed, null, 1));
+    const P = ed.podcast;
+    fs.writeFileSync(base + '.txt', [`${P.title} — ${P.name} (${P.kind || 'news'}) · ${words} từ ≈ ${(words / 130).toFixed(1)} phút · viết bằng ${ed.writer} ${ed.model || ''}`,
+      P.ep ? 'Tuyến bài: ' + JSON.stringify(P.ep) : '', P.plan ? 'Kế hoạch: ' + JSON.stringify(P.plan) : '', P.refs ? 'Tư liệu: ' + P.refs.map(r => r.t).join(' · ') : '', '',
+      ...P.turns.map(t => `${P.hosts.find(h => h.id === t.sp)?.name || t.sp}: ${t.say || t.text}\n    ${t.vi}`)].filter(x => x !== null).join('\n'));
+    console.log(`CHẠY THỬ · ${P.name} · ${words} từ ≈ ${(words / 130).toFixed(1)} phút ⇒ ${base}.txt`);
+    return;
+  }
+  if (progress) progress();
 
   fs.mkdirSync(ED_DIR, { recursive: true });
   fs.writeFileSync(path.join(ED_DIR, DATE + '.json'), JSON.stringify(ed));
   const lead = ed.stories[ed.lead];
-  const row = { date: DATE, no, show: showId, deep: picked.deep?.ids, title: ed.podcast.title, lead: lead ? (lead.h_en || lead.t) : '', writer: ed.writer, words, study: (ed.study && ed.study.quiz && ed.study.quiz.length) || 0 };   // path.js ▸ lộ trình học chỉ lấy số có bài học
+  const row = { date: DATE, no, show: ed.podcast.show, kind: ed.podcast.kind, deep: picked.deep?.ids, title: ed.podcast.title, lead: lead ? (lead.h_en || lead.t) : '', writer: ed.writer, words, study: (ed.study && ed.study.quiz && ed.study.quiz.length) || 0 };   // path.js ▸ lộ trình học chỉ lấy số có bài học
   index.editions = [row, ...index.editions.filter(e => e.date !== DATE)].sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP_EDITIONS);
   const keepDates = new Set(index.editions.map(e => e.date));
   for (const f of fs.readdirSync(ED_DIR)) { const d = f.replace(/\.json$/, ''); if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !keepDates.has(d)) fs.unlinkSync(path.join(ED_DIR, f)); }
@@ -661,16 +762,16 @@ async function main() {
   // sổ "đã lên sóng": tin podcast hôm nay đã nói ⇒ không series nào đọc lại trong 30 ngày
   const look = new Map([...picked.cand, ...picked.aiPod, ...Object.values(picked.sections).flat(), ...picked.docs, ...(picked.deep?.items || [])].map(x => [x.id, x]));
   recordSeen(DATE, [...keep.values()].filter(x => x.sec !== 'ai'));
-  console.log(`Đã lên sóng hôm nay: ${recordAired(DATE, showId, (ed.podcast.covered || []).map(id => look.get(id)).filter(Boolean))} tin`);
+  console.log(`Đã lên sóng hôm nay: ${recordAired(DATE, ed.podcast.show, (ed.podcast.covered || []).map(id => look.get(id)).filter(Boolean))} tin`);
   const T = ed.podcast.turns, all = T.map(t => t.text).join(' ');
-  const hrow = { date: DATE, show: showId, deep: picked.deep?.ids?.[0], writer: ed.writer, mmh: ed.podcast.mmh || undefined, open: (T[0]?.text || '').slice(0, 140), close: (T[T.length - 1]?.text || '').slice(0, 140),
+  const hrow = { date: DATE, show: ed.podcast.show, kind: ed.podcast.kind, dev: ed.podcast.plan?.opener, ep: ed.podcast.ep?.slug || ed.podcast.ep?.person, deep: picked.deep?.ids?.[0], writer: ed.writer, mmh: ed.podcast.mmh || undefined, open: (T[0]?.text || '').slice(0, 140), close: (T[T.length - 1]?.text || '').slice(0, 140),
     vocab: [...(ed.vocab || []).map(v => v.en), ...(ed.study?.words || []).map(w => w.en)], phr: (ed.study?.phrases || []).map(p => p.en), grams: grams(all).slice(0, 700) };
   fs.writeFileSync(HIST_F, JSON.stringify([hrow, ...HIST].slice(0, 30)));
   if (ed.podcast.recap?.length) {
     const mem = readJson(MEM_F, []).filter(e => e.date !== DATE);
-    mem.unshift({ date: DATE, show: showId, name: SHOWS[showId].name, title: ed.podcast.title, items: ed.podcast.recap });
+    mem.unshift({ date: DATE, show: ed.podcast.show, name: SHOWS[ed.podcast.show].name, title: ed.podcast.title, items: ed.podcast.recap });
     fs.writeFileSync(MEM_F, JSON.stringify(mem.slice(0, 150)));
   }
-  console.log(`Số ${no} · ${DATE} · ${SHOWS[showId].name} · viết bằng ${ed.writer} · ${words} từ · ${Object.keys(ed.stories).length} tin`);
+  console.log(`Số ${no} · ${DATE} · ${SHOWS[ed.podcast.show].name} · viết bằng ${ed.writer} · ${words} từ · ${Object.keys(ed.stories).length} tin`);
 }
 main().catch(e => { console.error(e); process.exit(1); });

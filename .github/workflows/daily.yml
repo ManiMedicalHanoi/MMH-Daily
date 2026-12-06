@@ -103,7 +103,8 @@ jobs:
 
       # ── IRON DISCIPLINE (podcast self-help ngắn, GRIT.md): mỗi tuần 1–2 tập vào ngày ngẫu nhiên, lấy từ kho data/grit/bank ──
       - name: Iron Discipline — đến lịch thì phát 1 tập từ kho
-        if: env.DO_DAILY == 'true' || (github.event_name == 'workflow_dispatch' && inputs.kind == 'grit')
+        # 06/12/2026 (người dùng: mỗi ngày MỘT bài): Iron Discipline nay là số T7 tuần lẻ của podcast chính (7–8 phút) ⇒ không phát tập ngắn kèm theo nữa; chỉ còn phát tay
+        if: github.event_name == 'workflow_dispatch' && inputs.kind == 'grit'
         continue-on-error: true
         run: node tools/grit.mjs due ${{ (github.event_name == 'workflow_dispatch' && inputs.kind == 'grit') && '--force' || '' }}
       - name: Iron Discipline — giọng đọc cho tập chưa có giọng
@@ -120,7 +121,8 @@ jobs:
 
       # ── GIẢNG ĐƯỜNG MMH (podcast học thuật tiếng Việt, ACADEMY.md): Nhãn khoa thứ Tư · Nha khoa Chủ nhật, lấy từ kho data/acad/bank ──
       - name: Giảng đường — đến lịch thì phát 1 tập từ kho
-        if: env.DO_DAILY == 'true' || (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad'))
+        # 06/12/2026 (người dùng: bỏ tiếng Việt, mỗi ngày MỘT bài): bài kiến thức nay là số tiếng Anh của podcast chính (CN · T3 · T5) ⇒ Giảng đường tiếng Việt không tự phát nữa; chỉ còn phát tay
+        if: github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad')
         continue-on-error: true
         run: node tools/acad.mjs due ${{ (github.event_name == 'workflow_dispatch' && startsWith(inputs.kind, 'acad-')) && format('--force {0}', inputs.kind == 'acad-nha' && 'nha' || inputs.kind == 'acad-mani' && 'mani' || 'nhan') || '' }}
       - name: Giảng đường — giọng đọc cho tập chưa có giọng

@@ -60,13 +60,14 @@ async function geminiJson({ system, user, schema, maxTokens }) {
 export const usedModel = () => PROVIDER === 'gemini' ? gemLast : MODEL;
 let client;
 export async function askJson({ system, user, schema, maxTokens = 32000, effort = 'low' }) {
+  if (process.env.DAILY_FAKE_AI === '1') return fakeJson(schema, user);   // chạy thử luồng không gọi API (kiểm code)
   if (PROVIDER === 'gemini') return geminiJson({ system, user, schema, maxTokens });
   if (!client) { const { default: Anthropic } = await import('@anthropic-ai/sdk'); client = new Anthropic(); }
   const stream = client.messages.stream({
     model: MODEL, max_tokens: maxTokens,
     output_config: { effort, format: { type: 'json_schema', schema } },
-    // lời dặn chung (bối cảnh MMH + WRITING + PODCAST) giống nhau ở mọi lượt trong ngày ⇒ đệm lời nhắc: lượt sau chỉ tính ~10% giá phần này
-    system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }], messages: [{ role: 'user', content: user }],
+    // 06/12/2026: bỏ đệm lời nhắc — log 62 lượt (23/11–05/12) không lượt nào đọc được đệm (mỗi lượt khác schema / effort ⇒ khác tiền tố), chỉ tốn thêm phí ghi đệm
+    system: system, messages: [{ role: 'user', content: user }],
   });
   const res = await stream.finalMessage();
   if (res.stop_reason === 'refusal') throw new Error('Claude từ chối: ' + (res.stop_details?.category || ''));
@@ -77,3 +78,14 @@ export async function askJson({ system, user, schema, maxTokens = 32000, effort 
 }
 const obj = (props) => ({ type: 'object', additionalProperties: false, required: Object.keys(props), properties: props });
 export const S = { str: { type: 'string' }, obj, arr: items => ({ type: 'array', items }) };
+
+/* Giả lập trả lời theo schema (DAILY_FAKE_AI=1) — chỉ để kiểm luồng code, không phải nội dung thật. */
+function fakeJson(sc, user, key = '') {
+  if (sc.enum) return sc.enum[0];
+  if (sc.type === 'object') return Object.fromEntries(Object.entries(sc.properties).map(([k, v]) => [k, fakeJson(v, user, k)]));
+  if (sc.type === 'array') { const n = key === 'turns' ? 40 : key === 'stories' ? 0 : 3; return Array.from({ length: n }, (_, i) => fakeJson(sc.items, user, key + i)); }
+  if (sc.type === 'integer') return 0;
+  if (sc.type === 'boolean') return false;
+  if (/^turns\d+$/.test(key)) return '';
+  return `fake ${key} lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore`;
+}

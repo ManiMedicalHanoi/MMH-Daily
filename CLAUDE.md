@@ -51,12 +51,22 @@ Dự phòng: workflow cron 10:00 thứ Hai chỉ viết khi tuần đó chưa c�
 Câu chuyện có thật về kỷ luật thép của doanh nhân / vĩ nhân, 3–5 phút, người kể Adam (giọng mạnh), mỗi tuần 1–2 tập ngày ngẫu nhiên, tự phát từ kho `data/grit/bank` (`tools/grit.mjs`).
 Người dùng nhờ "viết thêm bài Iron Discipline" / kho sắp hết ⇒ làm theo **GRIT.md** (chỉ sự kiện chắc chắn, `node tools/grit.mjs add`, push main). App: `#/grit` (grit.js / grit.css).
 
-## D. Nhánh TIẾNG VIỆT — Giảng đường MMH (02/12/2026)
+## D. Nhánh TIẾNG VIỆT — Giảng đường MMH (02/12/2026; từ 06/12/2026 dừng tự phát, nội dung chuyển sang bài kiến thức tiếng Anh — mục E)
 App ▸ Nghe có 2 nhánh: **Tiếng Anh** (tin tức, học tiếng Anh — mục A–C) · **Tiếng Việt** (chuyên môn, `#/acad`, acad.js / acad.css, nút nhánh `shell.js ▸ paintBranch`).
 3 series: **Nhãn khoa chuyên sâu** (T4, BS. Hiền + Phong) · **Sản phẩm MANI** (T6, chị Thư + Đức) · **Nha khoa chuyên sâu** (CN, BS. Lương + Mai); 8–15 phút, giảng DỄ HIỂU theo chuỗi
 giải phẫu → bệnh học → chẩn đoán → thủ thuật → điều mới; mỗi tập 8 câu kiểm tra chuyên môn, đạt từ 80%; kiểm tra chặng. Tự phát từ kho `data/acad/bank` (`tools/acad.mjs`, lộ trình `data/acad/syllabus.json`),
 tối đa 1 tập / ngày; Iron Discipline không ra T4, T6. Người dùng nhờ "viết thêm bài" / log báo kho sắp hết ⇒ làm theo **ACADEMY.md** (`node tools/acad.mjs add`, push main).
 Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Microsoft vi-VN. Kho công khai ⇒ không dùng tài liệu Confidential, giá, tên khách hàng cụ thể.
+
+## E. MỘT SỐ / NGÀY, 7–8 PHÚT, TOÀN TIẾNG ANH (06/12/2026, người dùng chốt — thay lịch 23/11 + Giảng đường tiếng Việt + Iron Discipline tập ngắn)
+- Lịch (`tools/shows.mjs ▸ SCHEDULE`, PODCAST.md ▸ 1): CN **MANI Product Lab** · T2 **MMH Talk** · T3 **The Clinic Room** (nhãn khoa) · T4 **Law & Tender Desk** · T5 **The Dental Chair** (nha khoa) · T6 **AI Pulse** ·
+  T7 **Iron Discipline** (tuần ISO lẻ, câu chuyện 7–8 phút) / **English at Work** (tuần chẵn). Không còn đổi chỗ vì "nhiều tin luật / nhãn khoa"; chỉ đổi khi thiếu tư liệu (Law < 2 văn bản / AI < 3 tin ⇒ MMH Talk).
+- Chỉ dùng **Claude Haiku 5.5** (người dùng: không dùng Sonnet). Chất lượng nhờ TƯ LIỆU THẬT (`tools/ground.mjs`, chỉ chạy được trên GitHub): bài gốc 3 tin chính · Wikipedia tiếng Anh · bài giảng tiếng Việt đã kiểm (`data/acad`) ·
+  gói sản phẩm `context/kb` (chép từ wiki CÔNG KHAI của MMH Library; bài sản phẩm không có gói ⇒ bỏ qua) + kế hoạch trong kịch bản (`plan`: kiểu mở đầu khác 4 số gần nhất, câu hỏi xuyên suốt, các đoạn).
+- Bài kiến thức đi theo `data/acad/syllabus.json`, tiến độ + người đã kể ở `data/progress.json`. Bỏ luật "mọi tin phải gắn MMH" (WRITING.md ▸ 1): tối đa 1–2 lần / số, không bịa chuyện về MMH; bước soát xoá câu nối gượng.
+- Giảng đường tiếng Việt + Iron Discipline tập ngắn KHÔNG tự phát nữa (chỉ phát tay: kind `acad-*` / `grit`); tập cũ vẫn nghe được (lưu trữ).
+- Chạy thử kịch bản thật, không tạo giọng, không ghi dữ liệu: workflow **Podcast — chạy thử** (tự chạy khi push nhánh `claude/**` / `ccr-**` sửa tools/, PODCAST.md, WRITING.md) ⇒ artifact `podcast-try`.
+  Cục bộ không gọi API: `DAILY_FAKE_AI=1 ANTHROPIC_API_KEY=x DAILY_NO_FETCH=1 DAILY_DRY=1 DAILY_SHOW=<id> node tools/edition.mjs` (cần `data/pool.json`).
 
 ## Quy tắc
 - **Chuyên đề (25/11/2026, `deep.json` + `tools/deep.mjs` + `deep.js` / `deep.css`)**: 8 chuyên đề (Đấu thầu y tế — chỉ Báo Đấu thầu · Văn bản pháp quy · Glôcôm · Võng mạc · Đục thủy tinh thể & khúc xạ · Nội nha & mũi khoan · Phục hồi răng · Khâu & ghim da), kho cộng dồn `data/deep/<id>.json` (60–365 ngày, `first` = lần đầu thấy ⇒ "Mới", tin trùng gộp + "cũng đăng trên"), nguồn: Google News `site:` · Europe PMC (tạp chí theo ISSN) · văn bản Chính phủ; từ khoá phải có trong TIÊU ĐỀ (trừ nguồn `loose`). App `#/deep` · `#/deep/<id>` (lọc loại / phần / nguồn, chạm từ tiếng Anh để tra). Thử nguồn: workflow **Chuyên đề — thử nguồn** (tự chạy khi sửa deep.json / tools/deep.mjs trên nhánh claude/**). Sửa nguồn ⇒ sửa deep.json, không sửa data/deep tay.
