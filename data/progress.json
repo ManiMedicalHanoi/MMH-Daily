@@ -3,7 +3,9 @@
   "nhan": [
    "nhan-01-goc-tien-phong"
   ],
-  "nha": [],
+  "nha": [
+   "nha-01-cau-truc-rang"
+  ],
   "mani": []
  },
  "people": [
