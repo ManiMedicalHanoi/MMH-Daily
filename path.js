@@ -76,7 +76,7 @@
     const lisDone = log.some(x => x.kind === 'listen') || !!(last && (store.get('mmh_dy_lis', {}) || {})[last.date]);
     const lp = last ? Math.min(80, lisPct(last.date)) : 0;
     return [
-      { t: L(`Đạt ${goal} XP`, `Earn ${goal} XP`), h: L('Học bài tiếp theo trên lộ trình', 'Do the next lesson on your path'), v: xp, n: goal, go: 'next' },
+      { t: L(`Đạt ${goal} XP`, `Earn ${goal} XP`), h: L('Nghe và học một tập trong Thư viện', 'Listen to and study an episode in the Library'), v: xp, n: goal, go: 'next' },
       { t: L('Nghe hết 1 số podcast', 'Finish 1 podcast episode'), h: lisDone ? L('Đã nghe xong', 'Done') : L(`Nghe tới 80% số mới nhất (đang ${lp}%)`, `Listen to 80% of the latest episode (now ${lp}%)`), v: lisDone ? 80 : lp, n: 80, unit: '%', go: 'listen' },
       { t: L('Trả lời đúng 8 câu', 'Get 8 answers right'), h: L('Làm bài kiểm tra nghe của số mới', 'Take the listening quiz of the latest episode'), v: Math.min(8, right), n: 8, go: 'quiz' },
       { t: L('Nói theo hoặc Luyện nói 1 lần', 'Speak once (repeat or coach)'), h: L('Mở Luyện nói, nói 1 đoạn', 'Open Speaking and say one passage'), v: log.some(x => x.kind === 'speak' || x.kind === 'coach') ? 1 : 0, n: 1, go: 'speak' }
@@ -170,7 +170,7 @@
       const g = t.dataset.go, e = latestStudy();
       if (g === 'speak') { location.href = 'coach/'; return; }
       if (g === 'listen') { location.hash = '#/listen'; setTimeout(() => { const ed = D.S.cur; if (ed && D.S.ep?.date !== ed.date) D.setEp(ed); if (D.audio.paused) D.audio.play().catch(() => {}); }, 700); return; }
-      if (g === 'next') { if (!location.hash.startsWith('#/learn')) { location.hash = '#/learn'; return; } document.querySelector('.pa-n.cur > button')?.click(); return; }
+      if (g === 'next') { location.hash = '#/listen'; return; }   // 10/12/2026: lộ trình (#/learn) bỏ ⇒ Thư viện
       if (g === 'quiz' && e) { const ed = await D.loadEd(e.date); if (window.STUDY && ed.study) { STUDY.open(ed); setTimeout(() => document.querySelector('[data-ls2="step"][data-k="quiz"]')?.click(), 50); } return; }
       return;
     }

@@ -703,7 +703,17 @@ function seedAired() {
   fs.writeFileSync(AIRED_F, JSON.stringify(rows));
   console.log(`Sổ đã lên sóng: khởi tạo từ ${rows.length} số cũ (${rows.reduce((n, r) => n + r.ids.length, 0)} tin)`);
 }
-const KEEP_EDITIONS = +(process.env.DAILY_KEEP || 7);   // chỉ giữ 7 số / podcast gần nhất
+const KEEP_EDITIONS = +(process.env.DAILY_KEEP || 400);   // 10/12/2026 (người dùng: nghe lại được bài cũ): giữ ~1 năm, trước đây chỉ 7 số
+const FULL_DAYS = 14;   // số cũ hơn 14 ngày chỉ giữ phần nghe + học (podcast, bài học, từ vựng) ⇒ kho không phình
+// thu gọn 1 số cũ: bỏ tin báo / bài nói / nguồn (app chỉ còn trang nghe cho số cũ)
+function slimOld(f, d) {
+  if (!d || d >= addDaysIso(DATE, -FULL_DAYS)) return;
+  const e = readJson(f, null); if (!e || e.archived) return;
+  for (const k of ['stories', 'coach', 'sources', 'healthDesk', 'sections', 'docs', 'used', 'note', 'deepDive', 'filter']) delete e[k];
+  e.archived = true;
+  fs.writeFileSync(f, JSON.stringify(e));
+}
+const addDaysIso = (ds, n) => new Date(Date.parse(ds + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 const slim = x => x && ({ id: x.id, t: x.t, u: x.u, src: x.src, d: x.d, lang: x.lang, sec: x.sec, tags: x.tags, mmh: x.mmh, docs: x.docs, img: x.img, also: x.also, kind: x.kind,
   sum: x.sum, h_en: x.h_en, h_vi: x.h_vi, dek: x.dek, s_vi: x.s_vi, s_en: x.s_en, why: x.why, mt: x.mt, fk: x.fk, views: x.views });
 
@@ -787,10 +797,10 @@ async function main() {
   fs.mkdirSync(ED_DIR, { recursive: true });
   fs.writeFileSync(path.join(ED_DIR, DATE + '.json'), JSON.stringify(ed));
   const lead = ed.stories[ed.lead];
-  const row = { date: DATE, no, show: ed.podcast.show, kind: ed.podcast.kind, deep: picked.deep?.ids, title: ed.podcast.title, lead: lead ? (lead.h_en || lead.t) : '', writer: ed.writer, words, study: (ed.study && ed.study.quiz && ed.study.quiz.length) || 0 };   // path.js ▸ lộ trình học chỉ lấy số có bài học
+  const row = { date: DATE, no, show: ed.podcast.show, kind: ed.podcast.kind, deep: picked.deep?.ids, title: ed.podcast.title, lead: lead ? (lead.h_en || lead.t) : '', writer: ed.writer, words, dur: ed.podcast.audio?.dur ? Math.round(ed.podcast.audio.dur) : undefined, study: (ed.study && ed.study.quiz && ed.study.quiz.length) || 0 };   // path.js ▸ lộ trình học chỉ lấy số có bài học
   index.editions = [row, ...index.editions.filter(e => e.date !== DATE)].sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP_EDITIONS);
   const keepDates = new Set(index.editions.map(e => e.date));
-  for (const f of fs.readdirSync(ED_DIR)) { const d = f.replace(/\.json$/, ''); if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !keepDates.has(d)) fs.unlinkSync(path.join(ED_DIR, f)); }
+  for (const f of fs.readdirSync(ED_DIR)) { const d = f.replace(/\.json$/, ''); if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue; if (!keepDates.has(d)) fs.unlinkSync(path.join(ED_DIR, f)); else slimOld(path.join(ED_DIR, f), d); }
   index.updated = iso(NOW);
   fs.writeFileSync(path.join(ROOT, 'data', 'index.json'), JSON.stringify(index));
   // sổ "đã lên sóng": tin podcast hôm nay đã nói ⇒ không series nào đọc lại trong 30 ngày

@@ -1,4 +1,7 @@
 # MMH Daily Podcast
+## Thư viện podcast (10/12/2026)
+- Nghe = **Thư viện**: Nghe tiếp, chọn chủ đề (Nhãn khoa · Nha khoa · Sản phẩm MANI · Luật & đấu thầu · Tin y tế & MMH · AI · Kỹ năng & tiếng Anh), Chuỗi bài (mỗi series một trang, các tập theo thứ tự), Tất cả các tập (▶ phát ngay). Bỏ Bản tin, Chuyên đề, tab Học (lộ trình). `library.js` / `library.css`.
+- Giữ tập cũ ~1 năm (trước: 7 số). XP, chuỗi ngày, bài học tính như cũ.
 ## Một số / ngày, 7–8 phút, toàn tiếng Anh (06/12/2026)
 - CN MANI Product Lab · T2 MMH Talk · T3 The Clinic Room (nhãn khoa) · T4 Law & Tender Desk · T5 The Dental Chair (nha khoa) · T6 AI Pulse · T7 Iron Discipline / English at Work (xen kẽ tuần).
 - Claude Haiku 5.5 viết từ tư liệu thật (bài gốc, Wikipedia, bài giảng đã kiểm, gói sản phẩm `context/kb`), bài kiến thức theo lộ trình `data/acad/syllabus.json`. Chi tiết: CLAUDE.md ▸ E, PODCAST.md.

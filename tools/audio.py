@@ -244,6 +244,16 @@ async def main():
     rel = str(mp3.resolve().relative_to(ROOT)) if ROOT in mp3.resolve().parents else str(mp3)   # trong kho (vd. audio/grit/) ⇒ đường dẫn tương đối cho app
     pod['audio'] = {'file': rel, 'dur': round(dur(mp3), 1), 'bytes': mp3.stat().st_size, 'engine': engine}
     ed_path.write_text(json.dumps(ed, ensure_ascii=False, separators=(',', ':')))
+    # 10/12/2026: ghi độ dài vào data/index.json để Thư viện hiện "x phút" mà không phải tải từng số
+    try:
+        ip = ROOT / 'data' / 'index.json'
+        if ed_path.parent.resolve() == (ROOT / 'data' / 'editions').resolve() and ip.exists():
+            idx = json.loads(ip.read_text())
+            for row in idx.get('editions', []):
+                if row.get('date') == date: row['dur'] = round(pod['audio']['dur'])
+            ip.write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')))
+    except Exception as e:
+        print('Bỏ qua ghi độ dài vào index:', e)
     shutil.rmtree(tmp, ignore_errors=True)
     print(f"Podcast {date}: {pod['audio']['dur']/60:.1f} phút · {pod['audio']['bytes']/1e6:.1f} MB · giọng {engine} · {time.time()-t_start:.0f} s")
 

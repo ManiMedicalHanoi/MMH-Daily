@@ -218,7 +218,7 @@
   D.audio.addEventListener('timeupdate', () => {
     const a = D.audio, ep = D.S.ep; if (!ep || !a.duration) return;
     const pct = Math.min(100, Math.round(a.currentTime / a.duration * 100)), m = store.get('mmh_dy_lpct', {}) || {};
-    if (pct > (m[ep.date] || 0) && Date.now() - lpT > 2500) { lpT = Date.now(); m[ep.date] = pct; store.set('mmh_dy_lpct', Object.fromEntries(Object.entries(m).slice(-30))); }
+    if (pct > (m[ep.date] || 0) && Date.now() - lpT > 2500) { lpT = Date.now(); m[ep.date] = pct; store.set('mmh_dy_lpct', Object.fromEntries(Object.entries(m).slice(-400))); }
     if (D.S.cur && D.S.cur.date === ep.date) paintLis();
   });
   function forYou(ed) {

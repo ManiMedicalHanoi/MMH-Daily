@@ -216,7 +216,7 @@
     const vnNow = new Date(Date.now() + 7 * 36e5), today = vnNow.toISOString().slice(0, 10), latest = S.index.editions[0]?.date;
     const pending = latest && latest < today && vnNow.getUTCHours() >= 5 && ed.date === latest
       ? `<p class="ls-pend">${L('Số hôm nay đang được tạo tự động — trong lúc chờ, bạn đang nghe số ' + dateL(latest) + '.', 'Today\'s episode is being made — meanwhile you are listening to ' + dateL(latest) + '.')}</p>` : '';
-    return `<div class="ls" style="--show:${p.color}">${pending}
+    return `<div class="ls ep-page" style="--show:${p.color}">${window.LIB ? LIB.crumb(ed) : ''}${pending}
       <section class="ls-hero"><div class="cv">${cover(p, ed.date, true)}</div><div>
         <div class="ls-k">Podcast · ${esc(dateL(ed.date))}</div>
         <h1 class="ls-t">${esc(p.name)}</h1>
@@ -238,12 +238,12 @@
           <div class="tx-bar" id="tx-bar"><div class="subsel" id="subsel" role="group" aria-label="${L('Phụ đề', 'Subtitles')}">${[['en', L('Tiếng Anh', 'English')], ['both', L('Anh + Việt', 'EN + VI')], ['vi', L('Tiếng Việt', 'Vietnamese')]].map(([k, l]) => `<button type="button" data-sub="${k}" class="${S.sub === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>
           <div class="tx sub-${S.sub}" id="tx">${turns.map((t, i) => `<p data-i="${i}" data-t="${t.t ?? ''}"><b>${esc(hosts[t.sp]?.name || t.sp)}</b><span class="en">${window.TX ? TX.mark(t.text, ed) : esc(t.text)}</span>${t.vi ? `<span class="vi">${esc(t.vi)}</span>` : ''}</p>`).join('')}</div></div>
         <div>
-          <div class="ls-box"><h3>${L('Các số gần đây', 'Recent episodes')}</h3><div class="eps">${recent.map(e => `<a class="ep${e.date === ed.date ? ' on' : ''}" href="#/listen/${e.date}"><div class="cv">${cover({ name: showName(e.show), color: showColor(e.show) }, e.date)}</div><div><b>${esc(showName(e.show))}</b><span>${esc(dateL(e.date))}</span></div><em>${e.words ? '~' + Math.round(e.words / 130) + L(' ph', ' min') : ''}</em></a>`).join('')}</div></div>
+          ${window.LIB ? LIB.upNext(ed) : `<div class="ls-box"><h3>${L('Các số gần đây', 'Recent episodes')}</h3><div class="eps">${recent.map(e => `<a class="ep${e.date === ed.date ? ' on' : ''}" href="#/listen/${e.date}"><div class="cv">${cover({ name: showName(e.show), color: showColor(e.show) }, e.date)}</div><div><b>${esc(showName(e.show))}</b><span>${esc(dateL(e.date))}</span></div><em>${e.words ? '~' + Math.round(e.words / 130) + L(' ph', ' min') : ''}</em></a>`).join('')}</div></div>`}
           ${ed.vocab?.length ? `<div style="margin-top:20px">${vocabHtml(ed, true)}</div>` : ''}
         </div>
       </div>
-      <h2 class="ls-sh">${L('Các series trong tuần', 'This week\'s series')}</h2>
-      <div class="shows">${SERIES.map(([id, day]) => { const tg = id === 'grit' || id === 'acad' ? 'a' : 'div'; return `<${tg} class="show${id === p.show ? ' today' : ''}"${id === 'grit' || id === 'acad' ? ` href="#/${id}"` : ''} style="--show:${showColor(id)}"><div class="cv">${cover({ name: showName(id), color: showColor(id) })}</div><b>${esc(showName(id))}</b><span>${esc(tr(day))} · ${esc(showDesc(id))}</span></${tg}>`; }).join('')}</div>
+      ${window.LIB ? '' : `<h2 class="ls-sh">${L('Các series trong tuần', 'This week\'s series')}</h2>
+      <div class="shows">${SERIES.map(([id, day]) => { const tg = id === 'grit' || id === 'acad' ? 'a' : 'div'; return `<${tg} class="show${id === p.show ? ' today' : ''}"${id === 'grit' || id === 'acad' ? ` href="#/${id}"` : ''} style="--show:${showColor(id)}"><div class="cv">${cover({ name: showName(id), color: showColor(id) })}</div><b>${esc(showName(id))}</b><span>${esc(tr(day))} · ${esc(showDesc(id))}</span></${tg}>`; }).join('')}</div>`}
     </div>`;
   }
 
@@ -257,7 +257,9 @@
     const aKey = ed.date + ':' + (a.bytes || a.dur || '');
     if (S.epKey !== aKey) {
       S.ep = ed; S.epKey = aKey;
-      audio.src = a.file + (/^blob:/.test(a.file) ? '' : (a.file.includes('?') ? '&' : '?') + 'v=' + (a.bytes || Math.round(a.dur || 0)));
+      // 10/12/2026: trang chỉ chép MP3 của 60 số mới nhất ⇒ số cũ hơn phát thẳng từ GitHub Releases (a.alt)
+      const far = /^\d{4}-/.test(ed.date) && a.alt && S.index && !S.index.editions.slice(0, 60).some(e => e.date === ed.date);
+      audio.src = far ? a.alt : a.file + (/^blob:/.test(a.file) ? '' : (a.file.includes('?') ? '&' : '?') + 'v=' + (a.bytes || Math.round(a.dur || 0)));
       audio.playbackRate = store.get('mmh_daily_rate', 1);
       const vk = store.get('mmh_daily_posv', {});
       if (vk[ed.date] !== aKey) { const P = store.get('mmh_daily_pos', {}); delete P[ed.date]; store.set('mmh_daily_pos', P); vk[ed.date] = aKey; store.set('mmh_daily_posv', vk); }
@@ -355,6 +357,9 @@
     const h = location.hash.replace(/^#\/?/, '');
     const [r, a] = h.split('/');
     if (r === 'noibo') { location.replace('#/report' + (a ? '/' + a : '')); return; }   // link cũ ⇒ MMH Report
+    // 10/12/2026 (người dùng: chỉ cần nghe + học tiếng Anh, không đọc báo, bỏ lược đồ Lộ trình): Bản tin · Chuyên đề · Số cũ · Lộ trình ⇒ Thư viện podcast (library.js)
+    if (!r || r === 'e') { location.replace(a ? '#/listen/' + a : '#/listen'); return; }
+    if (r === 's' || r === 'docs' || r === 'archive' || r === 'deep' || r === 'learn') { location.replace('#/listen'); return; }
     if (r === 'report') {  // 24/11/2026: MMH Report — bản tin nội bộ sáng thứ Hai (người dùng yêu cầu lại, chỉ nhóm Việt Nam)
       if (!$('#m-date').textContent && S.index.editions[0]) $('#m-date').textContent = dateL(S.index.editions[0].date);
       document.querySelectorAll('#nav a').forEach(x => x.classList.toggle('on', x.dataset.r === 'report'));
@@ -369,12 +374,14 @@
     const row = S.index.editions.find(e => e.date === date);
     $('#m-date').textContent = dateL(date);
     $('#m-no').textContent = `${L('Số', 'No.')} ${row?.no || ed.no} · ${L('Hà Nội', 'Hanoi')}`;
-    const dark = r === 'listen' || r === 'rank' || r === 'me' || r === 'add' || r === 'learn' || r === 'grit' || r === 'acad';
+    const dark = r === 'listen' || r === 'series' || r === 'rank' || r === 'me' || r === 'add' || r === 'learn' || r === 'grit' || r === 'acad';
     document.body.classList.toggle('dark', dark);
     document.querySelector('meta[name=theme-color]').content = dark ? '#0E1013' : '#FBF9F4';
     let html;
     if (r === 's' && SEC[a]) html = sectionPage(ed, a);
     else if (r === 'docs') html = docsPage(ed);
+    else if (r === 'listen' && !a && window.LIB) html = LIB.page();          // Thư viện: nghe tiếp · chủ đề · chuỗi bài · mọi tập
+    else if (r === 'series' && window.LIB) html = LIB.seriesPage(a);         // một chuỗi bài (series), đủ các tập
     else if (r === 'listen') html = listenPage(ed);
     else if (r === 'archive') html = archivePage();
     else if (r === 'rank' && window.RANK) html = RANK.page();
@@ -391,14 +398,15 @@
     document.querySelectorAll('#nav a').forEach(x => x.classList.toggle('on', x.dataset.r === key));
     if (window.SHELL) SHELL.sync();   // thanh điều hướng chung (shell.js)
     $('#foot').innerHTML = footer(ed);
-    if (r === 'listen') wireListen(ed);
+    if (r === 'listen' && (a || !window.LIB)) wireListen(ed);
+    if (window.LIB) LIB.after(r, a);
     if (r === 'rank' && window.RANK) RANK.load();
     if (r === 'me' && window.RANK) RANK.meLoad();
     if (window.RANK && RANK.after) RANK.after(r, ed, a);
     if (r === 'learn' && window.RANK && RANK.learnAfter) RANK.learnAfter();
-    if (window.DEEP) DEEP.after(r, a);
-    if (window.GRIT) GRIT.after(r, a);
-    if (window.ACAD) ACAD.after(r, a);
+    if (window.DEEP && r !== 'listen') DEEP.after(r, a);   // 10/12/2026: bỏ chip Chuyên đề trên trang nghe (Chuyên đề không còn trong app)
+    if (window.GRIT && r !== 'listen') GRIT.after(r, a);   // 10/12/2026: bỏ dải quảng bá trên trang nghe — Iron Discipline / Giảng đường nằm trong Thư viện
+    if (window.ACAD && r !== 'listen') ACAD.after(r, a);
     syncUi();
     if (!S.routed) S.routed = true; else window.scrollTo({ top: 0 });
   }
@@ -428,7 +436,7 @@
     const writer = ai ? L('Biên tập bằng AI từ tin gom được', 'Edited by AI from the collected news') : L('Tin lấy nguyên văn từ báo · podcast đọc tin tiếng Anh', 'Stories as published · the podcast reads English stories');
     const voice = ed.podcast?.voice?.engine === 'eleven' ? L('Giọng đọc: ElevenLabs', 'Voices: ElevenLabs') : L('Giọng đọc: giọng máy (Microsoft neural)', 'Voices: Microsoft neural');
     return `<span><b>MMH Daily Podcast</b> · ${L('số', 'no.')} ${ed.no} · ${L('cập nhật', 'updated')} ${new Date(ed.updated).toLocaleString(EN() ? 'en-GB' : 'vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}</span>
-      <span>${ok}/${(ed.sources || []).length} ${L('nguồn tin chạy', 'sources ran')}</span><span>${writer}</span><span>${voice}</span><span>${L('Bấm tiêu đề để đọc bài gốc', 'Tap a headline to read the original')}</span>`;
+      <span>${ok}/${(ed.sources || []).length} ${L('nguồn tin chạy', 'sources ran')}</span><span>${writer}</span><span>${voice}</span>`;
   }
 
   document.addEventListener('click', e => {
@@ -671,6 +679,6 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.hidden) close(); });
   })();
 
-  window.DAILY = { showName, showColor, S, L, tr, EN, dateL, route, playDate, IN, setEp, loadEd, hub, tkGet, tkSet, inKey, toast, store, esc, audio, viDate, mmss, ICON, loadIndex, seekBy, HUB, inAudio, wireListen, cover, syncUi };
+  window.DAILY = { showName, showColor, showDesc, SERIES, onTime, S, L, tr, EN, dateL, route, playDate, IN, setEp, loadEd, hub, tkGet, tkSet, inKey, toast, store, esc, audio, viDate, mmss, ICON, loadIndex, seekBy, HUB, inAudio, wireListen, cover, syncUi };
   boot();
 })();

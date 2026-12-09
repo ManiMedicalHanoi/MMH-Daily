@@ -93,10 +93,10 @@ jobs:
           node -e "const f='data/editions/$D.json',fs=require('fs'),e=JSON.parse(fs.readFileSync(f));if(e.podcast.audio)e.podcast.audio.alt='$URL';fs.writeFileSync(f,JSON.stringify(e))"
           gh release delete "ep-$D" -y --cleanup-tag 2>/dev/null || true
           gh release create "ep-$D" "audio/$D.mp3" --title "MMH Daily $D" --notes "Podcast $D" --latest=false
-      - name: Xoá podcast cũ (chỉ giữ 7 ngày)
+      - name: Xoá podcast quá 1 năm (10/12/2026: trước chỉ giữ 7 ngày — người dùng cần nghe lại bài cũ)
         if: env.DO_DAILY == 'true'
         run: |
-          CUT=$(date -u -d '8 days ago' +%Y-%m-%d)
+          CUT=$(date -u -d '400 days ago' +%Y-%m-%d)
           gh release list --limit 200 --json tagName --jq '.[].tagName' | grep -E '^ep-[0-9]{4}-[0-9]{2}-[0-9]{2}$' | while read -r T; do
             [ "${T#ep-}" \< "$CUT" ] && { gh release delete "$T" -y --cleanup-tag && echo "đã xoá $T"; } || true
           done
@@ -212,15 +212,15 @@ jobs:
           ok=0
           for i in 1 2 3; do git pull -q --rebase --autostash -X theirs origin main && git push -q origin HEAD:main && ok=1 && break; sleep 5; done
           [ "$ok" = 1 ] || { echo "::error::Không lưu được dữ liệu vào kho"; exit 1; }
-      - name: Dựng trang (kèm MP3 21 ngày + bản tin nội bộ 8 tuần, đã mã hoá)
+      - name: Dựng trang (kèm MP3 60 số gần nhất — số cũ hơn app phát thẳng từ Releases — + bản tin nội bộ 8 tuần, đã mã hoá)
         run: |
           mkdir -p _site/audio
-          cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css acad.js acad.css sw.js manifest.webmanifest icons coach data _site/
+          cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css acad.js acad.css library.js library.css sw.js manifest.webmanifest icons coach data _site/
           mkdir -p _site/context && cp context/glossary.tsv _site/context/
           [ -d media ] && cp -r media _site/ || true
           rm -f _site/data/pool.json
           cp audio/*.mp3 audio/*.enc _site/audio/ 2>/dev/null || true
-          for d in $(ls data/editions | sort -r | head -7 | sed 's/.json//'); do
+          for d in $(ls data/editions | sort -r | head -60 | sed 's/.json//'); do
             [ -f "_site/audio/$d.mp3" ] || gh release download "ep-$d" -p "$d.mp3" -D _site/audio 2>/dev/null || true
           done
           mkdir -p _site/audio/grit && cp audio/grit/*.mp3 _site/audio/grit/ 2>/dev/null || true

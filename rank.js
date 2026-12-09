@@ -186,7 +186,7 @@
   D.audio.addEventListener('timeupdate', () => {
     const a = D.audio, ep = D.S.ep; if (!ep || !a.duration || a.currentTime / a.duration < 0.8) return;
     const sent = store.get('mmh_dy_lis', {}); if (sent[ep.date]) return;
-    sent[ep.date] = 1; store.set('mmh_dy_lis', Object.fromEntries(Object.entries(sent).slice(-30)));
+    sent[ep.date] = 1; store.set('mmh_dy_lis', Object.fromEntries(Object.entries(sent).slice(-400)));   // 10/12/2026: giữ lâu hơn cho Thư viện
     event('listen', { date: ep.date, show: ep.podcast?.show || '', pct: Math.round(a.currentTime / a.duration * 100), sec: Math.round(a.currentTime) }, { key: ep.date + '|listen' });
   });
 
