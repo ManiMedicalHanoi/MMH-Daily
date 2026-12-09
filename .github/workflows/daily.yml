@@ -93,7 +93,7 @@ jobs:
           node -e "const f='data/editions/$D.json',fs=require('fs'),e=JSON.parse(fs.readFileSync(f));if(e.podcast.audio)e.podcast.audio.alt='$URL';fs.writeFileSync(f,JSON.stringify(e))"
           gh release delete "ep-$D" -y --cleanup-tag 2>/dev/null || true
           gh release create "ep-$D" "audio/$D.mp3" --title "MMH Daily $D" --notes "Podcast $D" --latest=false
-      - name: Xoá podcast quá 1 năm (10/12/2026: trước chỉ giữ 7 ngày — người dùng cần nghe lại bài cũ)
+      - name: Xoá podcast quá 1 năm (từ 10/12/2026, trước chỉ giữ 7 ngày)
         if: env.DO_DAILY == 'true'
         run: |
           CUT=$(date -u -d '400 days ago' +%Y-%m-%d)
