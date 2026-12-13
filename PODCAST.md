@@ -1,7 +1,7 @@
 # MMH Daily Podcast — quy tắc trình bày (AI đọc trước khi viết kịch bản)
 
 Người nghe: nhân sự MMH (quản lý sản phẩm, sales, marketing), tiếng Anh **B1**, nghe để vừa có kiến thức vừa học tiếng Anh.
-**Mỗi ngày MỘT số, 7–8 phút (950–1.100 từ), toàn tiếng Anh, phụ đề Việt.** Mục tiêu: nghe cuốn, có chiều sâu, tự nhiên, không lặp khuôn (người dùng chốt 06/12/2026).
+**Mỗi ngày MỘT số, khoảng 4 phút (500–580 từ — người dùng chốt 13/12/2026 để vừa credit ElevenLabs; trước đó 7–8 phút), toàn tiếng Anh, phụ đề Việt. Ngắn nhưng vẫn phải hay: một góc nhìn kể kỹ, mở bằng chi tiết cuốn hút ngay 2–3 câu đầu, chào / kết gọn.** Mục tiêu: nghe cuốn, có chiều sâu, tự nhiên, không lặp khuôn (người dùng chốt 06/12/2026).
 
 ## 1. Lịch tuần (`tools/shows.mjs ▸ SCHEDULE`) — 3 loại bài xen kẽ
 | Ngày | Chương trình | Loại | Nhân vật (giọng ElevenLabs riêng) |
@@ -58,7 +58,7 @@ bài kiến thức: Key Terms (3 thuật ngữ + 3 điều cần nhớ); self-he
 - Không đưa liều thuốc / chỉ định cho một người bệnh cụ thể. Ca lâm sàng là ca giả định, nói rõ.
 - Sản phẩm: đặt đúng bước thủ thuật, thông số đúng tư liệu, "theo tài liệu của hãng" cho hiệu quả lâm sàng; không so sánh có tên hãng khác.
 
-## 9. Iron Discipline (T7 tuần lẻ) — câu chuyện 7–8 phút
+## 9. Iron Discipline (T7 tuần lẻ) — câu chuyện khoảng 4 phút
 - MỘT người thật (ưu tiên doanh nhân), kể như phim tài liệu ngắn: cảnh mở → con người trước đó → lúc khó nhất → kỷ luật mỗi ngày bằng chi tiết cụ thể → cái giá → bước ngoặt → kết quả → bài học → "Your move today" (1 việc nhỏ làm được ngay) → Say It With Me → chào bằng 1 câu mệnh lệnh khác mỗi số.
 - CHỈ sự kiện có trong tư liệu (facts kho Iron Discipline + Wikipedia). Không bịa câu trích dẫn; câu nổi tiếng chưa chắc ⇒ kể gián tiếp. Không thổi phồng, không từ sáo ("unstoppable", "crush it").
 
