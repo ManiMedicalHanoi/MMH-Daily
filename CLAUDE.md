@@ -58,9 +58,9 @@ giải phẫu → bệnh học → chẩn đoán → thủ thuật → điều m
 tối đa 1 tập / ngày; Iron Discipline không ra T4, T6. Người dùng nhờ "viết thêm bài" / log báo kho sắp hết ⇒ làm theo **ACADEMY.md** (`node tools/acad.mjs add`, push main).
 Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Microsoft vi-VN. Kho công khai ⇒ không dùng tài liệu Confidential, giá, tên khách hàng cụ thể.
 
-## E. MỘT SỐ / NGÀY, 7–8 PHÚT, TOÀN TIẾNG ANH (06/12/2026, người dùng chốt — thay lịch 23/11 + Giảng đường tiếng Việt + Iron Discipline tập ngắn)
+## E. MỘT SỐ / NGÀY, KHOẢNG 4 PHÚT, TOÀN TIẾNG ANH (06/12/2026, người dùng chốt — thay lịch 23/11 + Giảng đường tiếng Việt + Iron Discipline tập ngắn; 13/12/2026 rút từ 7–8 phút xuống khoảng 4 phút = 500–580 từ, để gói ElevenLabs Starter 30.000 credit / tháng đọc được khoảng 20 số)
 - Lịch (`tools/shows.mjs ▸ SCHEDULE`, PODCAST.md ▸ 1): CN **MANI Product Lab** · T2 **MMH Talk** · T3 **The Clinic Room** (nhãn khoa) · T4 **Law & Tender Desk** · T5 **The Dental Chair** (nha khoa) · T6 **AI Pulse** ·
-  T7 **Iron Discipline** (tuần ISO lẻ, câu chuyện 7–8 phút) / **English at Work** (tuần chẵn). Không còn đổi chỗ vì "nhiều tin luật / nhãn khoa"; chỉ đổi khi thiếu tư liệu (Law < 2 văn bản / AI < 3 tin ⇒ MMH Talk).
+  T7 **Iron Discipline** (tuần ISO lẻ, câu chuyện khoảng 4 phút) / **English at Work** (tuần chẵn). Không còn đổi chỗ vì "nhiều tin luật / nhãn khoa"; chỉ đổi khi thiếu tư liệu (Law < 2 văn bản / AI < 3 tin ⇒ MMH Talk).
 - Chỉ dùng **Claude Haiku 5.5** (người dùng: không dùng Sonnet). Chất lượng nhờ TƯ LIỆU THẬT (`tools/ground.mjs`, chỉ chạy được trên GitHub): bài gốc 3 tin chính · Wikipedia tiếng Anh · bài giảng tiếng Việt đã kiểm (`data/acad`) ·
   gói sản phẩm `context/kb` (chép từ wiki CÔNG KHAI của MMH Library; bài sản phẩm không có gói ⇒ bỏ qua) + kế hoạch trong kịch bản (`plan`: kiểu mở đầu khác 4 số gần nhất, câu hỏi xuyên suốt, các đoạn).
 - Bài kiến thức đi theo `data/acad/syllabus.json`, tiến độ + người đã kể ở `data/progress.json`. Bỏ luật "mọi tin phải gắn MMH" (WRITING.md ▸ 1): tối đa 1–2 lần / số, không bịa chuyện về MMH; bước soát xoá câu nối gượng.

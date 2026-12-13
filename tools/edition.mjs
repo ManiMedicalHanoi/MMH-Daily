@@ -307,7 +307,7 @@ async function claudeWrite(ed, picked) {
   const MEM = kindOf(ed.podcast.show) === 'news' ? memRecall(picked, ed.podcast.show, ed.date) : { used: [], text: '' };
   const WEEK = [...new Set(readJson(HIST_F, []).filter(h => h.date !== ed.date).slice(0, 6).flatMap(h => [...(h.vocab || []), ...(h.phr || [])]))].slice(0, 40);
   if (MEM.used.length) console.log('Sổ ghi nhớ: gợi ý nhắc lại ' + MEM.used.map(m => m.date + ' ' + m.topic).join(' · '));
-  const SYSTEM = `You are the editor and script writer of MMH Daily Podcast, ONE 7–8 minute English episode a day (news, teaching episodes on eye care / dentistry / MANI products, or a true story about discipline) for staff of MANI Medical Hanoi (MMH) who are learning English (level B1). Follow these house guides exactly
+  const SYSTEM = `You are the editor and script writer of MMH Daily Podcast, ONE short English episode a day (about 4 minutes) (news, teaching episodes on eye care / dentistry / MANI products, or a true story about discipline) for staff of MANI Medical Hanoi (MMH) who are learning English (level B1). Follow these house guides exactly
 (they are in Vietnamese; write stories and scripts in English with Vietnamese where asked):\n\n${fs.readFileSync(path.join(ROOT, 'context', 'MMH.md'), 'utf8')}\n\n${fs.readFileSync(path.join(ROOT, 'WRITING.md'), 'utf8')}\n\n${fs.readFileSync(path.join(ROOT, 'PODCAST.md'), 'utf8')}`;
   const GL = glossaryFor(all);   // chỉ thuật ngữ xuất hiện trong tin hôm nay (tiết kiệm token)
   if (GL.n) console.log(`Thuật ngữ MMH gửi kèm: ${GL.n}`);
@@ -407,10 +407,11 @@ with the English technical term in brackets the first time (e.g. "cửa sổ ng�
   const usedDev = HISTR.slice(0, 4).map(h => h.dev).filter(Boolean);
   const DEV = OPENERS.filter(d => !usedDev.includes(d));
   const CAST = `FIXED CAST (a running series — keep each personality and way of speaking; do not re-introduce their background, just let it show): ${show.hosts.map(h => `${h.id} = ${h.bio || h.name + ' (' + h.role + ')'}`).join(' | ')}`;
-  const COMMON = `   LENGTH: 950–1,100 words of dialogue (7–8 minutes). Not shorter, not longer.
-   PLAN FIRST: fill "plan" before the turns — opener = one of [${DEV.join(', ')}] (different from recent episodes), angle = the one question or tension that carries the whole episode, beats = 4–7 short beats in order. Then write turns that follow the plan.
+  const COMMON = `   LENGTH: 500–580 words of dialogue (about 4 minutes). Not shorter, not longer.
+   SHORT FORMAT, STILL GOOD: ONE angle told well beats many told thin. Hook in the first 2–3 lines (a scene, a surprising fact or a question) — no long welcome; greeting and sign-off together at most 3 short lines; every line must move the story or the lesson forward.
+   PLAN FIRST: fill "plan" before the turns — opener = one of [${DEV.join(', ')}] (different from recent episodes), angle = the one question or tension that carries the whole episode, beats = 3–4 short beats in order. Then write turns that follow the plan.
    DEPTH OVER BREADTH: fewer things, told properly, with concrete details from the material. If the material is thin on a point, say less — never pad, never invent.
-   LEARNING SEGMENT (60–90 seconds, near the end): ${LEARN[ed.podcast.learn]}
+   LEARNING SEGMENT (about 30 seconds, near the end): ${LEARN[ed.podcast.learn]}
    LANGUAGE FOR B1 LEARNERS: average 10–15 words per sentence, max about 20; everyday words; explain any technical term in plain words the first time; no hard idioms.
    NATURAL TALK: contractions; hosts react with CONTENT (a follow-up question, saying it back in their own words, a gentle challenge) — filler reactions like "Huh.", "Fair.", "Right.", "Got it." at most 3 times in the whole script; numbers written to be spoken; no URLs or lists.
    VARIETY: opening line, hand-offs and sign-off must differ from recent episodes. Recent openings: ${AV.opens.map(o => '"' + o + '"').join(' | ') || 'none'}.
@@ -428,12 +429,12 @@ with the English technical term in brackets the first time (e.g. "cửa sổ ng�
    ${CAST}
    FACTS: use ONLY the material below plus basic textbook knowledge. Every number, study, product specification and claim of benefit must be in the material. No drug doses or individual treatment advice. A case must be presented as an example ("imagine a patient…").
    ${ed.podcast.show === 'productlab' ? 'PRODUCT RULES: specifications exactly as in the product document; clinical benefit only "according to the manufacturer"; no prices; no competitor brand names; keep Vietnamese product names in "vi" as in the document.' : 'Mention a MANI / MMG product only at the exact step where it is used, in one or two sentences, never as an advert.'}
-   ${picked.deep ? `"WHAT'S NEW" (optional, max 120 words near the end): you may use 1–2 of these specialist items — say the source name and the kind of study in plain words; company news = "the company says"; put the ids you use in covered: ${JSON.stringify(picked.deep.items.map(x => ({ id: x.id, kind: x.kind, source: x.src, date: x.d.slice(0, 10), headline: x.h_en || x.t, summary: x.s_en || x.sum || '' })))}` : ''}
+   ${picked.deep ? `"WHAT'S NEW" (optional, max 60 words near the end): you may use ONE of these specialist items — say the source name and the kind of study in plain words; company news = "the company says"; put the ids you use in covered: ${JSON.stringify(picked.deep.items.map(x => ({ id: x.id, kind: x.kind, source: x.src, date: x.d.slice(0, 10), headline: x.h_en || x.t, summary: x.s_en || x.sum || '' })))}` : ''}
 ${COMMON}
 ${glossaryFor([{ t: MAT.slice(0, 60000) }]).text}
 MATERIAL:${MAT}`;
   else if (KIND === 'story') POD = `4. podcast: title ("${EP.name}: …" — a short promise), one-line desc, recap (2–3 items), covered ([]), mmh (false), plan, and turns (speaker A only).
-   THIS IS "${show.name}" — ONE TRUE STORY about ${EP.name}${EP.field ? ' (' + EP.field + ')' : ''}, 7–8 minutes, told by Adam alone. NOT a news show.
+   THIS IS "${show.name}" — ONE TRUE STORY about ${EP.name}${EP.field ? ' (' + EP.field + ')' : ''}, about 4 minutes, told by Adam alone. NOT a news show.
    HOW TO PRESENT: ${HOW.discipline}
    ${CAST}
    Start with "I'm Adam, and this is Iron Discipline." only AFTER a cold-open scene of 2–4 lines. Speak to the listener as "you"; Vietnamese subtitles use "bạn".
@@ -445,11 +446,11 @@ MATERIAL:${MAT}`;
    mmh (true only if you include the MMH corner), plan, and turns.
    THIS IS "${show.name}", THE AI & TECH EPISODE — NOT a health show. Use ONLY the stories under "ai" below (international sources). The health stories are only for item 2.
    Priorities: (1) what the leaders and builders at OpenAI, Anthropic, Meta, Google DeepMind, NVIDIA, Microsoft said, wrote or posted, and what it signals;
-   (2) the newest models, features and techniques — GO DEEP on the 2–3 biggest: what is new, HOW it works in plain words, what it can and cannot do yet, who can use it and when;
+   (2) the newest models, features and techniques — GO DEEP on the 1–2 biggest: what is new, HOW it works in plain words, what it can and cannot do yet, who can use it and when;
    (3) how sales and marketing teams use AI — from the creators and sources given, name them; (4) quick hits. Always separate "announced" from "available today" and "rumour" from "confirmed".
    Credit every claim to its source. Never invent features, numbers, prices, dates or quotes; if a summary is thin, say less.
    MMH CORNER (OPTIONAL — it rotates): only if there is a realistic, practical use for MMH's daily work (visit notes and CRM, tender documents, translating IFUs / catalogues, training material,
-   customer emails, market research, reports, product feedback) add a short "MMH corner" near the end: 60–120 words, 2–3 concrete ideas, one sentence each. If nothing is practical, skip it.
+   customer emails, market research, reports, product feedback) add a short "MMH corner" near the end: 40–60 words, 1–2 concrete ideas, one sentence each. If nothing is practical, skip it.
    ${lastAI?.mmh ? 'The previous AI Pulse HAD an MMH corner, so include one only if an idea is genuinely strong and new.' : 'The previous AI Pulse had no MMH corner — include one if there is a practical idea.'}
    Outside that corner do NOT link to MMH. HOW TO PRESENT: ${HOW[ed.podcast.show] || ''}
    STYLE: a popular tech YouTuber's weekly AI review — energetic, curious, quick hand-offs, one vivid everyday image per big tech item, a punchy one-line takeaway after each segment. Still B1 English. No hype words.
@@ -458,7 +459,7 @@ MATERIAL:${MAT}`;
 ${COMMON}`;
   else POD = `4. podcast: title, one-line desc, recap (2–5 items for the series' memory: topic = 2–5 words, gist = one sentence on what the episode said or concluded, incl. anything to follow up),
    covered (ids of the stories you actually talk about), mmh (false), plan, and turns.
-   ${ed.podcast.show === 'english' ? '' : `STORY CHOICE: at most 3 main stories told properly — prefer the stories that come with full_text (the original article) and use its concrete details: what happened, why, who is affected, what is still unclear, what to watch next. Then 2–4 quick items in one or two sentences each. Priorities: hot health news, new laws / decrees / circulars on device tenders, procurement, insurance and hospitals, eye care and dentistry, big hospitals and medical societies.`}
+   ${ed.podcast.show === 'english' ? '' : `STORY CHOICE: at most 2 main stories told properly (often just one) — prefer the stories that come with full_text (the original article) and use its concrete details: what happened, why, who is affected, what is still unclear, what to watch next. Then at most 2 quick items in one sentence each. Priorities: hot health news, new laws / decrees / circulars on device tenders, procurement, insurance and hospitals, eye care and dentistry, big hospitals and medical societies.`}
    ${MMH_RULE}
    No entertainment or celebrity news. ${show.style === 'solo' ? 'One anchor only.' : 'Two hosts in real conversation.'}
    HOW TO PRESENT TODAY'S SHOW: ${HOW[ed.podcast.show] || ''}
@@ -511,16 +512,16 @@ society: ${JSON.stringify(pick('society'))}` : `Today's news (for items 1–2 ON
   try { await studyWrite(ed, SYSTEM, AV.vocab); } catch (e) { console.log('Bỏ qua bài học từ podcast: ' + e.message); }
 }
 
-/* Chỉnh độ dài (06/12/2026): mục tiêu 7–8 phút ≈ 950–1.100 từ. Chạy thử: Haiku viết lệch 730–1.390 từ ⇒ ngoài 880–1.200 từ thì viết lại MỘT lần
+/* Chỉnh độ dài (13/12/2026, người dùng: mỗi tập khoảng 4 phút để vừa credit ElevenLabs gói Starter): mục tiêu ≈ 500–580 từ (trước 06/12: 7–8 phút, 950–1.100 từ). Ngoài 470–640 từ thì viết lại MỘT lần
    (dài ⇒ cắt chi tiết phụ, giữ mạch; ngắn ⇒ đào sâu phần chính bằng chi tiết CÓ trong tư liệu, không thêm chuyện mới). */
 async function fitLength(ed, SYSTEM) {
   const T = ed.podcast.turns, words = T.reduce((n, t) => n + t.text.split(/\s+/).length, 0);
-  if (words >= 880 && words <= 1200) return;
+  if (words >= 470 && words <= 640) return;
   const { askJson, S: J } = await import('./ai.mjs');
-  const long = words > 1200;
+  const long = words > 640;
   const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 64000,
     schema: J.obj({ turns: J.arr(J.obj({ sp: { type: 'string', enum: ed.podcast.hosts.map(h => h.id) }, text: J.str, vi: J.str, rep: { type: 'boolean' } })) }),
-    user: `This podcast script is ${words} words; it must be 950–1,100 words (7–8 minutes). Return the FULL script again, every turn, with its Vietnamese subtitle.
+    user: `This podcast script is ${words} words; it must be 500–580 words (about 4 minutes). Return the FULL script again, every turn, with its Vietnamese subtitle.
 ${long ? 'TOO LONG: cut side details, repeated points and extra examples; keep the opening, the main line of the story or lesson, the learning segment and the ending.'
   : 'TOO SHORT: go deeper on the main part — more concrete detail, a clearer explanation, one more natural follow-up question — using ONLY facts in the material below. Do not add new stories or invent facts.'}
 Keep the same speakers, personalities, delivery tags (max one per turn), repeat-after-me lines (rep=true) and B1 language. Do not start a turn with "A:" or "B:".
@@ -529,7 +530,7 @@ Script:
 ${T.map(t => `${t.sp}${t.rep ? ' (rep)' : ''}: ${t.say || t.text}`).join('\n')}` });
   const N = (out.turns || []).map(t => voiceTurn(t)).filter(t => t.text);
   const w2 = N.reduce((n, t) => n + t.text.split(/\s+/).length, 0);
-  if (N.length >= 8 && Math.abs(w2 - 1025) < Math.abs(words - 1025)) { ed.podcast.turns = N; console.log(`Chỉnh độ dài: ${words} ⇒ ${w2} từ`); }
+  if (N.length >= 6 && Math.abs(w2 - 540) < Math.abs(words - 540)) { ed.podcast.turns = N; console.log(`Chỉnh độ dài: ${words} ⇒ ${w2} từ`); }
   else console.log(`Chỉnh độ dài: giữ bản cũ (${words} từ; bản mới ${w2} từ)`);
 }
 
@@ -544,7 +545,7 @@ async function reviewScript(ed, SYSTEM) {
     schema: J.obj({ issues: J.arr(J.str), fixes: J.arr(J.obj({ turn: I, text: J.str, vi: J.str })), remove: J.arr(I) }),
     user: `Review this MMH Daily Podcast script (${K === 'know' ? 'teaching episode' : K === 'story' ? 'true-story episode' : SHOWS[ed.podcast.show]?.ai ? 'AI & tech episode' : 'news episode'}, ${words} words) before it is sent to the paid voice engine.
 (a) FORCED OR INVENTED MMH LINKS: remove or rewrite any line that ties a story to MMH without a direct reason in the material ("every surgery uses knives, so…", "the product team should watch…", "our distributors will…"),
-    and any claim about MMH itself (tenders won or lost, customers, distributors, orders, what doctors told MMH) that is not in the material. At most two natural MMH mentions may stay.${SHOWS[ed.podcast.show]?.ai ? ' The optional "MMH corner" may stay if short (≤ 120 words) and practical.' : ''}
+    and any claim about MMH itself (tenders won or lost, customers, distributors, orders, what doctors told MMH) that is not in the material. At most two natural MMH mentions may stay.${SHOWS[ed.podcast.show]?.ai ? ' The optional "MMH corner" may stay if short (≤ 60 words) and practical.' : ''}
 (b) FACTS: numbers, names, studies, dates, quotes and product specifications must come from the material${ed._material ? '' : ' (the story summaries)'}; soften or remove anything invented; opinions must sound like opinions ("my guess is…").${K === 'know' ? ' No drug doses or individual treatment advice.' : ''}
 (c) NATURAL TALK: cut filler reactions ("Huh.", "Fair.", "Right.", "Got it.") beyond three in total; ${ed.podcast.hosts.length > 1 ? 'two consecutive turns of the same speaker are merged automatically — do not report them; ' : 'one-host show: ignore speaker alternation; '}replies must follow from the previous line.
 (d) delivery tags: at most one per turn, none in repeat-after-me turns, never cheerful tags on sad news; (e) B1 rhythm: no three long sentences in a row;
