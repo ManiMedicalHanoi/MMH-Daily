@@ -467,7 +467,7 @@ ${COMMON}`;
    ${MEM.text}${ed.podcast.show === 'english' ? `\n   THIS WEEK'S LANGUAGE (build the class on these): ${WEEK.join(', ') || 'choose useful work English from today\'s stories'}` : ''}
 ${COMMON}`;
   // effort 'high' trên Haiku dùng tới ~60k token chỉ để suy nghĩ ⇒ bị cắt (chạy thử 06/12/2026); 'medium' + trần 100k là đủ
-  const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 100000,
+  const out = await askJson({ system: SYSTEM, pro: true, effort: 'medium', maxTokens: 100000,
     schema: J.obj({ note: J.obj({ en: J.str, vi: J.str }), health: J.obj({ en: J.str, vi: J.str }), vocab: J.arr(J.obj({ en: J.str, vi: J.str, ex: J.str })),
       podcast: J.obj({ title: J.str, desc: J.str, recap: J.arr(J.obj({ topic: J.str, gist: J.str })), covered: J.arr(J.str), mmh: { type: 'boolean' },
         plan: J.obj({ opener: { type: 'string', enum: DEV.length ? DEV : OPENERS }, angle: J.str, beats: J.arr(J.str) }),
@@ -519,7 +519,7 @@ async function fitLength(ed, SYSTEM) {
   if (words >= 470 && words <= 640) return;
   const { askJson, S: J } = await import('./ai.mjs');
   const long = words > 640;
-  const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 64000,
+  const out = await askJson({ system: SYSTEM, pro: true, effort: 'medium', maxTokens: 64000,
     schema: J.obj({ turns: J.arr(J.obj({ sp: { type: 'string', enum: ed.podcast.hosts.map(h => h.id) }, text: J.str, vi: J.str, rep: { type: 'boolean' } })) }),
     user: `This podcast script is ${words} words; it must be 500–580 words (about 4 minutes). Return the FULL script again, every turn, with its Vietnamese subtitle.
 ${long ? 'TOO LONG: cut side details, repeated points and extra examples; keep the opening, the main line of the story or lesson, the learning segment and the ending.'
@@ -541,7 +541,7 @@ async function reviewScript(ed, SYSTEM) {
   const T = ed.podcast.turns, I = { type: 'integer' }, K = ed.podcast.kind || 'news';
   const script = T.map((t, i) => `${i}. ${t.sp}${t.rep ? ' (repeat-after-me)' : ''}: ${t.say || t.text}`).join('\n');
   const words = T.reduce((n, t) => n + t.text.split(/\s+/).length, 0);
-  const out = await askJson({ system: SYSTEM, effort: 'medium', maxTokens: 24000,
+  const out = await askJson({ system: SYSTEM, pro: true, effort: 'medium', maxTokens: 24000,
     schema: J.obj({ issues: J.arr(J.str), fixes: J.arr(J.obj({ turn: I, text: J.str, vi: J.str })), remove: J.arr(I) }),
     user: `Review this MMH Daily Podcast script (${K === 'know' ? 'teaching episode' : K === 'story' ? 'true-story episode' : SHOWS[ed.podcast.show]?.ai ? 'AI & tech episode' : 'news episode'}, ${words} words) before it is sent to the paid voice engine.
 (a) FORCED OR INVENTED MMH LINKS: remove or rewrite any line that ties a story to MMH without a direct reason in the material ("every surgery uses knives, so…", "the product team should watch…", "our distributors will…"),

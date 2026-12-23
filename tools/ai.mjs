@@ -1,6 +1,22 @@
 // MMH Daily — gọi Claude (chỉ khi có ANTHROPIC_API_KEY). Mặc định Claude Haiku 5.5 (gói Tiết kiệm, ~0,5 USD/tháng);
 // đổi bằng biến DAILY_MODEL (vd. claude-sonnet-5-5). Trả về JSON đúng schema (structured outputs), nhận theo luồng.
 export const MODEL = process.env.DAILY_MODEL || 'claude-haiku-5-5';
+/* 23/12/2026 (người dùng duyệt sau khi so 3 số thật): bước VIẾT và SOÁT kịch bản (askJson({ pro: true })) dùng dòng model mạnh hơn, tự lấy bản mới nhất
+   qua Models API; tóm tắt tin, bài học, bài luyện nói vẫn dùng MODEL. DAILY_PRO = tên dòng (mặc định opus) · 0 = tắt. Lỗi / từ chối ⇒ tự viết lại bằng MODEL. */
+const PRO = process.env.DAILY_PRO || 'opus';
+const USD = { haiku: [0.1, 0.5], sonnet: [2, 10], opus: [4, 20] };   // USD / 1 triệu token (vào, ra) — chỉ để ghi chi phí ước tính vào log
+let proId = null, wrote = '';
+async function proModel() {
+  if (PRO === '0') return '';
+  if (proId === null) {
+    proId = '';
+    try {
+      const L = []; for await (const m of client.models.list({ limit: 100 })) if (new RegExp(`^claude-${PRO}-\\d+(-\\d+)?$`).test(m.id)) L.push(m);
+      proId = L.sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)))[0]?.id || '';
+    } catch (e) { console.log('  Không hỏi được danh sách model: ' + e.message); }
+  }
+  return proId;
+}
 /* Gemini (từ 23/11/2026): có GEMINI_API_KEY mà không có ANTHROPIC_API_KEY ⇒ viết bằng Gemini (gói miễn phí của người dùng).
    Google bận (503 / 429 / 500) ⇒ chờ rồi thử lại, đổi sang mẫu Flash khác. KHÔNG in khoá ra log (kho công khai). */
 export const PROVIDER = process.env.ANTHROPIC_API_KEY ? 'claude' : process.env.GEMINI_API_KEY ? 'gemini' : '';
@@ -57,23 +73,34 @@ async function geminiJson({ system, user, schema, maxTokens }) {
   }
   throw last || new Error('Gemini không trả lời');
 }
-export const usedModel = () => PROVIDER === 'gemini' ? gemLast : MODEL;
+export const usedModel = () => PROVIDER === 'gemini' ? gemLast : wrote || MODEL;
 let client;
-export async function askJson({ system, user, schema, maxTokens = 32000, effort = 'low' }) {
+export async function askJson({ system, user, schema, maxTokens = 32000, effort = 'low', pro = false }) {
   if (process.env.DAILY_FAKE_AI === '1') return fakeJson(schema, user);   // chạy thử luồng không gọi API (kiểm code)
   if (PROVIDER === 'gemini') return geminiJson({ system, user, schema, maxTokens });
-  if (!client) { const { default: Anthropic } = await import('@anthropic-ai/sdk'); client = new Anthropic(); }
+  if (!client) { const { default: Anthropic } = await import('@anthropic-ai/sdk'); client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY.trim(), maxRetries: 4 }); }   // khoá dán có thể thừa khoảng trắng / xuống dòng
+  const strong = pro ? await proModel() : '';
+  if (strong) {
+    try { const r = await call(strong, { system, user, schema, maxTokens, effort }); wrote = strong; return r; }
+    catch (e) { console.log('  Claude (bản mạnh) lỗi, viết lại bằng bản thường: ' + e.message); }
+  }
+  if (pro) wrote = '';
+  return call(MODEL, { system, user, schema, maxTokens, effort });
+}
+async function call(model, { system, user, schema, maxTokens, effort }, again = true) {
   const stream = client.messages.stream({
-    model: MODEL, max_tokens: maxTokens,
+    model, max_tokens: maxTokens,
     output_config: { effort, format: { type: 'json_schema', schema } },
     // 06/12/2026: bỏ đệm lời nhắc — log 62 lượt (23/11–05/12) không lượt nào đọc được đệm (mỗi lượt khác schema / effort ⇒ khác tiền tố), chỉ tốn thêm phí ghi đệm
     system: system, messages: [{ role: 'user', content: user }],
   });
   const res = await stream.finalMessage();
   if (res.stop_reason === 'refusal') throw new Error('Claude từ chối: ' + (res.stop_details?.category || ''));
+  if (res.stop_reason === 'schema_enforcement_failed') { if (again) return call(model, { system, user, schema, maxTokens, effort }, false); throw new Error('Claude trả lời sai khung'); }
   if (res.stop_reason === 'max_tokens') throw new Error('Claude trả lời bị cắt (max_tokens)');
   const u = res.usage || {};
-  console.log(`  Claude ${MODEL}: vào ${u.input_tokens} (+ đệm đọc ${u.cache_read_input_tokens || 0} · ghi ${u.cache_creation_input_tokens || 0}) · ra ${u.output_tokens} token`);
+  const [pi, po] = USD[Object.keys(USD).find(k => model.includes(k))] || USD.opus;
+  console.log(`  Claude ${model}: ≈ ${((u.input_tokens * pi + u.output_tokens * po) / 1e6).toFixed(3)} USD · vào ${u.input_tokens} (+ đệm đọc ${u.cache_read_input_tokens || 0} · ghi ${u.cache_creation_input_tokens || 0}) · ra ${u.output_tokens} token`);
   return JSON.parse(res.content.filter(b => b.type === 'text').map(b => b.text).join(''));
 }
 const obj = (props) => ({ type: 'object', additionalProperties: false, required: Object.keys(props), properties: props });
