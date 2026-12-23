@@ -1,6 +1,6 @@
-# Podcast — chạy thử kịch bản (06/12/2026). Viết kịch bản THẬT bằng Claude Haiku (tải bài gốc, Wikipedia như lượt sáng) nhưng:
+# Podcast — chạy thử kịch bản (06/12/2026). Viết kịch bản THẬT bằng Claude như lượt sáng (tải bài gốc, Wikipedia như lượt sáng) nhưng:
 #  • KHÔNG tạo giọng (không tốn ElevenLabs) · KHÔNG ghi data/, không commit, không đăng trang (DAILY_DRY=1).
-#  • Kết quả: artifact "podcast-try" (mỗi chương trình 1 file .txt dễ đọc + .json). Chi phí Claude ≈ 0,05 USD / chương trình.
+#  • Kết quả: artifact "podcast-try" (mỗi chương trình 1 file .txt dễ đọc + .json). Chi phí Claude ≈ 0,5 USD / chương trình.
 # Tự chạy khi push nhánh claude/** hoặc ccr-** có sửa tools/ hoặc PODCAST.md / WRITING.md; chạy tay: Actions ▸ Podcast — chạy thử ▸ Run workflow.
 name: Podcast — chạy thử
 on:
