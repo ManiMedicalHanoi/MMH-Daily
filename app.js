@@ -46,6 +46,7 @@
   const views = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'K' : String(n);
 
   // ── ảnh bìa podcast (SVG, theo màu chương trình) ──
+  const shade = c => /^#[0-9a-f]{6}$/i.test(c) ? '#' + [1, 3, 5].map(i => Math.round(parseInt(c.substr(i, 2), 16) * .72).toString(16).padStart(2, '0')).join('') : c;   // cùng màu, đậm hơn (không ngả đen)
   function cover(pod, date, big) {
     const c = pod?.color || '#0E7C6B';
     const name = pod?.name || 'MMH Daily Podcast';
@@ -55,7 +56,7 @@
     const seed = (date || name).split('').reduce((a, ch) => a + ch.charCodeAt(0), 0);
     const bars = Array.from({ length: 28 }, (_, i) => { const h = 10 + ((seed * (i + 3) * 37) % 46); return `<rect x="${14 + i * 6}" y="${150 - h}" width="3.4" height="${h}" rx="1.7" fill="#fff" opacity="${0.18 + (i % 5) * 0.06}"/>`; }).join('');
     return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(name)}">
-      <defs><linearGradient id="g${seed}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c}"/><stop offset="1" stop-color="#0b0d10"/></linearGradient></defs>
+      <defs><linearGradient id="g${seed}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c}"/><stop offset="1" stop-color="${shade(c)}"/></linearGradient></defs>
       <rect width="200" height="200" fill="url(#g${seed})"/>
       <circle cx="168" cy="34" r="54" fill="#fff" opacity=".07"/><circle cx="168" cy="34" r="30" fill="#fff" opacity=".07"/>
       ${bars}
@@ -374,9 +375,9 @@
     const row = S.index.editions.find(e => e.date === date);
     $('#m-date').textContent = dateL(date);
     $('#m-no').textContent = `${L('Số', 'No.')} ${row?.no || ed.no} · ${L('Hà Nội', 'Hanoi')}`;
-    const dark = r === 'listen' || r === 'series' || r === 'rank' || r === 'me' || r === 'add' || r === 'learn' || r === 'grit' || r === 'acad';
-    document.body.classList.toggle('dark', dark);
-    document.querySelector('meta[name=theme-color]').content = dark ? '#0E1013' : '#FBF9F4';
+    const ui = r === 'listen' || r === 'series' || r === 'rank' || r === 'me' || r === 'add' || r === 'learn' || r === 'grit' || r === 'acad';
+    document.body.classList.toggle('ui', ui);
+    document.querySelector('meta[name=theme-color]').content = ui ? '#F8FBFB' : '#FCFDFD';
     let html;
     if (r === 's' && SEC[a]) html = sectionPage(ed, a);
     else if (r === 'docs') html = docsPage(ed);
@@ -464,8 +465,8 @@
   document.addEventListener('keydown', e => {
     if (e.target.closest('input,textarea')) return;
     if (e.code === 'Space' && S.ep) { e.preventDefault(); audio.paused ? audio.play() : audio.pause(); }
-    if (e.key === 'ArrowLeft' && S.ep && document.body.classList.contains('dark')) seekBy(-5);
-    if (e.key === 'ArrowRight' && S.ep && document.body.classList.contains('dark')) seekBy(5);
+    if (e.key === 'ArrowLeft' && S.ep && document.body.classList.contains('ui')) seekBy(-5);
+    if (e.key === 'ArrowRight' && S.ep && document.body.classList.contains('ui')) seekBy(5);
   });
 
   async function boot() {
@@ -615,8 +616,8 @@
       ${same ? '' : `<div class="in-key"><code id="in-k">${esc(IN.key)}</code><button class="in-btn" type="button" id="in-copy">Chép khoá</button></div><p class="in-small">Mã nhận diện: ${esc(IN.kid)}. Không gửi khoá qua chat / email.</p>`}</details>`;
   }
   async function internalPage() {
-    document.body.classList.remove('dark');
-    document.querySelector('meta[name=theme-color]').content = '#FBF9F4';
+    document.body.classList.remove('ui');
+    document.querySelector('meta[name=theme-color]').content = '#FCFDFD';
     $('#view').innerHTML = '<div class="skel" style="height:40px;width:60%"></div><div class="skel"></div>';
     try { if (!(await inKey())) { $('#view').innerHTML = loginHtml(); wireLogin(); return; } }
     catch (e) { $('#view').innerHTML = loginHtml(e.message); wireLogin(); return; }

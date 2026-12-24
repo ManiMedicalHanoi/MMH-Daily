@@ -2,12 +2,8 @@
    (điện thoại: thanh dưới đáy · máy tính: cột trái), logo gọn đầu trang, thanh phân đoạn #segs. Dùng cho index.html và coach/index.html. */
 :root{
   --sh-rail:84px;--sh-sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--sh-display:'Playfair Display',Georgia,serif;
-  --sh-bg:rgba(251,249,244,.93);--sh-line:#D9D3C7;--sh-t:#6B6B6B;--sh-ton:#0B5E52;--sh-onbg:#E7F2EF;--sh-ink:#121212;
-  --sh-seg:#EFEAE0;--sh-segon:#fff;--sh-segt:#4A4A4A;--sh-segton:#121212;--sh-mint:#0E7C6B;--sh-red:#E5484D;
-}
-body.dark{
-  --sh-bg:rgba(14,16,19,.9);--sh-line:#2B3038;--sh-t:#8A919C;--sh-ton:#fff;--sh-onbg:#1C2027;--sh-ink:#F2F3F5;
-  --sh-seg:#16191E;--sh-segon:#F2F3F5;--sh-segt:#A9B0BB;--sh-segton:#111;--sh-mint:#6FD6BF;
+  --sh-bg:rgba(255,255,255,.94);--sh-line:#D9E5E5;--sh-t:#5F6F77;--sh-ton:#0B5E52;--sh-onbg:#E1F2ED;--sh-ink:#13242B;
+  --sh-seg:#E6EFEE;--sh-segon:#fff;--sh-segt:#43555E;--sh-segton:#0B5E52;--sh-mint:#0E7C6B;--sh-red:#D93F45;
 }
 
 /* logo gọn ở đầu trang */
@@ -23,10 +19,10 @@ body.dark{
 .branch a{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 10px;border-radius:12px;text-decoration:none;border:1px solid var(--sh-line);color:var(--sh-segt);background:transparent;-webkit-tap-highlight-color:transparent}
 .branch a b{font:700 14px var(--sh-sans)}
 .branch a span{font:500 11.5px var(--sh-sans);opacity:.8}
-.branch a.on{background:var(--sh-segon);color:var(--sh-segton);border-color:transparent;box-shadow:0 1px 4px rgba(0,0,0,.14)}
+.branch a.on{background:var(--sh-segon);color:var(--sh-segton);border-color:transparent;box-shadow:0 1px 4px rgba(20,50,60,.14)}
 .segs a{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:6px 10px;border-radius:999px;text-decoration:none;font:600 14px var(--sh-sans);color:var(--sh-segt);white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s}
 .segs a:hover{color:var(--sh-segton)}
-.segs a.on{background:var(--sh-segon);color:var(--sh-segton);box-shadow:0 1px 4px rgba(0,0,0,.14)}
+.segs a.on{background:var(--sh-segon);color:var(--sh-segton);box-shadow:0 1px 4px rgba(20,50,60,.14)}
 .segs a i{font:700 11px/1 var(--sh-sans);font-style:normal;background:var(--sh-red);color:#fff;border-radius:999px;padding:3px 6px}
 
 /* thanh điều hướng chính */

@@ -9,8 +9,8 @@
   const TOPICS = [['ai', 'AI & Công nghệ', 'AI & Tech'], ['health', 'Y tế', 'Health'], ['eye', 'Nhãn khoa', 'Ophthalmology'], ['dental', 'Nha khoa', 'Dentistry'],
     ['surgery', 'Ngoại khoa & bệnh viện', 'Surgery & hospitals'], ['tender', 'Đấu thầu & luật', 'Tenders & law'], ['economy', 'Kinh tế', 'Economy'],
     ['politics', 'Chính trị', 'Politics'], ['society', 'Xã hội', 'Society'], ['english', 'Tiếng Anh công sở', 'Workplace English']];
-  const TONES = [['teal', '#0E7C6B', '#6FD6BF'], ['coral', '#D9583B', '#FF9C80'], ['violet', '#6A4FC9', '#B9A7F5'], ['ocean', '#1F6FB2', '#7FB6F0'],
-    ['amber', '#B87A12', '#F5C25A'], ['rose', '#C23E6B', '#F7A1BE'], ['forest', '#2E7D32', '#8FD08F']];
+  const TONES = [['teal', '#0E7C6B', '#6FD6BF'], ['coral', '#C94B2E', '#FF9C80'], ['violet', '#6A4FC9', '#B9A7F5'], ['ocean', '#1F6FB2', '#7FB6F0'],
+    ['amber', '#9C6510', '#F5C25A'], ['rose', '#C23E6B', '#F7A1BE'], ['forest', '#2E7D32', '#8FD08F']];
   const tn = k => (TOPICS.find(t => t[0] === k) || [k, k, k]);
 
   /* ── tông màu ── */
@@ -18,7 +18,7 @@
     const t = TONES.find(x => x[0] === k) || TONES[0];
     const st = document.documentElement.style;
     if (t[0] === 'teal') { delete document.documentElement.dataset.tone; ['--accent', '--accent-ink', '--mint', '--show'].forEach(v => st.removeProperty(v)); }
-    else { document.documentElement.dataset.tone = t[0]; st.setProperty('--accent', t[1]); st.setProperty('--accent-ink', t[1]); st.setProperty('--mint', t[2]); }
+    else { document.documentElement.dataset.tone = t[0]; st.setProperty('--accent', t[1]); const ink = `color-mix(in srgb,${t[1]} 82%,#000)`; st.setProperty('--accent-ink', ink); st.setProperty('--mint', t[1]); }
     store.set('mmh_dy_tone', t[0]);
   }
   tone(store.get('mmh_dy_tone', 'teal'));
