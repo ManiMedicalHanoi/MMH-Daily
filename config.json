@@ -1700,58 +1700,58 @@
   "presets": [
    {
     "id": "news",
-    "vi": "Bản tin Mỹ · Bella & Chris",
+    "vi": "Bản tin Mỹ · Bella & Caleb",
     "f": {
-     "id": "hpp4J3VqNfWAUOO0d1Us",
+     "id": "dsigZNN9uZvzbZVKvb6a",
      "name": "Bella",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/hpp4J3VqNfWAUOO0d1Us/dab0f5ba-3aa4-48a8-9fad-f138fea1126d.mp3"
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/dsigZNN9uZvzbZVKvb6a/9267db5e-0205-4b71-bd8a-f1b2eb348fb0.mp3"
     },
     "m": {
-     "id": "iP95p4xoKVk53GoZ742B",
-     "name": "Chris",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/iP95p4xoKVk53GoZ742B/3f4bde72-cc48-40dd-829f-57fbf906f4d7.mp3"
+     "id": "AaOhDHYJ1XLZk74lXhdE",
+     "name": "Caleb",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/AaOhDHYJ1XLZk74lXhdE/09516965-289e-4f78-9e36-569a22477d09.mp3"
     }
    },
    {
     "id": "uk",
-    "vi": "Giọng Anh · Lily & Roger",
+    "vi": "Giọng Anh · Florence & Darian",
     "f": {
-     "id": "pFZP5JQG7iQjIQuC4Bku",
-     "name": "Lily",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/pFZP5JQG7iQjIQuC4Bku/89b68b35-b3dd-4348-a84a-a3c13a3c2b30.mp3"
+     "id": "22N9cF8z0o7y23njdyaY",
+     "name": "Florence",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/22N9cF8z0o7y23njdyaY/F3shOvNxqidB8pkeGTYK.mp3"
     },
     "m": {
-     "id": "CwhRBWXzGAHq8TQ4Fs17",
-     "name": "Roger",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/CwhRBWXzGAHq8TQ4Fs17/58ee3ff5-f6f2-4628-93b8-e38eb31806b0.mp3"
+     "id": "gOupLcAkjEnguROwi4oS",
+     "name": "Darian",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/gOupLcAkjEnguROwi4oS/AyYfK0CnNPq37Rzj9jA3.mp3"
     }
    },
    {
     "id": "warm",
-    "vi": "Ấm, chậm rãi · Matilda & Eric",
+    "vi": "Ấm, chậm rãi · Maisie & Eddie",
     "f": {
-     "id": "XrExE9yKIg1WjnnlVkGX",
-     "name": "Matilda",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/XrExE9yKIg1WjnnlVkGX/b930e18d-6b4d-466e-bab2-0ae97c6d8535.mp3"
+     "id": "QtY3JBOUKEB5xzrRfOKc",
+     "name": "Maisie",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/QtY3JBOUKEB5xzrRfOKc/sxNrxFKYQqJM2twaupIl.mp3"
     },
     "m": {
-     "id": "cjVigY5qzO86Huf0OWal",
-     "name": "Eric",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/cjVigY5qzO86Huf0OWal/d098fda0-6456-4030-b3d8-63aa048c9070.mp3"
+     "id": "l7kNoIfnJKPg7779LI2t",
+     "name": "Eddie",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/l7kNoIfnJKPg7779LI2t/ZflxyeARD8iL8HnMwP7t.mp3"
     }
    },
    {
     "id": "casual",
-    "vi": "Trẻ, thoải mái · Jessica & Will",
+    "vi": "Trẻ, thoải mái · Jade & Warren",
     "f": {
-     "id": "cgSgspJ2msm6clMCkdW9",
-     "name": "Jessica",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/cgSgspJ2msm6clMCkdW9/56a97bf8-b69b-448f-846c-c3a11683d45a.mp3"
+     "id": "g7LVvkPWALzPxOQbF6OE",
+     "name": "Jade",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/g7LVvkPWALzPxOQbF6OE/ZglHE6CY6Su9USd2h7sU.mp3"
     },
     "m": {
-     "id": "bIHbv24MWmeRgasZH58o",
-     "name": "Will",
-     "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/bIHbv24MWmeRgasZH58o/8caf8f3d-ad29-4980-af41-53f20c72d7a4.mp3"
+     "id": "7QN34D2r3hCNwbOYIeK0",
+     "name": "Warren",
+     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/7QN34D2r3hCNwbOYIeK0/63ac2ee7-8046-4b2f-bb6f-7c65437b7d9d.mp3"
     }
    }
   ]

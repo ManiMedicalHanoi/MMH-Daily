@@ -27,7 +27,7 @@ Tờ báo buổi sáng của MMH + podcast tiếng Anh mỗi ngày.
 - **Mục AI & Công nghệ** (`config.json ▸ sections.ai`, feeds `sec: "ai"`, chỉ nguồn quốc tế, giữ 10 ngày): blog chính thức các hãng AI, bài do chính lãnh đạo / người xây AI viết,
   phát biểu – bài đăng của lãnh đạo OpenAI · Anthropic · Meta · Google · NVIDIA · Microsoft (qua báo công nghệ — X / Threads không cho đọc tự động), kênh YouTube AI lớn
   + kênh AI cho sales & marketing (khai báo `@handle`, GitHub tự tra mã kênh ⇒ `data/yt.json`). Nhãn: lãnh đạo AI · mô hình mới · AI agent · AI cho sales & marketing · AI trong y tế · video.
-- **AI Pulse** (Thứ Năm, Liam — giọng ElevenLabs "Liam", edge-tts `en-US-RogerNeural`): kiểu YouTuber review công nghệ, đi sâu công nghệ, góc MMH tuỳ chọn luân phiên (PODCAST.md ▸ 8).
+- **AI Pulse** (Thứ Năm, Liam — giọng ElevenLabs "Lawrence", edge-tts `en-US-RogerNeural`): kiểu YouTuber review công nghệ, đi sâu công nghệ, góc MMH tuỳ chọn luân phiên (PODCAST.md ▸ 8).
   Thiếu tin AI mới (< 3) ⇒ MMH Talk. Tổng hợp ngay ▸ chỉ chọn chủ đề AI ⇒ ra số AI Pulse.
 - **Không lặp**: `data/aired.json` (`tools/aired.mjs`) — tin / video đã nói trong podcast (`podcast.covered`) không series nào dùng lại trong 30 ngày (so mã tin + tiêu đề gần giống). Week in Review được nhắc lại.
 - **VI · EN** đổi cả giao diện: mục, nhãn chủ đề, ngày, tên báo (tên tiếng Anh hoặc không dấu), hướng dẫn, chế độ học. Chữ giao diện mới: `L(vi, en)` / `data-en`.
@@ -56,6 +56,7 @@ Tờ báo buổi sáng của MMH + podcast tiếng Anh mỗi ngày.
 - **Xếp hạng** (`rank.js`, `#/rank`): điểm bài học lưu theo tài khoản email công ty (phiên `mmh_tk`, đăng nhập email + mật khẩu hoặc mã) ⇒ Training Hub `dailyScore` / `dailyBoard` (sheet DAILY_SCORES); bảng tuần / tháng + hoạt động gần đây, mọi người cùng thấy; chưa đăng nhập ⇒ điểm chờ ở `mmh_daily_score_q`, đăng nhập xong tự gửi.
 - **Học bài này** (`study.js`, trang Nghe, ngay dưới nút phát): bài học 4 bước toàn màn hình dựng từ `ed.study` (`edition.mjs ▸ studyWrite`) — 1 Từ khoá (thẻ lật, phát âm, "Chưa biết" ⇒ Sổ từ Luyện nói, vuốt trái / phải) · 2 Nghe (phụ đề lớn theo giọng đọc, ẩn chữ / Anh / Anh + Việt, câu trước / sau, tốc độ) · 3 Kiểm tra nghe (từng câu, đúng / sai ngay, nghe lại đúng đoạn) · 4 Nói theo (cụm hay + câu ngữ pháp, chấm bằng nhận diện giọng nói của trình duyệt) · Tổng kết. Tiến độ `mmh_daily_lesson:<ngày>`, điểm `mmh_daily_quiz:<ngày>`.
 - **Hướng dẫn** (`guide.js`, nút ?), **Cài app** (`install.js`, `manifest.webmanifest`, `sw.js` — đổi quy tắc đệm ⇒ tăng `V`).
+- **Đổi key / đổi giọng ElevenLabs** ⇒ chạy Actions ▸ **Thử key + giọng ElevenLabs** (`tools/voice_check.py`, mỗi giọng đọc 1 câu ngắn, không tạo số báo). 25/12/2026: chuyển sang tài khoản mới (gói Creator) + thay 16 giọng Default (ElevenLabs ngừng 31/12/2026) bằng giọng thay thế trong Voice Library; tên nhân vật giữ nguyên, chỉ đổi mã `el`.
 - Giọng ElevenLabs: secret `ELEVENLABS_API_KEY` (Settings ▸ Secrets ▸ Actions) ⇒ podcast hằng ngày tự đọc bằng ElevenLabs v4 Turbo có thẻ cảm xúc (PODCAST.md ▸ 6); hết credit / lỗi ⇒ giọng miễn phí. Không có khoá ⇒ luôn giọng miễn phí.
 
 ## Cài đặt kho mới (1 lần)

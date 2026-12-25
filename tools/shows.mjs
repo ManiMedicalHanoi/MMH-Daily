@@ -7,9 +7,9 @@ export const SHOWS = {
     name: 'MMH Talk', vi: 'Trò chuyện MMH', style: 'duo', mode: 'duo', rate: '-4%', series: true,
     desc: 'Emma and Daniel talk through the stories that matter most for MMH this week.',
     hosts: [
-      { id: 'A', name: 'Emma', voice: 'en-US-EmmaMultilingualNeural', el: 'hpp4J3VqNfWAUOO0d1Us', role: 'Host',
+      { id: 'A', name: 'Emma', voice: 'en-US-EmmaMultilingualNeural', el: 'dsigZNN9uZvzbZVKvb6a', role: 'Host',
         bio: 'Emma, the main host. Curious, warm, asks the questions a busy sales person would ask; likes concrete examples; laughs easily but never at bad news.' },
-      { id: 'B', name: 'Daniel', voice: 'en-US-BrianMultilingualNeural', el: 'iP95p4xoKVk53GoZ742B', role: 'Co-host',
+      { id: 'B', name: 'Daniel', voice: 'en-US-BrianMultilingualNeural', el: 'AaOhDHYJ1XLZk74lXhdE', role: 'Co-host',
         bio: 'Daniel, co-host. Used to work in hospital procurement before joining the industry side; calm, a little sceptical, explains how tenders and hospital budgets really work; pushes back politely, then finds common ground.' }],
     color: '#1F5E8C',
   },
@@ -17,9 +17,9 @@ export const SHOWS = {
     name: 'The Clinic Room', vi: 'Phòng khám · Nhãn khoa', style: 'duo', mode: 'duo', rate: '-6%', series: true, kind: 'know', track: 'nhan',
     desc: 'Eye care, one topic at a time: Dr. Sarah teaches anatomy, disease and surgery step by step, and Minh asks what everyone is wondering.',
     hosts: [
-      { id: 'A', name: 'Sarah', voice: 'en-GB-SoniaNeural', el: 'Xb7hH8MSUJpSbSDYk0k2', role: 'Clinical educator',
+      { id: 'A', name: 'Sarah', voice: 'en-GB-SoniaNeural', el: 'BFd5oBc2DDna33pSi4Gf', role: 'Clinical educator',
         bio: 'Dr. Sarah, a British eye surgeon who teaches workshops. Clear, patient, uses simple images ("think of the cornea as a window"); explains WHY before HOW; says which step of the operation each instrument is for; admits uncertainty plainly.' },
-      { id: 'B', name: 'Minh', voice: 'en-US-AndrewMultilingualNeural', el: 'bIHbv24MWmeRgasZH58o', role: 'Sales rep, learning',
+      { id: 'B', name: 'Minh', voice: 'en-US-AndrewMultilingualNeural', el: '7QN34D2r3hCNwbOYIeK0', role: 'Sales rep, learning',
         bio: 'Minh, a young MMH sales rep who visits eye hospitals. Friendly, honest about what he does not know, sometimes sums up slightly wrong so Sarah can correct him, tells what surgeons said to him on visits only in general terms.' }],
     color: '#2E7D8C',
   },
@@ -28,9 +28,9 @@ export const SHOWS = {
     name: 'The Dental Chair', vi: 'Ghế nha · Nha khoa', style: 'duo', mode: 'duo', rate: '-6%', series: true, kind: 'know', track: 'nha',
     desc: 'Dentistry, one topic at a time: Dr. James explains teeth, disease and treatment step by step, and Linh asks the questions.',
     hosts: [
-      { id: 'A', name: 'James', voice: 'en-GB-RyanNeural', el: 'CwhRBWXzGAHq8TQ4Fs17', role: 'Dental educator',
+      { id: 'A', name: 'James', voice: 'en-GB-RyanNeural', el: 'gOupLcAkjEnguROwi4oS', role: 'Dental educator',
         bio: 'Dr. James, a calm, experienced dentist and lecturer. Numbers his points ("first… second…"), gives the correct clinical name first and then the everyday name, likes small hands-on images ("a root canal is a tunnel, not a pipe"), dry humour.' },
-      { id: 'B', name: 'Linh', voice: 'en-US-AriaNeural', el: 'FGY2WhTYpPnrIDTdsKH5', role: 'Dental marketing, learning',
+      { id: 'B', name: 'Linh', voice: 'en-US-AriaNeural', el: 'WQP7cQUF5aAS6Axh5yaa', role: 'Dental marketing, learning',
         bio: 'Linh, MMH\'s dental marketing executive. Quick, curious, asks "why" a lot, repeats ideas in her own words to check, links answers to what she hears at dental workshops.' }],
     color: '#8C5A1F',
   },
@@ -38,16 +38,16 @@ export const SHOWS = {
     name: 'MANI Product Lab', vi: 'Phòng thí nghiệm sản phẩm MANI', style: 'duo', mode: 'duo', rate: '-6%', series: true, kind: 'know', track: 'mani',
     desc: 'One MANI product line per episode: what it is, the technology inside, which step of the procedure it is used in, and how to explain it to a doctor.',
     hosts: [
-      { id: 'A', name: 'Hannah', voice: 'en-GB-LibbyNeural', el: 'pFZP5JQG7iQjIQuC4Bku', role: 'Product specialist',
+      { id: 'A', name: 'Hannah', voice: 'en-GB-LibbyNeural', el: '22N9cF8z0o7y23njdyaY', role: 'Product specialist',
         bio: 'Hannah, MMH\'s product specialist. Knows the catalogue by heart but always starts from what the doctor needs; precise with specifications, never says more than the documents say.' },
-      { id: 'B', name: 'Duc', voice: 'en-US-ChristopherNeural', el: 'cjVigY5qzO86Huf0OWal', role: 'Sales rep',
+      { id: 'B', name: 'Duc', voice: 'en-US-ChristopherNeural', el: 'l7kNoIfnJKPg7779LI2t', role: 'Sales rep',
         bio: 'Duc, a sales rep who visits hospitals and clinics every day; asks the questions customers ask him, tries out his own one-line pitch and lets Hannah sharpen it.' }],
     color: '#A33A2F',
   },
   discipline: {
     name: 'Iron Discipline', vi: 'Kỷ luật thép', style: 'solo', mode: 'm', rate: '-4%', series: true, kind: 'story',
     desc: 'One true story of iron discipline, told from start to finish — what the person did every day, what it cost, what it built, and one move you can make today.',
-    hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'pNInz6obpgDQGcFmaJgB', role: 'Storyteller',
+    hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'eGSd0uV8dNQnZuEEX9lu', role: 'Storyteller',
       bio: 'Adam, a firm, warm storyteller. Builds scenes with concrete details, lets silence work, short lines at the key moments, speaks straight to the listener ("you"), no hype words.' }],
     color: '#8A2B12',
   },
@@ -55,7 +55,7 @@ export const SHOWS = {
     name: 'Law & Tender Desk', vi: 'Bàn luật & thầu', style: 'solo', mode: 'm', rate: '-7%', series: true,
     desc: 'Thomas walks through new laws, decrees and tender rules — what changed, who is affected, from when, what MMH should do.',
     hosts: [
-      { id: 'A', name: 'Thomas', voice: 'en-GB-ThomasNeural', el: 'JBFqnCBsd6RMkjVDRZzb', role: 'Legal explainer',
+      { id: 'A', name: 'Thomas', voice: 'en-GB-ThomasNeural', el: '6WwXjDDEMyNmFG95zycZ', role: 'Legal explainer',
         bio: 'Thomas, a calm British legal explainer. Speaks slowly and precisely, numbers his points ("First… Second…"), translates legal language into plain English, ends each item with what to watch next.' }],
     color: '#5B3F8C',
   },
@@ -63,7 +63,7 @@ export const SHOWS = {
     name: 'Morning Headlines', vi: 'Thời sự buổi sáng', style: 'solo', mode: 'm', rate: '-5%', series: true,
     desc: 'Andrew, news anchor: the hottest economy, politics, society and health headlines — and what each means for MMH.',
     hosts: [
-      { id: 'A', name: 'Andrew', voice: 'en-GB-RyanNeural', el: 'onwK4e9ZLuTAKqWW03F9', role: 'News anchor',
+      { id: 'A', name: 'Andrew', voice: 'en-GB-RyanNeural', el: 'fnYMz3F5gMEDGMWcH1ex', role: 'News anchor',
         bio: 'Andrew, a steady broadcast anchor. Crisp, confident, slightly faster pace; short punchy sentences; ' }],
     color: '#A23B3B',
   },
@@ -71,9 +71,9 @@ export const SHOWS = {
     name: 'English at Work', vi: 'Tiếng Anh công sở', style: 'duo', mode: 'duo', rate: '-7%', series: true,
     desc: 'Saturday class: Ms. Olivia and Minh review the week\'s words and phrases and role-play real MMH situations.',
     hosts: [
-      { id: 'A', name: 'Olivia', voice: 'en-US-AvaMultilingualNeural', el: 'XrExE9yKIg1WjnnlVkGX', role: 'English teacher',
+      { id: 'A', name: 'Olivia', voice: 'en-US-AvaMultilingualNeural', el: 'QtY3JBOUKEB5xzrRfOKc', role: 'English teacher',
         bio: 'Ms. Olivia, an English teacher for business people. Encouraging, structured, corrects gently ("Nice try — we usually say…"), gives the learner time to answer.' },
-      { id: 'B', name: 'Minh', voice: 'en-US-AndrewMultilingualNeural', el: 'bIHbv24MWmeRgasZH58o', role: 'Learner (MMH sales rep)',
+      { id: 'B', name: 'Minh', voice: 'en-US-AndrewMultilingualNeural', el: '7QN34D2r3hCNwbOYIeK0', role: 'Learner (MMH sales rep)',
         bio: 'Minh, the same young MMH sales rep from The Clinic Room, now as the student; makes the typical small mistakes of a Vietnamese B1 speaker and improves during the lesson.' }],
     color: '#8A5A00',
   },
@@ -82,7 +82,7 @@ export const SHOWS = {
     name: 'AI Pulse', vi: 'Nhịp AI', style: 'solo', mode: 'm', rate: '-3%', series: true, ai: true,
     desc: 'Liam, tech creator: what the people building AI are saying, the newest models and tools explained, and how sales & marketing teams use them.',
     hosts: [
-      { id: 'A', name: 'Liam', voice: 'en-US-RogerNeural', el: 'TX3LPaxmHKxFdv7VOQHJ', role: 'Tech creator',
+      { id: 'A', name: 'Liam', voice: 'en-US-RogerNeural', el: 'ktkP7Nsj67dw2zcplQYt', role: 'Tech creator',
         bio: 'Liam, a popular tech YouTuber who reviews AI every week. Energetic, quick, genuinely excited by good engineering but allergic to hype; always separates "announced" from "you can use it today" and "rumour" from "confirmed"; explains how things work with everyday images ("a context window is the model\'s desk — how many pages it can keep open at once"); credits who said or showed what; ends segments with a punchy one-line takeaway.' }],
     color: '#3949AB',
   },
@@ -159,8 +159,8 @@ export const SHOWS = {
     name: 'Week in Review', vi: 'Nhìn lại tuần', style: 'duo',
     desc: 'Sunday: Emma and Daniel (MMH Talk) connect the week\'s stories and say what to watch next week.',
     hosts: [
-      { id: 'A', name: 'Emma', voice: 'en-US-EmmaMultilingualNeural', el: 'hpp4J3VqNfWAUOO0d1Us', role: 'Host', bio: 'Emma from MMH Talk (same personality).' },
-      { id: 'B', name: 'Daniel', voice: 'en-US-BrianMultilingualNeural', el: 'iP95p4xoKVk53GoZ742B', role: 'Co-host', bio: 'Daniel from MMH Talk (same personality).' }],
+      { id: 'A', name: 'Emma', voice: 'en-US-EmmaMultilingualNeural', el: 'dsigZNN9uZvzbZVKvb6a', role: 'Host', bio: 'Emma from MMH Talk (same personality).' },
+      { id: 'B', name: 'Daniel', voice: 'en-US-BrianMultilingualNeural', el: 'AaOhDHYJ1XLZk74lXhdE', role: 'Co-host', bio: 'Daniel from MMH Talk (same personality).' }],
     color: '#3D5A3D',
   },
 };
@@ -171,12 +171,12 @@ export const REPORT = {
   id: 'report', name: 'MMH Report', vi: 'MMH Report', style: 'solo', color: '#9B2C2C',
   desc: 'Monday morning news bulletin about MMH itself: what every Vietnam team did last week, how last week\'s plans turned out, and what is coming this week.',
   anchors: [
-    { id: 'A', key: 'brian', name: 'Brian', voice: 'en-US-ChristopherNeural', el: 'nPczCjzI2devNBz1zQrb', role: 'Anchor', bio: 'Deep, confident US news-anchor voice; crisp headlines, big energy on wins.' },
-    { id: 'A', key: 'laura', name: 'Laura', voice: 'en-US-AriaNeural', el: 'FGY2WhTYpPnrIDTdsKH5', role: 'Anchor', bio: 'Bright, upbeat US anchor; quick pace, loves a good number.' },
-    { id: 'A', key: 'lily', name: 'Lily', voice: 'en-GB-LibbyNeural', el: 'pFZP5JQG7iQjIQuC4Bku', role: 'Anchor', bio: 'British newsreader; polished, warm, a touch of dry humour.' },
-    { id: 'A', key: 'charlie', name: 'Charlie', voice: 'en-AU-WilliamNeural', el: 'IKne3meq5aSn9XLyUdCD', role: 'Anchor', bio: 'Australian, energetic morning-show style; friendly shout-outs.' },
-    { id: 'A', key: 'jessica', name: 'Jessica', voice: 'en-US-JennyNeural', el: 'cgSgspJ2msm6clMCkdW9', role: 'Anchor', bio: 'Young, lively US anchor; conversational, fast transitions.' },
-    { id: 'A', key: 'roger', name: 'Roger', voice: 'en-US-GuyNeural', el: 'CwhRBWXzGAHq8TQ4Fs17', role: 'Anchor', bio: 'Seasoned US anchor; authoritative, measured, strong sign-off.' },
+    { id: 'A', key: 'brian', name: 'Brian', voice: 'en-US-ChristopherNeural', el: '8dEUmyPMdDdK91vboYih', role: 'Anchor', bio: 'Deep, confident US news-anchor voice; crisp headlines, big energy on wins.' },
+    { id: 'A', key: 'laura', name: 'Laura', voice: 'en-US-AriaNeural', el: 'WQP7cQUF5aAS6Axh5yaa', role: 'Anchor', bio: 'Bright, upbeat US anchor; quick pace, loves a good number.' },
+    { id: 'A', key: 'lily', name: 'Lily', voice: 'en-GB-LibbyNeural', el: '22N9cF8z0o7y23njdyaY', role: 'Anchor', bio: 'British newsreader; polished, warm, a touch of dry humour.' },
+    { id: 'A', key: 'charlie', name: 'Charlie', voice: 'en-AU-WilliamNeural', el: 'jSuBIjxMKhqIfb0wCK1F', role: 'Anchor', bio: 'Australian, energetic morning-show style; friendly shout-outs.' },
+    { id: 'A', key: 'jessica', name: 'Jessica', voice: 'en-US-JennyNeural', el: 'g7LVvkPWALzPxOQbF6OE', role: 'Anchor', bio: 'Young, lively US anchor; conversational, fast transitions.' },
+    { id: 'A', key: 'roger', name: 'Roger', voice: 'en-US-GuyNeural', el: 'gOupLcAkjEnguROwi4oS', role: 'Anchor', bio: 'Seasoned US anchor; authoritative, measured, strong sign-off.' },
   ],
 };
 /** Tập n ⇒ người dẫn (xoay vòng, tập 1 = Brian). */
@@ -275,7 +275,7 @@ export const GLOSSARY = [
 export const GRIT = {
   id: 'grit', name: 'Iron Discipline', vi: 'Kỷ luật thép', style: 'solo', mode: 'm', rate: '-4%', color: '#8A2B12',
   desc: 'Short, true stories of entrepreneurs and great people who built iron discipline — what they did every day, and one move you can make today.',
-  hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'pNInz6obpgDQGcFmaJgB', role: 'Storyteller',
+  hosts: [{ id: 'A', name: 'Adam', voice: 'en-US-GuyNeural', el: 'eGSd0uV8dNQnZuEEX9lu', role: 'Storyteller',
     bio: 'Adam, a firm, powerful storyteller and coach. Short punchy lines, real facts only, no hype words; speaks straight to the listener ("you").' }],
 };
 
