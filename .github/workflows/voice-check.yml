@@ -1,0 +1,23 @@
+# Thử key + giọng ElevenLabs (25/12/2026, đổi sang tài khoản ElevenLabs mới). Chỉ chạy tay.
+#  • Mỗi giọng đọc 1 câu rất ngắn (cả lượt tốn vài trăm credit) · KHÔNG tạo số podcast, KHÔNG ghi data/, không đăng trang.
+#  • Chạy sau mỗi lần đổi key / đổi giọng trong tools/shows.mjs hoặc config.json ▸ voice.presets.
+name: Thử key + giọng ElevenLabs
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: 'Chỉ thử các mã giọng này (cách nhau dấu phẩy; trống = mọi giọng đang khai báo)', required: false, default: '' }
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      VOICE_IDS: ${{ inputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "tools\nconfig.json", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Thử giọng
+        run: python3 tools/voice_check.py
