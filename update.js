@@ -12,6 +12,7 @@
   const SEL_KEY = 'mmh_daily_sel2';
   let SRC = null, sel = Object.assign({ kind: 'daily', writer: 'auto', voice: 'edge', preset: 'news', topics: [], off: [] }, store.get(SEL_KEY, {}));
   sel.kind = 'daily';  // bản tin nội bộ đã bỏ (23/11/2026)
+  sel.voice = 'edge';  // podcast thôi dùng ElevenLabs (31/12/2026)
   let flags = null, admin = false, login = null, running = store.get('mmh_daily_run', null), poll = null, preview = null;
   const save = () => store.set(SEL_KEY, sel);
 
@@ -63,7 +64,6 @@
         ${opt('writer', 'claude', 'Claude viết', 'Lời thoại tự nhiên nhất, chọn tin có chủ đích. 10–20 phút. Dùng gói Claude, không tốn thêm.', flags && !(sel.kind === 'weekly' ? flags.claudeIn : flags.claude) ? 'Chưa kết nối — sẽ chạy bản tự động' : '')}
         ${opt('writer', 'auto', 'Tự động (Gemini)', 'Khoảng 5–8 phút. Máy chủ có Gemini key: AI viết song ngữ, kịch bản tự nhiên, soạn sẵn bài luyện nói + tóm tắt chủ đề. Chưa có key: câu mẫu + dịch máy. Miễn phí.')}</div></section>
       <section class="u2-sec"><h3>Giọng đọc</h3><div class="u2-opts">
-        ${opt('voice', 'eleven', 'Tự nhiên (ElevenLabs)', 'Giọng người thật hơn, ngắt nghỉ tự nhiên. Tốn credit ElevenLabs (~6–8 nghìn ký tự / số).')}
         ${opt('voice', 'edge', 'Miễn phí (Microsoft)', 'Rõ ràng, hơi đều giọng.')}</div>
         ${sel.voice === 'eleven' ? `<div class="u2-voices">${pr.map(p => `<label class="u2-voice${sel.preset === p.id ? ' on' : ''}"><input type="radio" name="u2-pre" value="${p.id}" ${sel.preset === p.id ? 'checked' : ''}><span><b>${esc(p.vi)}</b></span>
           <button type="button" class="u2-pv" data-pv="${esc(p.f.preview)}" title="Nghe thử ${esc(p.f.name)}">${ICO.play}${esc(p.f.name)}</button><button type="button" class="u2-pv" data-pv="${esc(p.m.preview)}" title="Nghe thử ${esc(p.m.name)}">${ICO.play}${esc(p.m.name)}</button></label>`).join('')}</div>` : ''}</section>

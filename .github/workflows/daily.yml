@@ -36,9 +36,10 @@ jobs:
       DO_DEEP: ${{ github.event.schedule == '45 22 * * *' || (github.event_name == 'workflow_dispatch' && inputs.kind != 'weekly' && inputs.kind != 'site' && inputs.kind != 'grit' && !startsWith(inputs.kind, 'acad')) || (github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/'))) }}
       DO_DAILY: ${{ github.event.schedule == '45 22 * * *' || (github.event_name == 'workflow_dispatch' && inputs.kind != 'weekly' && inputs.kind != 'site' && inputs.kind != 'deep' && inputs.kind != 'grit' && !startsWith(inputs.kind, 'acad')) || (github.event_name == 'push' && (contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/'))) }}
       DO_AUDIO: ${{ github.event_name == 'push' && !(contains(join(github.event.head_commit.modified, ','), 'data/requests/') || contains(join(github.event.head_commit.added, ','), 'data/requests/')) }}
-      DAILY_VOICE: ${{ inputs.voice || vars.DAILY_VOICE || '' }}
+      # 31/12/2026 (người dùng): podcast KHÔNG dùng ElevenLabs nữa, credit của tài khoản dành cho việc khác ⇒ luôn đọc bằng giọng miễn phí Microsoft.
+      # Muốn dùng lại: DAILY_VOICE = inputs.voice || vars.DAILY_VOICE || '' và thêm lại ELEVENLABS_API_KEY = secrets.ELEVENLABS_API_KEY.
+      DAILY_VOICE: edge
       DAILY_VOICES: ${{ inputs.voices || vars.DAILY_VOICES || '' }}
-      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       DO_WEEKLY: ${{ github.event.schedule == '0 3 * * 1' || (github.event_name == 'workflow_dispatch' && (inputs.kind == 'weekly' || inputs.kind == 'both')) }}
     steps:
       - uses: actions/checkout@v4

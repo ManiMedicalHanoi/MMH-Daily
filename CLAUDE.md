@@ -9,7 +9,7 @@ Phiên do app mở có khối `<routine-fire-payload>` chứa JSON `{kind, sourc
 - `kind` daily ⇒ mục A, weekly ⇒ mục B. `sources` (tên miền báo, trống = tất cả) + `topics` (mã chủ đề `config.json ▸ topics`, trống = tất cả)
   ⇒ chạy workflow **MMH Daily** với inputs `sources` / `topics` (và `show`, `deep` nếu có) để số báo chỉ gồm các tin đó, rồi mới viết.
 - `deep` = mã chuyên đề (deep.json) ⇒ số đi sâu chuyên đề đó (brief có `deepDive`, PODCAST.md ▸ 9). Ghi qua file yêu cầu: thêm `"deep":"<mã>"` vào `data/requests/daily.json`.
-- `voice` = eleven ⇒ khi apply: `DAILY_VOICE=eleven DAILY_VOICES=<voices> node tools/apply.mjs …` (GitHub tạo giọng ElevenLabs; hết credit tự về giọng miễn phí).
+- **31/12/2026 (người dùng): podcast thôi dùng ElevenLabs.** Mọi số đọc bằng giọng miễn phí Microsoft (`daily.yml ▸ DAILY_VOICE: edge`, không còn truyền khoá). `voice` = eleven trong payload ⇒ bỏ qua, KHÔNG đặt `DAILY_VOICE=eleven` khi apply.
 
 ## A. Tin hằng ngày — Claude viết (Routine "MMH Daily · Tin y tế")
 1. Số báo hôm nay đã có chưa: `ls data/editions` (tên = ngày giờ VN). Chưa có / quá 6 giờ / app yêu cầu nguồn – chủ đề riêng ⇒ chạy workflow **MMH Daily**

@@ -57,6 +57,7 @@ Tờ báo buổi sáng của MMH + podcast tiếng Anh mỗi ngày.
 - **Học bài này** (`study.js`, trang Nghe, ngay dưới nút phát): bài học 4 bước toàn màn hình dựng từ `ed.study` (`edition.mjs ▸ studyWrite`) — 1 Từ khoá (thẻ lật, phát âm, "Chưa biết" ⇒ Sổ từ Luyện nói, vuốt trái / phải) · 2 Nghe (phụ đề lớn theo giọng đọc, ẩn chữ / Anh / Anh + Việt, câu trước / sau, tốc độ) · 3 Kiểm tra nghe (từng câu, đúng / sai ngay, nghe lại đúng đoạn) · 4 Nói theo (cụm hay + câu ngữ pháp, chấm bằng nhận diện giọng nói của trình duyệt) · Tổng kết. Tiến độ `mmh_daily_lesson:<ngày>`, điểm `mmh_daily_quiz:<ngày>`.
 - **Hướng dẫn** (`guide.js`, nút ?), **Cài app** (`install.js`, `manifest.webmanifest`, `sw.js` — đổi quy tắc đệm ⇒ tăng `V`).
 - **Đổi key / đổi giọng ElevenLabs** ⇒ chạy Actions ▸ **Thử key + giọng ElevenLabs** (`tools/voice_check.py`, mỗi giọng đọc 1 câu ngắn, không tạo số báo). 25/12/2026: chuyển sang tài khoản mới (gói Creator) + thay 16 giọng Default (ElevenLabs ngừng 31/12/2026) bằng giọng thay thế trong Voice Library; tên nhân vật giữ nguyên, chỉ đổi mã `el`.
+- **31/12/2026: đã ngắt ElevenLabs khỏi luồng hằng ngày** (`daily.yml ▸ DAILY_VOICE: edge`), podcast đọc bằng giọng miễn phí Microsoft. Dòng dưới là cách cũ, giữ để bật lại khi cần.
 - Giọng ElevenLabs: secret `ELEVENLABS_API_KEY` (Settings ▸ Secrets ▸ Actions) ⇒ podcast hằng ngày tự đọc bằng ElevenLabs v4 Turbo có thẻ cảm xúc (PODCAST.md ▸ 6); hết credit / lỗi ⇒ giọng miễn phí. Không có khoá ⇒ luôn giọng miễn phí.
 
 ## Cài đặt kho mới (1 lần)
