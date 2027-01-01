@@ -3,18 +3,46 @@
 Người dùng (Giang) là **người đọc**. Trả lời tiếng Việt, ngắn. App riêng của người dùng, không liên quan nội dung MMH; không đưa dữ liệu công ty vào đây.
 Trang: https://manimedicalhanoi.github.io/MMH-Daily/truyen/ (kho và trang đều công khai).
 
+## BẮT ĐẦU TỪ ĐÂY (cập nhật sau mỗi hồi)
+| Truyện | Đã đăng | Việc tiếp theo |
+|---|---|---|
+| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, đã qua ChatGPT, có giọng, 5 tranh) | **Hồi 2**, nối ngay câu cuối Hồi 1, rồi lần lượt các hồi sau |
+
+Người dùng nói "làm tiếp truyện", "ra hồi 2" ⇒ làm trọn từ viết tới đăng theo mục **Ra một hồi mới**, không hỏi lại về kịch bản. Chỉ dừng hỏi ba việc: nối ChatGPT (gửi mã đăng nhập), xin phép thu giọng (tốn credit công ty), duyệt nhân vật mới.
+Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi sau, để người dùng có cái đọc và góp ý kịp áp dụng.
+
+Đọc theo thứ tự trước khi viết:
+1. Dàn ý mật (lệnh ở mục dưới): sự thật, việc của từng hồi, manh mối phải trả, mục 8 "Đã ra".
+2. `tan-kiem/nguon/hoi-1.txt` và hồi gần nhất: giọng văn, cách gắn tiếng. Đây là mức chất lượng tối thiểu.
+3. `tan-kiem/nguon/du-lieu.py`: những gì người đọc đã biết về nhân vật, thế cục.
+
+## Người dùng đã chốt
+- Truyện chữ kiếm hiệp dài, lôi cuốn, bi tráng, khoảng 90% chữ. Có tranh quyền đoạt lợi, âm mưu chính trị xen giang hồ.
+- **Không cho biết trước cốt truyện.** Chỉ gửi nhân vật mới để duyệt.
+- Câu chữ phải qua ChatGPT (Codex). Tranh kiểu hoạt hình kiếm hiệp Trung Quốc, chi tiết, đẹp, làm kỹ, không nửa người nửa tranh.
+- Lướt tới đâu tiếng tự bật tới đó, chữ tả tiếng gì thì kêu đúng tiếng đó. Giọng "phim chưởng" ở chỗ gay cấn.
+- Đọc chủ yếu trên điện thoại.
+
 ## Luật quan trọng nhất
-- `*/mat/` là dàn ý bí mật của từng truyện. **Không kể, không gợi ý, không trích cho người dùng**, kể cả trong lời nhắn, tên commit, tên việc, chú thích ảnh. Chỉ mở khi viết hồi mới: `base64 -d truyen/tan-kiem/mat/dan-y.b64 | gunzip`. Viết xong hồi nào thì ghi thêm mục "Đã ra" rồi mã hoá lại: `gzip -9 < dan-y.md | base64 > dan-y.b64`.
-- Nhân vật mới: gửi người dùng duyệt ảnh và hồ sơ trước, không kèm cốt truyện.
+- `*/mat/` là dàn ý bí mật của từng truyện. **Không kể, không gợi ý, không trích cho người dùng**, kể cả trong lời nhắn, tên commit, tên việc, mô tả lệnh, chú thích ảnh. Kho công khai nên dàn ý được mã hoá cho khỏi đọc nhầm: không lưu bản chữ thường vào kho, không ghi cốt truyện vào tệp này.
+  - Mở: `base64 -d truyen/tan-kiem/mat/dan-y.b64 | gunzip > /tmp/dan-y.md`
+  - Cất: `gzip -9n < /tmp/dan-y.md | base64 > truyen/tan-kiem/mat/dan-y.b64`
+- Nhân vật mới có tên và hồ sơ: gửi người dùng duyệt ảnh và hồ sơ trước, không kèm cốt truyện.
 
 ## Ra một hồi mới
-1. Đọc dàn ý, đọc lại hồi gần nhất. Viết `tan-kiem/nguon/hoi-N.txt`, 3.000 tới 5.000 chữ, khoảng 90% chữ, 2 tới 5 tranh, cuối hồi có móc câu. Mỗi hồi có một nước cờ quyền lực, một cái giá, một chi tiết đọc lại mới hiểu.
-2. Đưa qua ChatGPT (người dùng yêu cầu): `python3 truyen/cong-cu/van.py tan-kiem de N > /tmp/de.txt`, nối Codex theo skill `gpt-soat-chu` rồi `gpt.py hoi /tmp/de.txt --ra /tmp/tra.txt` (không dùng lệnh `soat`, lệnh đó cho chữ giao diện). Đọc từng đoạn: giữ bản cũ ở chỗ mất manh mối, sai luật truyện, hoặc dở hơn. Rồi `van.py tan-kiem nhan N /tmp/tra.txt`.
-   Không nối được Codex ⇒ gửi người dùng tệp đề bài để họ tự đính vào ChatGPT và dán câu trả lời về.
-3. Dựng: `python3 truyen/cong-cu/dung.py`. Thử: mục dưới. Cập nhật mục "Đã ra" trong dàn ý.
-4. `git add truyen && git commit -m "Canh Ba: Tàn Kiếm hồi N" && git push origin HEAD:main` ⇒ GitHub tự đăng trang, khoảng 5 phút. Ai đã cài app mở lại là thấy.
+1. **Viết** `tan-kiem/nguon/hoi-N.txt`: 3.000 tới 5.000 chữ, 2 tới 5 tranh, cuối hồi có móc câu và dòng `@het`. Mỗi hồi có một nước cờ quyền lực, một cái giá, một chi tiết đọc lại mới hiểu. Gắn tiếng ngay khi viết (cách viết ở dưới).
+   ChatGPT đã chê Hồi 1: giải thích thừa sau hình ảnh; lạm dụng "như"; đoạn giới thiệu nghề nặng thuyết minh; cảnh đấu trí chưa đủ sâu. Tránh sẵn các lỗi này.
+2. **Đưa qua ChatGPT**: `python3 truyen/cong-cu/van.py tan-kiem de N > /tmp/de.txt`. Nối Codex theo skill `gpt-soat-chu` (`gpt.py kiem`, `gpt.py noi`) rồi `gpt.py hoi /tmp/de.txt --ra /tmp/tra.txt`. Không dùng lệnh `soat`, lệnh đó cho chữ giao diện.
+   Ghép: `van.py tan-kiem nhan N /tmp/tra.txt` (bản trước nằm ở `hoi-N.truoc.txt`, không lên kho). Rồi so từng đoạn: lấy lại chữ cũ ở chỗ mất manh mối, sai luật truyện, hoặc dở hơn. Lần trước phải giữ lại 13 đoạn.
+   Không nối được Codex ⇒ gửi người dùng tệp đề bài để họ đính vào ChatGPT, dán câu trả lời về. Trong lúc chờ vẫn vẽ tranh, chế tiếng. Người dùng không tiện thì đăng trước bằng chữ của Claude và nói rõ hồi này chưa qua ChatGPT.
+3. **Tranh**: theo `tan-kiem/nguon/tranh-loi-ta.md` (lời tả và seed từng nhân vật, chép nguyên để mặt giống các hồi trước). Ảnh gốc để `/tmp/tranh/<tên>.png`, rồi `python3 truyen/cong-cu/tranh.py tan-kiem <tên>`. Tên tranh trong truyện không bắt đầu bằng `nv-`, `bia`, `mo-`. Soi từng ảnh ở cỡ lớn trước khi dùng.
+4. **Giọng** (sau khi người dùng đồng ý): `cong-cu/thu-giong/HUONG-DAN.md`. Chưa được đồng ý thì bỏ các `[[g-…]]`, vẫn đăng.
+5. **Dựng và thử**: `python3 truyen/cong-cu/dung.py`, rồi `thu/app.py`, `thu/tieng.py`. Đọc lại cả hồi trên khổ 390 px.
+6. **Ghi sổ**: bảng BẮT ĐẦU TỪ ĐÂY ở trên; mục 8 của dàn ý (việc đã xảy ra, trạng thái lúc kết hồi, ai biết gì, chi tiết mới, chỗ đổi so với dàn ý); `du-lieu.py` nếu truyện đã lộ điều hồ sơ còn giấu.
+7. **Đăng**: `git pull --rebase origin main && git add truyen && git commit -m "Canh Ba: Tàn Kiếm hồi N" && git push origin HEAD:main` ⇒ GitHub tự đăng trang, khoảng 2 tới 5 phút. Mở trang thật xem một lần. Nút "Đọc Hồi N" tự hiện ở cuối hồi trước và trang chủ, không phải sửa app.
+8. **Báo người dùng**: hồi mấy đã lên, tên hồi, đã qua ChatGPT chưa, credit đã dùng. Không tóm tắt nội dung.
 
-ChatGPT đã nhận xét Hồi 1: hay giải thích thừa sau hình ảnh; lạm dụng "như"; đoạn giới thiệu nghề nặng thuyết minh; cảnh Cao Tịch và Thẩm Mặc nên đấu trí sâu hơn. Viết hồi sau tránh sẵn các lỗi này.
+Máy mới cần: `python3` với numpy, scipy, Pillow, opencv; `ffmpeg`; thêm `pip install --break-system-packages realesrgan-ncnn-py` khi làm tranh, Playwright Chromium khi thử.
 
 ## Thêm truyện mới (chữ hoặc tranh)
 Tạo `truyen/<ten-khong-dau>/` gồm `nguon/du-lieu.py`, `nguon/hoi-1.txt`, `nguon/boi-canh.txt`, `anh/`, `am/`, `mat/`. Chép mẫu từ `tan-kiem`. Bắt buộc trong `TRUYEN`: `ten`, `loi`, `bia`, `cuoi`; tuỳ chọn: `bia_alt`, `mo` (đúng 3 ảnh ngang 1000x620 cho màn mở), `nhac`, `the_cuc`, cùng `NV`, `TC`, `TC0`. Có từ 2 truyện trở lên thì trang chủ tự hiện kệ vuốt ngang và mục Kho truyện. Thứ tự: `truyen/thu-tu.json`, vd `["tan-kiem","truyen-moi"]`.
@@ -26,14 +54,14 @@ Truyện tranh: thêm `@kieu tranh` ở đầu hồi, rồi mỗi trang một d�
 - `[[ram|*Rầm!*]]`: tiếng động gắn vào chữ (`am/t-*.mp3`, dùng chung mọi truyện). `[[g-tro|"Câu thoại."]]`: giọng đọc (`<truyện>/am/g-*.mp3`), chữ phải khớp câu đã thu, app tô đỏ từng chữ. `[[n:mua.1|chữ]]`: đổi nền giữa đoạn.
 - Có sẵn: nền `bien buon cang chim de gio la lua mua muu nuoc suong`; tiếng động xem `ls truyen/am`. Độ to từng tiếng: bảng `CA` trong `cong-cu/dung.py`.
 
-## Giọng, tranh
-- Giọng ElevenLabs: mã giọng nằm trong dàn ý. Thu bằng GitHub Actions trên nhánh tạm với secret `ELEVENLABS_API_KEY`, xong xoá nhánh. Tốn credit công ty ⇒ **hỏi người dùng trước mỗi lần thu**, báo số credit đã dùng.
-- Tranh: nét hoạt hình cổ trang Trung Quốc, viền mực đậm, nhiều chi tiết, không "nửa người nửa tranh". Bộ đang dùng: artbot.site, mẫu Anima-Turbo-v1.1, k_euler_a, guidance 1, 832x1216, 14 bước, 2 ảnh mỗi lượt. Mở đầu lời tả: `masterpiece, best quality, score_9, score_8, safe, newest, absurdres, highres, extremely detailed, donghua character portrait, wuxia, gufeng illustration, bold ink brush outlines, intricate details, rich layered watercolor, dramatic lighting.` Ghi rõ "asian", "chinese jian sword", tuổi, màu áo. Soi kỹ: chữ triện giả, kiếm châu Âu, mặt Tây, tay thừa ngón.
-- `cong-cu/tranh.py`, `mat.py`, `sach.py` phóng nét, cắt mặt, dọn viền (cần `realesrgan-ncnn-py`; ảnh gốc để ngoài kho, đặt biến `GOC`). `tieng-theo-chu.py`, `nhac.py`, `tron.py` chế tiếng (đường dẫn `/home/claude/…` phải đổi; kho thu thật: GitHub `remvze/moodist`, `rafaelmardojai/blanket`, gói npm `game-sound-effects`).
+## Giọng, tranh, tiếng
+- Giọng: mã giọng từng người ở `tan-kiem/nguon/loi-nhan-vat.json` và dàn ý. Tốn credit công ty ⇒ **hỏi người dùng trước mỗi lần thu**, xong báo số credit đã dùng. Người chưa có giọng thì chọn giọng tiếng Việt mới, giữ cố định từ đó.
+- Tranh: nét hoạt hình cổ trang Trung Quốc, viền mực đậm, nhiều chi tiết. Nhân vật mới cần `nv-<id>.webp` (chân dung) và `mat-<id>.webp` (`mat.py <truyện> <id>,x,y,r`: tâm và bán kính khuôn mặt), thêm vào `NV` trong `du-lieu.py`, thêm dòng vào `tranh-loi-ta.md`.
+- `cong-cu/`: `tranh.py` phóng nét, tạo mép cọ; `mat.py` cắt mặt; `sach.py` dọn viền, triện giả; `giong.py` xử lý giọng thô; `tieng-theo-chu.py`, `nhac.py`, `tron.py` chế tiếng và nhạc. Nơi để nguyên liệu: biến `GOC` (ảnh, mặc định `/tmp/tranh`), `AMTHAT` (kho tiếng, mặc định `/tmp/am-that`).
 
 ## App
 - `index.html`, `app.js`, `app.css`, `mo-man.js` (màn mở), `sw.js` (đệm, đọc được khi mất mạng), `manifest.webmanifest`, `icons/`. Chạy `dung.py` sau mỗi lần sửa js, css, ảnh, tiếng: nó đổi số `?v=`, thiếu bước này máy người đọc vẫn dùng bản cũ.
 - Chỗ đọc dở, cỡ chữ lưu trên máy: `localStorage["canhba.v1"]`, khoá hồi `<truyện>:<số hồi>`. Đổi cấu trúc thì phải chuyển dữ liệu cũ.
 - Nút Quay lại của điện thoại: mỗi lớp mở ra gọi `vaoLop(hàm đóng)`, đóng bằng `raLop()`.
 - Cài đặt: app nằm trong phạm vi của MMH Podcast, nên Android đã cài MMH Podcast sẽ không hiện hộp cài Canh Ba (giới hạn của Chrome). Cách xử lý ghi sẵn trong hộp Cài. Không đổi `scope` của MMH Daily vì việc này.
-- Thử: `cong-cu/thu/app.py` (cài, đọc, quay lại, mất mạng), `thu/tieng.py trang 90 62` (tiếng kêu đúng chữ), `thu/mo.py` (quay màn mở). Cần Playwright Chromium. Không được để thanh cuộn ngang ở 340, 390, 1280 px.
+- Thử: `cong-cu/thu/app.py` (cài, đọc, quay lại, mất mạng), `thu/tieng.py trang 90 62` (tiếng kêu đúng chữ), `thu/mo.py` (quay màn mở). Không được để thanh cuộn ngang ở 340, 390, 1280 px.

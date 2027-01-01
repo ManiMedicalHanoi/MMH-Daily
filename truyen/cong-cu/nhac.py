@@ -80,4 +80,4 @@ def hammer():
     ir=room(2.2); w=np.stack([fftconvolve(o[k]*.45,ir[k])[:o.shape[1]] for k in(0,1)]); f=sosfilt(butter(2,520/(SR/2),output='sos'),R.normal(0,1,(2,T(D))),axis=1)*.05
     o=(o+w+f)*np.interp(np.arange(T(D))/SR,[0,.1,D-1,D-.02],[0,1,1,0]); return np.tanh(o/np.abs(o).max()*1.1)*.8
 if __name__=='__main__':
-    for nm,fn in(('khuc-hieu',song),('lao-cam',hammer)): wavfile.write(f'/home/claude/truyen/{nm}.wav',SR,(fn().T*32767).astype(np.int16)); print(nm)
+    for nm,fn in(('khuc-hieu',song),('lao-cam',hammer)): wavfile.write(f'/tmp/{nm}.wav',SR,(fn().T*32767).astype(np.int16)); print(nm)

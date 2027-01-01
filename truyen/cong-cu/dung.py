@@ -64,7 +64,7 @@ def hoi(T,f):
     h.setdefault('het',''); h.update(phut=max(1,round(dem/225+anh*(.25 if h.get('kieu')=='tranh' else 0))),chu=dem,nd=nd,am=amthanh(T,s)); return h
 def truyen(T):
     sp=importlib.util.spec_from_file_location('dl_'+os.path.basename(T[:-1]).replace('-','_'),T+'nguon/du-lieu.py'); dl=importlib.util.module_from_spec(sp); sp.loader.exec_module(dl); I=dl.TRUYEN; id=os.path.basename(T[:-1]); HH=[]
-    for f in sorted(glob.glob(T+'nguon/hoi-*.txt'),key=lambda p:int(re.search(r'hoi-(\d+)',p)[1])):
+    for f in sorted([p for p in glob.glob(T+'nguon/hoi-*.txt') if re.search(r'/hoi-\d+\.txt$',p)],key=lambda p:int(re.search(r'hoi-(\d+)',p)[1])):
         h=hoi(T,f); h.setdefault('bia',I['bia']); v=ghi(T+f"hoi-{h['so']}.json",h); HH.append({k:h[k] for k in('so','ten','bia','phut','chu')}|dict(v=v))
     KN=getattr(dl,'KHONG_NOI',{}); nv=[]
     for a,b,c,d,e in getattr(dl,'NV',[]):

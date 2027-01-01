@@ -1,0 +1,20 @@
+# Thu giọng ElevenLabs cho một hồi
+
+Khoá ElevenLabs nằm trong secret `ELEVENLABS_API_KEY` của kho, chỉ GitHub Actions đọc được. Đây là credit của công ty ⇒ **mỗi hồi hỏi người dùng đồng ý trước khi thu**, nói khoảng bao nhiêu credit (số ký tự của các câu; Hồi 1 cùng 14 giọng nhân vật hết chưa tới 1.000).
+
+1. Viết `truyen/<truyện>/nguon/loi-N.json` (mẫu: `tan-kiem/nguon/loi-1.json`, `loi-nhan-vat.json`). Thẻ diễn cảm tiếng Anh trong ngoặc vuông: `[softly] [coldly] [tired] [deep voice] [whispers] [trembling voice] [breathless] [hoarse] [crying] [laughs softly] [sighs] [pause] [long pause]`. Câu rất ngắn nên ghép vài câu vào một mục rồi cắt bằng `cat`, giọng sẽ tự nhiên hơn. 10 tới 15 câu mỗi hồi, chỉ ở chỗ gay cấn.
+2. Nhánh tạm (không đụng `main`):
+   ```
+   rm -rf /tmp/thu && mkdir -p /tmp/thu/.github/workflows && cd /tmp/thu && git init -qb thu-giong
+   cp <kho>/truyen/cong-cu/thu-giong/thu.py . && cp <kho>/truyen/cong-cu/thu-giong/thu-giong.yml .github/workflows/
+   cp <kho>/truyen/<truyện>/nguon/loi-N.json loi.json
+   git add -A && git commit -qm "Thu lời thoại" && git push -f <địa chỉ origin của kho> HEAD:thu-giong
+   ```
+   Chờ khoảng 2 phút, `git pull` nhánh đó ⇒ `am/*.mp3` và `am/ket-qua.json` (credit trước, sau; lỗi từng câu).
+3. Xử lý: `python3 truyen/cong-cu/giong.py <truyện> N /tmp/thu/am`. Nghe hoặc xem dạng sóng để chỉnh `cat` (giây bắt đầu, kết thúc), chạy lại cho riêng câu cần sửa. Chữ trong `[[g-…|…]]` của tệp hồi phải khớp câu đã thu.
+4. Xong thì dọn: đẩy một lần commit rỗng lên nhánh `thu-giong`. Xoá nhánh từ phiên Claude có thể bị chặn ⇒ nhờ người dùng xoá ở trang Branches trên GitHub.
+
+**Không thu được hoặc người dùng chưa đồng ý:** vẫn ra hồi mới bình thường với tiếng động và nền, bỏ các `[[g-…]]`. Thu sau thì thêm vào.
+
+# Tiếng động, nền mới
+Cần tiếng chưa có thì thêm vào `tieng-theo-chu.py` (hàm `lamTieng`, `lamNen`). Kho tiếng thu thật đặt ở `/tmp/am-that` (hoặc biến `AMTHAT`), ba thư mục: `moodist` (`git clone --depth 1 https://github.com/remvze/moodist`), `blanket` (`git clone --depth 1 https://github.com/rafaelmardojai/blanket`), `gse` (`npm pack game-sound-effects`, giải nén). Chạy cả hàm thì ghi đè mọi tiếng cũ ⇒ chỉ giữ tệp mới, `git checkout` các tệp còn lại. Đặt độ to cho tiếng mới trong bảng `CA` của `dung.py`.

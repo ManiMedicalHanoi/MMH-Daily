@@ -1,0 +1,12 @@
+[
+ {"id": "h1-mo", "giong": "618Y3IAxt3co9hC3Dbsa", "loi": "[deep voice] [dramatically] [slowly] Lần thứ bốn trăm mười hai… hắn chết… vì một ngọn giáo.", "cat": [["mo", 0, 9, 0.12]]},
+ {"id": "h1-me", "giong": "wME9Fbf4tEfBeXbTu2k3", "loi": "[elderly voice] [trembling voice] [softly] Chú ơi… Lúc ấy, nó có đau không?", "cat": [["me", 0, 9, 0.12]]},
+ {"id": "h1-vn1", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[softly] Không. [pause] Nhanh lắm. [long pause] [warmly] Anh ấy chỉ lo… cái chum tương ngoài hiên. Hôm anh ấy đi, cụ quên đậy nắp.", "cat": [["vn-khong", 0, 1.05, 0.12], ["vn-nhanh", 1.2, 2.12, 0.12], ["vn-chum", 2.15, 9, 0.12]]},
+ {"id": "h1-me2", "giong": "wME9Fbf4tEfBeXbTu2k3", "loi": "[elderly voice] [crying] [laughs softly] Ừ… Mưa vào, hỏng cả chum. Cái thằng… Bốn năm rồi mà còn…", "cat": [["me-u", 0, 9, 0.12]]},
+ {"id": "h1-tuyet1", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[breathless] [coldly] Nghe nói ở đây… kiếm nào gãy cũng hàn được?", "cat": [["t-nghe", 0, 9, 0.16]]},
+ {"id": "h1-vn2", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[tired] [deep voice] Hàn được kiếm. Không hàn được người. [pause] [sarcastic] Cô nương đang chảy máu ra sàn nhà ta đấy.", "cat": [["vn-han", 0, 3.75, 0.12], ["vn-mau", 4.4, 9, 0.12]]},
+ {"id": "h1-tuyet2", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[coldly] [firmly] Trước khi trời sáng. [pause] Giá nào ta cũng trả.", "cat": [["t-sang", 0, 1.55, 0.16], ["t-gia", 1.88, 9, 0.16]]},
+ {"id": "h1-vn3", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[hoarse] [softly] Kiếm… tên là gì?", "cat": [["vn-ten", 0, 9, 0.14]]},
+ {"id": "h1-tuyet3", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[softly] [coldly] Sương Hàn.", "cat": [["t-suong", 0, 9, 0.35]]},
+ {"id": "h1-tro", "giong": "sDrt8FFLqGOb0ptnVnpR", "loi": "[elderly voice] [whispers] [warmly] Tro ơi… [pause] Dậy đi con.", "cat": [["tro", 0, 9, 0.9]]}
+]

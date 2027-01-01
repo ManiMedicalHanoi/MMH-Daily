@@ -1,6 +1,6 @@
 # dọn ảnh vừa chụp từ trang vẽ: cắt viền, xoá dấu triện giả, nâng sáng chỗ quá tối
-import sys,cv2,numpy as np
-S='/home/claude/tranh/'
+import os,sys,cv2,numpy as np
+S=os.environ.get('GOC','/tmp/tranh')+'/'
 def sach(n,trien=(),sang=0):
     a=cv2.imread(S+n+'.png')[3:-3,3:-3]
     for x0,y0,x1,y1 in trien:

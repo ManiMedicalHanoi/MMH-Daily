@@ -1,9 +1,9 @@
 # Bộ tiếng bám theo chữ: n-* nền lặp không vấp, t-* tiếng động một lần, g-* giọng từng câu
 import sys,subprocess,os,numpy as np
-sys.path.insert(0,'/home/claude/truyen'); from nhac import *; import tron as TR
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from nhac import *; import tron as TR
 from scipy.signal import butter,sosfilt,fftconvolve,resample_poly
-GSE='/home/claude/am-that/gse/package/public/sounds/'; MO='/home/claude/am-that/moodist/public/sounds/'; BL='/home/claude/am-that/blanket/data/resources/sounds/'
-OUT='/home/claude/app/am-moi/'
+KHO=os.environ.get('AMTHAT','/tmp/am-that')+'/'; GSE=KHO+'gse/package/public/sounds/'; MO=KHO+'moodist/public/sounds/'; BL=KHO+'blanket/data/resources/sounds/'   # kho tiếng thu thật: tải theo thu-giong/HUONG-DAN.md
+OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/am/'
 def doc(f,ss=0,t=None,mono=True,af=None):
     c=['ffmpeg','-v','error','-ss',str(ss)]+(['-t',str(t)] if t else [])+['-i',f]+(['-af',af] if af else [])+['-ac','1' if mono else '2','-ar','44100','-f','f32le','-']
     x=np.frombuffer(subprocess.run(c,capture_output=True).stdout,np.float32).astype(float); return x if mono else x.reshape(-1,2).T

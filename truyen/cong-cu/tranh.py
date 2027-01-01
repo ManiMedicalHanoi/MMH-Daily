@@ -2,7 +2,7 @@
 import sys,os,numpy as np,cv2
 from PIL import Image
 from realesrgan_ncnn_py import Realesrgan
-import os; S=os.environ.get('GOC','/home/claude/tranh/'); O=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'+sys.argv.pop(1)+'/anh/'; TR={'ba-cu','kiem','dong-quan','thuy-chien','go-cua-tranh'}
+import os; S=os.environ.get('GOC','/tmp/tranh')+'/'; O=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'+sys.argv.pop(1)+'/anh/'; TR=type('T',(),{'__contains__':lambda s,n:n!='go-cua' and not n.startswith(('nv-','bia','mo-'))})()   # tranh trong truyện (có mép cọ) = mọi ảnh trừ nv-*, bia*, mo-*
 m=None
 def up(n):
     global m

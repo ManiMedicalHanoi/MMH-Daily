@@ -1,8 +1,8 @@
 # Trộn lời thoại với tranh, tiêu, trống, mưa, tiếng kiếm theo lối phim chưởng
 import numpy as np, subprocess, sys, os
 from scipy.signal import butter, sosfilt, fftconvolve
-sys.path.insert(0,'/home/claude/truyen'); from nhac import *
-G='/home/claude/truyen/am-goc/'; OUT='/home/claude/truyen/am-tron/'; os.makedirs(OUT,exist_ok=True)
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from nhac import *
+G=os.environ.get('GIONG_GOC','/tmp/am-goc')+'/'; OUT='/tmp/am-tron/'; os.makedirs(OUT,exist_ok=True)   # GIONG_GOC = nơi để giọng thô
 def voice(n,g=1.,pitch=0):
     r=subprocess.run(['ffmpeg','-v','error','-i',G+n+'.mp3','-af','silenceremove=start_periods=1:start_threshold=-50dB,highpass=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5,acompressor=threshold=-22dB:ratio=3:attack=8:release=160:makeup=2','-ac','1','-ar','44100','-f','f32le','-'],capture_output=True).stdout
     x=np.frombuffer(r,np.float32).astype(float); k=T(.03); x[-k:]*=np.linspace(1,0,k)
