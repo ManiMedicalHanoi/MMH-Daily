@@ -4,7 +4,7 @@ TRUYEN=dict(ten='Tàn Kiếm',loi='Kiếm gãy nhớ phút cuối của chủ n�
  mo=['mo-1','mo-2','mo-3'],                     # ba dải tranh chạy lúc mở app
  nhac='khuc-hieu',
  the_cuc='Năm 1417, quân Minh giữ Đại Việt. Sáu nhà cùng nhìn vào một thanh kiếm gãy.',
- cuoi=['Tên triều đại và năm tháng theo sử. Nhân vật, môn phái và núi Đoạn Hồn là hư cấu.','Truyện và nhạc do Claude viết, ChatGPT biên tập. Giọng đọc tạo bằng ElevenLabs. Tranh tạo bằng mẫu Anima trên mạng vẽ cộng đồng AI Horde.'])
+ cuoi=['Tên triều đại và năm tháng theo sử. Nhân vật, môn phái và núi Đoạn Hồn là hư cấu.','Truyện và nhạc do Claude viết, ChatGPT biên tập. Giọng đọc tạo bằng ElevenLabs. Tranh tạo bằng ChatGPT và mẫu Anima trên mạng vẽ cộng đồng AI Horde.'])
 # nhân vật không có câu nói mẫu: (lời thay, chữ trên nút, tệp tiếng)
 KHONG_NOI={'lao-cam':('Lão không nói. Lão gõ búa.','Nghe ba tiếng búa','lao-cam')}
 NV=[

@@ -27,7 +27,13 @@ Tranh cảnh thay `donghua character portrait` bằng `donghua movie scene`; bì
 
 **Mẹo:** nhân vật nam đẹp dễ bị vẽ thành nữ thì dùng `1boy, male focus, adam's apple`. Ghi rõ Left / Right khi có hai người. Kiếm hay bị vẽ thành kiếm châu Âu: luôn viết `chinese jian sword`. Soi lại: chữ triện giả ở góc, tay thừa ngón, số mặt trăng, kiếm gãy mà vẽ liền.
 
-## Tranh cảnh đã dùng (Hồi 2 tới 4)
+## Vẽ bằng ChatGPT (từ Hồi 5, cách chính)
+
+`python3 truyen/cong-cu/ve-gpt.py tan-kiem canh.json`: nhờ Codex (gói ChatGPT của người dùng, đã nối sẵn để sửa chữ) vẽ, **kèm 2 tới 3 tranh cũ làm mẫu** nên giữ được nét vẽ và mặt nhân vật. Mỗi lượt 1 tới 3 phút, chạy ba cảnh cùng lúc, không tốn credit ElevenLabs. Chi tiết, tay người, kiếm đều hơn hẳn AI Horde.
+Tả cảnh bằng câu tiếng Anh đầy đủ: ai đứng đâu, tay nào cầm gì, ánh sáng từ đâu, mấy người, mấy bàn tay. Nhân vật có mặt trong tranh thì mẫu đầu tiên là `nv-<id>`. Lời tả Hồi 5: `nguon/tranh-hoi-5.json`.
+Hết hạn mức ChatGPT hoặc không nối được thì mới dùng AI Horde (mục dưới). Việc gửi AI Horde tự huỷ sau đúng 20 phút; lúc đông phải chờ hơn 20 phút là mất trắng.
+
+## Tranh cảnh vẽ bằng AI Horde (Hồi 2 tới 4)
 
 Khách vãng lai (không tài khoản) hiện chỉ được **12 bước, 1 ảnh mỗi lượt**; 14 bước hoặc 2 ảnh bị từ chối (KudosUpfront). Gửi thẳng cho AI Horde bằng `curl` tới `https://aihorde.net/api/v2/generate/async`, khoá `0000000000`; gọi bằng thư viện của Python thì bị chặn (lỗi 1010). Gửi một loạt cùng lúc, mỗi cảnh 2 tới 3 seed, chờ 20 tới 40 phút.
 Hay hỏng: hai người đánh nhau bị tách thành hai khung (ghi `one single continuous scene`, `solo focus`, người thứ hai quay lưng ở mép tranh); kiếm gãy thành dao răng cưa; trăng khuyết trong đêm trăng tròn; cảnh có trẻ con đôi khi bị bộ lọc chặn.

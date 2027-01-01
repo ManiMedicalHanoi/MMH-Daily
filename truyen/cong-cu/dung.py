@@ -17,7 +17,8 @@ def chu(s):
 tron=lambda s:re.sub(r'\[\[[^|\]]+\|(.+?)\]\]',r'\1',s)
 # độ to từng tiếng (LUFS); tiếng không có trong bảng: -26
 CA={'ram':-17,'gay':-19,'dam':-19,'nuoc':-20,'chuong':-20,'trang':-18,'ket':-18,'kiem':-19,'suong':-20,'keng':-21,'keng-2':-20,'keng-3':-18,'keng-khe':-29,'gio-quat':-20,'lanh-canh':-24,'buoc':-27,'buoc-dung':-25,'huc':-22,'phung':-22,'canh-chim':-25,'roi':-33,'long':-29,'vai':-31,'tho':-26,'tho-ra':-28,'cach':-26,'co':-31,'choi':-28,'choi-cham':-27,'choi-dung':-28,'gio-qua':-23,'bua-roi':-22,'ren':-24,'nghien':-27,'tho-dai':-25,
-    'dam-chan':-22,'rot-tra':-28,'gap-o':-26,'phat':-21,'rut-dao':-18,'rut-song':-20,'luc-sat':-26,'vut':-22,'vut-nhanh':-21,'keng-dao':-18,'choi-quat':-22,'vu-doan':-16,'mua-do':-18,'cam-bun':-20,'quy-bun':-22,'kim-dam':-27,'kim-roi':-31,'ham-mo':-25,'than-vao':-26,'be-lo':-24,'xeo':-22,'tim':-22,'bua-ren':-20,'vao-mong':-19,'buoc-tuyet':-25,'gay-suong':-17,'nut-go':-20,'do-nuoc':-21}
+    'dam-chan':-22,'rot-tra':-28,'gap-o':-26,'phat':-21,'rut-dao':-18,'rut-song':-20,'luc-sat':-26,'vut':-22,'vut-nhanh':-21,'keng-dao':-18,'choi-quat':-22,'vu-doan':-16,'mua-do':-18,'cam-bun':-20,'quy-bun':-22,'kim-dam':-27,'kim-roi':-31,'ham-mo':-25,'than-vao':-26,'be-lo':-24,'xeo':-22,'tim':-22,'bua-ren':-20,'vao-mong':-19,'buoc-tuyet':-25,'gay-suong':-17,'nut-go':-20,'do-nuoc':-21,
+    'vo-bat':-19,'mu-lan':-22,'mui-dao':-28,'buoc-giap':-24,'go-ban-le':-28}
 VONG=dict(buon=36,muu=30)                       # nền dài khác 24 giây
 NHO=R+'cong-cu/am-do.json'; N=json.load(open(NHO)) if os.path.exists(NHO) else {}
 def lufs(f):

@@ -208,6 +208,22 @@ def lamTieng2():                        # tiếng thêm từ Hồi 2 tới Hồi
     ghi('t-buoc-tuyet',b.ra(1.6)); ghi('t-gay-suong',B1(5.).put(bua(.5),0).put(dinh(og('twig_snap-2')),0,.7).put(dinh(og('ice-2')),.01,.9).put(dinh(im('impactGlass_heavy',1)),.02,.5).put(ngan(2093,3.6,.8),.02,.8,.5,1.).put(TR.frost(3.,.4),.2,.5,.5,.9).ra(3.))
     ghi('t-nut-go',B1(2.2).put(dinh(og('twig_snap-1')),0,.8).put(cao(dinh(rp('creak2')),1.5),.12,.35).put(dinh(og('twig_snap-2')),.55,.6,.55).put(loc(dinh(im('footstep_snow',2)),None,2500),1.15,.5,.45).ra(1.6))
     ghi('t-do-nuoc',B1(2.2).put(dinh(og('splash-5')),0,.9).put(dinh(im('impactPlate_heavy',1)),.75,.3,.6).ra(.9))
+def lamTieng3():                        # tiếng thêm ở Hồi 5: bát vỡ, mũ giáp lăn bậc đá, mũi đao gõ đá
+    im=lambda k,i:g(f'impact-sounds/{k}_{i:03d}'); fs=lambda k:g('freesound/'+k); R=np.random.default_rng(5); B1=lambda D:B(D)
+    b=B1(2.).put(dinh(im('impactPlate_heavy',2)),0,.9).put(dinh(im('impactGlass_heavy',3)),.01,.5).put(dinh(fs('porcelain-4')),.03,.5)
+    for i,t in enumerate((.09,.16,.21,.33,.47,.62)): b.put(cao(dinh(im('impactPlate_light',i%5)),R.uniform(1.2,1.7)),t,.5-.06*i,R.uniform(.2,.8),.3)
+    ghi('t-vo-bat',b.ra(.8)); b=B1(7.6); t=.1     # mười một bậc: nảy đều, chậm dần, tới bậc cuối thì xoay tròn rồi nằm
+    for i in range(11):
+        v=.95-.055*i; b.put(loc(cao(dinh(im('impactMetal_medium',i%5)),.78+R.uniform(-.05,.05)),110),t,v,.3+.04*i,.35).put(cao(dinh(im('impactMining',i%5)),.9),t,.3*v,.3+.04*i,.2).put(loc(dinh(im('impactTin_medium',(i+2)%5)),300),t+.05,.28*v,.3+.04*i,.3); t+=.40+.018*i
+    for i in range(7): b.put(loc(cao(dinh(im('impactMetal_light',i%5)),.85),200),t+.14*i*(1-.05*i),.30-.035*i,.72,.3)
+    ghi('t-mu-lan',b.ra(1.5)); b=B1(5.6); t=.05    # mũi đao run trên đá: nhỏ, không đều, không dứt
+    while t<4.9: k=int(R.integers(0,5)); b.put(loc(cao(dinh(im('impactMetal_light',k)),R.uniform(1.25,1.5)),900)[:T(.16)],t,R.uniform(.3,.8)*min(1,(5.3-t)/1.4),.45+R.uniform(-.05,.05),.45).put(loc(dinh(im('impactMining',k)),1200)[:T(.08)],t,.2,.5,.2); t+=float(R.choice([.13,.16,.21,.34]))
+    ghi('t-mui-dao',b.ra(1.1))
+    b=B1(4.6)                            # giáp sắt leo bậc đá: gót nện, rồi mảnh giáp xô nhau
+    for i in range(6): t=.05+i*.68; b.put(cao(dinh(im('impactMining',i%5)),.62),t,.8,.35+.05*i,.25).put(cao(dinh(im('impactSoft_heavy',i%5)),.8),t,.6,.35+.05*i,.2).put(loc(cao(dinh(im('impactTin_medium',i%5)),R.uniform(.85,1.05)),500)[:T(.3)],t+.07,.28,.35+.05*i,.25).put(loc(dinh(im('impactMetal_light',(i+1)%5)),900)[:T(.25)],t+.13,.14,.4+.05*i,.3)
+    ghi('t-buoc-giap',b.ra(1.2)); b=B1(2.6)   # gõ bản lề: bốn nhát nhỏ, nhát cuối chệch
+    for i,t in enumerate((0,.42,.85,1.45)): b.put(loc(cao(dinh(im('impactMetal_medium',i)),[1.5,1.52,1.48,1.2][i]),500)[:T(.35)],t+.03,[.6,.65,.7,.5][i],.55,.25).put(dinh(im('impactWood_light',i)),t+.03,.35,.55,.2)
+    ghi('t-go-ban-le',b.ra(.8))
 def lamGiong():
     C={'mo':('h1-mo',0,9,.12),'me':('h1-me',0,9,.12),'vn-khong':('h1-vn1',0,1.05,.12),'vn-nhanh':('h1-vn1',1.2,2.12,.12),'vn-chum':('h1-vn1',2.15,9,.12),'me-u':('h1-me2',0,9,.12),'t-nghe':('h1-tuyet1',0,9,.16),'vn-han':('h1-vn2',0,3.75,.12),'vn-mau':('h1-vn2',4.4,9,.12),'t-sang':('h1-tuyet2',0,1.55,.16),'t-gia':('h1-tuyet2',1.88,9,.16),'vn-ten':('h1-vn3',0,9,.14),'t-suong':('h1-tuyet3',0,9,.35),'tro':('h1-tro',0,9,.9),'cao':('cao-tich',0,9,.14)}
     for k,(f,a,b,v) in C.items():

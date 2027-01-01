@@ -6,13 +6,13 @@ Trang: https://manimedicalhanoi.github.io/MMH-Daily/truyen/ (kho và trang đề
 ## BẮT ĐẦU TỪ ĐÂY (cập nhật sau mỗi hồi)
 | Truyện | Đã đăng | Việc tiếp theo |
 |---|---|---|
-| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, 5 tranh); Hồi 2 (01/01/2027, 3.138 chữ, 4 tranh); Hồi 3 (01/01/2027, 3.000 chữ, 4 tranh); Hồi 4 (01/01/2027, 3.003 chữ, 5 tranh). Đều đã qua ChatGPT, có giọng | **Hồi 5**, nối ngay câu cuối Hồi 4, rồi lần lượt các hồi sau |
+| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, 5 tranh); Hồi 2 (01/01/2027, 3.138 chữ, 4 tranh); Hồi 3 (01/01/2027, 3.000 chữ, 4 tranh); Hồi 4 (01/01/2027, 3.003 chữ, 5 tranh); Hồi 5 (02/01/2027, 4.136 chữ, 5 tranh). Đều đã qua ChatGPT, có giọng | **Hồi 6**, nối ngay câu cuối Hồi 5, rồi lần lượt các hồi sau |
 
 Người dùng nói "làm tiếp truyện", "ra hồi 2" ⇒ làm trọn từ viết tới đăng theo mục **Ra một hồi mới**, không hỏi lại về kịch bản. Chỉ dừng hỏi ba việc: nối ChatGPT (gửi mã đăng nhập), xin phép thu giọng (tốn credit công ty), duyệt nhân vật mới.
 Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi sau, để người dùng có cái đọc và góp ý kịp áp dụng.
 
 Đọc theo thứ tự trước khi viết:
-1. Dàn ý mật `dan-y.b64` (lệnh ở mục dưới): sự thật, manh mối phải trả, mục 8 "Đã ra". Rồi **kịch bản mật `kich-ban.b64`**: từng cảnh của Hồi 5 tới 30, lịch ngày, bảng bí mật, đường đi đồ vật, ai biết gì. Viết hồi nào theo đúng kịch bản hồi ấy.
+1. Dàn ý mật `dan-y.b64` (lệnh ở mục dưới): sự thật, manh mối phải trả, mục 8 "Đã ra". Rồi **kịch bản mật `kich-ban.b64`**: từng cảnh của Hồi 6 tới 30 (Hồi 5 đã ra), lịch ngày, bảng bí mật, đường đi đồ vật, ai biết gì. Viết hồi nào theo đúng kịch bản hồi ấy.
 2. `tan-kiem/nguon/hoi-1.txt` và hồi gần nhất: giọng văn, cách gắn tiếng. Đây là mức chất lượng tối thiểu.
 3. `tan-kiem/nguon/du-lieu.py`: những gì người đọc đã biết về nhân vật, thế cục.
 
@@ -22,6 +22,11 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 - Câu chữ phải qua ChatGPT (Codex). Tranh kiểu hoạt hình kiếm hiệp Trung Quốc, chi tiết, đẹp, làm kỹ, không nửa người nửa tranh.
 - Lướt tới đâu tiếng tự bật tới đó, chữ tả tiếng gì thì kêu đúng tiếng đó. Giọng "phim chưởng" ở chỗ gay cấn.
 - Đọc chủ yếu trên điện thoại.
+- **Hành văn phải liền mạch (người dùng chê Hồi 2, 02/01/2027: "nối hành văn bị cụt, không hay, hơi khó hiểu, dồn dập mà cụt quá").** Luật này đứng trên mọi lời dặn "gọn, dồn nhịp" khác:
+  - Câu kể trung bình 12 tới 17 chữ, dài ngắn xen nhau; câu tối đa 4 chữ dưới 10%, chỉ dành cho đỉnh điểm. Đo bằng `van.py tan-kiem do`.
+  - Câu nào cũng rõ ai làm gì, câu sau nối câu trước bằng từ nối tự nhiên. Đoạn 3 tới 6 câu, không để chuỗi đoạn một câu.
+  - Đầu mỗi cảnh một hai câu dẫn: ở đâu, lúc nào, có ai, nối với cảnh trước ra sao. Chuyện hồi trước thì nhắc lại khéo, người đọc dễ quên.
+  - Thoại lúc nào cũng biết ai nói, xen động tác, nét mặt. Ám chỉ, mẹo, mưu kế thì thêm nửa câu cho sáng; riêng manh mối bí mật vẫn để ngỏ.
 - **Mạch truyện liền, không mâu thuẫn, bí mật lộ dần (người dùng, 01/01/2027).** Mỗi hồi trả ít nhất một câu hỏi cũ và mở một câu mới; chi tiết nào đã đăng thì hồi sau phải theo.
 - **Cuốn hút, có cao trào, bi tráng, bất ngờ (người dùng, 01/01/2027).** Cách làm cho mỗi hồi:
   - Một đỉnh rõ ràng: dồn từ giữa hồi, có lúc tưởng thua hẳn, nhân vật tự quyết chứ không nhờ may. Sau đỉnh là một quãng lặng ngắn.
@@ -49,10 +54,10 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 ## Ra một hồi mới
 1. **Viết** `tan-kiem/nguon/hoi-N.txt`: 3.000 tới 5.000 chữ, 2 tới 5 tranh, cuối hồi có móc câu và dòng `@het`. Mỗi hồi có một nước cờ quyền lực, một cái giá, một chi tiết đọc lại mới hiểu. Gắn tiếng ngay khi viết (cách viết ở dưới).
    ChatGPT đã chê Hồi 1: giải thích thừa sau hình ảnh; lạm dụng "như"; đoạn giới thiệu nghề nặng thuyết minh; cảnh đấu trí chưa đủ sâu. Tránh sẵn các lỗi này.
-2. **Đưa qua ChatGPT**: `python3 truyen/cong-cu/van.py tan-kiem de N > /tmp/de.txt`. Nối Codex theo skill `gpt-soat-chu` (`gpt.py kiem`, `gpt.py noi`) rồi `gpt.py hoi /tmp/de.txt --ra /tmp/tra.txt`. Không dùng lệnh `soat`, lệnh đó cho chữ giao diện.
-   Ghép: `van.py tan-kiem nhan N /tmp/tra.txt` (bản trước nằm ở `hoi-N.truoc.txt`, không lên kho). Rồi so từng đoạn: lấy lại chữ cũ ở chỗ mất manh mối, sai luật truyện, hoặc dở hơn. Lần trước phải giữ lại 13 đoạn.
+2. **Đưa qua ChatGPT**: viết `nguon/ghi-chu-N.txt` (người đọc đã biết gì từ hồi trước, không ghi bí mật), rồi `python3 truyen/cong-cu/van.py tan-kiem lien N > /tmp/de.txt` (viết lại cả hồi cho liền mạch; lệnh `de` cũ chỉ sửa từng đoạn, dễ làm văn cụt). Nối Codex theo skill `gpt-soat-chu` (`gpt.py kiem`, `gpt.py noi`) rồi `gpt.py hoi /tmp/de.txt --ra /tmp/tra.txt`. Không dùng lệnh `soat`, lệnh đó cho chữ giao diện.
+   Ghép: `van.py tan-kiem ghep N /tmp/tra.txt` (tự kiểm đủ tiếng, tranh, con số, rồi đo nhịp câu) (bản trước nằm ở `hoi-N.truoc.txt`, không lên kho). Rồi so từng đoạn: lấy lại chữ cũ ở chỗ mất manh mối, sai luật truyện, hoặc dở hơn. Lần trước phải giữ lại 13 đoạn.
    Không nối được Codex ⇒ gửi người dùng tệp đề bài để họ đính vào ChatGPT, dán câu trả lời về. Trong lúc chờ vẫn vẽ tranh, chế tiếng. Người dùng không tiện thì đăng trước bằng chữ của Claude và nói rõ hồi này chưa qua ChatGPT.
-3. **Tranh**: theo `tan-kiem/nguon/tranh-loi-ta.md` (lời tả và seed từng nhân vật, chép nguyên để mặt giống các hồi trước). Ảnh gốc để `/tmp/tranh/<tên>.png`, rồi `python3 truyen/cong-cu/tranh.py tan-kiem <tên>`. Tên tranh trong truyện không bắt đầu bằng `nv-`, `bia`, `mo-`. Soi từng ảnh ở cỡ lớn trước khi dùng.
+3. **Tranh**: `cong-cu/ve-gpt.py` (ChatGPT vẽ, kèm tranh cũ làm mẫu), cách tả ở `tan-kiem/nguon/tranh-loi-ta.md` (lời tả và seed từng nhân vật, chép nguyên để mặt giống các hồi trước). Ảnh gốc để `/tmp/tranh/<tên>.png`, rồi `python3 truyen/cong-cu/tranh.py tan-kiem <tên>`. Tên tranh trong truyện không bắt đầu bằng `nv-`, `bia`, `mo-`. Soi từng ảnh ở cỡ lớn trước khi dùng.
 4. **Giọng** (sau khi người dùng đồng ý): `cong-cu/thu-giong/HUONG-DAN.md`. Chưa được đồng ý thì bỏ các `[[g-…]]`, vẫn đăng.
 5. **Dựng và thử**: `python3 truyen/cong-cu/dung.py`, rồi `thu/app.py`, `thu/tieng.py`. Đọc lại cả hồi trên khổ 390 px.
 6. **Ghi sổ**: bảng BẮT ĐẦU TỪ ĐÂY ở trên; mục 8 của dàn ý (việc đã xảy ra, trạng thái lúc kết hồi, ai biết gì, chi tiết mới, chỗ đổi so với kịch bản); sửa các hồi sau trong kịch bản cho khớp; `du-lieu.py` nếu truyện đã lộ điều hồ sơ còn giấu.
