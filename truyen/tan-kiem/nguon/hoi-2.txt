@@ -1,0 +1,481 @@
+@so 2
+@ten Nhà nghèo nhận chổi thay vàng bạc | Khách lạ hỏi tên trước gươm đao
+@bia nv-huyet-le
+
+@fx suong
+
+@nen suong.7+mua.3+buon.35
+
+Tạ Vô Ngân rụt tay lại.
+
+Đầu ngón tay chưa chạm thép đã tê buốt. Hắn giấu tay ra sau lưng. Bốn trăm mười hai lần đặt tay lên chỗ gãy, đây là lần đầu hắn phải giấu tay.
+
+[[g-vn-mang|"Mang về đi,"]] hắn nói.
+
+Cô gái áo trắng không nhìn kiếm. Nàng nhìn mặt hắn.
+
+[[g-t-khoc|"Tiên sinh khóc."]]
+
+[[g-vn-khoi|"Khói."]]
+
+[[g-t-lo|"Lò tắt rồi."]]
+
+Hắn ngoảnh lại. Trong lò còn một đốm lửa bằng hạt đỗ. Hắn quệt tay áo ngang mặt, cúi xuống [[thoi|thổi vào đám than]]. Than đã đỏ rực. Hắn vẫn thổi.
+
+"Thanh này ta không hàn được."
+
+"Vì sao?"
+
+"Thép tốt quá."
+
+"Thợ rèn nào lại chê thép tốt?"
+
+"Thợ rèn muốn sống lâu."
+
+[[keng-2|*Keng. Keng.*]]
+
+Hai tiếng. Không.
+
+Lão Câm đã nhặt búa lên từ bao giờ. Mắt lão nhìn thẳng cô gái. Lão lại gõ, lần này mạnh đến nỗi sương đọng trên mặt đe bắn tung. [[keng-2|*Keng. Keng.*]]
+
+"Ta hiểu rồi," nàng nói. "Cả hai vị đều chối."
+
+"Cô nương hiểu nhanh đấy."
+
+Nàng gật đầu, đến góc nhà lấy chổi.
+
+@nen lua.5+mua.4+buon.35
+
+[[choi-cham|Tiếng chổi tre miết trên sàn.]] Nàng quét từ chân vách ra. Cứ ba bước nhẹ lại một bước nặng. Máu ở vạt áo nhỏ xuống đâu, nàng quét đến đấy. Vừa quét sạch, máu lại nhỏ. Nàng cau mày, quay lại quét.
+
+@anh quet-nha | Cô gái áo trắng cầm chổi quét sàn lều rèn, sau lưng là vách treo đầy kiếm, lửa lò hắt lên vạt áo.
+
+Vô Ngân nhìn một lúc mới tin là nàng đang quét nhà mình thật.
+
+"Cô làm gì đấy?"
+
+"Trả công."
+
+"Ta đã nhận đâu."
+
+"Vậy ta quét không công. Quét xong, tiên sinh nợ ta một buổi quét nhà."
+
+Dưới sàn có tiếng người vọng lên, qua lần ván đậy nắp hầm nghe ồm ồm.
+
+"Chị ấy tính đúng đấy, ông chủ!"
+
+Lão Câm [[dam-chan|giậm chân lên nắp hầm]]. Yên được chừng ba hơi thở.
+
+"Cháu chỉ bảo là tính đúng thôi mà…"
+
+Khóe môi cô gái khẽ nhích. Lúc nãy, một cái lông quạ đã chặn mất nụ cười ấy. Lần này nàng cười được một thoáng.
+
+Rồi nàng [[gui|khuỵu xuống]]. Tay vẫn nắm chặt cán chổi.
+
+***
+
+@fx lua
+
+@nen lua.65+mua.35
+
+"Ta đã bảo là không hàn được người," Vô Ngân nói.
+
+Miệng nói vậy, tay hắn cầm que đóm soi cho lão Câm.
+
+Một nhát đao cong chém vào mạng sườn phải. Vết chém dài một gang, mép gọn. Sâu thêm nửa đốt tay thì đêm nay cái chổi đã được yên. Nàng tự tay cắt bỏ chỗ vải dính vào miệng vết thương, tự rửa lấy. Vô Ngân quay mặt vào vách, giơ que đóm ra sau lưng. Lão Câm hơ kim, xâu chỉ, khâu. Trong lều chỉ còn tiếng [[giot|mưa dột xuống chậu sành]].
+
+Nàng không kêu một tiếng.
+
+Ngay chỗ ấy, bên mạng sườn phải, Vô Ngân đã chết mười một lần. Quay lưng lại, hắn vẫn đếm được từng mũi kim.
+
+"Đến mũi thứ bảy thì thở ra," hắn dặn cái vách. "Đừng nín. Mũi thứ bảy đau nhất."
+
+Một lát sau, hắn nghe nàng [[tho-ra|thở ra]].
+
+"Sao tiên sinh biết?"
+
+"Có người kể."
+
+Lão Câm cắn đứt chỉ. Vô Ngân quay lại, kịp trông thấy đường khâu trước khi nàng kéo áo che đi. Mũi nhỏ, đều tăm tắp. Hắn cúi nhìn đường chỉ quanh miếng vá trên vai áo mình. Lão Câm đã quay lưng đi rửa kim.
+
+Lão múc cho nàng một bát cháo. Lưng thẳng, đầu hơi cúi, nàng ăn một mạch đến tận đáy bát. Vô Ngân biết cái lối ăn ấy. Người nhịn đói hai ngày mới ăn như thế.
+
+"Bát này tính thế nào?"
+
+"Hai cân sắt vụn."
+
+"Ta chỉ có một thanh kiếm."
+
+"Thế thì ăn chịu."
+
+"Vậy ta nợ tiên sinh một bát cháo, một đường khâu. Tiên sinh nợ ta một buổi quét nhà." Nàng lấy bên tay áo sạch lau miệng bát rồi đặt xuống. "Giờ bàn chuyện thanh kiếm được chưa?"
+
+Vô Ngân ném que đóm vào lò.
+
+@nen lua.5+mua.4+cang.35
+
+"Ngoài kia có bao nhiêu người?"
+
+"Ta đếm tới hai mươi thì thôi."
+
+"Sao chưa vào?"
+
+"Còn đợi một người. Người ấy đến, họ mới dám rút đao." Nàng ngừng lời giây lát. "Tiên sinh nhớ, dẫu nàng ta có hỏi cũng đừng xưng tên. Bao nhiêu người chết dưới tay nàng ta, nàng ta thuộc tên từng người."
+
+"Thuộc để làm gì?"
+
+"Ta chưa gặp được ai còn sống để hỏi."
+
+Vô Ngân ngẫm nghĩ một lát.
+
+"Cô ra khỏi Đông Quan bằng cửa nào?"
+
+"Cửa Nam. Mười sáu lính gác. Không ai trông thấy."
+
+"Khinh công của cô cao đến thế ư?"
+
+Nàng thoáng cúi đầu, định gật. Rồi ngẩng lên.
+
+Trong lò, [[bung|một hòn than nứt đôi]].
+
+"Lúc đi qua, ta chỉ cách họ ba thước." Nàng nói chậm hẳn. "Có một người đang ngáp."
+
+"Ngáp thì nhắm mắt. Còn mười lăm người."
+
+Nàng ngồi im. Đôi má vừa ửng lên nhờ bát cháo nóng đã trắng bệch. Hai ngày hai đêm, nàng tránh đường cái, lội suối xóa dấu chân, trèo lên cây ngủ. Thật khéo dẫn đường cho họ.
+
+"Họ không cần kiếm," nàng nói. "Họ cần biết ta mang nó tới cho ai."
+
+"Giờ thì biết rồi."
+
+Nàng đứng dậy, gói hai mảnh kiếm vào vải, [[vai|thắt nút]]. Sương đọng trên mặt đe từ từ rút về phía bọc kiếm.
+
+"Cạnh nắp hầm có đôi dép," nàng nói, mắt vẫn nhìn nút thắt. "Dép bé thế, chân tiên sinh đi chẳng vừa. Chân lão trượng cũng chẳng vừa."
+
+Vô Ngân không nói gì.
+
+"Nhà còn bẩn. Xin tiên sinh bỏ quá cho."
+
+Nàng cúi chào hắn, chào lão Câm. Ngần ngừ một thoáng, nàng cúi chào cả cái nắp hầm.
+
+@nen mua.6+lua.2
+
+Muốn được yên thân thì lúc này là yên thân. Vô Ngân nghĩ ra mấy câu để nói, câu nào cũng đến muộn hơn cánh cửa. [[khep|Cửa khép lại.]]
+
+Hắn đứng nghe.
+
+Ba bước nhẹ, một bước nặng. Qua hiên. Ba bước nhẹ, một bước nặng. Xuống sân. Bên cạnh hắn, lão Câm buông thõng tay búa.
+
+Ba bước nhẹ.
+
+Hắn đợi bước nặng.
+
+@nen mua.25+cang.2
+
+Không có.
+
+***
+
+@fx -
+
+@nen de.6+muu.7
+
+Ở Đông Quan, ván cờ ban chiều vẫn chưa xong.
+
+Người hầu đã thắp đèn, dọn cơm lên, lại dọn cơm xuống. Quân đen của Thẩm Mặc vẫn nằm ở góc bàn cờ. Cao Tịch đã cười nói như thường. Có điều, ông ta đánh ngang đánh dọc khắp bàn, riêng góc ấy cứ chừa ra.
+
+"Ba trăm người," Thẩm Mặc nói.
+
+"Đại nhân đếm quân của ta đấy à?"
+
+"Hạ quan đâu dám đếm quân của công công. Hạ quan đếm gạo. Hôm kia, kho phía bắc xuất một chuyến gạo, vừa đủ cho ba trăm người ăn năm ngày. Trong sổ chép là cứu đói."
+
+"Thì đúng là cứu đói."
+
+"Kèm ba nghìn mũi tên."
+
+Cao Tịch cười rung cả vai. Ở Đông Quan, nói chuyện thú nhất vẫn là với tay biết đọc sổ này.
+
+[[canh-chim|Một con bồ câu sà xuống]] thành hồ. Người hầu tháo ống thư ở chân chim, dâng lên. Cao Tịch đọc xong, tiện tay đẩy mảnh giấy qua bàn cờ cho Thẩm Mặc. Vỏn vẹn hai câu.
+
+*Quạ lên núi rồi. Chúng con đang nấu cơm.*
+
+@anh van-co-dem | Đêm bên hồ cá, hai người ngồi hai phía bàn cờ. Con bồ câu đậu trên thành hồ, chậu than đỏ dưới chân.
+
+"Hắc Vũ Lâu đi trước công công một bước," Thẩm Mặc nói.
+
+"Nửa ngày. Ta dặn quân cứ nằm im cho họ đi qua." Cao Tịch [[rot-tra|rót trà]], chén khách trước, chén mình sau. "Đến nhà lạ, ai biết chó dữ hay hiền? Đã có người tranh gõ cửa hộ, ta lại đi cản ư?"
+
+"Nếu họ lấy được kiếm?"
+
+"Lấy được thì phải đem xuống. Núi ấy độc một lối đi, ba trăm sáu mươi bậc đá, trời lại mưa. Vừa khéo quân ta ăn cơm xong."
+
+"Nếu họ không lấy được?"
+
+"Ấy, ta mong thế đấy." Cao Tịch xoay chén trà trong tay. "Mười năm nay, đại nhân có nghe Hắc Vũ Lâu đi lấy thứ gì mà về tay không bao giờ chưa? Chuyến này họ chịu về tay không, trên núi ắt có thứ đáng giá hơn thanh kiếm. Tốn một bữa cơm mà biết được chừng ấy, còn đòi gì nữa?"
+
+Thẩm Mặc gật gù. Ông ta nhón một quân đen lên, giữ giữa hai đầu ngón tay.
+
+"Viên thiên hộ lĩnh ba trăm quân ấy họ Lỗ thì phải."
+
+"Ừ."
+
+"Quan tổng binh là chú ruột y."
+
+"Ừ."
+
+"Đã có thư về đây, hẳn cũng có một phong về phủ tổng binh. Chậm nhất là trưa mai, quan tổng binh biết công công mượn quân của ngài ấy đi lấy kiếm."
+
+"Mãi trưa mai ư?" Cao Tịch cau mày. "Thằng bé làm ăn chậm chạp thế. Ta cho nó mượn hẳn con bồ câu kia mà."
+
+[[cach|*Cạch.*]] Quân đen tuột khỏi tay Thẩm Mặc, rơi lệch ô.
+
+Hồi lâu, Thẩm Mặc mới lên tiếng.
+
+"Quan tổng binh nóng tính."
+
+"Nóng lắm. Nghe tin ắt nhảy lên ngựa ngay. Cuống lên, khéo quên cả xin binh phù." Cao Tịch ghé môi thổi trà. "Tướng ngoài biên tự tiện động binh, khép vào tội gì ấy nhỉ? Già rồi, ta chúa hay quên. May mà Yên Kinh bắt bọn giám quân chúng ta việc gì cũng phải chép vào sổ."
+
+Dưới hồ, cá quẫy một tiếng. Thẩm Mặc nhặt quân đen lên, lau vào tay áo rồi đặt lại cho ngay ngắn.
+
+"Hạ quan xin thua ván này."
+
+"Đại nhân còn chưa tính hết nước, sao đã chịu thua?"
+
+"Hạ quan đang bận tính chuyện khác. Bốn trăm mười hai thanh kiếm, muốn khiêng xuống núi phải dùng bao nhiêu phu?"
+
+"Đồ sắt vụn ấy, đại nhân lấy về làm gì?"
+
+"Chẳng làm gì cả. Hạ quan có tật, hễ gặp con số là nhẩm tính."
+
+Thẩm Mặc vái chào, xách chậu than đi về phía cổng. Trên tường, cái bóng đội mũ cánh chuồn đi trước ông ta một quãng rồi mất hút.
+
+Cao Tịch ngồi lại một mình, khoan khoái ngắm bàn cờ. Ông ta uống cạn chén trà. Bàn tay cầm chén từ từ hạ xuống.
+
+@nen de.35+cang.3
+
+Người của ông ta chỉ dám bò tới chân dốc. Chưa một ai báo về trong căn lều ấy có bao nhiêu thanh kiếm.
+
+***
+
+@fx mua
+
+@nen mua.8+cang.4
+
+Thiếu một bước.
+
+Vô Ngân đứng giữa lều. Chậu sành đầy rồi, phải đem đổ. Nồi cháo sắp khê, phải bắc xuống. Còn phải gọi thằng Nhặt lên ăn nốt. Nhà hắn đang yên.
+
+Trưa nay cũng có một bà cụ, quét xong cái sân mới chịu về. Bà bảo xưa nay bà chưa hề nợ ai.
+
+Hắn chửi một câu, vớ lấy cái chổi, [[gio-quat|đạp cửa đi ra]].
+
+Trăng đỏ ló qua kẽ mây, vỡ vụn trong những vũng nước. Giữa sân, cô gái áo trắng ôm bọc kiếm, một chân nhấc lên chưa đặt xuống. Ngay dưới mũi giày nàng, luống cải lão Câm gieo hồi đầu thu. Trên nóc cổng, một người cầm ô ngồi vắt chân.
+
+[[g-hl-rau|"Đặt chân sang trái một chút,"]] người ấy ân cần nhắc. [[g-hl-rau2|"Rau nhà người ta mới lên được hai lá."]]
+
+Cô gái áo trắng hạ chân sang trái.
+
+"Ngoan quá."
+
+@anh nguoi-cam-o | Người đàn bà áo lông quạ cầm ô ngồi trên nóc cổng, sau lưng là trăng đỏ, lông quạ bay trong mưa.
+
+@fx long
+
+[[gap-o|Chiếc ô gập lại.]] Người trên nóc cổng đã đứng giữa sân. Bùn dưới chân không bắn lấy một giọt. Áo choàng kết bằng lông quạ. Dưới mỗi mắt, một vệt son đỏ kéo dài xuống má. Sau màn mưa lần lượt hiện ra bảy bóng đen, bảy vành nón sụp, bảy thanh đao còn nguyên trong vỏ. Kẻ đi cuối tiện chân bước tắt qua luống cải.
+
+Chẳng ai trông thấy nàng ta rút đao. Chỉ thấy [[phat|quai nón của kẻ ấy đứt]]. Chiếc nón rơi úp xuống bùn.
+
+"Ta vừa nói gì?"
+
+"…Bước vòng ạ."
+
+Kẻ ấy rụt chân lại, đi vòng.
+
+Ngoài hiên, Vô Ngân chống chổi, gọi với ra sân.
+
+[[g-vn-san|"Cô nương kia. Quét mới xong trong nhà mà đã định về à? Còn cái sân."]]
+
+@nen mua.55+buon.55
+
+Cô gái áo trắng ngoảnh lại. Nước mưa chảy ròng trên mặt. Nàng nhìn cái chổi, rồi nhìn hắn thật lâu.
+
+"Tiên sinh không nhận hàn kiếm cơ mà."
+
+"Kiếm để sau. Ở nhà ta, chưa ai quét dở mà đã được về."
+
+Nàng cúi mặt. Mãi sau hắn mới nghe nàng lí nhí.
+
+[[g-t-mua|"Mưa thế này… quét thế nào?"]]
+
+[[g-vn-tanh|"Thì vào nhà đợi tạnh."]]
+
+Người đàn bà áo lông quạ khẽ vỗ tay.
+
+"Hay quá. Ta cũng vào đợi tạnh được không?"
+
+***
+
+@nen mua.5+lua.35+cang.35
+
+Đến bậc cửa, nàng ta dừng lại chùi giày. Chùi kỹ chiếc trái, lại chùi kỹ chiếc phải, bấy giờ mới bước qua cánh cửa gãy. Bảy người kia dừng cả ngoài hiên.
+
+"Muốn hỏi tên người ta, phải xưng tên mình trước mới phải phép. Ta là Huyết Lệ." Nàng ta quay sang lão Câm, nhún gối chào. "Dám hỏi lão trượng tên gì ạ?"
+
+Cô gái áo trắng nắm chặt cán chổi. "Đừng đáp."
+
+Lão Câm không đáp.
+
+"Lão không nói được," Vô Ngân bảo.
+
+"Ồ." Huyết Lệ ngắm lão một lát. "Không nói được, thế mà thọ đấy. Cải lão trồng tốt lắm."
+
+Nàng ta cúi nhìn chỗ sàn có cái đe nhỏ đè lên.
+
+"Còn vị ở dưới này?"
+
+Lão Câm nhích chân che nắp hầm. Vô Ngân đỡ lời.
+
+"Dưới ấy không có ai."
+
+Dưới sàn lập tức có tiếng trẻ con đáp rõ to.
+
+[[g-nhat-khong|"Đúng đấy! Không có ai đâu!"]]
+
+@nen mua.2
+
+Cả lều im phăng phắc. Vô Ngân nhắm mắt.
+
+Huyết Lệ bật cười. Từ lúc đến, miệng nàng ta vẫn tủm tỉm. Giờ mới cười thành tiếng, rung cả hai vai, trẻ hẳn đi mười tuổi. Cô gái áo trắng quên cả trông chừng bàn tay nàng ta.
+
+"Không Có Ai," Huyết Lệ nhắc lại. "Tên lạ thật. Ta nhớ rồi."
+
+Nàng ta không hỏi thêm.
+
+@nen mua.5+lua.3+cang.3
+
+"Còn cô nương đây thì khỏi. Tên cô, ta thuộc đã ba năm." Nàng ta quay lại, chậm hơn lúc nãy một nhịp. "Còn tiên sinh?"
+
+"Tiên sinh, đừng…"
+
+"Tạ Vô Ngân," hắn nói.
+
+Mưa trên mái dồn một chặp, rồi thưa.
+
+[[g-hl-ten|"Tạ… Vô Ngân."]] Huyết Lệ khẽ đọc, từng chữ một. [[g-hl-dep|"Tên đẹp. Ai đặt cho thế?"]]
+
+"Một mảnh lụa."
+
+"Chữ thêu có khéo không?"
+
+"Ngươi tới lấy kiếm hay tới dạm hỏi?"
+
+Huyết Lệ lại cười. Mắt nàng ta dừng ở bàn tay phải Vô Ngân. Vải quấn quanh tay đã cháy sém mấy đầu. Cách nàng ta hai bước, cô gái áo trắng ôm trong lòng thanh kiếm mà thiên hạ trả tới ba nghìn, năm nghìn lạng. Từ lúc vào nhà, nàng ta chưa liếc qua thanh kiếm lấy một lần.
+
+"Bỏng thế kia thì bôi mỡ trăn vào. Đừng để sũng nước."
+
+Vô Ngân cau mày. Hắn chẳng nhớ đã có ai dặn hắn giữ gìn bàn tay ấy bao giờ chưa.
+
+***
+
+@nen mua.55+cang.45
+
+Huyết Lệ phủi mấy giọt mưa trên tay áo.
+
+"Ta chỉ xin thanh kiếm. [[g-hl-xin|Kiếm theo ta xuống núi, thì đêm nay không ai phải theo.]] Cháo vẫn nóng, cải vẫn xanh, ngài Không Có Ai lại lên ăn nốt bát cháo dở." Nàng ta nghiêng đầu ngắm vạt áo đẫm máu của cô gái. "Ta đã dặn chúng nhẹ tay. Rõ vụng. Đau lắm phải không?" Giọng nàng ta hạ xuống vừa đủ nghe. [[g-hl-dau|"Chết rồi, là hết đau. Ngươi nên cảm ơn ta mới phải."]]
+
+"Ta không đưa." Cô gái áo trắng nói khẽ đến nỗi phải lắng tai mới nghe rõ.
+
+"Ta có hỏi cô đâu. Ta hỏi chủ nhà."
+
+Vô Ngân đưa mắt nhìn quanh. Một cái lò. Một nồi cháo. Một nắp hầm. Gầy dựng ba năm được ngần ấy. Cứ để nàng ta mang kiếm đi, sáng mai ngủ dậy, thứ nào vẫn ở chỗ nấy.
+
+[[keng|*Keng.*]]
+
+Một tiếng. Có.
+
+Vô Ngân quay phắt lại. Lão Câm nhìn thẳng vào mắt hắn. Hai mắt lão đỏ quạch. Lão giáng búa xuống đe lần nữa. [[keng|*Keng.*]] Có. Đưa đi.
+
+"Lão trượng hiểu chuyện," Huyết Lệ nói khẽ. Nàng ta không cười.
+
+Một người, hắn ăn cháo của lão đã ba năm. Một người, hắn gặp chưa đầy một tuần trà. Hai người ấy đang nhìn hắn bằng cùng một đôi mắt.
+
+"Hai vị quen nhau à?" hắn hỏi.
+
+Không ai đáp.
+
+@nen suong.45+mua.25
+
+Từ trong bọc vải vẳng ra tiếng gọi. Khẽ lắm. Chỉ mình hắn ngoảnh đầu.
+
+[[g-tro|"*Tro ơi… Dậy đi con.*"]]
+
+@nen mua.5+cang.4
+
+"Tiếc quá," Vô Ngân nói. "Cô nương ấy quét nhà rồi."
+
+Huyết Lệ chớp mắt. "Thì sao?"
+
+"Lệ ở đây, chổi đã quét là công đã trả. Công đã trả thì kiếm phải liền." Hắn quay sang cô gái áo trắng. [[g-vn-nhan|"Kiếm của cô, ta nhận."]]
+
+Từ lúc gặp nàng, hắn chưa thấy nàng tránh mắt ai. Bấy giờ nàng cứ cúi nhìn cái chổi.
+
+"Mới ban nãy tiên sinh còn đuổi người ta về kia mà," Huyết Lệ nói. "Ta ngồi trên nóc cổng nghe rõ lắm."
+
+"Ta đổi ý."
+
+"Vì sao?"
+
+"Vì người nhà ta với ngươi đều muốn ta tránh xa thanh kiếm ấy." Hắn nhìn nàng ta. "Ba năm nay, chưa bữa nào có lắm người lo cho ta đến thế."
+
+[[gio-qua|Gió lùa qua khung cửa.]] Trên vách, những thanh kiếm [[lanh-canh|khẽ chạm vào nhau]].
+
+"Được." Huyết Lệ lùi một bước, rồi một bước nữa, ra tận mép hiên. Mưa hắt vào mặt nàng ta. "Ta đếm đến ba. Ta đếm chậm thôi, tiên sinh cứ thong thả mà nghĩ. Thanh kiếm ấy hàn lại rồi, chẳng ai được lợi đâu." Nàng ta ngừng một thoáng. "Nhất là tiên sinh."
+
+@nen mua.45+cang.8
+
+[[g-hl-mot|"Một."]]
+
+[[rut-dao|Bảy thanh đao cùng rời vỏ.]]
+
+Cô gái áo trắng với tay lên vách.
+
+"Bỏ xuống," Vô Ngân nói. "Kiếm trên vách có chủ cả."
+
+"Thế ta dùng gì?"
+
+"Cô có cái chổi rồi."
+
+Nàng nhìn mặt hắn. Hắn chẳng có vẻ gì đùa cợt. Nàng lập tức trở cán chổi, chúc mũi xuống đất, buông lỏng cổ tay.
+
+[[g-hl-hai|"Hai."]]
+
+Lão Câm ngồi phịch xuống, lấy lưng đè chặt nắp hầm. Dưới hầm im bặt.
+
+@nen mua.3+cang.5
+
+Chờ mãi. Kẻ mất nón ngoái nhìn chủ. Môi Huyết Lệ vẫn hé. Chữ thứ ba cứ nằm ở đầu lưỡi.
+
+Vô Ngân đi dọc ba mặt vách. Bàn tay quấn vải lướt từ chuôi kiếm này sang chuôi kiếm khác. Hết vách, hắn cúi xuống lục gùi thằng Nhặt. Hai mươi ba cân sắt vụn vẫn còn nguyên trong gùi. [[luc-sat|Hắn lôi ra]] một mẩu kiếm gãy gỉ hoen, dài chưa đầy hai gang, lưỡi mẻ năm sáu chỗ.
+
+Hắn nắm lấy nó.
+
+Ngón cái khép lại. Ngón út hơi nới ra. Từng ngón tay tự tìm lấy chỗ. Bàn tay biết phải làm gì. Chỉ có hắn là không biết.
+
+[[g-hl-lanh|"Trên vách có bốn trăm thanh lành,"]] Huyết Lệ nói, giọng bỗng khàn đi. [[g-hl-sao|"Sao lại cầm cái ấy?"]]
+
+Hắn bước ra hiên, đứng dưới mưa.
+
+@nen mua.12+buon.5
+
+[[g-vn-lanh|"Kiếm lành… ta không quen dùng."]]
+
+@anh manh-kiem | Vô Ngân đứng dưới mưa trước hiên, tay quấn vải cầm mẩu kiếm gãy, lửa lò hắt sau lưng.
+
+Từ đầu hôm, mặc cho mưa tạt vào mặt Huyết Lệ, hai vệt son dưới mắt nàng ta vẫn đỏ thắm, nét nào ra nét ấy.
+
+Lúc ấy mới nhòe.
+
+[[g-hl-ba|"Ba,"]] nàng ta nói. Chỉ bảy người đứng gần mới nghe thấy.
+
+@het Mẩu sắt chưa đầy hai gang, chống sao nổi bảy thanh đao? Muốn biết sự tình, xin xem hồi sau sẽ rõ.

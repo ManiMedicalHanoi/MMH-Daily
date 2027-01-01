@@ -162,6 +162,52 @@ def lamTieng():
     for t,n,a,vb in((0,45,.5,0),(.08,57,.5,0),(.9,64,.42,0),(1.7,69,.5,26),(4.,67,.36,0),(4.7,64,.4,22)): b.put(pluck(mid(n),4.,a,0,vb,.35),t,1,.4,.6)
     for t,n,d,a in((1.9,76,2.4,.16),(4.2,74,.9,.13),(5.,72,.9,.13),(5.8,69,3.,.16)): b.put(flute(mid(n),d,a,-1),t,1,.62,1.)
     ghi('t-ket',b.ra(3.2)*np.interp(np.arange(T(9.))/SR,[0,7.4,9],[1,1,0]))
+def lamTieng2():                        # tiếng thêm từ Hồi 2 tới Hồi 4: chỉ cần kho gse (npm pack game-sound-effects)
+    im=lambda k,i:g(f'impact-sounds/{k}_{i:03d}'); og=lambda k:g('opengameart/'+k); rp=lambda k:g('rpg-audio/'+k); fs=lambda k:g('freesound/'+k); B1=lambda D:B(D)
+    def gio(d,a=900,b=6500,dinh_=.35,v=1.):  # lưỡi đao xé gió: dải tiếng gió quét lên rồi tắt
+        n=T(d); t=np.arange(n)/SR/d; x=TR.bp(R.normal(0,1,n),a,b)*np.exp(-((t-dinh_)/.16)**2)+TR.bp(R.normal(0,1,n),a*2.2,min(15000,b*1.8))*np.exp(-((t-dinh_-.06)/.09)**2)*.7; return dinh(x)*v
+    def ngan(f0,d=1.,v=1.):                 # thép ngân
+        t=np.arange(T(d))/SR; return sum(a*np.sin(2*np.pi*f0*r*t+r)*np.exp(-t/(d*q)) for r,a,q in((1,1,.34),(1.57,.7,.27),(2.26,.5,.2),(3.1,.35,.14),(4.4,.2,.09)))*np.minimum(1,t/.0008)*v*.3
+    ghi('t-dam-chan',B1(1.6).put(cao(dinh(im('impactWood_heavy',1)),.62),0,1.).put(cao(dinh(im('impactSoft_heavy',1)),.7),.01,.7).put(cao(dinh(im('impactWood_heavy',3)),.7),.34,.6).ra(1.1))
+    x=og('pour-1'); ghi('t-rot-tra',B1(2.6).put(duoi(dinh(loc(x[:T(1.7)],350)),.4),0,.8,.55).put(dinh(fs('porcelain-2'))[:T(.6)],1.75,.25,.6).ra(1.))
+    ghi('t-gap-o',B1(1.5).put(dinh(rp('clothBelt')),0,.8).put(dinh(og('wing_flap-1')),.05,.6).put(dinh(im('impactWood_light',2)),.34,.5).put(dinh(loc(im('footstep_grass',1),None,3000)),.75,.3).ra(.9))
+    ghi('t-phat',B1(1.5).put(gio(.28),0,1.,.4).put(dinh(rp('knifeSlice')),.10,.45).put(ngan(2900,.7,.5),.12,.5,.6,.5).put(cao(dinh(im('impactSoft_medium',1)),.9),.72,.5,.6).ra(1.3))
+    b=B1(3.4)
+    for i in range(7): t=.03+i*.085+R.uniform(0,.03); b.put(cao(dinh(rp(f'drawKnife{i%3+1}')),R.uniform(.86,1.12)),t,.62,.1+.13*i,.4).put(ngan(R.uniform(2100,3600),1.6,.4),t+.17,.5,.1+.13*i,.7)
+    ghi('t-rut-dao',b.ra(2.4))
+    ghi('t-rut-song',B1(2.4).put(cao(dinh(rp('drawKnife1')),1.1),0,.8,.3,.4).put(cao(dinh(rp('drawKnife3')),1.22),.16,.8,.7,.4).put(ngan(3300,1.5,.5),.22,.6,.35,.7).put(ngan(3720,1.5,.45),.36,.6,.65,.7).ra(2.2))
+    b=B1(2.)
+    for i,(k,t) in enumerate((('impactMetal_light_001',0),('impactTin_medium_002',.13),('impactMetal_light_004',.25),('impactMetal_medium_003',.42),('impactMetal_light_002',.58),('impactTin_medium_000',.83),('impactMetal_light_000',1.02))): b.put(loc(dinh(g('impact-sounds/'+k)),200),t,.55-.03*i,.35+.05*i,.2)
+    ghi('t-luc-sat',b.ra(.8))
+    ghi('t-vut',B1(1.).put(gio(.34,700,5200),0,1.,.35).put(duoi(dinh(og('whoosh-1'))[:T(.5)],.25),0,.35,.6).ra(.9)); b=B1(1.9)
+    for i,t in enumerate((0,.17,.31,.52,.63)): b.put(gio(.22,1100+150*i,7800),t,.6+.1*(i%3),.2+.15*i)
+    ghi('t-vut-nhanh',b.put(ngan(3900,.9,.3),.66,.5,.7,.6).ra(1.2))
+    ghi('t-keng-dao',B1(2.4).put(dinh(og('clang-2')),0,.8).put(dinh(im('impactMetal_medium',1)),0,.6).put(ngan(2450,1.5,.9),.0,.8,.45,.6).put(gio(.2,1500,8000),.10,.25,.7).ra(1.8))
+    ghi('t-choi-quat',B1(1.5).put(gio(.26,500,4200),0,.7).put(nhat_choi(.3,1.1),.12,.8).put(cao(dinh(im('impactSoft_medium',0)),1.1),.18,.6).put(dinh(og('splash-1'))[:T(.8)],.55,.4,.7).ra(.9))
+    # mưa đứt: một nhát quét rất ngắn, một tiếng trầm, rồi lặng hẳn
+    k=np.arange(T(2.6))/SR; tr=np.sin(2*np.pi*(46+30*np.exp(-k/.05))*k)*np.exp(-k/.5); ghi('t-vu-doan',B1(3.2).put(gio(.42,420,9000,.45),0,1.,.5,.25).put(tr,.17,.95,.5,.1).put(ngan(1870,2.4,.55),.20,.7,.5,.9).ra(2.6))
+    r=og('rain-2'); r=r[:T(3.)] if len(r)>T(3.) else np.tile(r,4)[:T(3.)]; k=np.arange(len(r))/SR; ghi('t-mua-do',B1(3.4).put(dinh(loc(r,120))*np.minimum(1,k/.03)*np.exp(-np.clip(k-.35,0,9)/.8),.02,.9).put(dinh(og('splash-4')),0,.9).put(cao(dinh(im('impactSoft_heavy',3)),.6),0,.6).ra(1.4))
+    b=B1(2.2)
+    for i in range(5): t=i*.11+R.uniform(0,.03); b.put(cao(dinh(im('impactSoft_medium',i%5)),R.uniform(.75,1.)),t,.7,.15+.17*i,.15).put(ngan(R.uniform(1500,2300),.7,.35),t,.5,.15+.17*i,.3).put(dinh(og(f'squish-{i%5+1}'))[:T(.3)],t,.22,.15+.17*i,.1)
+    ghi('t-cam-bun',b.ra(1.)); ghi('t-quy-bun',B1(1.6).put(cao(dinh(im('impactSoft_heavy',4)),.75),0,.9).put(dinh(og('splash-2'))[:T(.7)],.02,.35).put(dinh(rp('cloth4')),.12,.5).ra(.9))
+    ghi('t-kim-dam',B1(1.8).put(dinh(loc(im('impactGeneric_light',1),1500)),0,.35).put(ngan(4700,1.2,.35),.02,.6,.5,.9).ra(2.)); ghi('t-kim-roi',B1(2.).put(ngan(5600,.7,.4),0,.7,.55,.9).put(ngan(6100,.5,.25),.19,.5,.6,.9).put(ngan(5900,.4,.15),.30,.4,.6,.9).ra(2.2))
+    ghi('t-ham-mo',B1(2.2).put(cao(dinh(rp('creak3')),.8),0,.7).put(cao(dinh(rp('doorOpen_1')),.75),.35,.8).ra(1.)); b=B1(2.4)
+    for i,t in enumerate((0,.22,.5,.71,1.1)): b.put(cao(dinh(im('impactMining',i%5)),1.15),t,.38,.4+.05*i,.15)
+    f=og('campfire-2'); f=f[:T(1.8)]; k=np.arange(len(f))/SR; ghi('t-than-vao',b.put(dinh(f)*np.minimum(1,k/.5)*np.exp(-np.clip(k-.8,0,9)/.5),.5,.6).ra(.9))
+    b=B1(4.)
+    for i in range(3):                   # ống bễ: hút vào, đẩy ra, lửa rộ theo
+        n=T(.55); t=np.arange(n)/SR/.55; hut=TR.bp(R.normal(0,1,n),260,1100)*np.sin(np.pi*t)**1.5; n2=T(.6); t2=np.arange(n2)/SR/.6; day=TR.bp(R.normal(0,1,n2),150,1900)*np.sin(np.pi*t2**.6)**1.3; b.put(dinh(hut),i*1.25,.35,.4).put(dinh(day),i*1.25+.56,.75,.5).put(cao(dinh(rp('creak1')),1.3)[:T(.3)],i*1.25+.5,.16,.35)
+    ghi('t-be-lo',b.ra(.9)); x=fs('frying_sizzle-1'); x=x[:T(2.2)]; k=np.arange(len(x))/SR; h=TR.bp(R.normal(0,1,len(x)),2500,11000)*.5; ghi('t-xeo',B1(2.8).put((dinh(x)*.7+dinh(h)*.6)*np.minimum(1,k/.02)*np.exp(-k/.75),0,1.).ra(1.))
+    ghi('t-tim',B1(2.).put(TR.heart(.8),0,1,.5,.1).put(TR.heart(.9),.85,1,.5,.1).ra(.6)); b=B1(4.2)
+    for i in range(4): b.put(bua(.85+.1*(i%2)),i*.68,1.,.5,.2)
+    for i in range(14): b.put(dinh(loc(im('impactGlass_light',i%5),2500)),.1+R.uniform(0,2.4),R.uniform(.04,.14),R.uniform(.1,.9),.4)
+    ghi('t-bua-ren',b.ra(1.8))
+    k=np.arange(T(3.))/SR; w=TR.bp(R.normal(0,1,len(k)),200,2400)*np.interp(k,[0,1.5,1.62,3],[0,1,0,0])**2; ghi('t-vao-mong',B1(5.).put(dinh(w),0,.7,.5,.7).put(TR.frost(3.2,.5),1.3,.7,.5,.8).put(TR.hum(98,3.2,.3),1.5,1,.5,.7).ra(3.))
+    b=B1(5.)
+    for i in range(6): b.put(dinh(im('footstep_snow',i%5)),i*.72,.35+.09*i,.38+.04*i,.25)
+    ghi('t-buoc-tuyet',b.ra(1.6)); ghi('t-gay-suong',B1(5.).put(bua(.5),0).put(dinh(og('twig_snap-2')),0,.7).put(dinh(og('ice-2')),.01,.9).put(dinh(im('impactGlass_heavy',1)),.02,.5).put(ngan(2093,3.6,.8),.02,.8,.5,1.).put(TR.frost(3.,.4),.2,.5,.5,.9).ra(3.))
+    ghi('t-nut-go',B1(2.2).put(dinh(og('twig_snap-1')),0,.8).put(cao(dinh(rp('creak2')),1.5),.12,.35).put(dinh(og('twig_snap-2')),.55,.6,.55).put(loc(dinh(im('footstep_snow',2)),None,2500),1.15,.5,.45).ra(1.6))
+    ghi('t-do-nuoc',B1(2.2).put(dinh(og('splash-5')),0,.9).put(dinh(im('impactPlate_heavy',1)),.75,.3,.6).ra(.9))
 def lamGiong():
     C={'mo':('h1-mo',0,9,.12),'me':('h1-me',0,9,.12),'vn-khong':('h1-vn1',0,1.05,.12),'vn-nhanh':('h1-vn1',1.2,2.12,.12),'vn-chum':('h1-vn1',2.15,9,.12),'me-u':('h1-me2',0,9,.12),'t-nghe':('h1-tuyet1',0,9,.16),'vn-han':('h1-vn2',0,3.75,.12),'vn-mau':('h1-vn2',4.4,9,.12),'t-sang':('h1-tuyet2',0,1.55,.16),'t-gia':('h1-tuyet2',1.88,9,.16),'vn-ten':('h1-vn3',0,9,.14),'t-suong':('h1-tuyet3',0,9,.35),'tro':('h1-tro',0,9,.9),'cao':('cao-tich',0,9,.14)}
     for k,(f,a,b,v) in C.items():

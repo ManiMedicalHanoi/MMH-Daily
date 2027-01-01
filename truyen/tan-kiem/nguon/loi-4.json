@@ -1,0 +1,8 @@
+[
+ {"id": "h4-hl1", "giong": "izjWuc1n1YJRvGbMdxAv", "loi": "[softly] [mischievously] Ngài tự ngã được không, hay để ta đẩy giúp?", "cat": [["hl-nga", 0.16, 3.3, 0.14]]},
+ {"id": "h4-vn1", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[crying] [trembling voice] Thầy…", "cat": [["vn-thay", 1.68, 2.5, 0.35]]},
+ {"id": "h4-t1", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[nervous] [softly] Tiên sinh thấy gì? [long pause] [trembling voice] Ông có đau không?", "cat": [["t-thay", 0, 1.75, 0.16], ["t-dau", 2.68, 4.1, 0.16]]},
+ {"id": "h4-vn2", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[softly] [hoarse] Ta chỉ thấy tuyết.", "cat": [["vn-tuyet", 0.14, 1.5, 0.12]]},
+ {"id": "mo-tuyet", "cu": 1, "cat": [["t-cha", 3.85, 9.12, 0.16]]},
+ {"id": "truong-phong", "cu": 1, "cat": [["lt-biet", 0, 2.3, 0.9], ["lt-dung", 2.65, 5.76, 0.9]]}
+]
