@@ -1,31 +1,7 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Canh Ba</title>
-<meta name="description" content="Ứng dụng đọc truyện: lướt tới đâu tiếng gió, mưa, kiếm và giọng nhân vật vang lên tới đó."><meta name="robots" content="noindex">
-<meta name="theme-color" content="#0c0a0b"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Canh Ba">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<style>html,body{background:#0c0a0b}#mo-man{position:fixed;inset:0;z-index:50;background:#0c0a0b;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}#mo-man canvas{position:absolute;inset:0;width:100%;height:100%}#nha{visibility:hidden}.xong #nha,.chieu #nha{visibility:visible}</style>
-<script>addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.__cai=e})</script>
-<link rel="stylesheet" href="app.css?v=17092c03"><link rel="stylesheet" href="phong.css?v=858bf01c" media="print" onload="this.media='all'">
-</head><body>
-<!-- màn mở: kiếm gãy nung đỏ trong lúc tải, liền lại thì chớp sáng, ba dải mắt, một nhát chém, bìa truyện hiện ra -->
-<div id="mo-man" role="status" aria-label="Đang mở Canh Ba"><canvas></canvas><p class="hieu" aria-hidden="true"><span>Canh</span> <span>Ba</span></p></div>
-<script src="mo-man.js?v=c566c7ed"></script>
-<div id="nha">
- <header class="dau"><div class="ke" id="ke"></div><canvas id="la"></canvas>
-  <div class="tren"><span><svg class="i" viewBox="0 0 24 24"><path d="M19.5 14.4A8 8 0 0 1 9.6 4.5a8 8 0 1 0 9.9 9.9Z"/></svg>Canh Ba</span><div><button class="tron cai" aria-label="Cài ứng dụng" hidden><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg></button><button class="tron" id="nhac" aria-label="Nghe nhạc hiệu" aria-pressed="false"><svg class="i" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></button></div></div>
-  <div id="cham" aria-hidden="true"></div></header>
- <section class="phan" id="kho" hidden><h2 class="ten">Kho truyện</h2><div class="luoi"></div></section>
- <section class="phan"><h2 class="ten">Mục hồi</h2><div class="ds" id="muc"></div></section>
- <section class="phan" id="khoi-nv"><h2 class="ten">Nhân vật</h2><p>Bấm vào từng người để xem hồ sơ và nghe giọng.</p><div class="dai" id="dai"></div></section>
- <section class="phan" id="khoi-co"><h2 class="ten">Thế cục</h2><p></p><div class="cob"><div class="co" id="co"></div><div class="the" id="the" aria-live="polite"></div></div></section>
- <section class="moi-cai"><img src="icons/icon-192.png" alt=""><div><h2 class="ten">Cài Canh Ba</h2><p>Có biểu tượng riêng trên màn hình chính, mở ra là đọc.</p></div><button class="nut cai" hidden>Cài ứng dụng</button></section>
- <footer class="cuoi"></footer>
-</div>
-<div id="doc" hidden></div>
-<div id="do"></div><canvas id="fx" hidden></canvas>
-<dialog id="aa" aria-label="Cỡ chữ và màu nền"></dialog>
-<dialog id="cai-hop" aria-label="Cài ứng dụng"></dialog>
-<dialog id="nv" aria-label="Nhân vật"><div class="vach"></div><button class="tron dong" aria-label="Đóng"><svg class="i" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="ray" tabindex="-1" autofocus></div></dialog>
-<div id="bao" role="alert" hidden></div>
-<script src="app.js?v=99cb4a2d"></script>
-</body></html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Canh Ba</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0c0a0b">
+<style>html{background:#0c0a0b;color:#e9dcc3;font:18px/1.6 Georgia,serif}body{display:grid;place-items:center;min-height:90vh;margin:0;padding:0 24px;text-align:center}a{color:#e8b25a}</style>
+<script>
+// App đã có kho và địa chỉ riêng: gỡ bộ đệm cũ rồi chuyển sang. Chỗ đọc dở nằm ở localStorage chung tên miền nên vẫn còn.
+(async()=>{const d='/canh-ba/'+location.search+location.hash;const x=(async()=>{try{const r=await navigator.serviceWorker.getRegistration('./');if(r&&new URL(r.scope).pathname.endsWith('/truyen/'))await r.unregister()}catch(e){}try{await caches.delete('canhba-1')}catch(e){}})();await Promise.race([x,new Promise(k=>setTimeout(k,1500))]);location.replace(d)})()
+</script></head><body><p><a href="/canh-ba/">Mở Canh Ba</a></p></body></html>

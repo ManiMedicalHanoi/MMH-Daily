@@ -1,11 +1,3 @@
-// Canh Ba: bộ đệm riêng, chỉ lo các trang trong /truyen/ (sw.js của MMH Daily không đụng tới).
-// Tệp có ?v=... không bao giờ đổi nội dung ⇒ lấy bản lưu trước. Còn lại (index.html, kho.json) ⇒ lấy mạng trước, mất mạng thì dùng bản lưu.
-// Gỡ khẩn cấp: thay cả tệp bằng  self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.registration.unregister()));
-const KHO='canhba-1';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(KHO).then(async c=>{const h=await fetch('./',{cache:'reload'});const s=await h.clone().text();await c.put('./',h);await Promise.all([...s.matchAll(/(?:href|src)="((?:app|phong|mo-man)\.[a-z]+\?v=\w+)"/g)].map(m=>c.add(m[1])));await c.addAll(['kho.json','manifest.webmanifest','icons/icon-192.png'])}).catch(()=>{}))});
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>/^canhba-/.test(n)&&n!==KHO).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
-const luu=async(q,p)=>{const c=await caches.open(KHO);const u=new URL(q.url);if(u.search)for(const k of await c.keys(q,{ignoreSearch:true}))if(k.url!==q.url)await c.delete(k);await c.put(u.href,p)};
-async function doan(p,h){const b=await p.arrayBuffer(),m=/bytes=(\d+)-(\d*)/.exec(h),a=+m[1],z=m[2]?Math.min(+m[2],b.byteLength-1):b.byteLength-1;return new Response(b.slice(a,z+1),{status:206,headers:{'Content-Type':p.headers.get('Content-Type')||'audio/mpeg','Content-Range':`bytes ${a}-${z}/${b.byteLength}`,'Content-Length':String(z-a+1),'Accept-Ranges':'bytes'}})}
-self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!=='GET'||u.origin!==location.origin||!u.href.startsWith(self.registration.scope))return;
- if(/[?&]v=/.test(u.search)){e.respondWith((async()=>{const g=q.headers.get('range'),co=await caches.match(u.href);if(co)return g?doan(co,g):co;const p=await fetch(u.href);if(p.ok&&p.status===200)e.waitUntil(luu(new Request(u.href),p.clone()).catch(()=>{}));return g&&p.ok?doan(p,g):p})());return}
- e.respondWith((async()=>{const k=q.mode==='navigate'?new URL('./',self.registration.scope).href:u.href;try{const p=await Promise.race([fetch(q),new Promise((_,x)=>setTimeout(()=>x(Error('chậm')),5000))]);if(p.ok)e.waitUntil(luu(new Request(k),p.clone()).catch(()=>{}));return p}catch(x){return await caches.match(k)||fetch(q)}})())});
+// Canh Ba đã chuyển sang /canh-ba/. Bản này chỉ để gỡ bộ đệm cũ trên máy người đọc.
+self.addEventListener('install',()=>self.skipWaiting());
+self.addEventListener('activate',e=>e.waitUntil(caches.delete('canhba-1').then(()=>self.registration.unregister())));

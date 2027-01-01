@@ -11,7 +11,7 @@ on:
     # 06/12/2026 (người dùng: mỗi ngày MỘT bài): bỏ lịch dự phòng MMH Report 10:00 thứ Hai ('0 3 * * 1'); chỉ còn chạy tay kind = weekly
   push:
     branches: [main]
-    paths: ['data/editions/**', 'data/inbox/**', 'data/requests/**', 'data/grit/**', 'data/acad/**', 'truyen/**']   # truyen/** = app Canh Ba (chỉ đăng lại trang); phiên Claude Code vừa viết số báo / bản tin nội bộ (đã khoá) / bài Iron Discipline / Giảng đường ⇒ tạo giọng + đăng trang
+    paths: ['data/editions/**', 'data/inbox/**', 'data/requests/**', 'data/grit/**', 'data/acad/**', 'truyen/**']   # truyen/** = trang chuyển link cũ của app Canh Ba (chỉ đăng lại trang); phiên Claude Code vừa viết số báo / bản tin nội bộ (đã khoá) / bài Iron Discipline / Giảng đường ⇒ tạo giọng + đăng trang
   workflow_dispatch:
     inputs:
       kind: { description: 'daily = tin hằng ngày · deep = chỉ cập nhật Chuyên đề + đăng trang · site = chỉ đăng lại trang (không viết, không tạo giọng) · weekly = MMH Report (bản tin nội bộ thứ Hai) · both = cả hai · grit = phát ngay 1 tập Iron Discipline từ kho · acad-nhan / acad-nha / acad-mani = phát ngay 1 tập nhánh tiếng Việt (Nhãn khoa / Nha khoa / Sản phẩm MANI)', required: false, default: 'daily' }
@@ -219,7 +219,7 @@ jobs:
           cp -r index.html app.css app.js install.js update.js learn.js pestel.js study.js rank.js chars.js social.js path.js fun.js qr.js guide.js shell.js shell.css tx.js duel.js deep.js deep.css grit.js grit.css acad.js acad.css library.js library.css sw.js manifest.webmanifest icons coach data _site/
           mkdir -p _site/context && cp context/glossary.tsv _site/context/
           [ -d media ] && cp -r media _site/ || true
-          if [ -d truyen ]; then cp -r truyen _site/; rm -rf _site/truyen/cong-cu _site/truyen/*/nguon _site/truyen/*/mat _site/truyen/*.md; fi   # app đọc truyện Canh Ba (/truyen/), bỏ phần nguồn
+          if [ -d truyen ]; then cp -r truyen _site/; fi   # Canh Ba đã sang kho riêng canh-ba; đây chỉ là trang chuyển link cũ
           rm -f _site/data/pool.json
           cp audio/*.mp3 audio/*.enc _site/audio/ 2>/dev/null || true
           for d in $(ls data/editions | sort -r | head -60 | sed 's/.json//'); do

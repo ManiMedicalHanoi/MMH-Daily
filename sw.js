@@ -2,7 +2,7 @@
 // Gỡ khẩn cấp: thay toàn bộ file bằng: self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.registration.unregister()));
 const V = 'mmh-daily-v25';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(['./', 'index.html', 'app.css', 'app.js', 'install.js', 'update.js', 'learn.js', 'study.js', 'rank.js', 'chars.js', 'social.js', 'path.js', 'fun.js', 'guide.js', 'shell.js', 'shell.css', 'tx.js', 'duel.js', 'deep.js', 'deep.css', 'grit.js', 'grit.css', 'acad.js', 'acad.css', 'library.js', 'library.css', 'manifest.webmanifest', 'coach/', 'coach/index.html', 'coach/coach.css', 'coach/coach.js', 'coach/lessons.js', 'coach/live.js', 'coach/live.css', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png']).catch(() => {}))); });
-self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && !k.startsWith('canhba-')).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin || /\.mp3$/.test(u.pathname)) return;
