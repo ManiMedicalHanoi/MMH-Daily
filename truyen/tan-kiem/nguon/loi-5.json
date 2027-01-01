@@ -1,0 +1,9 @@
+[
+ {"id": "h5-lt", "giong": "sDrt8FFLqGOb0ptnVnpR", "loi": "[elderly voice] [softly] Tuyết con. Tìm người hàn được Sương Hàn. Hỏi hắn một câu: năm ấy ai nướng khoai? [pause] Đáp được thì con nghe hắn. [pause] [sad] Không đáp được thì con giết hắn.", "cat": [["lt-khoai", 0, 13.09, 0.9]]},
+ {"id": "h5-vn", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[tired] Khoai nào? [long pause] [sleepy] [softly] Tôi về muộn. Mình cứ ăn trước đi. Đừng phần tôi.", "cat": [["vn-khoai", 0, 1.5, 0.12], ["vn-minh", 3.18, 6.61, 0.16]]},
+ {"id": "h5-t", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[whispers] Ngươi cứ nhớ cho đủ đi. [pause] Rồi ta mới giết. [long pause] [coldly] Tùy khách.", "cat": [["t-nho", 0, 1.72, 0.16], ["t-giet", 2.0, 3.12, 0.2], ["t-tuy", 3.94, 4.65, 0.14]]},
+ {"id": "h5-tb", "giong": "mTMLdrFZdBqiPUW1W47D", "loi": "[deep voice] [coldly] Lên. Bẻ kiếm. Đốt nhà. [long pause] Ở đây không có chú.", "cat": [["tb-len", 0, 2.75, 0.14], ["tb-chu", 3.9, 5.65, 0.14]]},
+ {"id": "h5-th", "giong": "ObhtJZSfI8Ps4i8lwyVx", "loi": "[nervous] Trên ấy có một đứa trẻ con, thưa chú. [long pause] [firmly] Cháu chọn rồi, thưa chú. [long pause] [happily] [shouting] Ta nhớ ra rồi!", "cat": [["th-tre", 0, 2.6, 0.14], ["th-chon", 3.86, 5.38, 0.14], ["th-nho", 5.95, 7.39, 0.35]]},
+ {"id": "h5-lg", "giong": "M1eOJnaNVAbMVhDoXfRb", "loi": "[elderly voice] [trembling voice] Tôi không có tiền. [long pause] Dạ, biết.", "cat": [["lg-tien", 0, 1.75, 0.14], ["lg-biet", 2.95, 4.3, 0.14]]},
+ {"id": "h5-nh", "giong": "RYFkacnR2OjGtniu0lmE", "loi": "[childlike voice] Ơ, hôm nay ông Câm dễ tính. [long pause] [puzzled] Chị ơi, [pause] sao hôm nay trăng lại mọc dưới kia?", "cat": [["nh-cam", 0, 3.0, 0.12], ["nh-trang", 4.7, 5.5, 0.16], ["nh-trang2", 5.8, 8.3, 0.16]]}
+]

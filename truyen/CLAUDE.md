@@ -6,7 +6,7 @@ Trang: https://manimedicalhanoi.github.io/MMH-Daily/truyen/ (kho và trang đề
 ## BẮT ĐẦU TỪ ĐÂY (cập nhật sau mỗi hồi)
 | Truyện | Đã đăng | Việc tiếp theo |
 |---|---|---|
-| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, 5 tranh); Hồi 2 (01/01/2027, 3.138 chữ, 4 tranh); Hồi 3 (01/01/2027, 3.000 chữ, 4 tranh); Hồi 4 (01/01/2027, 3.003 chữ, 5 tranh); Hồi 5 (02/01/2027, 4.136 chữ, 5 tranh). Đều đã qua ChatGPT, có giọng | **Hồi 6**, nối ngay câu cuối Hồi 5, rồi lần lượt các hồi sau |
+| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (5.200 chữ, 5 tranh), Hồi 2 (4.800, 4), Hồi 3 (5.200, 4), Hồi 4 (5.300, 5), Hồi 5 (6.700, 5). Hồi 1 tới 4 ra 01/01/2027, Hồi 5 ra 02/01/2027; cả năm hồi **viết lại cho liền mạch 02/01/2027**. Đều đã qua ChatGPT, có giọng | **Hồi 6**, nối ngay câu cuối Hồi 5, rồi lần lượt các hồi sau |
 
 Người dùng nói "làm tiếp truyện", "ra hồi 2" ⇒ làm trọn từ viết tới đăng theo mục **Ra một hồi mới**, không hỏi lại về kịch bản. Chỉ dừng hỏi ba việc: nối ChatGPT (gửi mã đăng nhập), xin phép thu giọng (tốn credit công ty), duyệt nhân vật mới.
 Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi sau, để người dùng có cái đọc và góp ý kịp áp dụng.
@@ -52,10 +52,10 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 - Nhân vật mới có tên và hồ sơ: gửi người dùng duyệt ảnh và hồ sơ trước, không kèm cốt truyện.
 
 ## Ra một hồi mới
-1. **Viết** `tan-kiem/nguon/hoi-N.txt`: 3.000 tới 5.000 chữ, 2 tới 5 tranh, cuối hồi có móc câu và dòng `@het`. Mỗi hồi có một nước cờ quyền lực, một cái giá, một chi tiết đọc lại mới hiểu. Gắn tiếng ngay khi viết (cách viết ở dưới).
+1. **Viết** `tan-kiem/nguon/hoi-N.txt`: 4.500 tới 6.500 chữ, 2 tới 5 tranh, cuối hồi có móc câu và dòng `@het`. Mỗi hồi có một nước cờ quyền lực, một cái giá, một chi tiết đọc lại mới hiểu. Gắn tiếng ngay khi viết (cách viết ở dưới).
    ChatGPT đã chê Hồi 1: giải thích thừa sau hình ảnh; lạm dụng "như"; đoạn giới thiệu nghề nặng thuyết minh; cảnh đấu trí chưa đủ sâu. Tránh sẵn các lỗi này.
 2. **Đưa qua ChatGPT**: viết `nguon/ghi-chu-N.txt` (người đọc đã biết gì từ hồi trước, không ghi bí mật), rồi `python3 truyen/cong-cu/van.py tan-kiem lien N > /tmp/de.txt` (viết lại cả hồi cho liền mạch; lệnh `de` cũ chỉ sửa từng đoạn, dễ làm văn cụt). Nối Codex theo skill `gpt-soat-chu` (`gpt.py kiem`, `gpt.py noi`) rồi `gpt.py hoi /tmp/de.txt --ra /tmp/tra.txt`. Không dùng lệnh `soat`, lệnh đó cho chữ giao diện.
-   Ghép: `van.py tan-kiem ghep N /tmp/tra.txt` (tự kiểm đủ tiếng, tranh, con số, rồi đo nhịp câu) (bản trước nằm ở `hoi-N.truoc.txt`, không lên kho). Rồi so từng đoạn: lấy lại chữ cũ ở chỗ mất manh mối, sai luật truyện, hoặc dở hơn. Lần trước phải giữ lại 13 đoạn.
+   Ghép: `van.py tan-kiem ghep N /tmp/tra.txt` (tự kiểm đủ tiếng, tranh, con số, rồi đo nhịp câu) (bản trước nằm ở `hoi-N.truoc.txt`, không lên kho). Rồi so từng đoạn: lấy lại chữ cũ ở chỗ mất manh mối, sai luật truyện, hoặc dở hơn. Lần trước phải giữ lại 13 đoạn. Lỗi hay gặp khi viết lại: nối nhầm hai đêm khác nhau, cho nhân vật biết điều họ chưa biết, đổi cách xưng hô (Vô Ngân gọi thằng Nhặt trống không hoặc "ngươi"), thêm "ạ, cô ạ" vào lời Vô Ngân vốn khô gọn, nói toạc điều cảnh phút cuối chỉ cho thấy.
    Không nối được Codex ⇒ gửi người dùng tệp đề bài để họ đính vào ChatGPT, dán câu trả lời về. Trong lúc chờ vẫn vẽ tranh, chế tiếng. Người dùng không tiện thì đăng trước bằng chữ của Claude và nói rõ hồi này chưa qua ChatGPT.
 3. **Tranh**: `cong-cu/ve-gpt.py` (ChatGPT vẽ, kèm tranh cũ làm mẫu), cách tả ở `tan-kiem/nguon/tranh-loi-ta.md` (lời tả và seed từng nhân vật, chép nguyên để mặt giống các hồi trước). Ảnh gốc để `/tmp/tranh/<tên>.png`, rồi `python3 truyen/cong-cu/tranh.py tan-kiem <tên>`. Tên tranh trong truyện không bắt đầu bằng `nv-`, `bia`, `mo-`. Soi từng ảnh ở cỡ lớn trước khi dùng.
 4. **Giọng** (sau khi người dùng đồng ý): `cong-cu/thu-giong/HUONG-DAN.md`. Chưa được đồng ý thì bỏ các `[[g-…]]`, vẫn đăng.

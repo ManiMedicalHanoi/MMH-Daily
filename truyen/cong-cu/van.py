@@ -127,6 +127,7 @@ def ghep(h,f):
     can=[i+1 for i,l in enumerate(D) if not re.match(r'@(so|ten|bia|het)\b',l)]; co=[int(n) for n in re.findall(r'\{\{(\d+)\}\}',x)]
     if co!=can: loi.append(('lệnh nhạc, tranh lệch',[n for n in can if n not in co],co))
     g=M.findall(s); y=re.findall(r'⟦(.+?)⟧',x)
+    if len(y)==len(g): y=[a if not t.startswith('g-') and a.lower()==b.lower() else b for (t,a),b in zip(g,y)]   # chỉ khác hoa thường thì bỏ qua
     if [a for _,a in g]!=y: loi.append(('tiếng lệch',[a for _,a in g if a not in y],[a for a in y if a not in [b for _,b in g]],len(g),len(y)))
     if x.count('***')!=s.count('***'): loi.append(('số cảnh lệch',x.count('***'),s.count('***')))
     if conso(cu)-conso(x): print('số cũ không thấy lại:',conso(cu)-conso(x))
