@@ -4,5 +4,12 @@
  {"id": "h3-vn1", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[tired] [softly] Ngươi nhận nhầm người rồi.", "cat": [["vn-nham", 0, 2.4, 0.12]]},
  {"id": "h3-cp", "giong": "zP26U7Qt0ynIx39ovMSh", "loi": "[softly] [mysterious] Con có thấy ta bán nó không? [long pause] [sad] Trên ấy đã tạnh mưa chưa?", "cat": [["cp-ban", 0, 2.0, 0.14], ["cp-mua", 3.22, 5.32, 0.22]]},
  {"id": "h3-t1", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[coldly] [softly] Người nàng ta quỳ… là ai?", "cat": [["t-ai", 0, 2.5, 0.2]]},
- {"id": "vo-ngan", "cu": 1, "cat": [["vn-bay", 3.25, 5.7, 0.16], ["vn-tanh2", 6.35, 7.68, 0.16]]}
+ {"id": "vo-ngan", "cu": 1, "cat": [["vn-bay", 3.25, 5.7, 0.16], ["vn-tanh2", 6.35, 7.68, 0.16]]},
+ {"id": "h3b-dan", "giong": "618Y3IAxt3co9hC3Dbsa", "loi": "[deep voice] [dramatically] Huyết Lệ đã đếm đến ba, thế mà lúc Tạ Vô Ngân cầm mẩu kiếm gãy bước ra mép hiên, cả bảy người vẫn chưa ùa vào. [long pause] [dramatically] [slowly] Từ ngoài cổng vào đến tận hiên lều, ngang tầm ngực người, cả màn mưa bị cắt rời làm đôi. [long pause] [whispers] Không ai thở.", "cat": [["dan-demba", 0, 7.2, 0.16], ["dan-mandut", 7.9, 14.5, 0.16], ["dan-tho", 14.9, 16.2, 0.16]]},
+ {"id": "h3b-lt", "giong": "sDrt8FFLqGOb0ptnVnpR", "loi": "[elderly voice] [warmly] Mưa thì nhiều, con thì có một. Chém thế bao giờ mới hết? [long pause] [elderly voice] [softly] [slowly] Đừng nhìn giọt mưa. Nhìn chỗ giữa hai giọt.", "cat": [["lt-chemmua", 0, 5.0, 0.9], ["lt-haigiot", 6.55, 10.45, 0.9]]},
+ {"id": "h3b-t", "giong": "YfbiBUopadAvyxdXL5Ba", "loi": "[softly] Thế tiên sinh định cầm búa bằng tay nào?", "cat": [["t-bua", 0, 2.8, 0.16]]},
+ {"id": "h3b-hl", "giong": "izjWuc1n1YJRvGbMdxAv", "loi": "[coldly] Chuyện vừa rồi, ai đem kể, ta sẽ hỏi lại tên người ấy. [long pause] [softly] [coldly] Đêm nay các ngươi chẳng trông thấy gì cả. Chứ đứa nào trót thấy, mai kia nhà mẹ nó dột, ta biết sai ai về sửa?", "cat": [["hl-aike", 0, 4.2, 0.16], ["hl-nhadot", 5.62, 13.1, 0.16]]},
+ {"id": "h3b-cp", "giong": "zP26U7Qt0ynIx39ovMSh", "loi": "[calm] [amused] Hỏi thăm người ốm mà con cũng lấy tiền à?", "cat": [["cp-om", 0, 2.85, 0.16]]},
+ {"id": "h3b-nh", "giong": "RYFkacnR2OjGtniu0lmE", "loi": "[childlike voice] [nervous] [softly] Thế… ông chủ có còn là ông chủ không? [long pause] [childlike voice] [softly] Cháu ngồi đây được không?", "cat": [["nh-conla", 0.5, 4.2, 0.12], ["nh-ngoi", 5.2, 7.1, 0.12]]},
+ {"id": "h3b-vn", "giong": "qS7oSTkEATxfcr0ZoSsB", "loi": "[warmly] [softly] Xưa nay vẫn là chỗ của ngươi mà.", "cat": [["vn-cho", 0, 2.69, 0.12]]}
 ]

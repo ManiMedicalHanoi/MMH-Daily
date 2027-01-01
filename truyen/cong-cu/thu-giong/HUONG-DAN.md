@@ -1,8 +1,9 @@
 # Thu giọng ElevenLabs cho một hồi
 
-Khoá ElevenLabs nằm trong secret `ELEVENLABS_API_KEY` của kho, chỉ GitHub Actions đọc được. Đây là credit của công ty ⇒ **mỗi hồi hỏi người dùng đồng ý trước khi thu**, nói khoảng bao nhiêu credit (số ký tự của các câu; Hồi 1 cùng 14 giọng nhân vật hết chưa tới 1.000).
+Khoá ElevenLabs nằm trong secret `ELEVENLABS_API_KEY` của kho, chỉ GitHub Actions đọc được. Đây là credit của công ty ⇒ **mỗi hồi hỏi người dùng đồng ý trước khi thu**, nói khoảng bao nhiêu credit (đo thật: 0,5 tới 0,6 credit mỗi ký tự trong `loi`, tính cả thẻ diễn cảm; số ký tự của các câu; Hồi 1 cùng 14 giọng nhân vật hết chưa tới 1.000).
 
-1. Viết `truyen/<truyện>/nguon/loi-N.json` (mẫu: `tan-kiem/nguon/loi-1.json`, `loi-nhan-vat.json`). Thẻ diễn cảm tiếng Anh trong ngoặc vuông: `[softly] [coldly] [tired] [deep voice] [whispers] [trembling voice] [breathless] [hoarse] [crying] [laughs softly] [sighs] [pause] [long pause]`. Câu rất ngắn nên ghép vài câu vào một mục rồi cắt bằng `cat`, giọng sẽ tự nhiên hơn. 10 tới 15 câu mỗi hồi, chỉ ở chỗ gay cấn.
+1. Viết `truyen/<truyện>/nguon/loi-N.json` (mẫu: `tan-kiem/nguon/loi-1.json`, `loi-nhan-vat.json`). Thẻ diễn cảm tiếng Anh trong ngoặc vuông: `[softly] [coldly] [tired] [deep voice] [whispers] [trembling voice] [breathless] [hoarse] [crying] [laughs softly] [sighs] [pause] [long pause]`. Câu rất ngắn nên ghép vài câu vào một mục rồi cắt bằng `cat`, giọng sẽ tự nhiên hơn. Mỗi hồi 20 tới 35 câu (người dùng muốn nhiều tiếng nói hơn, 02/01/2027): 2 tới 3 đoạn dẫn chuyện giọng người kể (câu mở hồi, lúc đỉnh điểm, câu chốt), còn lại là câu thoại đắt rải đều cả hồi, không dồn quá 3 câu liền nhau. Tránh câu thu có chữ nằm trong `[[tiếng|…]]` khác.
+   `thu.py` tự dừng khi credit còn dưới 6 lần số ký tự ⇒ nhiều câu thì chia hai đợt.
 2. Nhánh tạm (không đụng `main`):
    ```
    rm -rf /tmp/thu && mkdir -p /tmp/thu/.github/workflows && cd /tmp/thu && git init -qb thu-giong

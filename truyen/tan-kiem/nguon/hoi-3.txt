@@ -6,7 +6,7 @@
 
 @nen mua.75+cang.85
 
-Huyết Lệ đã đếm đến ba, thế mà lúc Tạ Vô Ngân cầm mẩu kiếm gãy bước ra mép hiên, cả bảy người vẫn chưa ùa vào. Hắn đứng dưới hiên nhìn ra, còn kịp trông thấy họ chia đường đi ngay trước mắt mình. Hóa ra người Hắc Vũ Lâu đi giết người cũng có hàng có lối.
+[[g-dan-demba|Huyết Lệ đã đếm đến ba, thế mà lúc Tạ Vô Ngân cầm mẩu kiếm gãy bước ra mép hiên, cả bảy người vẫn chưa ùa vào.]] Hắn đứng dưới hiên nhìn ra, còn kịp trông thấy họ chia đường đi ngay trước mắt mình. Hóa ra người Hắc Vũ Lâu đi giết người cũng có hàng có lối.
 
 Hai kẻ men sang trái, hai kẻ men sang phải, còn hai kẻ nữa đã lách qua hiên, lọt vào trong lều. Riêng gã bị Huyết Lệ chém đứt quai nón vì giẫm phải luống cải cứ đứng sờ sờ trước mặt hắn. Gã đứng đấy cốt cho hắn mải nhìn vào gã, quên khuấy đi mấy người đang men sang hai bên.
 
@@ -86,11 +86,11 @@ Lòng bàn tay đứa bé phồng rộp cả lên, mặt mũi nó ướt đầm.
 
 Đứa bé vẫn nắm chặt que gỗ trong tay, đáp rằng: *"Mưa ạ."*
 
-Người kia lại hỏi nó: *"Mưa thì nhiều, con thì có một. Chém thế bao giờ mới hết?"*
+Người kia lại hỏi nó: [[g-lt-chemmua|*"Mưa thì nhiều, con thì có một. Chém thế bao giờ mới hết?"*]]
 
 Đấy là giọng một ông già, lời lẽ khẽ khàng mà sao nghe thân thuộc quá. Một bàn tay đặt lên mu bàn tay đang cầm que gỗ của đứa bé. Lần này ông già ghé lời dạy nó.
 
-*"Đừng nhìn giọt mưa. Nhìn chỗ giữa hai giọt."*
+[[g-lt-haigiot|*"Đừng nhìn giọt mưa. Nhìn chỗ giữa hai giọt."*]]
 
 @nen suong.3
 
@@ -102,11 +102,11 @@ Tạ Vô Ngân mở mắt, nhìn vào chỗ giữa hai giọt mưa đang rơi tr
 
 @nen gio.05
 
-Từ ngoài cổng vào đến tận hiên lều, ngang tầm ngực người, cả màn mưa bị cắt rời làm đôi. Nửa dưới đã rơi hết xuống sân, còn nửa trên chưa kịp rơi xuống. Giữa hai nửa hở ra một khoảng phẳng lì, suốt từ đầu này sang đầu kia chẳng có lấy một giọt nước.
+[[g-dan-mandut|Từ ngoài cổng vào đến tận hiên lều, ngang tầm ngực người, cả màn mưa bị cắt rời làm đôi.]] Nửa dưới đã rơi hết xuống sân, còn nửa trên chưa kịp rơi xuống. Giữa hai nửa hở ra một khoảng phẳng lì, suốt từ đầu này sang đầu kia chẳng có lấy một giọt nước.
 
 Trong ngoài lều lặng đi, chẳng còn nghe thấy một tiếng động nào. Ngọn lửa trong lò đang chao bỗng dựng thẳng lên. Một chiếc lông quạ bay ngang sân, vừa qua khoảng trống ấy liền lìa làm hai nửa bằng nhau.
 
-Không ai thở.
+[[g-dan-tho|Không ai thở.]]
 
 @fx mua
 
@@ -192,7 +192,7 @@ Dưới hầm im thin thít, chẳng nghe một tiếng đáp lời. Bận trư�
 
 Bảy kẻ kia đứng dậy, theo sát gót Huyết Lệ ra khỏi sân. Tới cổng, nàng ta chợt dừng chân, vẫn quay lưng về phía họ mà dặn một câu.
 
-"Chuyện vừa rồi, ai đem kể, ta sẽ hỏi lại tên người ấy."
+[[g-hl-aike|"Chuyện vừa rồi, ai đem kể, ta sẽ hỏi lại tên người ấy."]]
 
 Cả bảy đều biết Huyết Lệ có thói quen hỏi tên những người sắp chết dưới tay mình. Mà tên ai nàng ta đã hỏi rồi thì suốt đời nàng ta vẫn thuộc.
 
@@ -216,11 +216,11 @@ Gã nuốt khan, vội thưa: "Dạ, con nhìn nhầm."
 
 "Mẹ già nhà ngươi vẫn ở phường dệt chiếu đấy chứ?" Huyết Lệ vừa hỏi vừa soi lại má mình trong gương. "Cụ ăn trầu cay lắm. Tháng trước ta ghé thăm, cụ khoe con trai đi buôn bè trên mạn ngược, sắp đem tiền về sửa mái nhà."
 
-Gã mất nón quỳ xuống bậc đá ướt, cúi rạp người cho đến khi trán chạm đất. Huyết Lệ chẳng quay sang nhìn, chỉ dịu giọng bảo gã, "Đứng lên đi, ta hỏi thăm cụ đấy thôi."
+Gã mất nón quỳ xuống bậc đá ướt, cúi rạp người cho đến khi trán chạm đất. Huyết Lệ chẳng quay sang nhìn, chỉ dịu giọng bảo gã: "Đứng lên đi, ta hỏi thăm cụ đấy thôi."
 
 Nét son thứ ba kéo xuống thẳng tắp. Nàng ta gấp gương lại, bấy giờ mới lên tiếng dặn cả bảy người.
 
-"Đêm nay các ngươi chẳng trông thấy gì cả. Chứ đứa nào trót thấy, mai kia nhà mẹ nó dột, ta biết sai ai về sửa?"
+[[g-hl-nhadot|"Đêm nay các ngươi chẳng trông thấy gì cả. Chứ đứa nào trót thấy, mai kia nhà mẹ nó dột, ta biết sai ai về sửa?"]]
 
 Bảy người cúi đầu lui vào rừng, gã mất nón đi sau chót. Trong ngực áo gã, ngay bên dưới đường rách mảnh bằng sợi chỉ, một con bồ câu nhỏ cựa mình. Gã áp bàn tay lên ngực áo, giữ cho con chim nằm yên.
 
@@ -270,7 +270,7 @@ Con hầu đứng đợi mãi, mũi kim trong tay Cẩm phu nhân vẫn lên xu�
 
 "Chỉ thế thôi ạ? Thế phòng ấy con lấy bao nhiêu?"
 
-Cẩm phu nhân ngước mắt nhìn nó: "Hỏi thăm người ốm mà con cũng lấy tiền à?"
+Cẩm phu nhân ngước mắt nhìn nó: [[g-cp-om|"Hỏi thăm người ốm mà con cũng lấy tiền à?"]]
 
 Theo hầu bà đã bảy năm, vậy mà cứ mỗi bận nghe bà dặn đem tin đi bán, con bé vẫn phải nhẩm lại từng lời. Hắc Vũ Lâu đã về tay không, Cao công công nghe tin ấy hẳn sẽ cho rằng trên núi còn có vật quý hơn cả kiếm Sương Hàn. Còn quan tổng binh, nghe nói nội đêm nay kiếm sẽ liền, ắt phải lên ngựa trước khi trời sáng. Riêng Đoàn minh chủ, phen này lại phải lo quà cáp rồi.
 
@@ -328,7 +328,7 @@ Bàn tay Vô Ngân dừng lại giữa chừng. Hắn cúi nhìn mấy vòng v�
 
 Vô Ngân nghĩ đến đường kiếm vừa rồi, đành bảo nó: "Ta không biết."
 
-Thằng bé ngập ngừng một hồi: "Thế… ông chủ có còn là ông chủ không?"
+Thằng bé ngập ngừng một hồi: [[g-nh-conla|"Thế… ông chủ có còn là ông chủ không?"]]
 
 Câu này của thằng Nhặt còn khó đỡ hơn cả bảy thanh đao của Hắc Vũ Lâu. Vô Ngân ngồi nghĩ mãi, mắt nhìn xuống cái bát không thằng bé đang ôm trong lòng. Sau cùng hắn mới tính cho nó nghe.
 
@@ -336,9 +336,9 @@ Câu này của thằng Nhặt còn khó đỡ hơn cả bảy thanh đao của 
 
 Thằng bé đưa tay quệt ngang mũi, cãi ngay: "Mười một bát thôi, cháu không lấy hơn."
 
-Nói rồi nó nhìn chỗ trống bên cạnh Vô Ngân, rụt rè hỏi: "Cháu ngồi đây được không?"
+Nói rồi nó nhìn chỗ trống bên cạnh Vô Ngân, rụt rè hỏi: [[g-nh-ngoi|"Cháu ngồi đây được không?"]]
 
-"Xưa nay vẫn là chỗ của ngươi mà," Vô Ngân bảo nó.
+[[g-vn-cho|"Xưa nay vẫn là chỗ của ngươi mà,"]] Vô Ngân bảo nó.
 
 Thằng Nhặt ngồi xuống, lúc đầu còn cách hắn một cánh tay. Lát sau, khoảng trống giữa hai người chỉ còn vừa đủ đặt một cái bát. Đến khi Vô Ngân nhìn sang lần nữa, mắt nó đã díp lại, đầu tựa hẳn lên vai hắn, ngay chỗ áo vừa rách.
 
@@ -364,7 +364,7 @@ Nàng với tay lấy lọ sành để trên bậc hiên, mở nắp rồi đẩ
 
 "Ta không dùng đồ của người lạ," Vô Ngân đáp, bàn tay vẫn giấu dưới vạt áo.
 
-Nàng nhìn xuống vạt áo hắn: "Thế tiên sinh định cầm búa bằng tay nào?"
+Nàng nhìn xuống vạt áo hắn: [[g-t-bua|"Thế tiên sinh định cầm búa bằng tay nào?"]]
 
 Đến đây thì Vô Ngân hết đường cãi, đành đưa bàn tay quấn vải ra. Hắn dùng tay trái tháo băng, loay hoay mãi vẫn chẳng tháo nổi. Nàng ngồi nhìn một lát, sốt ruột quá, bèn kéo bàn tay ấy đặt lên bọc kiếm ngang gối mình, tự tay tháo lấy.
 

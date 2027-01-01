@@ -70,9 +70,9 @@ Ba năm nay, hai người vẫn sống với nhau như thế. Đêm nào Vô Ng�
 
 @nen lua.55+gio.2
 
-Xưa nay trong giang hồ vẫn có cái lệ, kiếm gãy thì vứt, người gãy thì chôn. Bởi vậy, đi khắp thiên hạ tìm một người thợ chịu đúc cho mình thanh kiếm mới thì dễ, gặp được người chịu hàn cho liền thanh kiếm cũ mới khó. Khách có hỏi, các bác thợ rèn đều bảo hàn kiếm khó gấp mười đúc kiếm, mà hàn xong rồi, ai chịu bỏ tiền ra mua?
+[[g-dan-le|Xưa nay trong giang hồ vẫn có cái lệ, kiếm gãy thì vứt, người gãy thì chôn.]] Bởi vậy, đi khắp thiên hạ tìm một người thợ chịu đúc cho mình thanh kiếm mới thì dễ, gặp được người chịu hàn cho liền thanh kiếm cũ mới khó. Khách có hỏi, các bác thợ rèn đều bảo hàn kiếm khó gấp mười đúc kiếm, mà hàn xong rồi, ai chịu bỏ tiền ra mua?
 
-Phải đợi đến khi trong bụng đã có vài chén rượu, thợ già mới chịu ghé tai học trò mà dặn nhỏ. Phàm đã là kiếm gãy thì chớ có dại mà đem hàn. Cái giống ấy nhớ dai lắm.
+Phải đợi đến khi trong bụng đã có vài chén rượu, thợ già mới chịu ghé tai học trò mà dặn nhỏ. [[g-dan-dai|Phàm đã là kiếm gãy thì chớ có dại mà đem hàn. Cái giống ấy nhớ dai lắm.]]
 
 Một thanh kiếm gãy đúng vào lúc chủ nó lìa đời sẽ giữ lại được phút cuối cùng của người ấy. Ai muốn hàn cho liền thanh kiếm thì phải sống qua cái phút còn lưu lại trong sắt thép kia. Chủ kiếm đã đau đến đâu, đã sợ đến đâu, người thợ cũng phải chịu cho đủ, đến lúc chết thì chính mình chết thật. Có may mắn mới còn mở mắt ra được mà nhìn lại lò rèn.
 
@@ -90,7 +90,7 @@ Khách đến lấy kiếm, trông thấy bàn tay ấy, có người vội quay
 
 Có lần một người khách lấy làm lạ, hỏi hắn làm sao chịu nổi ngần ấy lần chết đi sống lại. Vô Ngân ngẫm nghĩ một lát rồi đáp thật tình.
 
-"Nhà trống thì chứa được nhiều đồ."
+[[g-vn-nha|"Nhà trống thì chứa được nhiều đồ."]]
 
 Người khách cứ tưởng bác thợ rèn này cũng hay nói chữ. Thực ra, trong bụng Vô Ngân nghĩ thế nào thì miệng hắn nói ra thế ấy. Hắn còn nhớ chuyện đầu tiên trong đời mình là chuyện ba năm về trước, khi hắn mở mắt ra trong căn lều này. Cạnh hắn bấy giờ có một ông lão câm và một lò lửa đang cháy.
 
@@ -104,7 +104,7 @@ Vô ngân, nghĩa là chẳng để lại dấu vết gì. Cứ xét những chu
 
 Sáng hôm ấy, Vô Ngân vừa hàn xong thanh kiếm thì ngoài hiên đã có người gọi rõ to.
 
-"Ông chủ ơi! Ông chủ còn sống không?"
+[[g-nh-oi|"Ông chủ ơi! Ông chủ còn sống không?"]]
 
 [[chay|Tiếng hỏi tới trước]], kế đến là cái gùi qua cửa, sau cùng mới thấy thằng bé cõng gùi. Nó mười hai tuổi, người gầy nhẳng, cái gùi trên lưng cao quá đầu, bên trong lổn nhổn những kiếm gãy, giáo gãy, lại có cả một cái mũ trụ thủng. Thằng bé ấy tên là Nhặt, bởi người ta nhặt được nó mà nuôi. Đến khi lớn lên, nó cũng làm luôn cái nghề đi nhặt.
 
@@ -202,7 +202,7 @@ Vô Ngân đứng dậy đi vào trong lều, quay mặt vào vách đếm nhữ
 
 Hắn đếm đi đếm lại đến lượt thứ ba thì [[choi|nghe có tiếng chổi]]. Ngoảnh ra trông, hắn mới hay người đang quét sân là bà cụ.
 
-"Người ta bảo tôi ở đây ai nghèo thì cứ cầm cái chổi quét sân là trả được công hàn kiếm," bà nói vọng vào lều: "Xưa nay tôi chưa nợ ai bao giờ, chú ạ."
+"Người ta bảo tôi ở đây ai nghèo thì cứ cầm cái chổi quét sân là trả được công hàn kiếm," bà nói vọng vào lều. "Xưa nay tôi chưa nợ ai bao giờ, chú ạ."
 
 Cái sân thằng Nhặt vừa quét xong, kiếm đâu ra được lấy một chiếc lá rụng. Vậy mà bà cụ vẫn [[choi-cham|quét lại từ đầu, từng nhát một]], đưa chổi vào quét kỹ đến tận chân cột. Thằng Nhặt đứng ôm lấy cột, cúi xuống nhìn bà quét. Suốt cả buổi hôm ấy, chẳng ai nghe nó nói một câu nào.
 
@@ -216,7 +216,7 @@ Cái sân thằng Nhặt vừa quét xong, kiếm đâu ra được lấy một 
 
 Bà cụ ngẫm nghĩ một lúc rồi đưa bàn tay chai sần lên sửa lại cái cổ áo xộc xệch cho hắn. Bà làm việc ấy thật tự nhiên, mấy ngón tay vừa đưa qua, cổ áo đã nằm ngay ngắn. Bốn năm rồi, bà mới lại được sửa áo cho một người.
 
-"Thế thì là có đấy, chú ạ." Bà đưa tay chỉ cho hắn xem. "Áo có người vá đây này."
+[[g-me-co|"Thế thì là có đấy, chú ạ."]] Bà đưa tay chỉ cho hắn xem. [[g-me-va|"Áo có người vá đây này."]]
 
 Vô Ngân cúi đầu nhìn xuống vai áo, quả thấy ở đấy có một miếng vá nhỏ, đường kim đều tăm tắp. Chiếc áo này hắn mặc đã ba năm mà chưa từng để ý đến miếng vá ấy bao giờ. Hắn ngoảnh đầu nhìn vào trong lều. Lão Câm vẫn đang ngồi cời than, tấm lưng còng xuống, mắt chẳng rời bếp lửa.
 
@@ -232,17 +232,17 @@ Bấy giờ thằng Nhặt đã ra ngồi trên bậc đá cao nhất, hai tay c
 
 "Ừ," Vô Ngân lại nhận.
 
-"Thế sao ông chủ còn nói dối bà cụ làm gì?"
+[[g-nh-doi|"Thế sao ông chủ còn nói dối bà cụ làm gì?"]]
 
 Vô Ngân đi lại ngồi xuống cạnh nó trên bậc đá. Tính hắn vốn lười nói, khổ nỗi gặp phải thằng bé này, hắn càng bớt lời bao nhiêu, nó càng có lắm điều để hỏi bấy nhiêu. Hắn đành nói cho nó nghe cái lẽ vì sao.
 
-"Vì từ đây bà cụ còn phải đi bộ một tháng mười ngày nữa mới về tới nhà."
+[[g-vn-vesao|"Vì từ đây bà cụ còn phải đi bộ một tháng mười ngày nữa mới về tới nhà."]]
 
 Lần này thì thằng Nhặt chịu ngồi yên một lúc lâu. Mãi sau, hắn mới nghe nó lí nhí hỏi bên cạnh mình.
 
 "Nhỡ bà cụ biết ông chủ nói dối thì sao?"
 
-"Bà cụ biết rồi," Vô Ngân nói.
+[[g-vn-bietroi|"Bà cụ biết rồi,"]] Vô Ngân nói.
 
 [[gio-qua|Gió đi qua mái hiên]], lùa vào tận trong lều. Gần bốn trăm thanh kiếm treo trên vách khẽ chạm vào nhau, [[lanh-canh|kêu lanh canh]].
 
@@ -270,7 +270,7 @@ Thẩm Mặc đáp, mắt vẫn nhìn bàn cờ. "Chỉ còn một cuốn thôi.
 
 Cao Tịch nghe vậy bật cười. "Ba nghìn không trăm mười bảy cuốn, đại nhân đã đốt được cả rồi. Sao còn mỗi một cuốn lại làm khó được đại nhân thế kia?"
 
-"Vì cuốn ấy không nằm trên giấy," Thẩm Mặc đáp. [[co|Ông ta đặt quân xuống]] rồi mới ngước mắt lên. "Đến lượt công công, xin mời."
+[[g-tm-giay|"Vì cuốn ấy không nằm trên giấy,"]] Thẩm Mặc đáp. [[co|Ông ta đặt quân xuống]] rồi mới ngước mắt lên. "Đến lượt công công, xin mời."
 
 @anh dong-quan | Trên đầu hai người treo một cái lồng chim. Cửa lồng để ngỏ.
 
@@ -288,7 +288,7 @@ Cao Tịch vừa nói vừa [[co|nhón một quân trắng]], cầm lơ lửng t
 
 Thẩm Mặc đáp gọn một tiếng: "Đốt."
 
-"Người thì muốn bẻ, người lại muốn hàn, đến tay đại nhân thì đem đốt." Cao Tịch buông một tiếng thở dài, vẻ mặt xem chừng khoan khoái lắm. "Xem ra trong bấy nhiêu người, chỉ có mình ta là thật thà. Ta muốn đem bán."
+"Người thì muốn bẻ, người lại muốn hàn, đến tay đại nhân thì đem đốt." Cao Tịch buông một tiếng thở dài, vẻ mặt xem chừng khoan khoái lắm. [[g-cao-ban|"Xem ra trong bấy nhiêu người, chỉ có mình ta là thật thà. Ta muốn đem bán."]]
 
 [[cach|*Cạch.*]]
 
@@ -312,7 +312,7 @@ Thẩm Mặc ngẩng nhìn chiếc lồng rỗng, bấy giờ đã rõ vì sao c
 
 Ông ta [[xe|xé trang cuối cùng]] của cuốn sách, đọc từ đầu đến hết. Đọc xong, ông ta còn giữ trang giấy giữa mấy ngón tay thêm một lúc [[bung|mới buông]].
 
-"Thế công công có biết trên cái tổ ấy, ai đang ngồi đấy không?"
+[[g-tm-to|"Thế công công có biết trên cái tổ ấy, ai đang ngồi đấy không?"]]
 
 "Một gã thợ rèn điên," Cao Tịch đáp.
 
@@ -458,8 +458,8 @@ Hắn chẳng nghe thấy tiếng rên, cũng chẳng nghe thấy tiếng nghi�
 
 @nen buon.7+mua.25
 
-Tạ Vô Ngân chưa từng nghe cái tên ấy bao giờ.
+[[g-dan-ten|Tạ Vô Ngân chưa từng nghe cái tên ấy bao giờ.]]
 
-Vậy mà [[ket|nước mắt hắn đã chảy xuống]]. Chính hắn cũng chẳng biết vì sao.
+Vậy mà [[ket|nước mắt hắn đã chảy xuống]]. [[g-dan-visao|Chính hắn cũng chẳng biết vì sao.]]
 
 @het Thanh kiếm gọi ai? Muốn biết sự tình, xin xem hồi sau sẽ rõ.

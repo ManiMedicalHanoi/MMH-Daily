@@ -12,7 +12,7 @@ Vậy là đêm qua chẳng có ai tìm đến, còn nàng thì ngủ được t
 
 Mộ Tuyết ngồi bật dậy, kéo tay áo chùi lấy chùi để. Khốn nỗi, tay áo cứ trượt đi trên mặt băng, nàng đành lấy móng tay cạy từng tí một. Giữa lúc nàng đang lúi húi cạy, thằng Nhặt lên tiếng, lưng vẫn quay về phía nàng.
 
-"Chị cứ thong thả, em chẳng trông thấy gì đâu."
+[[g-nh-thongtha|"Chị cứ thong thả, em chẳng trông thấy gì đâu."]]
 
 Ngoài sân, nắng đã đứng bóng. Tạ Vô Ngân ngồi bên ngưỡng cửa từ bao giờ, đang cúi đầu chữa cái bản lề. Đêm qua, thanh Sương Hàn của Kiếm Thánh Liễu Trường Phong gãy làm đôi mà hắn còn hàn cho liền được. Vậy mà sáng nay, cái bản lề rộng hai đốt tay, [[go-ban-le|hắn gõ đến lượt thứ tư]] vẫn cứ lệch.
 
@@ -80,7 +80,7 @@ Thằng bé im bặt, ngọn cỏ nằm yên giữa mấy ngón tay. Lần đầ
 
 "Thế bà cụ có tin lời ông chủ em không?" Mộ Tuyết hỏi.
 
-"Ông chủ bảo bà biết thừa." Giọng thằng bé đến đây nhỏ hẳn đi. "Biết thế mà bà vẫn gật đầu, chị ạ."
+"Ông chủ bảo bà biết thừa." Giọng thằng bé đến đây nhỏ hẳn đi. [[g-nh-vangat|"Biết thế mà bà vẫn gật đầu, chị ạ."]]
 
 Sáng nay, nghe hắn nói xong, nàng cũng gật đầu. Nàng còn nhớ mình cứ gật mãi, hồi lâu mới thôi. Mộ Tuyết đưa chổi trở lại chỗ đám lá vừa quét dở.
 
@@ -96,7 +96,7 @@ Lúc Mộ Tuyết cúi nhìn, lá dưới chân mới vun được một đống
 
 [[chuong|Dưới chân núi, chuông chùa đổ bốn tiếng.]]
 
-"Hôm qua cũng bốn tiếng đấy chị ạ," thằng Nhặt vội nói: "Sư cụ già rồi, đếm lẫn ấy mà."
+"Hôm qua cũng bốn tiếng đấy chị ạ," thằng Nhặt vội nói. "Sư cụ già rồi, đếm lẫn ấy mà."
 
 Bên hiên, lão Câm đang ngồi vo gạo, thoạt nghe tiếng chuông thì ngẩng đầu lên. Tiếng thứ tư vừa dứt, lão đã cúi xuống, hai tay lại đảo trong gạo. Lão chẳng đợi xem có tiếng thứ năm hay không.
 
@@ -130,7 +130,7 @@ Lúc ấy, Tạ Vô Ngân đang cắn một đầu dải vải, loay hoay quấn
 
 Nàng bôi một lượt từ cổ tay hắn ra tận đầu ngón. Đến khi bôi xong, nàng vẫn để hai đầu ngón tay mình trên cổ tay hắn, ngay chỗ mạch đập. Rồi nàng thuận miệng hỏi, giọng thản nhiên hệt lúc ngồi ngoài sân hỏi chuyện thằng Nhặt.
 
-"Tiên sinh này, năm ấy ai nướng khoai?"
+[[g-t-hoikhoai|"Tiên sinh này, năm ấy ai nướng khoai?"]]
 
 [[g-vn-khoai|"Khoai nào?"]]
 
@@ -152,7 +152,7 @@ Nàng cầm lấy dải vải, quấn lại bàn tay cho hắn, đến vòng cu�
 
 @nen de.45+cang.15
 
-Đêm ấy trăng mười sáu sáng đến nỗi từ dưới sân nhìn lên, đếm được từng cọng rạ trên mái lều. Trong nhà, Tạ Vô Ngân ngồi tựa lưng vào cột ngủ, cằm gục xuống ngực. Thằng Nhặt bảo nàng, ông chủ nó không nằm ngủ được, hễ cứ nằm xuống là chết đuối.
+[[g-dan-muoisau|Đêm ấy trăng mười sáu sáng đến nỗi từ dưới sân nhìn lên, đếm được từng cọng rạ trên mái lều.]] Trong nhà, Tạ Vô Ngân ngồi tựa lưng vào cột ngủ, cằm gục xuống ngực. Thằng Nhặt bảo nàng, ông chủ nó không nằm ngủ được, hễ cứ nằm xuống là chết đuối.
 
 Sang canh hai, Mộ Tuyết trở dậy, để chân không bước xuống sàn. Ban ngày quét nhà một lượt, nàng đã thuộc những tấm ván nào hễ đặt chân lên là kêu. Từ chỗ nàng nằm đến chân cột vừa đúng bảy bước, dọc đường phải tránh ba tấm.
 
@@ -256,7 +256,7 @@ Tạ Vô Ngân đưa mắt nhìn nó. Từ ngày biết ăn cháo ở nhà này 
 
 Tạ Vô Ngân vừa hé miệng thì Mộ Tuyết đã đáp thay.
 
-"Kiếm vẫn chưa liền đâu."
+[[g-t-chualien|"Kiếm vẫn chưa liền đâu."]]
 
 Thấy hắn ngậm miệng lại, nàng mới thong thả nói tiếp.
 
@@ -270,7 +270,7 @@ Sau lưng Mộ Tuyết, dưới đống bao than, thanh Sương Hàn đã liền
 
 Tạ Vô Ngân nhấc nồi cháo đang sôi khỏi bếp, [[dat|đặt phịch xuống đúng chỗ ấy]].
 
-"Nền nhà tôi hơi ẩm," hắn bảo viên quản sự: "Ông đã mất công leo dốc, mời ông dùng bát cháo cho ấm bụng. Cháo cô nương đây nấu đấy."
+"Nền nhà tôi hơi ẩm," hắn bảo viên quản sự. "Ông đã mất công leo dốc, mời ông dùng bát cháo cho ấm bụng. Cháo cô nương đây nấu đấy."
 
 Viên quản sự cúi nhìn vào trong nồi cháo rồi kính cẩn thưa rằng mình đã dùng bữa rồi.
 
@@ -278,7 +278,7 @@ Trước khi cáo từ, ông ta để lại hai hòm quà, lại thưa đã đ�
 
 Đợi khách đi khuất rồi, Tạ Vô Ngân mới quay sang hỏi nàng.
 
-"Người nhà cô đấy, sao cô lại nói dối người ta?"
+[[g-vn-nguoinha|"Người nhà cô đấy, sao cô lại nói dối người ta?"]]
 
 Từ lúc buột miệng nói thanh kiếm chưa liền, Mộ Tuyết cũng đang tự hỏi mình câu ấy. Đoàn minh chủ đã từng cứu mạng nàng, đến giờ trời trở rét, ông vẫn còn quen tay rót trà cho cha nàng. Nàng cứ việc nói thật với viên quản sự rồi theo người của ông về Trang, có gì mà khó?
 
@@ -320,7 +320,7 @@ Viên thiên hộ vẫn đứng nguyên trên bậc đá, khẽ thưa với ông
 
 Nghe quan tổng binh đáp câu ấy, cả ba trăm người cùng cúi xuống nhìn mũi giày mình. Ông ta vẫn nhìn thẳng vào mặt viên thiên hộ, nói tiếp, giọng vừa đủ cho anh ta nghe rõ từng lời.
 
-"Thanh kiếm ấy mà liền, dân năm phủ lại nổi dậy. Bốn năm trước, trên sông, ta đã chôn bốn nghìn lính. Đêm nay đốt một cái lều, hay để sang năm sắm thêm bốn nghìn cỗ quan tài? Ngươi tự chọn lấy đi."
+"Thanh kiếm ấy mà liền, dân năm phủ lại nổi dậy. Bốn năm trước, trên sông, ta đã chôn bốn nghìn lính. [[g-tb-quantai|Đêm nay đốt một cái lều, hay để sang năm sắm thêm bốn nghìn cỗ quan tài? Ngươi tự chọn lấy đi."]]
 
 Từ thuở anh ta còn bé đến giờ, chưa bao giờ chú nói dối anh ta lấy một lời. Trong những điều khiến anh ta sợ lúc này, điều ấy lại đáng sợ hơn cả.
 
@@ -348,7 +348,7 @@ Trên cành thông bên phải đường lên núi, một bóng áo lông quạ 
 
 [[g-th-nho|"Ta nhớ ra rồi!"]]
 
-Rồi anh ta xưng tên mình cho người ngồi trên cây nghe, cả họ, cả chữ đệm, cả tên, từng tiếng một rành rọt. Vừa lúc ấy [[gio-quat|gió núi ập tới]], cả rừng thông gầm lên một hồi dài. Ba trăm người đứng dọc đường núi chỉ trông thấy đôi môi anh ta mấp máy.
+Rồi anh ta xưng tên mình cho người ngồi trên cây nghe, cả họ, cả chữ đệm, cả tên, từng tiếng một rành rọt. Vừa lúc ấy [[gio-quat|gió núi ập tới]], cả rừng thông gầm lên một hồi dài. [[g-dan-mapmay|Ba trăm người đứng dọc đường núi chỉ trông thấy đôi môi anh ta mấp máy.]]
 
 Trên cành thông, Huyết Lệ gật đầu.
 
@@ -368,7 +368,7 @@ Chiếc mũ giáp mới tinh [[mu-lan|lăn xuống bậc đá]]. Từ bậc th�
 
 Thanh đao trong tay quan tổng binh vẫn chúc xuống đất. Mũi đao chạm vào mặt đá, kêu [[mui-dao|lách cách, lách cách]]. Chiếc mũ giáp đã nằm yên dưới kia từ lâu mà tiếng mũi đao chạm đá vẫn cứ kêu mãi không thôi.
 
-"Xếp cung," quan tổng binh truyền lệnh, mắt vẫn nhìn lên đỉnh núi. "Đợi trời tối thì bắn."
+[[g-tb-cung|"Xếp cung,"]] quan tổng binh truyền lệnh, mắt vẫn nhìn lên đỉnh núi. [[g-tb-ban|"Đợi trời tối thì bắn."]]
 
 ***
 
@@ -380,7 +380,7 @@ Cả quãng đường ba trăm sáu mươi bậc đá, ông lão leo lên một 
 
 @anh o-do | Người lính già che ô, ôm bọc gươm gãy trước cổng
 
-"Ô này người ta cho cậu tôi mượn," ông lão nói với người trong nhà: "Tôi che cho cậu khỏi sương."
+[[g-lg-o|"Ô này người ta cho cậu tôi mượn,"]] ông lão nói với người trong nhà. "Tôi che cho cậu khỏi sương."
 
 Đến ngưỡng cửa, ông lão quỳ xuống, nghiêng cán ô cho tán ô che kín cái bọc trong lòng rồi mới lần tay cởi nút áo choàng. Lần vải vừa mở ra, bên trong có hai mảnh gươm gãy. Ông lão ngẩng mặt lên nhìn Tạ Vô Ngân, khẽ thưa.
 
@@ -388,7 +388,7 @@ Cả quãng đường ba trăm sáu mươi bậc đá, ông lão leo lên một 
 
 Tạ Vô Ngân nhìn hai mảnh gươm nằm trên tấm áo choàng rồi nhìn sang ông lão.
 
-"Thế ông có biết cầm chổi không?"
+[[g-vn-camchoi|"Thế ông có biết cầm chổi không?"]]
 
 [[g-lg-biet|"Dạ, biết."]]
 
@@ -406,7 +406,7 @@ Lão Câm chẳng buồn ngẩng lên, cứ cúi xuống nhóm lò. Còn Tạ V�
 
 Ông lão đưa tay áo lên lau mặt, một lúc mới thưa tiếp.
 
-"Lúc ấy cậu hô to lắm, chú ạ. Khốn nỗi gió quá, mà tai tôi lại già rồi, nghe chẳng ra cậu nói gì. Phiền chú nghe hộ tôi xem lúc ấy cậu bảo gì."
+"Lúc ấy cậu hô to lắm, chú ạ. Khốn nỗi gió quá, mà tai tôi lại già rồi, nghe chẳng ra cậu nói gì. [[g-lg-nghe|Phiền chú nghe hộ tôi xem lúc ấy cậu bảo gì."]]
 
 Gươm nhà binh rèn bằng thứ sắt hiền, vừa đưa vào lò, lửa mới liếm qua đã đỏ. Theo phép hàn kiếm của Tạ Vô Ngân, dẫu sắt có dễ ăn lửa đến đâu cũng phải qua đủ ba lần lửa. Đến lần thứ ba, hắn phải đặt tay không lên chỗ gãy, sống cho hết phút cuối cùng mà thanh gươm còn giữ lại của chủ nó.
 
@@ -416,7 +416,7 @@ Lần lửa thứ nhất, [[be-lo|thằng Nhặt kéo bễ]], mắt cứ trông 
 
 "Cô không ra ngoài với ông ấy à?"
 
-"Ta cứ ở lại đây," Mộ Tuyết đáp: "Nhỡ tiên sinh lại nói mớ thì sao?"
+"Ta cứ ở lại đây," Mộ Tuyết đáp. "Nhỡ tiên sinh lại nói mớ thì sao?"
 
 Vô Ngân nhìn nàng, toan nói gì rồi lại thôi. Hắn tháo dải vải quấn bàn tay phải, để từng vòng vải tuột dần xuống. Mộ Tuyết ngồi ngay sau lưng hắn, từ chỗ ấy trông rõ cả gáy hắn.
 
