@@ -6,7 +6,7 @@ Trang: https://manimedicalhanoi.github.io/MMH-Daily/truyen/ (kho và trang đề
 ## BẮT ĐẦU TỪ ĐÂY (cập nhật sau mỗi hồi)
 | Truyện | Đã đăng | Việc tiếp theo |
 |---|---|---|
-| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, 5 tranh); Hồi 2 (01/01/2027, 3.138 chữ, 4 tranh); Hồi 3 (01/01/2027, 3.001 chữ, 4 tranh); Hồi 4 (01/01/2027, 3.005 chữ, 5 tranh). Đều đã qua ChatGPT, có giọng | **Hồi 5**, nối ngay câu cuối Hồi 4, rồi lần lượt các hồi sau |
+| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, 5 tranh); Hồi 2 (01/01/2027, 3.138 chữ, 4 tranh); Hồi 3 (01/01/2027, 3.000 chữ, 4 tranh); Hồi 4 (01/01/2027, 3.003 chữ, 5 tranh). Đều đã qua ChatGPT, có giọng | **Hồi 5**, nối ngay câu cuối Hồi 4, rồi lần lượt các hồi sau |
 
 Người dùng nói "làm tiếp truyện", "ra hồi 2" ⇒ làm trọn từ viết tới đăng theo mục **Ra một hồi mới**, không hỏi lại về kịch bản. Chỉ dừng hỏi ba việc: nối ChatGPT (gửi mã đăng nhập), xin phép thu giọng (tốn credit công ty), duyệt nhân vật mới.
 Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi sau, để người dùng có cái đọc và góp ý kịp áp dụng.
