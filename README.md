@@ -1,4 +1,6 @@
 # MMH Daily Podcast
+> Thư mục `truyen/`: app đọc truyện **Canh Ba**, chạy riêng tại `/truyen/` (xem `truyen/CLAUDE.md`).
+
 ## Thư viện podcast (10/12/2026)
 - Nghe = **Thư viện**: Nghe tiếp, chọn chủ đề (Nhãn khoa · Nha khoa · Sản phẩm MANI · Luật & đấu thầu · Tin y tế & MMH · AI · Kỹ năng & tiếng Anh), Chuỗi bài (mỗi series một trang, các tập theo thứ tự), Tất cả các tập (▶ phát ngay). Bỏ Bản tin, Chuyên đề, tab Học (lộ trình). `library.js` / `library.css`.
 - Giữ tập cũ ~1 năm (trước: 7 số). XP, chuỗi ngày, bài học tính như cũ.

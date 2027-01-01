@@ -68,6 +68,9 @@ Giọng ElevenLabs giọng người Việt (`language_code: vi`), dự phòng Mi
 - Chạy thử kịch bản thật, không tạo giọng, không ghi dữ liệu: workflow **Podcast — chạy thử** (tự chạy khi push nhánh `claude/**` / `ccr-**` sửa tools/, PODCAST.md, WRITING.md) ⇒ artifact `podcast-try`.
   Cục bộ không gọi API: `DAILY_FAKE_AI=1 ANTHROPIC_API_KEY=x DAILY_NO_FETCH=1 DAILY_DRY=1 DAILY_SHOW=<id> node tools/edition.mjs` (cần `data/pool.json`).
 
+## F. Canh Ba: app đọc truyện (`truyen/`, 01/01/2027)
+App riêng đặt tại `/truyen/`, có biểu tượng cài riêng, giao diện và luật riêng (không theo quy tắc giao diện sáng của MMH Daily). Người dùng nhắc truyện, Tàn Kiếm, Canh Ba ⇒ đọc **`truyen/CLAUDE.md`** trước khi làm. Không kể dàn ý cho người dùng.
+
 ## Quy tắc
 - **Giao diện SÁNG toàn app (24/12/2026, người dùng yêu cầu)**: bỏ nền đen ở mọi trang (Nghe, bài học, Xếp hạng, Tôi, Luyện nói, Phiên dịch, Sổ từ). Bộ màu `--ui-bg / card / fill / line / t / t2 / t3` ở đầu `app.css` (bản GIỐNG HỆT ở `coach/coach.css`, sửa 1 nơi sửa nơi kia); lớp trang app là `body.ui` (trước: `body.dark`).
   Giao diện mới: KHÔNG viết cứng màu tối / chữ trắng, dùng `--ui-*` + `--accent`; khối nổi bật của series = `--show` pha nhạt với trắng, chữ đậm; chữ trắng chỉ trên nền màu đậm. Bìa podcast = màu series + cùng màu đậm hơn (`shade` trong app.js), không ngả đen.
