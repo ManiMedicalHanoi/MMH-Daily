@@ -6,7 +6,7 @@ Trang: https://manimedicalhanoi.github.io/MMH-Daily/truyen/ (kho và trang đề
 ## BẮT ĐẦU TỪ ĐÂY (cập nhật sau mỗi hồi)
 | Truyện | Đã đăng | Việc tiếp theo |
 |---|---|---|
-| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, đã qua ChatGPT, có giọng, 5 tranh) | **Hồi 2**, nối ngay câu cuối Hồi 1, rồi lần lượt các hồi sau |
+| Tàn Kiếm (`tan-kiem/`) | Hồi 1 (01/01/2027, 3.016 chữ, 5 tranh); Hồi 2 (01/01/2027, 3.138 chữ, 4 tranh). Đều đã qua ChatGPT (trừ 10 đoạn ngắn thêm sau ở Hồi 2 tới 4), có giọng | **Hồi 3**, nối ngay câu cuối Hồi 2, rồi lần lượt các hồi sau |
 
 Người dùng nói "làm tiếp truyện", "ra hồi 2" ⇒ làm trọn từ viết tới đăng theo mục **Ra một hồi mới**, không hỏi lại về kịch bản. Chỉ dừng hỏi ba việc: nối ChatGPT (gửi mã đăng nhập), xin phép thu giọng (tốn credit công ty), duyệt nhân vật mới.
 Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi sau, để người dùng có cái đọc và góp ý kịp áp dụng.
@@ -42,7 +42,8 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 7. **Đăng**: `git pull --rebase origin main && git add truyen && git commit -m "Canh Ba: Tàn Kiếm hồi N" && git push origin HEAD:main` ⇒ GitHub tự đăng trang, khoảng 2 tới 5 phút. Mở trang thật xem một lần. Nút "Đọc Hồi N" tự hiện ở cuối hồi trước và trang chủ, không phải sửa app.
 8. **Báo người dùng**: hồi mấy đã lên, tên hồi, đã qua ChatGPT chưa, credit đã dùng. Không tóm tắt nội dung.
 
-Máy mới cần: `python3` với numpy, scipy, Pillow, opencv; `ffmpeg`; thêm `pip install --break-system-packages realesrgan-ncnn-py` khi làm tranh, Playwright Chromium khi thử.
+Máy mới cần: `python3` với numpy, scipy, Pillow, opencv; `ffmpeg`. Khi làm tranh: `realesrgan-ncnn-py` chưa có bản cho Python 3.13, dùng 3.12: `python3.12 -m venv /tmp/v312 && /tmp/v312/bin/pip install numpy pillow opencv-python-headless realesrgan-ncnn-py`, thêm `apt-get update && apt-get install -y libomp5-18 libvulkan1`, rồi chạy `/tmp/v312/bin/python truyen/cong-cu/tranh.py …`. Khi thử: `pip install playwright==<số bản của gói node playwright có sẵn>` để dùng trình duyệt đã cài.
+Thử tiếng của một hồi: `thu/tieng.py trang 55 <đoạn bắt đầu> <số hồi>`. ChatGPT có hạn mức theo giờ: dồn đủ chữ của hồi rồi mới gửi.
 
 ## Thêm truyện mới (chữ hoặc tranh)
 Tạo `truyen/<ten-khong-dau>/` gồm `nguon/du-lieu.py`, `nguon/hoi-1.txt`, `nguon/boi-canh.txt`, `anh/`, `am/`, `mat/`. Chép mẫu từ `tan-kiem`. Bắt buộc trong `TRUYEN`: `ten`, `loi`, `bia`, `cuoi`; tuỳ chọn: `bia_alt`, `mo` (đúng 3 ảnh ngang 1000x620 cho màn mở), `nhac`, `the_cuc`, cùng `NV`, `TC`, `TC0`. Có từ 2 truyện trở lên thì trang chủ tự hiện kệ vuốt ngang và mục Kho truyện. Thứ tự: `truyen/thu-tu.json`, vd `["tan-kiem","truyen-moi"]`.

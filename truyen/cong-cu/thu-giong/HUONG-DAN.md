@@ -11,10 +11,11 @@ Khoá ElevenLabs nằm trong secret `ELEVENLABS_API_KEY` của kho, chỉ GitHub
    git add -A && git commit -qm "Thu lời thoại" && git push -f <địa chỉ origin của kho> HEAD:thu-giong
    ```
    Chờ khoảng 2 phút, `git pull` nhánh đó ⇒ `am/*.mp3` và `am/ket-qua.json` (credit trước, sau; lỗi từng câu).
-3. Xử lý: `python3 truyen/cong-cu/giong.py <truyện> N /tmp/thu/am`. Nghe hoặc xem dạng sóng để chỉnh `cat` (giây bắt đầu, kết thúc), chạy lại cho riêng câu cần sửa. Chữ trong `[[g-…|…]]` của tệp hồi phải khớp câu đã thu.
+3. Xử lý: `python3 truyen/cong-cu/giong.py <truyện> N /tmp/thu/am [tên câu …]`. Nghe hoặc xem dạng sóng để chỉnh `cat` (giây bắt đầu, kết thúc), chạy lại cho riêng câu cần sửa. Chữ trong `[[g-…|…]]` của tệp hồi phải khớp câu đã thu.
+   Mục có `"cu": 1` trong `loi-N.json` là câu cắt từ bản thu cũ (tiết kiệm credit), không có `giong`, `loi`: bỏ ra khỏi `loi.json` trước khi gửi thu, và chỉ chạy `giong.py` kèm tên câu mới. Xem dạng phổ bằng `ffmpeg -i a.mp3 -lavfi showspectrumpic=stop=5000 a.png` để biết đâu là hơi thở, tiếng ho, đâu là chữ.
 4. Xong thì dọn: đẩy một lần commit rỗng lên nhánh `thu-giong`. Xoá nhánh từ phiên Claude có thể bị chặn ⇒ nhờ người dùng xoá ở trang Branches trên GitHub.
 
 **Không thu được hoặc người dùng chưa đồng ý:** vẫn ra hồi mới bình thường với tiếng động và nền, bỏ các `[[g-…]]`. Thu sau thì thêm vào.
 
 # Tiếng động, nền mới
-Cần tiếng chưa có thì thêm vào `tieng-theo-chu.py` (hàm `lamTieng`, `lamNen`). Kho tiếng thu thật đặt ở `/tmp/am-that` (hoặc biến `AMTHAT`), ba thư mục: `moodist` (`git clone --depth 1 https://github.com/remvze/moodist`), `blanket` (`git clone --depth 1 https://github.com/rafaelmardojai/blanket`), `gse` (`npm pack game-sound-effects`, giải nén). Chạy cả hàm thì ghi đè mọi tiếng cũ ⇒ chỉ giữ tệp mới, `git checkout` các tệp còn lại. Đặt độ to cho tiếng mới trong bảng `CA` của `dung.py`.
+Cần tiếng chưa có thì thêm vào `tieng-theo-chu.py` (hàm `lamTieng`, `lamNen`). Kho tiếng thu thật đặt ở `/tmp/am-that` (hoặc biến `AMTHAT`), ba thư mục: `moodist` (`git clone --depth 1 https://github.com/remvze/moodist`), `blanket` (`git clone --depth 1 https://github.com/rafaelmardojai/blanket`), `gse` (`npm pack game-sound-effects`, giải nén). Tiếng của Hồi 2 tới 4 nằm trong hàm `lamTieng2` (chỉ cần thư mục `gse`): `python3 truyen/cong-cu/tieng-theo-chu.py lamTieng2`. Chạy cả hàm thì ghi đè mọi tiếng cũ ⇒ chỉ giữ tệp mới, `git checkout` các tệp còn lại. Đặt độ to cho tiếng mới trong bảng `CA` của `dung.py`.
