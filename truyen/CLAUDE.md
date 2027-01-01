@@ -12,7 +12,7 @@ Người dùng nói "làm tiếp truyện", "ra hồi 2" ⇒ làm trọn từ vi
 Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi sau, để người dùng có cái đọc và góp ý kịp áp dụng.
 
 Đọc theo thứ tự trước khi viết:
-1. Dàn ý mật (lệnh ở mục dưới): sự thật, việc của từng hồi, manh mối phải trả, mục 8 "Đã ra".
+1. Dàn ý mật `dan-y.b64` (lệnh ở mục dưới): sự thật, manh mối phải trả, mục 8 "Đã ra". Rồi **kịch bản mật `kich-ban.b64`**: từng cảnh của Hồi 5 tới 30, lịch ngày, bảng bí mật, đường đi đồ vật, ai biết gì. Viết hồi nào theo đúng kịch bản hồi ấy.
 2. `tan-kiem/nguon/hoi-1.txt` và hồi gần nhất: giọng văn, cách gắn tiếng. Đây là mức chất lượng tối thiểu.
 3. `tan-kiem/nguon/du-lieu.py`: những gì người đọc đã biết về nhân vật, thế cục.
 
@@ -22,6 +22,7 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 - Câu chữ phải qua ChatGPT (Codex). Tranh kiểu hoạt hình kiếm hiệp Trung Quốc, chi tiết, đẹp, làm kỹ, không nửa người nửa tranh.
 - Lướt tới đâu tiếng tự bật tới đó, chữ tả tiếng gì thì kêu đúng tiếng đó. Giọng "phim chưởng" ở chỗ gay cấn.
 - Đọc chủ yếu trên điện thoại.
+- **Mạch truyện liền, không mâu thuẫn, bí mật lộ dần (người dùng, 01/01/2027).** Mỗi hồi trả ít nhất một câu hỏi cũ và mở một câu mới; chi tiết nào đã đăng thì hồi sau phải theo.
 - **Cuốn hút, có cao trào, bi tráng, bất ngờ (người dùng, 01/01/2027).** Cách làm cho mỗi hồi:
   - Một đỉnh rõ ràng: dồn từ giữa hồi, có lúc tưởng thua hẳn, nhân vật tự quyết chứ không nhờ may. Sau đỉnh là một quãng lặng ngắn.
   - Một mất mát thật, không lấy lại được trong hồi đó. Bi tráng nằm ở việc người ta biết giá mà vẫn chọn, không nằm ở lời than.
@@ -42,6 +43,7 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 - `*/mat/` là dàn ý bí mật của từng truyện. **Không kể, không gợi ý, không trích cho người dùng**, kể cả trong lời nhắn, tên commit, tên việc, mô tả lệnh, chú thích ảnh. Kho công khai nên dàn ý được mã hoá cho khỏi đọc nhầm: không lưu bản chữ thường vào kho, không ghi cốt truyện vào tệp này.
   - Mở: `base64 -d truyen/tan-kiem/mat/dan-y.b64 | gunzip > /tmp/dan-y.md`
   - Cất: `gzip -9n < /tmp/dan-y.md | base64 > truyen/tan-kiem/mat/dan-y.b64`
+  - `kich-ban.b64` mở và cất y như vậy. Sửa xong chạy `python3 truyen/cong-cu/kiem-kich-ban.py tan-kiem`: bắt ngày lùi, người chết rồi còn có mặt, bí mật lộ khi chưa gieo đủ ba lần, số đếm nhảy. Phải hết lỗi mới đẩy lên.
 - Nhân vật mới có tên và hồ sơ: gửi người dùng duyệt ảnh và hồ sơ trước, không kèm cốt truyện.
 
 ## Ra một hồi mới
@@ -53,7 +55,7 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 3. **Tranh**: theo `tan-kiem/nguon/tranh-loi-ta.md` (lời tả và seed từng nhân vật, chép nguyên để mặt giống các hồi trước). Ảnh gốc để `/tmp/tranh/<tên>.png`, rồi `python3 truyen/cong-cu/tranh.py tan-kiem <tên>`. Tên tranh trong truyện không bắt đầu bằng `nv-`, `bia`, `mo-`. Soi từng ảnh ở cỡ lớn trước khi dùng.
 4. **Giọng** (sau khi người dùng đồng ý): `cong-cu/thu-giong/HUONG-DAN.md`. Chưa được đồng ý thì bỏ các `[[g-…]]`, vẫn đăng.
 5. **Dựng và thử**: `python3 truyen/cong-cu/dung.py`, rồi `thu/app.py`, `thu/tieng.py`. Đọc lại cả hồi trên khổ 390 px.
-6. **Ghi sổ**: bảng BẮT ĐẦU TỪ ĐÂY ở trên; mục 8 của dàn ý (việc đã xảy ra, trạng thái lúc kết hồi, ai biết gì, chi tiết mới, chỗ đổi so với dàn ý); `du-lieu.py` nếu truyện đã lộ điều hồ sơ còn giấu.
+6. **Ghi sổ**: bảng BẮT ĐẦU TỪ ĐÂY ở trên; mục 8 của dàn ý (việc đã xảy ra, trạng thái lúc kết hồi, ai biết gì, chi tiết mới, chỗ đổi so với kịch bản); sửa các hồi sau trong kịch bản cho khớp; `du-lieu.py` nếu truyện đã lộ điều hồ sơ còn giấu.
 7. **Đăng**: `git pull --rebase origin main && git add truyen && git commit -m "Canh Ba: Tàn Kiếm hồi N" && git push origin HEAD:main` ⇒ GitHub tự đăng trang, khoảng 2 tới 5 phút. Mở trang thật xem một lần. Nút "Đọc Hồi N" tự hiện ở cuối hồi trước và trang chủ, không phải sửa app.
 8. **Báo người dùng**: hồi mấy đã lên, tên hồi, đã qua ChatGPT chưa, credit đã dùng. Không tóm tắt nội dung.
 
