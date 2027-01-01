@@ -28,6 +28,15 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
   - Một cú lật: người đọc ngỡ ra, nhưng đọc lại thấy đã có dấu từ trước (gieo ít nhất một hồi, mỗi dấu một câu, không tô đậm).
   - Cứ ba hồi có một hồi lớn. Hồi yên vẫn phải có nguy hiểm treo trên đầu.
   - Chỗ yếu của Hồi 1 tới 4, tránh lặp: phe ác nói hay hơn là đáng sợ; ai cũng đáp khô và hóm như nhau; nhiều phe ra mắt dồn dập mà không nhắc lại; câu 7 tới 8 chữ đều đều (xen câu dài); "hồi lâu, mãi sau, im lặng" quá 5 lần một hồi; nữ chính hỏi và chờ nhiều hơn tự quyết.
+- **Võ công (người dùng hỏi, 01/01/2027)**, tiêu chí cho mỗi trận:
+  - Có luật và có giá: chiêu mạnh phải mất một thứ thật, dùng không được tuỳ tiện. Không tự nhiên mạnh lên.
+  - Đòn nói lên người: mỗi người một lối đánh riêng, che tên vẫn nhận ra.
+  - Thắng bằng lẽ: nhìn ra thói quen, địa thế, món đồ trong tay. Không thắng vì "công lực cao hơn".
+  - Cao thấp rõ: người đọc biết ai hơn ai, hơn ở điểm nào, để lo đúng lúc.
+  - Nhìn thấy được: ai đứng đâu, đòn từ đâu tới, trúng vào đâu. Ít tên chiêu, tên nào cũng đáng nhớ.
+  - Trận nào cũng khác: khác chỗ, khác mục đích, khác cách thắng. Đánh xong cục diện phải đổi.
+  - Khinh công, nội công có giới hạn: bị thương thì bước nặng, mệt thì chậm. Không bay lượn vô cớ.
+  - Cứ hai hồi có ít nhất một trận đáng nhớ; trận lớn dài từ 600 chữ.
 
 ## Luật quan trọng nhất
 - `*/mat/` là dàn ý bí mật của từng truyện. **Không kể, không gợi ý, không trích cho người dùng**, kể cả trong lời nhắn, tên commit, tên việc, mô tả lệnh, chú thích ảnh. Kho công khai nên dàn ý được mã hoá cho khỏi đọc nhầm: không lưu bản chữ thường vào kho, không ghi cốt truyện vào tệp này.
