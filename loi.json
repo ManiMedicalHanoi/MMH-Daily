@@ -1,47 +1,52 @@
 [
  {
-  "id": "dan",
+  "id": "h1-mo",
   "giong": "618Y3IAxt3co9hC3Dbsa",
-  "loi": "[deep voice] [dramatically] Năm Đinh Dậu. Trăng máu mọc trên núi Đoạn Hồn. [pause] Đêm ấy, có một thanh kiếm gãy… tìm đường về nhà."
+  "loi": "[deep voice] [dramatically] [slowly] Lần thứ bốn trăm mười hai… hắn chết… vì một ngọn giáo."
  },
  {
-  "id": "vo-ngan",
+  "id": "h1-me",
+  "giong": "wME9Fbf4tEfBeXbTu2k3",
+  "loi": "[elderly voice] [trembling voice] [softly] Chú ơi… Lúc ấy, nó có đau không?"
+ },
+ {
+  "id": "h1-vn1",
   "giong": "qS7oSTkEATxfcr0ZoSsB",
-  "loi": "[tired] [deep voice] Kiếm lành… ta không quen dùng. [pause] [coldly] Bảy người các ngươi, cùng lên một lượt đi. [softly] Mưa sắp tạnh rồi."
+  "loi": "[softly] Không. [pause] Nhanh lắm. [long pause] [warmly] Anh ấy chỉ lo… cái chum tương ngoài hiên. Hôm anh ấy đi, cụ quên đậy nắp."
  },
  {
-  "id": "mo-tuyet",
+  "id": "h1-me2",
+  "giong": "wME9Fbf4tEfBeXbTu2k3",
+  "loi": "[elderly voice] [crying] [laughs softly] Ừ… Mưa vào, hỏng cả chum. Cái thằng… Bốn năm rồi mà còn…"
+ },
+ {
+  "id": "h1-tuyet1",
   "giong": "YfbiBUopadAvyxdXL5Ba",
-  "loi": "[coldly] Trước khi trời sáng. Giá nào ta cũng trả. [pause] [trembling voice] Cha ta nằm dưới tuyết ba năm. Ba năm nay, ta chưa từng ngủ trọn một đêm."
+  "loi": "[breathless] [coldly] Nghe nói ở đây… kiếm nào gãy cũng hàn được?"
  },
  {
-  "id": "huyet-le",
-  "giong": "izjWuc1n1YJRvGbMdxAv",
-  "loi": "[softly] [mischievously] Chết rồi, là hết đau. [chuckles] [whispers] Ngươi nên cảm ơn ta mới phải."
+  "id": "h1-vn2",
+  "giong": "qS7oSTkEATxfcr0ZoSsB",
+  "loi": "[tired] [deep voice] Hàn được kiếm. Không hàn được người. [pause] [sarcastic] Cô nương đang chảy máu ra sàn nhà ta đấy."
  },
  {
-  "id": "bat-hoi",
-  "giong": "6CUMYTmKhmikEDVFh7wp",
-  "loi": "[laughs harder] Một tay thì đã sao? Tay cầm đao, miệng cầm rượu! [shouting] Kẻ nào không sợ chết, thì lên thuyền!"
+  "id": "h1-tuyet2",
+  "giong": "YfbiBUopadAvyxdXL5Ba",
+  "loi": "[coldly] [firmly] Trước khi trời sáng. [pause] Giá nào ta cũng trả."
  },
  {
-  "id": "ngoc-lang",
-  "giong": "si18sz3o6rcvVpV8zkpu",
-  "loi": "[warmly] Sư muội, về thôi. Nhà vẫn còn đây. [pause] [firmly] Ta chờ muội. Bao lâu cũng được."
+  "id": "h1-vn3",
+  "giong": "qS7oSTkEATxfcr0ZoSsB",
+  "loi": "[hoarse] [softly] Kiếm… tên là gì?"
  },
  {
-  "id": "tham-mac",
-  "giong": "q4pr8jxuSwaoNFLRwZqm",
-  "loi": "[calm] [softly] Sách hay lắm. Ta đọc trọn một đêm, tới trang cuối mới nỡ khép lại. [long pause] [coldly] Đốt đi."
+  "id": "h1-tuyet3",
+  "giong": "YfbiBUopadAvyxdXL5Ba",
+  "loi": "[softly] [coldly] Sương Hàn."
  },
  {
-  "id": "nhat",
-  "giong": "RYFkacnR2OjGtniu0lmE",
-  "loi": "[childlike voice] [excited] Hai cân sắt vụn, đổi một bát cháo! [pause] Không được hả? Vậy nửa bát cũng được, ông chủ ơi!"
- },
- {
-  "id": "truong-phong",
+  "id": "h1-tro",
   "giong": "sDrt8FFLqGOb0ptnVnpR",
-  "loi": "[elderly voice] [softly] Ta biết con sẽ đến. [pause] [sad] Đừng tự trách mình. [exhales] Ra tay đi."
+  "loi": "[elderly voice] [whispers] [warmly] Tro ơi… [pause] Dậy đi con."
  }
 ]

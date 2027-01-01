@@ -22,7 +22,7 @@ for c in cau:
     for st in (c.get('on', .4), .5):
         try:
             m = doc(c, st); (AM / f"{c['id']}.mp3").write_bytes(m); kq[c['id']] = {'ok': True, 'byte': len(m), 'on': st}
-            try: kq[c['id']]['nghe'] = chep(m)
+            try: pass
             except Exception as e: kq[c['id']]['nghe_loi'] = str(e)[:120]
             break
         except urllib.error.HTTPError as e: kq[c['id']] = {'ok': False, 'ma': e.code, 'loi': e.read().decode(errors='ignore')[:260]}
