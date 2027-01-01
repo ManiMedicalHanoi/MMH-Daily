@@ -1,0 +1,27 @@
+{
+ "truoc": 23067,
+ "sau": 23067,
+ "goi": "creator",
+ "cau": {
+  "cao-tich": {
+   "ok": true,
+   "byte": 104950,
+   "on": 0.4
+  },
+  "doan-chinh-khi": {
+   "ok": true,
+   "byte": 91994,
+   "on": 0.4
+  },
+  "nguyen-khang": {
+   "ok": true,
+   "byte": 106204,
+   "on": 0.4
+  },
+  "cam-phu-nhan": {
+   "ok": true,
+   "byte": 81545,
+   "on": 0.4
+  }
+ }
+}
