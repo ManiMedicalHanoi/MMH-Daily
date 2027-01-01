@@ -1,0 +1,57 @@
+{
+ "truoc": 23460,
+ "sau": 23460,
+ "goi": "creator",
+ "cau": {
+  "h1-mo": {
+   "ok": true,
+   "byte": 85724,
+   "on": 0.4
+  },
+  "h1-me": {
+   "ok": true,
+   "byte": 62318,
+   "on": 0.4
+  },
+  "h1-vn1": {
+   "ok": true,
+   "byte": 142985,
+   "on": 0.4
+  },
+  "h1-me2": {
+   "ok": true,
+   "byte": 142985,
+   "on": 0.4
+  },
+  "h1-tuyet1": {
+   "ok": true,
+   "byte": 57303,
+   "on": 0.4
+  },
+  "h1-vn2": {
+   "ok": true,
+   "byte": 114981,
+   "on": 0.4
+  },
+  "h1-tuyet2": {
+   "ok": true,
+   "byte": 58557,
+   "on": 0.4
+  },
+  "h1-vn3": {
+   "ok": true,
+   "byte": 47272,
+   "on": 0.4
+  },
+  "h1-tuyet3": {
+   "ok": true,
+   "byte": 23030,
+   "on": 0.4
+  },
+  "h1-tro": {
+   "ok": true,
+   "byte": 49780,
+   "on": 0.4
+  }
+ }
+}
