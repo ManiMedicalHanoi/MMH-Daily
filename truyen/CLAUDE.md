@@ -22,6 +22,12 @@ Nhiều hồi một lúc thì làm xong, đăng xong hồi này mới sang hồi
 - Câu chữ phải qua ChatGPT (Codex). Tranh kiểu hoạt hình kiếm hiệp Trung Quốc, chi tiết, đẹp, làm kỹ, không nửa người nửa tranh.
 - Lướt tới đâu tiếng tự bật tới đó, chữ tả tiếng gì thì kêu đúng tiếng đó. Giọng "phim chưởng" ở chỗ gay cấn.
 - Đọc chủ yếu trên điện thoại.
+- **Cuốn hút, có cao trào, bi tráng, bất ngờ (người dùng, 01/01/2027).** Cách làm cho mỗi hồi:
+  - Một đỉnh rõ ràng: dồn từ giữa hồi, có lúc tưởng thua hẳn, nhân vật tự quyết chứ không nhờ may. Sau đỉnh là một quãng lặng ngắn.
+  - Một mất mát thật, không lấy lại được trong hồi đó. Bi tráng nằm ở việc người ta biết giá mà vẫn chọn, không nằm ở lời than.
+  - Một cú lật: người đọc ngỡ ra, nhưng đọc lại thấy đã có dấu từ trước (gieo ít nhất một hồi, mỗi dấu một câu, không tô đậm).
+  - Cứ ba hồi có một hồi lớn. Hồi yên vẫn phải có nguy hiểm treo trên đầu.
+  - Chỗ yếu của Hồi 1 tới 4, tránh lặp: phe ác nói hay hơn là đáng sợ; ai cũng đáp khô và hóm như nhau; nhiều phe ra mắt dồn dập mà không nhắc lại; câu 7 tới 8 chữ đều đều (xen câu dài); "hồi lâu, mãi sau, im lặng" quá 5 lần một hồi; nữ chính hỏi và chờ nhiều hơn tự quyết.
 
 ## Luật quan trọng nhất
 - `*/mat/` là dàn ý bí mật của từng truyện. **Không kể, không gợi ý, không trích cho người dùng**, kể cả trong lời nhắn, tên commit, tên việc, mô tả lệnh, chú thích ảnh. Kho công khai nên dàn ý được mã hoá cho khỏi đọc nhầm: không lưu bản chữ thường vào kho, không ghi cốt truyện vào tệp này.
