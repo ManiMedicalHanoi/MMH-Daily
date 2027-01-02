@@ -9,3 +9,4 @@ except Exception as e: r['goi_loi'] = str(e)[:200]
 try: r['mau'] = [{k: m.get(k) for k in ('model_id', 'name', 'can_use_style', 'can_be_finetuned', 'maximum_text_length_per_request', 'model_rates', 'token_cost_factor')} for m in g('models') if 'v4' in m['model_id'] or 'v3' in m['model_id']]
 except Exception as e: r['mau_loi'] = str(e)[:200]
 Path('am/han-muc.json').write_text(json.dumps(r, ensure_ascii=False, indent=1))
+
