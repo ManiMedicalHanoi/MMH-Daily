@@ -1,0 +1,33 @@
+[
+ {
+  "id": "h1-g",
+  "on": 0.35,
+  "ban": 2,
+  "canh": [
+   {
+    "text": "[under her breath, listening to the roof] Ta không còn nhiều thời gian đâu.",
+    "voice_id": "now8REKMdunkilux0Fb8"
+   },
+   {
+    "text": "[throat suddenly dry, afraid of the answer] Kiếm… tên là gì?",
+    "voice_id": "zDSTQdA4e9Py2eho5a26"
+   },
+   {
+    "text": "[watching his face, each syllable clear] Sương Hàn.",
+    "voice_id": "now8REKMdunkilux0Fb8"
+   },
+   {
+    "text": "[tender, soft but clear, waking a sleepy child he loves] Tro ơi… Dậy đi con.",
+    "voice_id": "sDrt8FFLqGOb0ptnVnpR"
+   },
+   {
+    "text": "[hushed, as puzzled as the man himself] Tạ Vô Ngân… chưa từng nghe cái tên ấy bao giờ.",
+    "voice_id": "618Y3IAxt3co9hC3Dbsa"
+   },
+   {
+    "text": "[quieter still, letting it fade into the dark] Chính hắn… cũng chẳng biết vì sao.",
+    "voice_id": "618Y3IAxt3co9hC3Dbsa"
+   }
+  ]
+ }
+]
