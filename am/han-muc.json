@@ -1,0 +1,12 @@
+{
+ "goi": {
+  "tier": "creator",
+  "character_count": 121154,
+  "character_limit": 124025,
+  "next_character_count_reset_unix": 1800841803,
+  "can_extend_character_limit": false,
+  "allowed_to_extend_character_limit": false,
+  "max_credit_limit_extension": 0
+ },
+ "mau_loi": "HTTP Error 401: Unauthorized"
+}
