@@ -11,7 +11,7 @@ jobs:
     env: { ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}' }
     steps:
       - uses: actions/checkout@v4
-      - run: python3 thu.py
+      - run: python3 chay.py
       - name: Lưu kết quả vào nhánh này
         if: always()
         run: |
