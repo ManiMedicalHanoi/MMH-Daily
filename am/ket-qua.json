@@ -1,0 +1,47 @@
+{
+ "truoc": 3803,
+ "sau": 3000,
+ "goi": "creator",
+ "cau": {
+  "h14-dan": {
+   "ok": true,
+   "byte": 216127,
+   "on": 0.5
+  },
+  "h14-hc": {
+   "ok": true,
+   "byte": 126684,
+   "on": 0.5
+  },
+  "h14-hl": {
+   "ok": true,
+   "byte": 286345,
+   "on": 0.5
+  },
+  "h14-gm": {
+   "ok": true,
+   "byte": 44764,
+   "on": 0.5
+  },
+  "h14-vn": {
+   "ok": true,
+   "byte": 769087,
+   "on": 0.8
+  },
+  "h14-t": {
+   "ok": true,
+   "byte": 109966,
+   "on": 0.5
+  },
+  "h14-bat": {
+   "ok": true,
+   "byte": 157195,
+   "on": 0.5
+  },
+  "h14-nh": {
+   "ok": true,
+   "byte": 43510,
+   "on": 0.5
+  }
+ }
+}
