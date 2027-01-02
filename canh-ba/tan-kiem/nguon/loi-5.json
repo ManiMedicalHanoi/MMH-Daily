@@ -1,0 +1,7 @@
+[
+ {"id": "h5-lt", "giong": "sDrt8FFLqGOb0ptnVnpR", "loi": "[elderly voice] [softly] Tuyết con. Tìm người hàn được Sương Hàn. Hỏi hắn một câu: năm ấy ai nướng khoai? [pause] Đáp được thì con nghe hắn. [pause] [sad] Không đáp được thì con giết hắn.", "cat": [["lt-khoai", 0, 13.09, 0.9]]},
+ {"id": "h5-tb", "giong": "mTMLdrFZdBqiPUW1W47D", "loi": "[deep voice] [coldly] Lên. Bẻ kiếm. Đốt nhà. [long pause] Ở đây không có chú.", "cat": [["tb-len", 0, 2.75, 0.14], ["tb-chu", 3.9, 5.65, 0.14]]},
+ {"id": "h5-th", "giong": "ObhtJZSfI8Ps4i8lwyVx", "loi": "[nervous] Trên ấy có một đứa trẻ con, thưa chú. [long pause] [firmly] Cháu chọn rồi, thưa chú. [long pause] [happily] [shouting] Ta nhớ ra rồi!", "cat": [["th-tre", 0, 2.6, 0.14], ["th-chon", 3.86, 5.38, 0.14], ["th-nho", 5.95, 7.39, 0.35]]},
+ {"id": "h5b-dan", "giong": "618Y3IAxt3co9hC3Dbsa", "loi": "[deep voice] [slowly] Đêm ấy trăng mười sáu sáng đến nỗi từ dưới sân nhìn lên, đếm được từng cọng rạ trên mái lều. [long pause] [sad] [slowly] Ba trăm người đứng dọc đường núi chỉ trông thấy đôi môi anh ta mấp máy.", "cat": [["dan-muoisau", 0, 7.5, 0.16], ["dan-mapmay", 7.95, 12.75, 0.16]]},
+ {"id": "h5b-tb", "giong": "mTMLdrFZdBqiPUW1W47D", "loi": "[deep voice] [coldly] Đêm nay đốt một cái lều, hay để sang năm sắm thêm bốn nghìn cỗ quan tài? Ngươi tự chọn lấy đi. [long pause] [deep voice] [hoarse] Xếp cung. [long pause] [deep voice] [hoarse] Đợi trời tối thì bắn.", "cat": [["tb-quantai", 0, 5.75, 0.14], ["tb-cung", 6.65, 7.75, 0.14], ["tb-ban", 8.9, 10.76, 0.14]]}
+]

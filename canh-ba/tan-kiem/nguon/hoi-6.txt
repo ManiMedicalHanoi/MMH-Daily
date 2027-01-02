@@ -1,0 +1,493 @@
+@so 6
+@ten Ba nhà lên núi tên thay đuốc | Một búa ngân đêm lửa dậy trời
+@bia bia-6
+
+@fx lua
+
+@nen gio.2+buon.35
+
+[[g-dan-bonmuoi|Bốn trăm mười ba lần trước, hễ chết xong là Tạ Vô Ngân lại về.]]
+
+Hơi thở cuối cùng của chủ kiếm vừa dứt thì hắn cũng rơi trở lại vào thân mình, thấy lò lửa trước mặt, thấy bàn tay bỏng rát, rồi ngồi học thở lại từ đầu. Lần nào hắn cũng chỉ mong cho chóng đến lúc ấy. Riêng lần này, viên thiên hộ trẻ họ Lỗ đã tắt thở rồi mà hắn vẫn nằm yên trên bậc đá, chẳng muốn đi đâu nữa.
+
+Bàn tay to lớn của người chú vẫn còn luồn dưới gáy hắn. Trong số bốn trăm mười ba người hắn từng chết thay, có người chìm dưới sông, có người nằm lại giữa ruộng, chưa một ai lúc ngã xuống lại có bàn tay đỡ lấy đầu. Hắn biết rõ người đang đỡ mình cũng là người vừa chém mình. Nhưng bàn tay ấy ấm, mà gió trên núi thì lạnh quá.
+
+Ở đâu xa lắm, có tiếng người gọi hắn.
+
+[[g-t-goixa|"Tạ Vô Ngân!"]]
+
+Hắn lơ mơ nghĩ, tên ai mà nghe lạ thế nhỉ. Tên hắn đâu phải như vậy. Hắn vừa lấy hết sức bình sinh hô thật to cho cả núi nghe kia mà.
+
+[[g-t-goigan|"Tạ Vô Ngân!"]]
+
+Lần này tiếng gọi đã ở sát bên tai hắn. Một người con gái đang gọi hắn, gọi đủ cả họ lẫn tên. Hắn sực nhớ ra trên đời này có một gã thợ hàn kiếm mang cái tên ấy. Gã còn nợ người ta một buổi quét nhà, chưa trả.
+
+[[tho|Tạ Vô Ngân mở mắt.]]
+
+@nen lua.4+cang.3
+
+Mùi da cháy khét xộc ngay vào mũi. Mộ Tuyết đang nắm cổ tay hắn bằng cả hai tay, giằng từng chút một cho bàn tay hắn rời khỏi mặt thép. Thép ở chỗ gãy đã nguội xuống màu mận chín tự bao giờ.
+
+Hàn kiếm phải qua ba lần lửa. Đến lần thứ ba, người thợ đặt tay không lên chỗ gãy, giữ cho đến khi chủ kiếm trút hơi thở cuối cùng thì vừa vặn nhấc tay lên. Rút sớm thì hỏng kiếm, rút muộn thì hỏng người. Lần này hắn rút muộn mất rồi.
+
+"Ta gọi đến tiếng thứ ba tiên sinh mới nghe," Mộ Tuyết nói, hơi thở cũng gấp chẳng kém gì hắn. "Ông cụ ngoài hiên bảo ta gọi thế đấy. Ông bảo phải gọi cho đủ cả họ cả tên, người ta mới tìm được đường mà về."
+
+Người lính già theo hầu viên thiên hộ đứng ngay ngoài ngưỡng cửa, tay vẫn cầm cái chổi. Thấy Vô Ngân nhìn ra, ông vội phân trần, giọng như người có lỗi.
+
+[[g-lg-goi|"Ngày bé cậu tôi hay lên cơn sốt mê. Lần nào tôi cũng gọi thế. Lần nào cậu cũng về."]]
+
+Ông nói đến đấy thì thôi. Chiều nay, dưới bậc đá thứ một trăm tám mươi mốt, hẳn ông cũng đã gọi.
+
+Tạ Vô Ngân đưa tay lên mặt, thấy hai má mình ướt đẫm nước mắt của người khác. Trên đe, thanh gươm nhà binh đã liền một dải. Hắn lấy vải lau sạch muội than, đặt gươm lên tấm áo choàng của chủ nó rồi nâng cả hai tay trao cho ông lão. Ông lão chưa đỡ lấy, cứ nhìn mãi đường hàn còn ấm, hồi lâu mới hỏi được thành lời.
+
+[[g-lg-dau|"Cậu tôi có đau không, chú?"]]
+
+Hai tiếng *nhanh lắm* đã nằm sẵn trên đầu lưỡi Vô Ngân. Ba năm nay, ai đến lấy kiếm cũng hỏi câu ấy, và ai cũng được nghe hai tiếng ấy. Hắn vừa hé miệng thì bắt gặp Mộ Tuyết ngồi bên cạnh, mắt nhìn xuống hai bàn tay mình. Sáng hôm qua, khi nàng hỏi hắn về cha nàng, hắn đã đáp gọn lỏn, không, nhanh lắm.
+
+Vô Ngân khép miệng lại. Một lúc sau hắn mới đáp.
+
+[[g-vn-dau|"Có. Đau lắm."]]
+
+Ông lão gật đầu, hai tay ôm chặt lấy cái chổi. Vô Ngân vẫn nâng thanh gươm đợi ông, chậm rãi lựa lời nói tiếp. Xưa nay hắn chưa quen nói thật với khách.
+
+"Nhưng lúc ấy cậu ấy đang mừng. Cậu ấy vừa xưng tên mình xong thì ta mới đến, chậm mất một câu, chẳng kịp nghe tên gì. Ta chỉ biết trong ngực cậu ấy nhẹ lắm. Cậu ấy còn thấy buồn cười, cái tên có thế mà ngậm mãi trong miệng suốt hai hôm."
+
+Ông lão ngước mắt lên hỏi hắn.
+
+"Cậu xưng với ai thế, hả chú?"
+
+"Với người cho cậu ấy mượn ô."
+
+Ông lão ngoảnh ra nhìn cái ô đỏ dựng ở đầu hiên. Môi ông mấp máy một cái tên mà không để cho thành tiếng.
+
+"Thế thì tôi không dám nói hộ cậu," ông bảo. "Cậu gửi cho người ta rồi, cứ để người ta giữ."
+
+Còn một chuyện nữa, về bàn tay luồn dưới gáy và khuôn mặt cúi xuống che kín cả trời, Vô Ngân đã định nói nốt, nhưng nghĩ sao hắn lại thôi. Chuyện ấy không phải của ông lão.
+
+Lúc hắn quay vào, Mộ Tuyết đã ngẩng lên từ bao giờ. Nàng không hỏi gì, mà hắn cũng tránh nhìn vào mắt nàng. Cả hai đều hiểu câu trả lời vừa rồi đâu chỉ để cho một mình ông lão nghe.
+
+"Gươm này tôi xin gửi lại chú," ông lão thưa. "Mang xuống dưới ấy, người ta lại bẻ mất. Chú treo hộ cậu tôi chỗ nào trông ra được đường núi là được."
+
+Vô Ngân treo thanh gươm lên vách, ngay cạnh cửa. Từ chỗ ấy trông ra, có thể thấy suốt dọc đường đá xuống đến lưng chừng núi. Kể cả thanh Sương Hàn thì đây là thanh thứ bốn trăm mười bốn hắn hàn được.
+
+"Ông ơi, gầm cột ông chưa quét đến đâu đấy nhé," thằng Nhặt từ ngoài hiên nhắc vào. Mắt nó vẫn đăm đăm nhìn xuống lưng chừng núi, nhưng đã tính đến công xá thì nó chẳng quên bao giờ. "Với lại còn cả góc bếp nữa."
+
+"Mai tôi lên quét nốt cho cháu."
+
+Ông lão vừa ra tới hiên, thằng Nhặt đã dặn theo.
+
+"Ông nhớ đấy nhé, cháu ghi sổ rồi."
+
+Ông lão cầm lấy cái ô, bước xuống bậc đá. Cậu ông còn nằm lại dưới kia một mình, mà đêm thì đã bắt đầu xuống sương. Từ trên cổng, Vô Ngân nhìn theo tán ô đỏ đi xuống, thẳng vào vành lửa đang từ lưng chừng núi bò lên.
+
+Ba trăm người lính đeo cung, tay cầm đuốc, cứ leo thêm được một bậc thì vành lửa lại thắt vào thêm một chút. Khi tán ô xuống tới nơi, vành lửa tách ra một quãng vừa đủ cho một người đi lọt. Ông lão đi qua, và những ngọn đuốc lại khép vào sau lưng ông.
+
+***
+
+@nen de.25+cang.5
+
+Vô Ngân từ cổng trở vào thì Mộ Tuyết đã ra đứng đợi hắn trên bậc hiên. Nàng nhìn theo vành lửa dưới kia, hỏi hắn:
+
+"Bây giờ làm gì hở tiên sinh?"
+
+"Tưới mái," Vô Ngân đáp.
+
+Tàn Kiếm Lư lợp bằng lá, trời lại vừa nắng ráo hai hôm, chỉ một đốm lửa rơi trúng mái là đủ cháy cả nhà. Trong lúc hắn bắc thang, Mộ Tuyết dỡ đống bao than lấy thanh Sương Hàn ra, lưỡi kiếm vẫn bọc kín trong vải. Thằng Nhặt múc nước ở chum, lão Câm đứng giữa chuyền lên cho Vô Ngân. Hắn đứng trên thang, tay trái xách gầu, còn bàn tay phải từ nãy đến giờ vẫn run, chẳng cầm nổi thứ gì.
+
+Hắn mới hắt được đến gầu thứ năm thì bên trái sân, chỗ bờ rào giáp rừng thông, có hai mươi người áo trắng lần lượt nhảy vào. Dẫn đầu bọn họ là một người mặc áo gấm xanh, mặt tròn, khăn trên đầu chít ngay ngắn. Viên quản sự của Bạch Vân Trang hồi sáng vừa lên đây tặng quà, bây giờ lại vừa đi vừa vái chào hai người.
+
+"Cô nương, tiên sinh! Chúng tôi đến cứu hai vị đây. Xin mời đi ngay cho, lối rừng thông quân chưa vây kín."
+
+Mộ Tuyết đứng trên bậc hiên, chưa bước xuống.
+
+[[g-t-bonnguoi|"Nhà này có bốn người, quản sự ạ."]]
+
+Viên quản sự nhìn lão Câm lưng còng, lại nhìn sang thằng bé gầy như que củi, vẻ mặt khổ sở hết sức thành thật.
+
+"Đường rừng ban đêm khó đi lắm, thưa cô nương. Chúng tôi chỉ e trông không xuể."
+
+"Chú ơi," thằng Nhặt đặt gầu nước xuống, trỏ vào lưng bốn người đứng phía sau ông ta. [[g-nh-daythung|"Đi cứu người sao lại phải đem dây thừng thế hả chú?"]]
+
+Bốn người ấy mỗi người đeo bên sườn một cuộn thừng gai còn mới tinh. Viên quản sự ngoái lại nhìn, nụ cười trên môi hơi khựng lại.
+
+"Để… buộc hành lý cho hai vị."
+
+Thằng Nhặt lấy làm lạ lắm.
+
+"Nhà cháu có mỗi cái nồi thôi mà."
+
+Viên quản sự không cười nữa. Ông ta thở dài, chắp tay vái Mộ Tuyết thêm một vái thật thấp.
+
+"Minh chủ đã dặn, cô nương có giận thì cứ giận, về đến nhà ngài sẽ tạ lỗi. Còn người thợ này thì thế nào chúng tôi cũng phải mời về cho bằng được."
+
+Ông ta vừa phất tay, hai mươi kiếm khách áo trắng đã cùng bước tới. Vô Ngân đứng trên thang, tay xách cái gầu không, chợt thấy có vật gì rất nhẹ rơi xuống vai mình.
+
+[[long|Một cái lông quạ.]]
+
+Từ trên mái lều có giọng đàn bà nhắc xuống, nghe rất nhã nhặn.
+
+[[g-hl-nhinchan|"Các vị đi đứng xin nhìn xuống chân một chút."]]
+
+Huyết Lệ ngồi vắt vẻo trên nóc lều, hai chân buông thõng, chẳng rõ đã ở đấy từ bao giờ. Dưới ánh đuốc mỗi lúc một gần, hai vệt son dưới mắt nàng ta đỏ tươi. Bảy người của nàng ta cũng lặng lẽ hiện ra dọc theo luống cải, lưng quay vào nhà, mặt trông ra ngoài. Trong bảy người ấy, chỉ có một gã để đầu trần.
+
+"Rau nhà người ta," nàng ta nhắc, [[g-hl-bala|"đã lên được ba lá rồi đấy."]]
+
+Nói xong, nàng ta nhảy xuống, với tay nhấc chiếc nón trên đầu gã đứng cạnh, úp lên khóm cải ngoài cùng cho khỏi bén tàn lửa. Gã mất nón từ hai đêm trước liếc sang người vừa mất nón, xem chừng đã thấy đỡ tủi.
+
+Viên quản sự lùi lại nửa bước, tay đặt lên chuôi kiếm.
+
+"Hắc Vũ Lâu cũng đòi người thợ này sao?"
+
+"Ta chẳng đòi gì cả," Huyết Lệ cười với ông ta. "Ta chỉ không ưa kẻ nào vào nhà người ta mà lại đem theo dây."
+
+[[rut-dao|Hai mươi lưỡi kiếm cùng rời vỏ.]]
+
+@nen cang.85
+
+Kiếm pháp Bạch Vân Trang nhẹ và đều, hai mươi người cùng tiến mà chỉ thấy một mảng trắng trôi vào sân. Bảy người áo đen dạt sang hai bên, nhường cho mảng trắng ấy đi lọt vào giữa rồi mới khép lại, đao từ hai phía cùng đánh vào. Tiếng thép chạm nhau ran lên từ bờ rào vào tận chân thang.
+
+Một kiếm khách áo trắng bị đẩy lùi, lưng va vào thang làm Vô Ngân suýt ngã. Hắn vịn được vào thang, nhìn xuống thấy người ấy vẫn mải đỡ đao, bèn hắt luôn nửa gầu nước lên đầu anh ta.
+
+[[g-vn-mucnuoc|"Nhờ anh tránh ra cho. Ta còn phải xuống múc nước."]]
+
+Giữa sân, viên quản sự đã rút kiếm ra rồi thì chẳng còn vẻ gì là một ông khách đến tặng quà. Ông ta đâm liền ba nhát vào cổ, vào ngực, vào gối Huyết Lệ. Mỗi nhát vừa đâm ra, ông ta đã tính sẵn nàng ta phải lùi về đâu để đưa mũi kiếm tiếp theo tới đón.
+
+Có điều, Huyết Lệ không lùi. Ông ta vừa hạ mũi kiếm đâm tới nhát thứ ba thì trước mặt đã chẳng còn ai, còn [[vut-nhanh|tiếng gió thì nổi lên ở sau gáy]].
+
+Viên quản sự đứng chết lặng, cả người chẳng thấy đau ở đâu. Rồi dải khăn trên đầu ông ta từ từ tuột xuống, rơi vào vũng nước dưới chân. Sáng nay ông ta đi hết ba trăm sáu mươi bậc đá, cả lúc lên lẫn lúc xuống, dải khăn ấy chưa lệch lấy một phân.
+
+[[g-hl-khan|"Khăn của ông rơi kìa,"]] Huyết Lệ đứng sau lưng nhắc ông ta, lưỡi đao cong đã lại nằm gọn trong tay áo.
+
+Cùng lúc ấy, ba kiếm khách áo trắng đã vòng được ra sau lều, từ đầu hồi bên kia nhảy lên hiên. Họ không dám đâm con gái Kiếm Thánh, chỉ tung một sợi thừng đón đầu Vô Ngân đang từ thang leo xuống. Vòng dây vừa tròng qua vai hắn, sắp sửa thắt lại thì Mộ Tuyết giật phăng lớp vải bọc kiếm.
+
+[[suong|Sương trắng tỏa ra khắp hiên.]] Sợi thừng đứt làm đôi, hai đầu cứng đờ vì băng, rơi xuống sàn kêu lách cách. Trong tay nàng, thanh Sương Hàn sáng lên một vệt dài từ chuôi cho đến mũi, chẳng thiếu một đốt nào.
+
+"Kiếm liền rồi!"
+
+Viên quản sự đầu trần đứng giữa sân buột miệng kêu lên. Ông ta nhìn thanh kiếm, rồi nhìn Mộ Tuyết. Mới sáng nay, chính miệng nàng còn bảo ông ta phải đợi bảy ngày nữa.
+
+Mộ Tuyết đón lấy cái nhìn ấy, không cúi mặt. Nàng nói dối người nhà mình, bị bắt quả tang, vậy mà lúc này trong lòng nàng chỉ có một điều muốn hỏi cho ra lẽ. Đi mời một người thợ về nhà, sao lại phải trói?
+
+Nàng chưa kịp mở lời thì [[buoc-giap|tiếng giáp sắt đã lên tới cổng]].
+
+@nen gio.3+muu.3+cang.35
+
+Quan tổng binh bước lên bậc đá cuối cùng. Sau lưng ông ta, ba trăm cung thủ tản ra thành ba hàng, một hàng ngoài cổng, hai hàng men theo sườn đá hai bên. Lửa trên đầu những mũi tên rọi khắp sân sáng như ban ngày.
+
+Trong sân, người áo trắng và người áo đen đều đứng khựng lại, kiếm còn gác trên đao. Một khoảnh đất chỉ vừa bằng cái sân phơi lúa mà đã tụ đủ người của ba nhà. Còn chủ nhà thì đang đứng ở chân thang, tay xách cái gầu.
+
+"Bẩm đại nhân, Bạch Vân Trang chúng tôi là lương dân," viên quản sự vội lên tiếng. "Chúng tôi lên đây cứu người…"
+
+[[g-tb-giac|"Đêm nay ai đứng trong sân này cũng là giặc,"]] quan tổng binh nói.
+
+Giữa lúc người trong sân còn đang nhìn nhau, Huyết Lệ lại bước lên mấy bước. Nàng ta nhún gối chào ba viên đội trưởng đứng đầu ba hàng cung, rồi lễ phép hỏi tên từng người một.
+
+"Ngài tên gì ạ? Còn ngài? Thế còn ngài?"
+
+Chẳng ai trong ba người trả lời. Cả ba đều nhìn xuống mũi giày mình. Huyết Lệ đợi một lát rồi mới cất tiếng, giọng vẫn ngọt ngào.
+
+[[g-hl-tretuoi|"Chiều nay dưới kia cũng có một người trẻ hơn các ngài, mà dám nói đấy."]]
+
+Giữa mấy trăm ngọn lửa, quân lính lặng phăng phắc. Quan tổng binh quay sang nhìn người đàn bà áo lông quạ. Từ chiều tới giờ, đây là lần đầu ông ta mở miệng hỏi một người.
+
+[[g-tb-noigi|"Nó đã nói gì với ngươi?"]]
+
+"Ngài đứng gần hơn ta kia mà," Huyết Lệ đáp. "Ngài không nghe thấy ư?"
+
+Hai hàm răng quan tổng binh nghiến chặt lại. Ông ta giơ tay lên, truyền lệnh:
+
+[[g-tb-giuong|"Giương cung."]]
+
+***
+
+@nen cang.6
+
+Ba trăm cây cung cùng giương lên chĩa vào sân. Tiếng dây cung căng ra từ ba phía, nghe ken két như cả một khu rừng sắp đổ. Lão Câm kéo thằng Nhặt vào sau cột, còn hai mươi kiếm khách áo trắng chẳng ai bảo ai đều lui về phía bờ rào. Họ đến để cứu người, nhưng tên sắp bay thì họ xin về trước.
+
+Vô Ngân đặt gầu xuống, với lấy mẩu sắt gỉ dựng bên cột hiên. Đấy là mẩu kiếm gãy dài chưa đầy hai gang mà hắn nhặt trong gùi của thằng Nhặt đêm nọ. Hắn đặt chuôi kiếm vào lòng bàn tay phải, rồi phải dùng tay trái bẻ từng ngón tay phải cho chúng chịu khum lại quanh chuôi.
+
+Mộ Tuyết đứng bên trông thấy, khẽ hỏi:
+
+"Tay ấy còn đánh được sao?"
+
+[[g-vn-dungnot|"Dùng nốt đêm nay,"]] hắn đáp.
+
+Lúc hắn đi ngang qua luống cải, Huyết Lệ cũng nói với hắn một tiếng, khẽ đến mức chỉ mình hắn nghe.
+
+[[g-hl-dung|"Đừng."]]
+
+Vô Ngân vẫn bước ra giữa sân. Sau lưng hắn là cái mái lá mới tưới được một nửa, với một ông già và một đứa trẻ con.
+
+Ngoài cổng, quan tổng binh hạ tay xuống.
+
+[[g-tb-bandau|"Bắn."]]
+
+[[mua-ten|Cả bầu trời rít lên.]]
+
+Ba trăm mũi tên lửa bay vọt qua bờ rào, qua cổng, từ ba phía cùng chụp xuống một chỗ. Đêm nay trời quang, chẳng có lấy một giọt mưa. Nhưng Vô Ngân ngẩng lên nhìn, lại thấy trên đầu mình đúng là một trận mưa.
+
+Hai đêm trước, lần đầu đánh ra nhát kiếm cắt đứt cả màn mưa, hắn cũng đã trông thấy cái khoảng trống ấy. Giữa giọt này với giọt kia, giữa ngọn lửa này với ngọn lửa kia, vẫn có một chỗ rộng thênh thang mà chẳng ai buồn để ý.
+
+Hắn đưa mẩu sắt vào chỗ ấy.
+
+@nen gio.05
+
+[[vu-doan|*Vũ Đoạn.*]]
+
+@anh mua-ten | Vô Ngân đứng giữa sân, mưa tên lửa đứt ngang trên đầu
+
+Ngang tầm ngực người, cả trận mưa lửa đứt làm đôi. Ba trăm đầu mũi tên rời khỏi thân tên, rơi thẳng xuống đất, nối nhau thành một hàng lửa chạy dài từ bờ rào bên này sang bờ rào bên kia, thẳng tắp như người ta kẻ bằng thước. Ba trăm cái đuôi tên mất đà, lả tả rụng xuống sau. Không một mũi nào bay lọt được tới hiên.
+
+Vô Ngân vẫn đứng giữa sân đợi. Hai đêm trước, vừa đánh xong nhát kiếm ấy, hắn đã nhớ lại được tiếng cười của một đứa trẻ, thấy cả cái que gỗ trong tay nó chém vào mưa. Đêm nay chẳng có gì trở về cả. Chỉ có cánh tay phải của hắn, từ đầu ngón tay lên tới khuỷu, bỗng nhẹ bẫng đi.
+
+[[keng-khe|Mẩu sắt rơi xuống đất.]] Vô Ngân nhìn thấy nó nằm dưới chân mới biết là mình đã buông.
+
+@nen lua.5+cang.55
+
+Ngoài cổng, ba trăm người lính nhìn hàng lửa giữa sân mà quên cả đặt tên vào dây. Có người lẩm bẩm gọi trời. Quan tổng binh cũng nhìn hàng lửa ấy, rồi nhìn sang cánh tay phải buông thõng của gã thợ rèn. Ông ta cầm quân ba mươi năm, thứ gì chỉ dùng được một lần, ông ta nhìn là biết.
+
+"Loạt nữa," ông ta ra lệnh.
+
+Lần này Vô Ngân không nhấc nổi tay lên. Hắn nghe cả bầu trời lại rít, rồi một vạt áo lông quạ xòe ra che kín trước mặt. Song đao của Huyết Lệ quay tít, gạt tên văng sang hai bên. Bảy người của nàng ta cũng nhảy vọt lên đứng chắn suốt dọc hiên. Nhưng tên nhiều quá, mà đao thì chỉ có ngần ấy thanh.
+
+[[ten-cam|Phập. Phập. Phập.]]
+
+Trước cái cột lão Câm và thằng Nhặt đang nấp, hai người áo đen đứng che cho họ cùng khuỵu xuống một lúc. Huyết Lệ quay lại, gọi khẽ tên hai người ấy, đủ cả họ cả tên, giọng như gọi người dậy đi làm. Nàng ta gọi hết người này đến người kia, chẳng ai dậy. Nàng ta cúi xuống vuốt mắt cho từng người, và khi đứng lên thì không còn cười nữa.
+
+Trên đầu họ, chỗ mái lá Vô Ngân chưa kịp tưới, [[bung-mai|lửa đã bén]].
+
+"Loạt ba," quan tổng binh nói.
+
+Vô Ngân ngước nhìn mái nhà mình đang cháy. Hắn chẳng còn tay nào để đánh nữa. Nhưng hắn còn nợ một người đôi lời chưa nói, mà người ấy đang đứng ngay ngoài cổng kia.
+
+[[g-vn-ongkhoc|"Lúc chém nó, ông khóc,"]] hắn nói to qua màn lửa. "Nó thấy đấy."
+
+Bàn tay quan tổng binh đã giơ lên trên không, cứ ở nguyên đấy, không sao hạ xuống được.
+
+"Nó ngã, ông luồn tay đỡ gáy cho nó. Ông còn lựa cho đầu nó khỏi chạm phải hòn đá nhọn. Ba trăm người đứng sau lưng ông không ai trông thấy. Nhưng nó thì thấy hết."
+
+Khói tạt vào mặt làm giọng Vô Ngân khản đi. Hắn vẫn nhìn thẳng người đứng ngoài cổng, nói rõ từng chữ.
+
+[[g-vn-tayche|"Ông có muốn biết lúc ấy nó nghĩ gì không? Nó nghĩ, tay chú vẫn nhẹ."]]
+
+Từ ba phía, những cánh cung đang giương từ từ chùng xuống. Ở hàng đầu, thằng Sửu, cái thằng vẫn hay khóc vặt, đang nhìn trân trân qua khung cửa cháy. Trên vách, ngay cạnh cửa, ánh lửa soi rõ một thanh gươm nhà binh, đường hàn còn mới.
+
+"Gươm của quan thiên hộ kìa," nó nói, rồi buông cung, òa lên khóc.
+
+Một người nữa buông cung, rồi mười người, rồi mấy chục người. Suốt một hơi thở, quan tổng binh đứng yên như tượng đá, đôi mắt mở to, không nhìn ai. Nếu lúc ấy ông ta quay lưng đi xuống núi, có lẽ cả ba trăm người đều sẽ đi theo.
+
+Nhưng ông ta giật lấy cây cung trong tay người bên cạnh, [[vut|lắp tên, bắn]]. Thằng Sửu ngã ngồi xuống bậc đá, một mũi tên cắm trên vai.
+
+"Bắn," quan tổng binh nói. Lần này giọng ông ta khàn hẳn. [[g-tb-bansau|"Ai buông cung nữa thì bắn người ấy trước."]]
+
+***
+
+@nen chay.6+cang.4
+
+Lửa trên mái lều đã cháy từ đầu hồi vào đến giữa nhà. Vô Ngân chạy vào định gỡ kiếm trên vách, vừa với tay tới thanh đầu tiên thì hai chân khuỵu xuống. [[g-dan-thanhkiem|Những thanh kiếm treo trên vách đang kêu.]]
+
+[[kiem-keu|Gần bốn trăm thanh, mỗi thanh một tiếng.]] Lửa liếm đến đâu, những người hắn từng chết thay ở đấy lại tỉnh dậy, hốt hoảng như người ngủ quên trong nhà cháy. Người gọi mẹ, người gọi đò, người hỏi ai đấy, sao lại nóng thế này. Bao nhiêu tiếng kêu, chỉ mình hắn nghe thấy. Hắn lấy cánh tay còn lành ôm chặt lấy đầu, mà tiếng kêu thì ở cả bên trong, bịt tai có ích gì.
+
+"Ta đến đây," hắn nói với cả ba mặt vách. [[g-vn-tadenday|"Ta đến đây, đợi ta một chút."]]
+
+[[tat|Một cái tát giáng vào má hắn.]]
+
+Vô Ngân ngẩng lên, thấy lão Câm đứng ngay trước mặt mình. Ba năm nay, lão nấu cháo cho hắn, vá áo cho hắn, chưa bao giờ đánh hắn lấy một cái. Giờ lão nắm chặt cổ áo hắn mà lắc, đôi mắt thức trắng đỏ ngầu lên, rồi chỉ tay xuống sàn.
+
+Đúng lúc ấy, dưới chân núi, [[chuong|chuông chùa đánh bốn tiếng]]. Nửa đêm nửa hôm, chẳng phải giờ chuông nào cả. Cũng chỉ bốn tiếng rồi thôi, hệt như hai hôm trước. Lão Câm nghe đến tiếng thứ tư thì buông cổ áo Vô Ngân ra, [[ham-mo|lật nắp hầm than lên]].
+
+"Cửa thông gió!" Thằng Nhặt chợt nhớ ra, nó đã nằm dưới hầm ấy hai đêm, gió từ đấy lùa vào buốt cả lưng. "Ông Câm ơi, cái lỗ kéo than ngoài vách đá phải không ông?"
+
+Lão Câm gõ búa trả lời nó.
+
+[[keng|*Keng.*]] Có.
+
+Thằng Nhặt quay lại nhìn cái bát của nó úp bên nồi cháo, cái gùi cao hơn đầu nó dựng ở góc nhà. Nó chỉ nhìn một thoáng rồi quay đi. Lần đầu tiên từ ngày quen biết ông chủ, nó chịu xuống hầm mà chẳng đòi một cái gì. Nó chỉ vơ theo ba cuộn thừng gai rơi trên sàn, mấy chú áo trắng chạy vội nên bỏ lại.
+
+Ngoài hiên, Huyết Lệ vẫn đứng quay lưng vào cửa. Ngoảnh lại nhìn qua khói, nàng ta thấy nắp hầm đã mở, thấy lão Câm gật đầu với mình một cái. Nàng ta cúi nhặt mẩu sắt gỉ dưới đất, lấy vạt áo lau sạch bùn rồi bước vào đưa cho Mộ Tuyết.
+
+"Của tiên sinh đánh rơi," nàng ta nói, giọng đã khàn đi. [[g-hl-camho|"Cô cầm hộ."]]
+
+Rồi nàng ta trở ra, kéo cánh cửa mà Vô Ngân đã mất cả buổi sáng hôm qua để chữa bản lề. Cánh cửa vẫn còn lệch. Nàng ta khép nó lại, đứng chắn bên ngoài cùng với năm người còn sống.
+
+@nen chay.75+buon.3
+
+Mộ Tuyết vừa đặt một chân xuống miệng hầm thì lão Câm giữ tay nàng lại. Lão rút trong tay áo ra một vật nhỏ bọc trong mảnh vải, ấn vào lòng bàn tay nàng. Nắn qua lớp vải, nàng thấy một vật cứng và mảnh, dài hơn đốt ngón tay, một đầu nhọn.
+
+Lão chỉ vào gáy Vô Ngân, rồi nhìn thẳng vào mắt nàng, lắc đầu thật chậm. Đêm hôm kia, dưới mái tóc sau gáy hắn, tay nàng đã chạm vào sáu chấm thép và một cái lỗ thứ bảy bỏ không. Chuyện đêm ấy, ngoài nàng ra chỉ có lão biết. Mộ Tuyết nắm chặt vật trong tay, gật đầu với lão.
+
+"Ông xuống trước đi," Vô Ngân bảo lão Câm, lưng tựa vào cột mà thở.
+
+Lão trả lời hắn bằng hai tiếng búa.
+
+[[keng-2|*Keng. Keng.*]]
+
+Lão đã bảo không, Vô Ngân cũng có lý lẽ của hắn.
+
+"Ta là chủ nhà này. Chủ nhà phải xuống sau cùng."
+
+Lão Câm đứng nhìn hắn, mái tóc bạc đỏ rực lên trong ánh lửa. Lão đưa bàn tay trái quấn vải, bàn tay hôm nọ đã thò vào lò cứu một tờ giấy kín chữ, phủi mấy tàn lá cháy đậu trên vai hắn. Phủi xong, lão còn kéo lại cổ áo hắn cho ngay ngắn, như sắp sửa cho hắn đi đâu xa. Bấy giờ lão mới cúi xuống, gõ ba tiếng vào đe.
+
+[[keng-3|*Keng. Keng. Keng.*]]
+
+Ba năm nay, lão chỉ gõ ba tiếng có vài lần, đêm núi lở, lần có hổ về. Ba tiếng nghĩa là cẩn thận. Vô Ngân còn đang nhìn cái búa thì lão đã đặt cả hai tay lên người hắn mà đẩy.
+
+Hắn ngã ngửa vào bóng tối, lưng đập xuống đống than vụn. Trên đầu hắn là một ô vuông sáng rực, có bóng một ông già lưng còng đang cúi xuống. [[ham|Ô vuông ấy tối lại.]] Rồi hắn nghe tiếng cái đe nhỏ kéo lê trên mặt ván, kéo đến đúng giữa nắp hầm mới dừng.
+
+Lần này, lão không quên.
+
+***
+
+@nen gio.5+cang.4
+
+@fx -
+
+Thằng Nhặt chui ra khỏi cửa thông gió trước tiên, và suýt nữa thì nó chẳng còn chỗ nào để chui vào lại.
+
+Ngay ngoài miệng lỗ là vách đá dựng đứng, dưới sâu hun hút vọng lên tiếng nước sông Kỳ Cùng chảy. Ngày xưa người ta kéo than từ dưới sông lên bằng cái ròng rọc gỗ treo ở mỏm đá này, kèm một cái giỏ mây to bằng cái bồ thóc. Giỏ vẫn còn đây, chỉ có dây kéo đã mục từ đời nào, vừa đụng tay vào đã đứt.
+
+May mà thằng Nhặt có sẵn ba cuộn thừng mới. Đi cứu người mà mang dây thừng, nghĩ cho kỹ thì mấy chú áo trắng nói cũng đúng.
+
+Mộ Tuyết nối ba cuộn thừng lại với nhau, vẫn theo lối thắt nút quen tay của nàng. Còn ông chủ nó thì từ nãy vẫn đứng dưới miệng hầm, ghé một bên vai hích vào nắp ván trên đầu. Hắn hích đến lần thứ tư, thứ năm, cái đe đè bên trên vẫn không nhúc nhích. Mộ Tuyết buộc xong nút cuối, đi lại nắm lấy cánh tay không còn cảm giác của hắn.
+
+[[g-t-treolen|"Ông cụ đẩy tiên sinh xuống đây đâu phải để tiên sinh trèo lên."]]
+
+Giọng nàng nhỏ hẳn đi. Thằng Nhặt đã biết, chị này cứ nói nhỏ là lúc ấy không cãi được.
+
+@anh vach-da | Ba người trong chiếc giỏ mây treo trên vách đá, đỉnh núi cháy rực phía trên
+
+Cả ba đứng chen nhau trong cái giỏ mây treo bên vách đá. Dây thừng đã luồn qua ròng rọc, Mộ Tuyết và Vô Ngân cùng nắm lấy đầu dây bên này, thả ra từng quãng một. [[rong-roc|Ròng rọc kêu kèn kẹt]], vách đá trôi ngược lên trước mặt. Thằng Nhặt ngồi thụp xuống đáy giỏ, ngửa cổ nhìn lên.
+
+Cả đỉnh núi đã đỏ rực, thế mà trên ấy vẫn có tiếng búa vọng xuống.
+
+[[bua-deu|*Keng. Keng. Keng.*]]
+
+Thằng Nhặt nghe rõ cả tiếng nặng lẫn tiếng nhẹ. Cứ hai tiếng nặng rồi đến một tiếng nhẹ, đều đều, khoan thai, hệt như những buổi sáng bình thường.
+
+"Ông đang rèn cái gì thế nhỉ?" nó hỏi.
+
+[[g-vn-rendinh|"Rèn đinh,"]] Vô Ngân đáp. Chỉ nghe nhịp búa là hắn biết.
+
+@anh bua-lua | Lão Câm ngồi gõ búa một mình giữa căn lều đang cháy
+
+Cả thiên hạ vây quanh nhà, mái thì cháy trên đầu, mà ông lại ngồi rèn đinh. Thằng Nhặt ngửa cổ nhìn cái lỗ trên vách đá mỗi lúc một xa, nghĩ một lúc mới hiểu ra. Ngoài kia, quan quân còn nghe tiếng búa thì còn tưởng người thợ rèn đang ở trong lều. Họ sẽ đứng đấy mà đợi, chẳng ai nghĩ đến chuyện vòng ra sau vách đá.
+
+[[g-dan-renhonghe|Ông đang rèn cho họ nghe.]]
+
+Thằng Nhặt bắt đầu đếm tiếng búa. Đếm thì nó giỏi, hai cân sắt vụn một bát cháo, nó chưa nhầm bao giờ. Nó ngồi dưới đáy giỏ, tai lắng nghe, môi mấp máy đếm theo từng tiếng một.
+
+Đến ba mươi, nhịp búa vẫn đều. Cứ nghe đủ hai tiếng nặng, nó lại chờ tiếng gõ nhẹ quen tai kia chen vào. Lần nào cũng vừa đúng lúc nó đợi thì tiếng búa nhẹ vọng xuống.
+
+Đến năm mươi, nó đợi hụt mất tiếng ấy. Sau hai tiếng nặng lại là hai tiếng nặng, chẳng còn nghe tiếng nhẹ xen vào giữa nữa. Thằng Nhặt vẫn đếm theo, nhưng môi nó bây giờ mấp máy thưa hơn trước nhiều.
+
+Đến sáu mươi, nó hít vào, thở ra, rồi lại hít vào, thở ra. Vừa trọn hai hơi, trên núi mới có tiếng búa tiếp theo.
+
+Thằng Nhặt không đếm nữa. Nó đứng lên, bám lấy sợi dây, ngửa cổ lấy hết sức gọi ngược lên cái lỗ tối trên vách đá.
+
+[[g-nh-coxuong|"Ông Câm ơi! Ông có xuống với cháu không?"]]
+
+Tiếng búa dừng lại.
+
+@nen gio.3
+
+Mộ Tuyết và Vô Ngân cùng ghì chặt lấy sợi dây. Chiếc giỏ mây đứng lơ lửng giữa trời, cả ba người trong giỏ cùng nín thở.
+
+[[keng|*Keng.*]]
+
+Một tiếng.
+
+Thằng Nhặt quay lại, mặt nó sáng bừng lên dưới ánh lửa.
+
+[[g-nh-baoco|"Ông bảo có!"]] nó nói. "Chị nghe thấy không? Ông bảo…"
+
+[[sap|Mái lều sập xuống.]]
+
+@nen chay.35+buon.6
+
+@fx lua
+
+Một cột lửa dựng lên trên đỉnh núi Đoạn Hồn, rồi từ từ tan ra thành nghìn vạn đốm than bay qua đầu họ, ra ngoài vách đá, rơi lả tả xuống dòng sông. Chẳng còn ai thả dây cho chiếc giỏ xuống tiếp. Trong đầu Vô Ngân, bốn trăm tiếng kêu tắt đi từng tiếng một, tắt đến hết. Suốt ba năm trời hắn cầu cho được yên tĩnh thế này.
+
+[[g-dan-motla|Mặt thằng Nhặt vẫn ngửa lên. Nó đợi thêm một lúc nữa, vì một tiếng là có.]]
+
+***
+
+@fx -
+
+@nen nuoc.5+gio.2
+
+Khi chiếc giỏ mây xuống tới chân vách, mặt sông Kỳ Cùng vẫn còn lấp loáng ánh lửa. Trong chỗ tối nhất sát chân đá có một con đò không thắp đèn, giỏ chưa xuống đến gần đã nghe nồng mùi rượu. Người lái đò khoác tấm giáp cũ ngoài áo nâu, ống tay áo trái bỏ không, buộc túm lại.
+
+Lão chìa bàn tay độc nhất ra, nhấc từng người từ giỏ sang đò, nhẹ như nhấc mấy bó củi. Đợi cả ba ngồi xuống yên ổn rồi, lão mới hỏi một câu.
+
+[[g-dbh-du|"Đủ chưa?"]]
+
+Chẳng có ai đáp lời lão. Thằng Nhặt vẫn ngửa mặt nhìn lên vách đá, chỗ cái giỏ không còn đang đung đưa.
+
+[[g-dbh-chua|"Thế là chưa,"]] lão lái đò bảo.
+
+Lão gác mái chèo lên mạn, lấy bầu rượu ra, ngồi xuống mũi đò mà đợi. Lão đợi cho đến khi đám lửa trên đỉnh núi chỉ còn đỏ bằng cái miệng lò. Không có ai xuống nữa.
+
+Lúc ấy lão mới cất bầu rượu, chưa uống một ngụm nào, rồi [[mai-cheo|đẩy đò ra giữa dòng]].
+
+***
+
+@nen muu.3+chim.2
+
+Trời vừa rạng, một cỗ xe ngựa phủ màn tía dừng lại dưới chân núi Đoạn Hồn. Thái giám giám quân Cao Tịch từ Đông Quan lên, vừa bước xuống xe thì người hầu đã trải chiếu, đặt bàn, pha sẵn ấm trà. Giữa lúc đám lính mặt mũi đen nhẻm còn đang khiêng nhau xuống núi, ông ta đã ung dung ngồi vào bàn, mở sổ, chấm bút vào mực.
+
+"Ngày mười bảy tháng chín," ông ta vừa viết vừa đọc khẽ. "Quan tổng binh tự ý động binh, không có binh phù. Chém cháu ruột trước hàng quân. Đốt nhà dân. Mất thanh kiếm."
+
+Ghi xong mấy chữ cuối, ông ta ngừng bút, thở dài.
+
+[[g-cao-toinghiep|"Tội nghiệp. Nhà có mỗi một đứa cháu."]]
+
+Trên mui xe có con chim sẻ đậu từ nãy, cứ vỗ cánh mãi mà không sao bay lên được. Cao Tịch trông thấy, liền buông bút, đưa tay lên gỡ hộ nó một sợi gì vướng ở chân, mảnh đến nỗi những người đứng hầu chung quanh chẳng ai trông thấy. [[canh-chim|Con chim bay vụt đi.]] Ông ta nhìn theo, cười hiền như cười với đứa cháu nhỏ.
+
+"Thẩm đại nhân đâu rồi nhỉ?"
+
+Thẩm đại nhân lúc ấy đã ở trên đỉnh núi.
+
+@nen gio.25+buon.3
+
+Khi leo lên, Thẩm Mặc có đi qua bậc đá thứ một trăm tám mươi mốt. Bên vệ đường có một nấm đất mới đắp, bên trên che một cái ô đỏ. Người lính già ngồi cạnh nấm đất thấy có vị quan đi lên thì vội đứng dậy, thưa:
+
+"Ngài lên trên ấy, cho tôi hỏi thăm một câu. Cái gầm cột với cái góc bếp có còn không ạ? Tôi đã hứa sáng nay lên quét nốt."
+
+Thẩm Mặc không biết đáp ông lão ra sao. Ông ta cúi đầu chào nấm đất, rồi đi tiếp.
+
+@anh trong-tro | Thẩm Mặc một mình trong đống tro, quanh chân là những chuôi kiếm cháy
+
+Lên tới nơi, Thẩm Mặc thấy cả căn lều chỉ còn bốn cái cột cháy dở. Tro phủ khắp chung quanh, nhiều chỗ vẫn còn bốc khói. Ông ta vén vạt áo đỏ sẫm, bước rất khẽ, vừa đi vừa đếm những chuôi kiếm lộ ra trên mặt tro. Đếm xong một lượt, ông ta quay lại đếm lượt nữa. Cả thảy ba trăm chín mươi lăm chuôi.
+
+Chỗ trước kia là hiên nhà còn in trên mặt tro hai khoảng đất trống hình người nằm. Ai đã khiêng xác đi trong đêm, còn tiện tay vuốt cho mặt tro phẳng lại. Bên luống cải, một chiếc nón cháy sém vẫn úp trên mặt đất. Thẩm Mặc nhấc nón lên xem, thấy khóm cải ba lá bên dưới vẫn xanh.
+
+Ông ta úp chiếc nón lại như cũ rồi đi về phía lò. Đến gần lò, ông ta dừng chân. Trên sàn có một cái đe nhỏ cháy đen, nằm lệch sang bên mép một tấm ván dày.
+
+Từ giữa tấm ván ra đến chỗ cái đe có một vệt kéo dài, trên vệt ấy tro mỏng hơn hẳn chung quanh. Cạnh cái đe có một chiếc búa con. Ngoài ra chẳng còn gì nữa, không một mẩu xương, không một mảnh áo.
+
+Thẩm Mặc đứng nhìn vệt kéo ấy một lúc. Rồi ông ta đưa mũi giày gạt tro, thong thả lấp kín cả tấm ván.
+
+"Bẩm đại nhân," viên đội trưởng dẫn lính đi sau ông ta hỏi với lên, "trên ấy có thấy gì không ạ?"
+
+[[g-tm-tro|"Tro cả thôi,"]] Thẩm Mặc đáp.
+
+Lúc ông ta cúi xuống phủi giày, một cơn gió lật mẩu giấy từ kẽ gạch dưới chân lò lên. Tờ giấy cháy chỉ còn một phần ba, mép đen quăn lại, nhưng những hàng chữ nhỏ vẫn đều tăm tắp. Ông ta nhận ra ngay đấy là nét bút của người đã chép sách cả đời. Ông ta đưa mẩu giấy ra chỗ sáng, đọc từ chữ đầu tiên còn trông rõ.
+
+[[g-tm-tanhan|*…bảy mươi mốt người. Ta nhận.*]]
+
+Trên câu ấy hẳn phải có một cái tên, nhưng lửa đã ăn mất rồi. Cách mấy dòng nữa, sát cuối trang, người chép để trống một khoảng vừa đủ hai ba chữ, rồi mới viết tiếp.
+
+*…chỗ này để trống. Nước không đợi một dòng máu.*
+
+Thẩm Mặc đọc lại lần thứ hai, rồi lần thứ ba. Gió sớm thổi tro bay quanh gấu áo ông ta. Mười năm nay, có một cuốn sách ông ta đã tìm khắp các kho, khắp các chùa, hỏi đến cả những kẻ sắp bị chém. Ai cũng bảo trên đời chẳng có cuốn sách nào như thế.
+
+Có tiếng chân bước lại sau lưng. Người hầu đã bưng chậu than lên đến nơi, hai tay nâng ngang ngực, đứng đợi như mọi lần. Xưa nay đại nhân đọc xong thứ gì cũng tự tay đặt vào đấy.
+
+@nen buon.45
+
+Thẩm Mặc gấp mẩu giấy lại, cất vào trong ngực áo.
+
+Ba nghìn không trăm mười bảy cuốn, cuốn nào ông ta đọc xong cũng đốt. [[g-dan-khongdot|Đây là tờ giấy đầu tiên ông ta không đốt.]]
+
+@het Lều cháy thì người không nhà, mà tiếng búa cuối cùng lại nói có. Đò không đèn chở ba người đi về đâu? Muốn biết sự tình, xin xem hồi sau sẽ rõ.

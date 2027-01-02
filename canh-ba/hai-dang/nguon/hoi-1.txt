@@ -1,0 +1,25 @@
+@so 1
+@ten Ngọn đèn tắt ở mũi Đá Trắng
+@nen bien.6+gio.4
+@fx mua
+
+"Đèn tắt rồi!" Mạch kêu lên, và tiếng cậu bay mất trong gió.
+
+Con tàu rời bến lúc trời còn tối, và người thuỷ thủ trẻ đứng ở mũi tàu nhìn ngọn đèn phía xa nhỏ dần sau lưng mình. Anh không biết chuyến đi này sẽ dài bao lâu, chỉ biết rằng tấm bản đồ trong túi áo đã ướt một góc và cái tên ghi ở đó không còn ai đọc nổi. Gió đổi chiều, cánh buồm căng lên, và ngoài kia biển mở ra như một trang giấy chưa viết.
+
+*Ầm!*
+
+*Chạy đi.*
+
+Con tàu rời bến lúc trời còn tối, và người thuỷ thủ trẻ đứng ở mũi tàu nhìn ngọn đèn phía xa nhỏ dần sau lưng mình. Anh không biết chuyến đi này sẽ dài bao lâu, chỉ biết rằng tấm bản đồ trong túi áo đã ướt một góc và cái tên ghi ở đó không còn ai đọc nổi. Gió đổi chiều, cánh buồm căng lên, và ngoài kia biển mở ra như một trang giấy chưa viết.
+
+***
+
+Con tàu rời bến lúc trời còn tối, và người thuỷ thủ trẻ đứng ở mũi tàu nhìn ngọn đèn phía xa nhỏ dần sau lưng mình. Anh không biết chuyến đi này sẽ dài bao lâu, chỉ biết rằng tấm bản đồ trong túi áo đã ướt một góc và cái tên ghi ở đó không còn ai đọc nổi. Gió đổi chiều, cánh buồm căng lên, và ngoài kia biển mở ra như một trang giấy chưa viết.
+
+@anh canh-1 | Ngọn hải đăng trong bão
+@fx lua
+
+Con tàu rời bến lúc trời còn tối, và người thuỷ thủ trẻ đứng ở mũi tàu nhìn ngọn đèn phía xa nhỏ dần sau lưng mình. Anh không biết chuyến đi này sẽ dài bao lâu, chỉ biết rằng tấm bản đồ trong túi áo đã ướt một góc và cái tên ghi ở đó không còn ai đọc nổi. Gió đổi chiều, cánh buồm căng lên, và ngoài kia biển mở ra như một trang giấy chưa viết.
+
+@het Ngoài khơi, một ngọn đèn khác vừa sáng lên.

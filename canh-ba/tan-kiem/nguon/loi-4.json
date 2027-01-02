@@ -1,0 +1,6 @@
+[
+ {"id": "truong-phong", "cu": 1, "cat": [["lt-biet", 0, 2.3, 0.9], ["lt-dung", 2.65, 5.76, 0.9]]},
+ {"id": "h4b-dan", "giong": "618Y3IAxt3co9hC3Dbsa", "loi": "[deep voice] [slowly] Từ giờ cho đến hết phút cuối đời Liễu Trường Phong, hắn sẽ nhìn bằng mắt ông, nghe bằng tai ông.", "cat": [["dan-matong", 0, 7.16, 0.16]]},
+ {"id": "h4b-th", "giong": "ObhtJZSfI8Ps4i8lwyVx", "loi": "[shouting] [nervous] Truyền xuống dưới cho ta, ta trẹo chân rồi. Toàn quân hạ trại tại chỗ.", "cat": [["th-treo", 0, 4.3, 0.14]]},
+ {"id": "h4b-lt", "giong": "sDrt8FFLqGOb0ptnVnpR", "loi": "[elderly voice] [softly] [sighs] Thôi thì cứ để đến mai.", "cat": [["lt-mai", 2.0, 4.12, 0.9]]}
+]

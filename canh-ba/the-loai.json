@@ -1,0 +1,6 @@
+{
+ "kiem-hiep":  {"ten": "Kiếm hiệp",  "muc": "Hồi",    "phong": "Grechen Fuemen", "son": ["#b0281d", "#e4644f"], "nhan": "#c4301f", "ngat": "kiem",  "the": "ban-co", "ten_the": "Thế cục", "mo": "kiem", "bay": "la",  "canh": "dong"},
+ "su-thi":     {"ten": "Sử thi",     "muc": "Chương", "phong": "Grenze Gotisch", "son": ["#86430f", "#e0a04e"], "nhan": "#9a4d12", "ngat": "vuong", "the": "ban-do", "ten_the": "Bản đồ",  "mo": "canh", "bay": "tro", "canh": "tay"},
+ "phep-thuat": {"ten": "Phép thuật", "muc": "Chương", "phong": "Cormorant Upright","son": ["#1d5f57", "#6fc7b4"], "nhan": "#1f6a60", "ngat": "sao",   "the": "ban-do", "ten_the": "Bản đồ",  "mo": "canh", "bay": "sao", "canh": "dem"},
+ "phieu-luu":  {"ten": "Phiêu lưu",  "muc": "Chương", "phong": "Alegreya SC",    "son": ["#1b577c", "#7fbbe0"], "nhan": "#1f6490", "ngat": "neo",   "the": "ban-do", "ten_the": "Hải đồ",  "mo": "canh", "bay": "bot", "canh": "bien"}
+}

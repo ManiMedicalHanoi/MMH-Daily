@@ -1,0 +1,22 @@
+# Đăng app Canh Ba lên GitHub Pages mỗi khi main đổi. Không đăng phần nguồn (công cụ, bản thảo, dàn ý).
+name: Đăng trang
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir _site
+          tar cf - --exclude=./.git --exclude=./.github --exclude=./.gitignore --exclude=./_site --exclude=./cong-cu --exclude='./*/nguon' --exclude='./*/mat' --exclude='./*.md' . | tar xf - -C _site
+          ls -a _site _site/*/ | head -60
+          test -f _site/index.html && test ! -e _site/tan-kiem/mat && test ! -e _site/tan-kiem/nguon && test ! -e _site/cong-cu
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: d
+        uses: actions/deploy-pages@v4

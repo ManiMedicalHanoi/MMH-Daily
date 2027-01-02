@@ -1,0 +1,7 @@
+[
+ {"id": "h1-mo", "giong": "618Y3IAxt3co9hC3Dbsa", "loi": "[deep voice] [dramatically] [slowly] Lần thứ bốn trăm mười hai… hắn chết… vì một ngọn giáo.", "cat": [["mo", 0, 9, 0.12]]},
+ {"id": "h1-tro", "giong": "sDrt8FFLqGOb0ptnVnpR", "loi": "[elderly voice] [whispers] [warmly] Tro ơi… [pause] Dậy đi con.", "cat": [["tro", 0, 9, 0.9]]},
+ {"id": "h1b-dan", "giong": "618Y3IAxt3co9hC3Dbsa", "loi": "[deep voice] [slowly] Xưa nay trong giang hồ vẫn có cái lệ, kiếm gãy thì vứt, người gãy thì chôn. [long pause] [whispers] [mysteriously] Phàm đã là kiếm gãy thì chớ có dại mà đem hàn. Cái giống ấy nhớ dai lắm. [long pause] [softly] [sad] Tạ Vô Ngân chưa từng nghe cái tên ấy bao giờ. [long pause] [softly] [sad] Chính hắn cũng chẳng biết vì sao.", "cat": [["dan-le", 0, 7.3, 0.16], ["dan-dai", 7.95, 14.1, 0.16], ["dan-ten", 15.0, 18.0, 0.16], ["dan-visao", 18.6, 20.92, 0.16]]},
+ {"id": "h1b-tm", "giong": "q4pr8jxuSwaoNFLRwZqm", "loi": "[calm] Vì cuốn ấy không nằm trên giấy. [long pause] [calm] [slowly] Thế công công có biết trên cái tổ ấy, ai đang ngồi đấy không?", "cat": [["tm-giay", 0, 2.7, 0.12], ["tm-to", 3.9, 8.3, 0.12]]},
+ {"id": "h1b-cao", "giong": "QZE40o4tDPaxXPbEvMtW", "loi": "[sighs] [amused] Xem ra trong bấy nhiêu người, chỉ có mình ta là thật thà. Ta muốn đem bán.", "cat": [["cao-ban", 1.8, 6.6, 0.12]]}
+]
