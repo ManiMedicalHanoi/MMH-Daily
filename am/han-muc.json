@@ -1,7 +1,7 @@
 {
  "goi": {
   "tier": "creator",
-  "character_count": 121154,
+  "character_count": 121736,
   "character_limit": 124025,
   "next_character_count_reset_unix": 1800841803,
   "can_extend_character_limit": false,
